@@ -123,6 +123,8 @@ def build_project_spec(args: argparse.Namespace) -> dict:
         "pacing_mode": pacing_mode,
         "speed": speed,
         "voice": args.voice,
+        "voice_provider": args.voice_provider,
+        "voice_gender": args.voice_gender,
         "caption_mode": args.captions,
         "music": args.music,
         "sfx": args.sfx,
@@ -185,6 +187,8 @@ def parse_args(argv=None) -> argparse.Namespace:
     parser.add_argument("--pacing", default="natural", choices=["natural", "exact"])
     parser.add_argument("--speed", type=int, default=0, help="Speech speed adjustment (-30 to 40).")
     parser.add_argument("--voice", default="default", help="Voice profile name.")
+    parser.add_argument("--voice-provider", default="edge", choices=["edge", "offline"], help="Voice engine (edge=neural human voice, offline=espeak).")
+    parser.add_argument("--voice-gender", default="female", choices=["female", "male"], help="Voice gender.")
     parser.add_argument("--captions", default="karaoke", choices=["karaoke", "phrase", "off"])
     parser.add_argument("--music", dest="music", action="store_true", default=True)
     parser.add_argument("--no-music", dest="music", action="store_false")
