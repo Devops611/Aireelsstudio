@@ -12,10 +12,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
 
-      - name: Prepare Hugging Face Space README header
+      - name: Prepare clean Hugging Face Space bundle
         run: |
           python3 - <<'PY'
           from pathlib import Path
@@ -33,6 +31,12 @@ jobs:
               )
               readme.write_text(header + text, encoding="utf-8")
           PY
+          rm -rf demo .github
+          git checkout --orphan hf-deploy
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Deploy AI Reels Studio v2.7 to Hugging Face Space"
 
       - name: Push to Hugging Face Space
         env:
@@ -43,8 +47,4 @@ jobs:
             echo "Missing HF_TOKEN or HF_SPACE secret in GitHub repository settings."
             exit 1
           fi
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git commit -m "Configure Hugging Face Space Docker metadata" || true
-          git push --force "https://user:${HF_TOKEN}@huggingface.co/spaces/${HF_SPACE}" HEAD:main
+          git push --force "https://user:${HF_TOKEN}@huggingface.co/spaces/${HF_SPACE}" hf-deploy:main
