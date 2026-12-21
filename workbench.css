@@ -29,3 +29,92 @@
 @media(min-width:1381px){:root{--wb-timeline:330px}}
 @media(min-width:621px) and (max-width:1020px){.wb-right-panel>.wb-panel-scroll{display:block}.wb-director-welcome{max-width:580px}.wb-director-controls{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}.wb-director-controls .wb-details,.wb-director-controls #planstatus{grid-column:1/-1}.wb-director-controls .field{min-width:0}.wb-right-panel#wb-right-review>.wb-panel-scroll{display:grid;grid-template-columns:1fr 1fr}}
 @media(max-width:620px){:root{--wb-track-label:43px}.wb-track-label small{font-size:9px}.wb-clip{padding:6px;font-size:11px}.wb-clip-source,.wb-clip-time{font-size:9px}.wb-timeline-toolbar{height:auto;min-height:72px;row-gap:7px}.wb-timeline-title{flex-basis:calc(100% - 70px)}.wb-timing-label{max-width:none;flex:1}.wb-timeline-footer .row button{min-width:28px;min-height:29px}.wb-timeline-footer{min-height:35px}.wb-topbar{gap:5px}.wb-wordmark{font-size:13px}.wb-top-actions{gap:4px}.wb-top-actions .primary{padding:7px 9px}.wb-format{gap:4px}.wb-panel-scroll input,.wb-panel-scroll select,.wb-panel-scroll textarea{font-size:14px}}
+
+/* Kling AI-inspired Pro Dark Studio theme + layout/clipping fixes */
+:root{color-scheme:dark;--bg:#0b0d12;--surface:#131722;--line:#232938;--muted:#9aa4b8;--text:#f3f5fa;--accent:#7c6bff;--good:#34d399;--bad:#fb7185;--wb-timeline:248px}
+@media(min-width:1381px){:root{--wb-timeline:258px}}
+body{background:var(--bg);color:var(--text)}
+button,a.btn{background:#191f2e;color:var(--text);border-color:#2a3245}
+button:hover,a.btn:hover{background:#222a3d;border-color:#3d4863}
+button.primary,a.primary{background:linear-gradient(135deg,#7c6bff,#5b4be0);color:#fff;border-color:#7c6bff;box-shadow:0 2px 12px #7c6bff33}
+button.primary:hover,a.primary:hover{background:linear-gradient(135deg,#8b7cff,#6c5ce8);border-color:#8b7cff}
+a{color:#9d91ff}
+input,select,textarea,#s{background:#0f131c;color:var(--text);border-color:#2a3245}
+input:focus,select:focus,textarea:focus,#s:focus{border-color:#7c6bff;box-shadow:0 0 0 3px #7c6bff24}
+label,.wb-panel-scroll label,.wb-right-panel label{color:#b4bdd0}
+.wb-topbar{background:#10141e;border-bottom-color:var(--line);min-height:54px}
+.wb-wordmark{color:#fff}
+.wb-logo{background:linear-gradient(135deg,#7c6bff,#4f46e5)}
+.wb-project-title{color:#e2e8f5}
+.wb-version,.wb-hd{background:#1a2030;color:#9aa4b8;border-color:#2b3347}
+.wb-format,.wb-account,.wb-quiet{color:#cbd4e6;border-color:#2a3245;background:#161b28}
+.wb-menu-items{background:#151a27;border-color:#2a3245;box-shadow:0 16px 40px #00000080}
+.wb-menu-items a,.wb-menu-items button{color:#d5dceb;background:transparent}
+.wb-menu-items a:hover,.wb-menu-items button:hover{background:#22293d;color:#fff}
+.wb-messages{background:#10141e;max-height:76px;border-bottom:1px solid var(--line)}
+.status,.notice{background:#161e31;color:#b8c8f0;border-bottom-color:#25324d;padding:7px 16px}
+.status.success{background:#102922;color:#6ee7b7;border-color:#1c473a}
+.status.error{background:#2c141c;color:#fda4af;border-color:#522230}
+.notice{background:#292214;color:#fcd34d;border-color:#4b3d1c}
+.wb-rail,.wb-left-panel,.wb-right-panel,.wb-timeline{background:var(--surface);border-color:var(--line)}
+.wb-rail-item{color:#8f99ad}
+.wb-rail-item:hover{background:#1b2131;color:#e5eaf5}
+.wb-rail-item.active,.wb-rail-item[aria-pressed=true]{background:#7c6bff24;color:#b4a8ff}
+.wb-panel-heading,.wb-right-tabs{height:50px;min-height:50px;border-bottom-color:var(--line);padding:0 16px}
+.wb-panel-heading h1,.wb-panel-heading h2{color:#f3f5fa}
+.wb-right-tabs button{color:#8f99ad}
+.wb-right-tabs button.active,.wb-right-tabs button[aria-pressed=true]{color:#fff;border-bottom-color:#7c6bff}
+.wb-panel-scroll{padding:14px 16px;scrollbar-color:#2e364a transparent}
+.wb-intro{margin:0 0 12px;color:#9aa4b8}
+.field,.fields{margin-bottom:10px}
+.script-label{margin:12px 0 6px}
+#s{min-height:145px}
+.wb-subtabs{background:#0e121b;margin:10px 14px 0}
+.wb-subtabs button,.wb-subtabs a{color:#8f99ad}
+.wb-subtabs .active,.wb-subtabs [aria-selected=true]{background:#1e2536;color:#fff}
+.wb-search input,.wb-library-tools select{background:#0e121b;border-color:#272f42;color:var(--text)}
+.wb-empty,.scene-empty{background:#0e121b;border-color:#2a3245;color:#9aa4b8}
+.wb-asset-card,.wb-asset,.project-card,.scene-card,.wb-activity-item,.wb-job-card,.wb-job,.pacing-panel,.wb-export-card{background:#171c29;border-color:#283044;color:var(--text)}
+.wb-export-card h3,.quote-cost,.wb-director-welcome h2,.studio-review h2{color:#f3f5fa}
+.wb-director-icon{background:#7c6bff22;border-color:#7c6bff44;color:#b4a8ff}
+.render-specs span{background:#10141e;border-color:#2a3245;color:#c2cbe0}
+.wb-export-card .primary{background:linear-gradient(135deg,#7c6bff,#5b4be0);border-color:#7c6bff}
+.wb-tip,.scene-visual-review,.scene-media,.wb-feature-link{background:#151b2a;border-color:#2a334a;color:#c4cde0}
+.measurement{background:#10141e;border-color:#262e40}
+.wb-preview{background:#080a0f}
+.wb-preview-heading{min-height:48px;padding:8px 18px}
+.wb-preview-heading h2{color:#e6ebf7}
+.wb-stage{margin:0 16px;padding:12px;min-height:220px;background:radial-gradient(ellipse at 50% 35%,#1d2233 0%,#090b10 80%);border:1px solid #262e42;box-shadow:0 10px 30px #00000066;overflow:auto}
+.wb-preview-empty{padding:8px}
+.wb-empty-frame{margin-bottom:10px;min-height:58px;min-width:44px}
+.wb-preview-empty h3{margin:0 0 6px;color:#fff}
+.wb-preview-empty p{margin:0 0 10px;color:#9aa4b8}
+.wb-stage-button{background:#7c6bff2b;border-color:#7c6bff77;color:#e0dbff;min-height:32px;padding:6px 14px}
+.wb-stage-button:hover{background:#7c6bff4d;border-color:#9d91ff;color:#fff}
+.wb-preview-footer{padding:8px 18px;min-height:38px}
+.wb-downloads a{background:#161b28;border-color:#2a3245;color:#d5dceb}
+.preview-binding{background:#292214;color:#fcd34d;border-color:#d97706}
+.preview-binding.matched{background:#102922;color:#6ee7b7;border-color:#10b981}
+.wb-timeline-toolbar{height:44px;min-height:44px;background:#10141e;border-bottom-color:var(--line)}
+.wb-timeline-title h2,.wb-time{color:#cbd4e6}
+.wb-play{background:#7c6bff;color:#fff}
+.wb-play:hover{background:#8d7eff}
+.wb-timeline-scroll{background:repeating-linear-gradient(90deg,#111520 0px,#111520 59px,#171c2a 60px,#111520 61px);scrollbar-color:#2e364a #0f131c}
+.wb-ruler{background:#131824;border-bottom-color:var(--line);color:#8f99ad}
+.wb-track-label{background:#131722;border-right-color:var(--line);color:#9aa4b8}
+.wb-timeline-empty>p{background:#161b28;border-color:#2a3245;color:#9aa4b8}
+.wb-clip-visual{background:#272047;border-color:#5a48a8;color:#e3dcff}
+.wb-clip-voice,.wb-track.voice .wb-clip,.wb-track[data-track=voice] .wb-clip{background:#133229;border-color:#246b55;color:#a7f3d0}
+.wb-sound-strip,.wb-track.music .wb-clip,.wb-track[data-track=music] .wb-clip{background:#2e2513;border-color:#6b5220;color:#fde68a}
+.wb-sfx-marker,.wb-track.effects .wb-clip,.wb-track[data-track=effects] .wb-clip{background:#341c1d;border-color:#783336;color:#fecdd3}
+.wb-clip-caption,.wb-track.captions .wb-clip,.wb-track[data-track=captions] .wb-clip{background:#16253b;border-color:#2c4d7a;color:#bfdbfe}
+.wb-clip.selected,.wb-clip[aria-pressed=true]{outline:2px solid #a78bfa;border-color:#a78bfa}
+.wb-timeline-footer{background:#10141e;border-top-color:var(--line);height:30px;min-height:30px}
+.wb-playhead,.wb-playhead:before{background:#a78bfa}
+.scene-style,.recipe-detail{background:#151a27;border-color:#293145}
+.recipe-scope,.recipe-current-narration{background:#101929;border-color:#263954;color:#cbd5e1}
+.badge{background:#1c2233;border-color:#2f384f;color:#cbd5e1}
+.badge.passed,.badge.ready,.badge.verified{background:#113127;border-color:#1e5c48;color:#6ee7b7}
+.badge.failed,.badge.error{background:#35161f;border-color:#692639;color:#fda4af}
+.badge.stale{background:#332714;border-color:#634a1f;color:#fcd34d}
+.badge.queued,.badge.rendering{background:#1b2342;border-color:#32437d;color:#93c5fd}
