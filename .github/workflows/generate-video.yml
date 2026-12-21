@@ -1,0 +1,138 @@
+name: Generate Video (One-Click)
+
+on:
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "Video topic (leave empty if providing custom script below)"
+        required: false
+        default: "How AI helps creators make better short videos"
+        type: string
+      script:
+        description: "Optional custom script (separate scenes with \\n)"
+        required: false
+        default: ""
+        type: string
+      title:
+        description: "Video title (optional)"
+        required: false
+        default: "AI Reels Studio Video"
+        type: string
+      style:
+        description: "Visual style"
+        required: true
+        default: "cinematic"
+        type: choice
+        options:
+          - cinematic
+          - minimal
+          - neon
+          - bold
+      language:
+        description: "Language"
+        required: true
+        default: "en"
+        type: choice
+        options:
+          - en
+          - bn
+      duration:
+        description: "Target or max duration in seconds (1-240)"
+        required: true
+        default: "25"
+        type: string
+      pacing:
+        description: "Pacing mode"
+        required: true
+        default: "natural"
+        type: choice
+        options:
+          - natural
+          - exact
+      captions:
+        description: "Caption mode"
+        required: true
+        default: "karaoke"
+        type: choice
+        options:
+          - karaoke
+          - phrase
+          - off
+      music:
+        description: "Include background music"
+        required: true
+        default: true
+        type: boolean
+      sfx:
+        description: "Include cut sound effects"
+        required: true
+        default: true
+        type: boolean
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install FFmpeg, eSpeak, fonts, and Python packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg espeak fonts-dejavu-core fonts-noto-core libglib2.0-0
+          python -m pip install --upgrade pip -q
+          pip install -q -r requirements.txt
+
+      - name: Render 1080x1920 MP4 video with audio, music, SFX, and captions
+        env:
+          INPUT_TOPIC: ${{ inputs.topic }}
+          INPUT_SCRIPT: ${{ inputs.script }}
+          INPUT_TITLE: ${{ inputs.title }}
+          INPUT_STYLE: ${{ inputs.style }}
+          INPUT_LANGUAGE: ${{ inputs.language }}
+          INPUT_DURATION: ${{ inputs.duration }}
+          INPUT_PACING: ${{ inputs.pacing }}
+          INPUT_CAPTIONS: ${{ inputs.captions }}
+          INPUT_MUSIC: ${{ inputs.music }}
+          INPUT_SFX: ${{ inputs.sfx }}
+        run: |
+          ARGS=(
+            --title "$INPUT_TITLE"
+            --style "$INPUT_STYLE"
+            --language "$INPUT_LANGUAGE"
+            --duration "$INPUT_DURATION"
+            --pacing "$INPUT_PACING"
+            --captions "$INPUT_CAPTIONS"
+            --output "./generated_video"
+          )
+          if [ -n "$INPUT_SCRIPT" ]; then
+            ARGS+=(--script "$INPUT_SCRIPT")
+          else
+            ARGS+=(--topic "${INPUT_TOPIC:-AI Reels Studio Video}")
+          fi
+          if [ "$INPUT_MUSIC" = "true" ]; then
+            ARGS+=(--music)
+          else
+            ARGS+=(--no-music)
+          fi
+          if [ "$INPUT_SFX" = "true" ]; then
+            ARGS+=(--sfx)
+          else
+            ARGS+=(--no-sfx)
+          fi
+          python scripts/kaggle_render.py "${ARGS[@]}"
+
+      - name: Upload video.mp4, captions.srt, and render_report.json
+        uses: actions/upload-artifact@v4
+        with:
+          name: ai-reels-video
+          path: |
+            generated_video/video.mp4
+            generated_video/captions.srt
+            generated_video/render_report.json
+          retention-days: 7
