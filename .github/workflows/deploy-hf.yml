@@ -31,7 +31,7 @@ jobs:
               )
               readme.write_text(header + text, encoding="utf-8")
           PY
-          rm -rf demo .github
+          rm -rf demo validation .github
           git checkout --orphan hf-deploy
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
