@@ -1,0 +1,86 @@
+{
+  "id": "42c",
+  "number": 265,
+  "style": "Weighted round braid",
+  "title": "One Step of Scarlet",
+  "action": "A high-wire dancer tests a footbridge that a wheel of weighted bobbins is still braiding beneath her shoes.",
+  "mechanism": "Wind six opposing pairs around a common axis. Exchange the inner and outer radii at each crossing, then flatten the laid cords directly below a planted sole.",
+  "risk": "A bobbin can hide the instant of contact if its radial sweep runs across the dancer’s front shoe.",
+  "poster": 78,
+  "control": "STUDY_CONTROL=1 runs all twelve threads along parallel helices with a constant radius and keeps the same steps.",
+  "transfer": "Let a climber’s lifeline braid itself between two vertical ice walls.",
+  "sha256": "dae0d9513dfb05378610a2d9a19971576ddef0e7ca80a16b692657ae919d14dc",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Textile",
+    "mood": "Tense",
+    "scale": "Landscape",
+    "camera": "Follow",
+    "movement": "Assembly",
+    "light": "Sunset",
+    "tags": [
+      "round braid",
+      "kumihimo",
+      "weighted bobbins",
+      "interlacing",
+      "tightrope",
+      "aerialist",
+      "scarlet",
+      "rope bridge",
+      "spools"
+    ],
+    "signature": "Opposing spindles trade places at a tiny brass ring and leave a strand thick enough to take a dancer’s weight.",
+    "form": "Space twelve strands equally around a 0.139 radius. Counter-rotate alternate families and offset each by 0.043 at their crossings.",
+    "surface": "Keep colour and angular phase continuous through the guide. Use turned wood for the weights, with a thread winding between two broader lips.",
+    "optics": "Begin at shoe height, pull back to reveal the whole balance and finish looking across the join. Keep the distant peaks in blue haze.",
+    "timing": "Advance the guide 0.854 units ahead of the hips. Compress the rope vertically by 22.6 percent and let it widen 18.1 percent under each shoe.",
+    "frame": 142,
+    "check": "Look for short overpasses immediately behind the guide. Continuous diagonal stripes mean both families are winding the same way or their radii never exchange.",
+    "bypass": "Parallel helical wraps",
+    "source": "highwire.hpp weaving, Walk::pressure and performer"
+  },
+  "description": "A dancer in red balances on a braided rope where coloured threads spread out to dangling bobbins.",
+  "entry": {
+    "main": "studio.cpp:17",
+    "shared": "Keep camera.hpp, craft.hpp, lights.hpp and people.hpp with the selected shot and build all strands before Stage::run rasterises shadows and camera hits.",
+    "start": "highwire.hpp:155",
+    "keep": "Retain the opposite orbits in weaving and drive both vertical compression and lateral spreading with Walk::pressure.",
+    "change": "Replace performer and edit Walk together, keeping both shoe weights and the guide position on the same longitudinal coordinate as Walk::line."
+  },
+  "visual": {
+    "hue": 196.63,
+    "colour": "Blue",
+    "brightness": 51.9,
+    "saturation": 22.1,
+    "palette": [
+      "#6e8d98",
+      "#d1ba95",
+      "#2b4b58",
+      "#ab7057",
+      "#c5373a"
+    ],
+    "motion": 9.269,
+    "place": [
+      0.9091,
+      0.1364
+    ],
+    "path": 235,
+    "near": [
+      "10a",
+      "10d",
+      "42a",
+      "37a",
+      "76c",
+      "10b",
+      "42b",
+      "40d",
+      "43c",
+      "14a"
+    ]
+  },
+  "variant": {
+    "sha256": "2b8248b1bd068ca21fd2bb290e2ee31378b63ba4e2e6f1a183a3de17f7cf3337",
+    "label": "Parallel helical wraps"
+  },
+  "simple": false
+}

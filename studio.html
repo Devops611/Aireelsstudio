@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>AI Reels Studio · Workspace</title>
+  <link rel="stylesheet" href="/studio.css">
+  <script src="/video-duration.js" defer></script><script src="/model-route.js" defer></script>
+  <script src="/studio.js" defer></script>
+  <style>.create-dialog .form-body{border:0;margin:0;min-width:0}.duration-inputs{display:grid;grid-template-columns:1fr 1fr;gap:16px}.prepared-summary{font-size:12px;color:var(--muted);margin-top:13px;white-space:pre-wrap;overflow-wrap:anywhere}.prepared-summary:empty{display:none}.prepared-summary.warning{color:var(--amber)}@media(max-width:480px){.duration-inputs{gap:10px}}
+    .pacing-panel{margin:14px 0;padding:14px;border:1px solid #39415a;border-radius:10px;background:#131a29;font-size:12px;overflow-wrap:anywhere}.pacing-panel h3{font-size:13px;margin:0 0 8px}.pacing-panel p{margin:8px 0;line-height:1.6}.pacing-panel dl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;margin:11px 0}.pacing-panel dt{color:#b2b9cd}.pacing-panel dd{margin:0;font-weight:650;text-align:right}.pacing-panel details{margin:10px 0}.pacing-panel summary{cursor:pointer}.pacing-panel ul{padding-left:17px;line-height:1.7}.pacing-panel.warning{border-color:#79623b;background:#251f18}.pacing-panel .timing-note{color:#aab1c6;font-size:11px}
+</style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <svg class="icon-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="5" width="14" height="14" rx="3"/><path d="m17 9 4-2v10l-4-2M9 9l4 3-4 3z"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 16l9 5 9-5"/></symbol>
+    <symbol id="i-coins" viewBox="0 0 24 24"><ellipse cx="10" cy="6" rx="7" ry="3"/><path d="M3 6v5c0 4 14 4 14 0V6M3 11v5c0 2 4 3 7 3M14 16c0 4 7 4 7 0v-5c0-2-2-3-4-3M14 11c0 4 7 4 7 0M14 16v-5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 2.8 6.2L21 12l-6.2 2.8L12 21l-2.8-6.2L3 12l6.2-2.8L12 3Z"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 4v16h16M8 15v-4m5 4V7m5 8v-6"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20v-3a6 6 0 0 1 12 0v3m1-15a3 3 0 0 1 0 6m5 9v-3a6 6 0 0 0-3-5"/></symbol>
+    <symbol id="i-megaphone" viewBox="0 0 24 24"><path d="m4 9 16-5v16L4 15V9Zm4 7 2 5h4l-2-4M4 10H2v4h2"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M6 18a5 5 0 0 1-.5-10A7 7 0 0 1 19 10a4 4 0 0 1-1 8H6Z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-logout" viewBox="0 0 24 24"><path d="M10 4H4v16h6m5-13 5 5-5 5M9 12h11"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m9 5 11 7-11 7V5Z"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 7v5h-5M4 17v-5h5M6 6a8 8 0 0 1 14 6M4 12a8 8 0 0 0 14 6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+  </defs></svg>
+
+  <div class="mobile-backdrop" id="nav-backdrop" hidden></div>
+  <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+    <a class="brand" href="/" aria-label="AI Reels Studio home"><span class="brand-symbol"><svg class="icon"><use href="#i-play"/></svg></span><span>reels<span class="brand-light">studio</span><small>AI CREATIVE WORKSPACE</small></span></a>
+    <div class="workspace-label"><span class="workspace-avatar">S</span><span><span id="workspace-name">Workspace</span><small id="workspace-plan">Loading plan…</small></span><span class="version-pill">2.7</span></div>
+    <div class="workspace-switch"><label for="workspace-picker">Switch workspace</label><select id="workspace-picker" aria-label="Select workspace"><option>Loading…</option></select><small id="workspace-role">Checking permissions…</small></div>
+    <nav>
+      <p class="nav-label">WORKSPACE</p>
+      <button class="nav-item active" type="button" data-panel="overview" aria-current="page"><svg class="icon"><use href="#i-grid"/></svg>Overview</button>
+      <button class="nav-item" type="button" data-panel="jobs"><svg class="icon"><use href="#i-layers"/></svg>Render queue<span class="nav-count" id="nav-job-count" hidden>0</span></button>
+      <a class="nav-item" href="/index.html"><svg class="icon"><use href="#i-video"/></svg>Video creator</a>
+      <a class="nav-item" href="/style-library"><svg class="icon"><use href="#i-layers"/></svg>Style Library</a>
+      <a class="nav-item" href="/models"><svg class="icon"><use href="#i-spark"/></svg>Model Connections</a><a class="nav-item" href="/agent.html"><svg class="icon"><use href="#i-spark"/></svg>AI agent</a>
+      <a class="nav-item" href="/campaign.html"><svg class="icon"><use href="#i-megaphone"/></svg>Campaigns</a>
+      <a class="nav-item" href="/brand.html"><svg class="icon"><use href="#i-users"/></svg>Brands</a>
+      <a class="nav-item" href="/team.html"><svg class="icon"><use href="#i-users"/></svg>Team & workspaces</a><a class="nav-item" href="/account.html"><svg class="icon"><use href="#i-check"/></svg>Account security</a><p class="nav-label">PUBLISH &amp; MANAGE</p>
+      <a class="nav-item" href="/publish.html"><svg class="icon"><use href="#i-arrow"/></svg>Publishing</a>
+      <a class="nav-item" href="/calendar.html"><svg class="icon"><use href="#i-clock"/></svg>Content calendar</a>
+      <a class="nav-item" href="/analytics.html"><svg class="icon"><use href="#i-chart"/></svg>Analytics</a>
+      <button class="nav-item" type="button" data-panel="billing"><svg class="icon"><use href="#i-coins"/></svg>Usage &amp; billing</button>
+      <button class="nav-item" type="button" data-panel="admin" id="admin-nav" hidden><svg class="icon"><use href="#i-cloud"/></svg>Operations</button>
+    </nav>
+    <div class="sidebar-foot"><div class="credit-mini"><div><span>Available credits</span><strong id="sidebar-credits">—</strong></div><button type="button" class="text-button" data-open-panel="billing">Manage plan <span aria-hidden="true">↗</span></button></div><div class="user-row"><span class="user-avatar" id="user-avatar">S</span><div><strong id="user-name">Your account</strong><small id="user-email">Connecting…</small></div><button class="icon-button" id="logout" type="button" aria-label="Sign out" title="Sign out"><svg class="icon"><use href="#i-logout"/></svg></button></div></div>
+  </aside>
+
+  <div class="app-shell">
+    <header class="topbar"><div class="breadcrumbs"><button class="icon-button mobile-menu" id="menu-toggle" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false"><svg class="icon"><use href="#i-menu"/></svg></button><span>Workspace</span><span aria-hidden="true">/</span><strong id="breadcrumb-current">Overview</strong></div><div class="topbar-actions"><span class="connection" id="connection"><span class="status-dot"></span><span id="connection-text">Connecting</span></span><button type="button" class="button button-small button-quiet" id="refresh"><svg class="icon"><use href="#i-refresh"/></svg><span>Refresh</span></button><span class="top-version">v2.6</span></div></header>
+    <main id="main-content" tabindex="-1">
+      <div class="notice" id="verification-note" hidden>Verify your email to accept team invitations. <a href="/account.html">Open account settings →</a></div>
+      <div id="load-error" class="notice notice-error" role="alert" hidden></div>
+      <div class="environment-note" id="environment-note" hidden><span class="environment-tag" id="environment-tag">SANDBOX</span><p id="environment-description">Plan changes use simulated credits. No payment is collected.</p><button type="button" class="text-button" data-open-panel="billing">View billing <span aria-hidden="true">↗</span></button></div>
+
+      <section id="panel-overview" class="page-panel" aria-labelledby="overview-title">
+        <div class="page-heading"><div><p class="eyebrow">YOUR CREATIVE COMMAND CENTER</p><h1 id="overview-title">Make room for your next story.</h1><p class="page-description">Create, render, and manage your reels in one workspace.</p></div><button type="button" class="button button-primary" data-create><svg class="icon"><use href="#i-plus"/></svg>Create reel</button></div>
+        <div class="stats-grid" id="stats-grid" aria-label="Workspace metrics">
+          <article class="stat-card"><div class="stat-top"><span>Available credits</span><svg class="icon"><use href="#i-coins"/></svg></div><strong id="stat-available">—</strong><small id="stat-reserved">Loading balance</small><div class="credit-meter" aria-hidden="true"><span id="credit-meter"></span></div></article>
+          <article class="stat-card"><div class="stat-top"><span>In production</span><svg class="icon"><use href="#i-layers"/></svg></div><strong id="stat-active">—</strong><small id="stat-active-detail">Waiting for queue</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Ready to share</span><svg class="icon"><use href="#i-video"/></svg></div><strong id="stat-ready">—</strong><small>Completed renders in this workspace</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Credits used</span><svg class="icon"><use href="#i-chart"/></svg></div><strong id="stat-used">—</strong><small>Charged for successful renders</small></article>
+        </div>
+
+        <div class="overview-grid">
+          <section class="surface projects-section" aria-labelledby="projects-title"><div class="section-heading"><div><h2 id="projects-title">Your recent reels</h2><p>From first idea to the final frame.</p></div><button type="button" class="text-button" data-open-panel="jobs">View queue <svg class="icon"><use href="#i-arrow"/></svg></button></div><div class="project-grid" id="recent-projects"><div class="loading-state"><span class="spinner" aria-hidden="true"></span>Loading your projects…</div></div></section>
+          <aside class="overview-aside"><section class="surface runtime-card"><div class="section-heading"><h2>Director text model</h2><svg class="icon subdued"><use href="#i-spark"/></svg></div><p id="model-route-summary" class="runtime-note">Loading saved model settings…</p><a class="text-button" href="/models">Open Model Connections →</a></section><section class="surface runtime-card"><div class="section-heading"><h2>Studio status</h2><svg class="icon subdued"><use href="#i-cloud"/></svg></div><div id="runtime-status" class="runtime-list"><div class="runtime-item"><span>Render workers</span><strong>—</strong></div></div><div class="runtime-note" id="runtime-note">Checking the render service…</div></section><section class="creator-card"><span class="eyebrow">THE FULL CREATIVE TOOLKIT</span><h2>Go from a prompt<br>to a finished reel.</h2><p>Shape your storyboard, voice, captions, and motion in the video creator.</p><a class="button button-quiet" href="/index.html">Open video creator <svg class="icon"><use href="#i-arrow"/></svg></a><div class="creator-art" aria-hidden="true"><div class="art-frame"><span></span><span></span><span></span></div><div class="art-orbit"></div><span class="art-caption">IDEA → STORY → REEL</span></div></section></aside>
+        </div>
+        <section class="workflow-strip" aria-label="Continue your workflow"><a href="/strategy.html"><span class="workflow-number">01</span><span><strong>Plan the story</strong><small>Strategy &amp; content ideas</small></span><svg class="icon"><use href="#i-arrow"/></svg></a><a href="/production.html"><span class="workflow-number">02</span><span><strong>Create a batch</strong><small>Multiple variations, one brief</small></span><svg class="icon"><use href="#i-arrow"/></svg></a><a href="/social.html"><span class="workflow-number">03</span><span><strong>Connect your channels</strong><small>Manage social accounts</small></span><svg class="icon"><use href="#i-arrow"/></svg></a></section>
+      </section>
+
+      <section id="panel-jobs" class="page-panel" aria-labelledby="jobs-title" hidden>
+        <div class="page-heading"><div><p class="eyebrow">PRODUCTION</p><h1 id="jobs-title">Every render, in view.</h1><p class="page-description">Track progress, preview completed reels, and manage your queue.</p></div><button type="button" class="button button-primary" data-create><svg class="icon"><use href="#i-plus"/></svg>Create reel</button></div>
+        <div class="surface"><div class="section-heading queue-heading"><div class="filter-group" role="group" aria-label="Filter renders"><button type="button" class="filter active" data-filter="all" aria-pressed="true">All renders</button><button type="button" class="filter" data-filter="active" aria-pressed="false">Active</button><button type="button" class="filter" data-filter="ready" aria-pressed="false">Ready</button><button type="button" class="filter" data-filter="failed" aria-pressed="false">Needs attention</button></div><span class="muted" id="jobs-count">—</span></div><div id="jobs-list" class="jobs-list"></div></div>
+      </section>
+
+      <section id="panel-billing" class="page-panel" aria-labelledby="billing-title" hidden>
+        <div class="page-heading"><div><p class="eyebrow">USAGE &amp; BILLING</p><h1 id="billing-title">A clear view of your credits.</h1><p class="page-description">Credits are reserved when a render starts queuing and charged on success.</p></div><div class="billing-heading-actions"><span class="mode-badge" id="billing-mode">Loading…</span><button type="button" class="button button-small button-quiet" id="billing-portal" hidden>Manage test subscription</button></div></div>
+        <div class="billing-summary surface"><div><p class="eyebrow">YOUR CURRENT PLAN</p><h2 id="billing-plan">—</h2><p id="billing-period" class="muted">Loading subscription details</p></div><div class="balance-numbers"><div><strong id="billing-available">—</strong><span>Available</span></div><div><strong id="billing-reserved">—</strong><span>Reserved</span></div><div><strong id="billing-used">—</strong><span>Used</span></div></div></div>
+        <div class="cost-explainer"><svg class="icon"><use href="#i-spark"/></svg><p><strong>Simple scene-based pricing.</strong> One credit per scene, plus one extra for each 3D scene. Failed or cancelled renders return their reserved credits. Retrying a failed render creates a new reservation.</p></div>
+        <div class="section-heading plans-heading"><div><h2>Room to grow</h2><p id="plans-description">Choose the credit allowance that fits your studio.</p></div></div><div id="plans-grid" class="plans-grid"></div>
+        <section class="surface ledger-section" aria-labelledby="ledger-title"><div class="section-heading"><div><h2 id="ledger-title">Credit activity</h2><p>Grants, reservations, charges, and releases.</p></div><span class="muted">Most recent first</span></div><div class="table-wrap"><table><thead><tr><th scope="col">Activity</th><th scope="col">Date</th><th scope="col">Credits</th><th scope="col">Reference</th></tr></thead><tbody id="ledger-body"></tbody></table></div></section>
+      </section>
+
+      <section id="panel-admin" class="page-panel" aria-labelledby="admin-title" hidden>
+        <div class="page-heading"><div><p class="eyebrow">ADMINISTRATOR</p><h1 id="admin-title">Studio operations.</h1><p class="page-description">Account usage, worker health, and billing activity.</p></div><span class="mode-badge">Restricted access</span></div>
+        <p><a class="button button-quiet" href="/diagnostics.html">Connection diagnostics →</a></p><div class="stats-grid" id="admin-stats"></div><section class="surface"><div class="section-heading"><div><h2>Service health</h2><p>Worker heartbeats and deployment configuration.</p></div></div><div id="admin-health" class="admin-health"></div></section><section class="surface admin-accounts"><div class="section-heading"><div><h2>Accounts &amp; usage</h2><p>Balances reported by the server.</p></div></div><div class="table-wrap"><table><thead><tr><th scope="col">Account</th><th scope="col">Plan</th><th scope="col">Available</th><th scope="col">Reserved</th><th scope="col">Used</th></tr></thead><tbody id="admin-accounts"></tbody></table></div></section><p id="admin-error" class="inline-error" role="alert"></p>
+      </section>
+      <footer class="page-footer"><span>AI Reels Studio <span aria-hidden="true">·</span> v2.6</span><span id="last-updated">Waiting for workspace data</span></footer>
+    </main>
+  </div>
+
+  <dialog id="create-dialog" aria-labelledby="create-title" class="create-dialog">
+    <div class="dialog-heading"><div><p class="eyebrow">LET’S MAKE SOMETHING</p><h2 id="create-title">Create a new reel</h2></div><button class="icon-button" type="button" data-close-dialog="create-dialog" aria-label="Close create reel"><svg class="icon"><use href="#i-close"/></svg></button></div>
+    <form id="create-form" novalidate>
+      <fieldset id="create-fields" class="form-body">
+        <label for="reel-title">Project name</label><input id="reel-title" name="title" required maxlength="100" placeholder="Give your story a name" autocomplete="off">
+        <label for="reel-pacing-mode">Narration pacing</label><select id="reel-pacing-mode" aria-describedby="reel-pacing-help"><option value="exact">Exact length</option><option value="natural">Natural narration · recommended</option></select><p id="reel-pacing-help" class="input-hint"></p><div class="duration-inputs"><div><label for="reel-duration-preset">Length preset</label><select id="reel-duration-preset"><option value="15">15 seconds</option><option value="30" selected>30 seconds</option><option value="60">1 minute</option><option value="120">2 minutes</option><option value="180">3 minutes</option><option value="240">4 minutes</option><option value="custom">Custom length</option></select></div><div><label id="reel-duration-label" for="reel-duration">Exact video length · seconds</label><input id="reel-duration" name="target_seconds" type="number" min="1" max="240" step="1" value="30" inputmode="numeric" required></div></div>
+        <p class="input-hint" id="reel-duration-hint">Choose any whole number from 1 to 240 seconds. Maximum full-video length: 4 minutes.</p>
+        <div class="label-row"><label for="reel-script">Complete narration script</label><span id="script-count">0 / 12,000</span></div><textarea id="reel-script" name="script" required rows="7" placeholder="Write or paste one continuous script for your whole video. The studio prepares its scene breaks." aria-describedby="script-hint"></textarea><p class="input-hint" id="script-hint">Up to 12,000 characters, prepared into at most 40 scenes of 300 characters each. Your narration is never silently shortened.</p>
+        <div class="form-columns"><div><label for="reel-style">Visual style</label><select id="reel-style" name="style"><option value="cinematic">Dark cinematic</option><option value="minimal">Clean minimal</option><option value="neon">Neon technology</option><option value="bold">Bold typography</option></select></div><div><label for="reel-language">Narration language</label><select id="reel-language" name="language"><option value="en">English</option><option value="bn">Bengali · experimental</option></select></div></div>
+        <div class="check-row"><label class="checkbox-label"><input type="checkbox" id="reel-music" checked><span>Background music</span></label><label class="checkbox-label"><input type="checkbox" id="reel-sfx" checked><span>Sound effects</span></label></div>
+        <div class="render-spec"><span>9:16 portrait</span><span>1080 × 1920</span><span>30 FPS</span><span>Offline voice</span><span>Plain phrase captions</span></div><p class="input-hint">Offline captions use approximate phrase timing. Review suggested visual subjects below. Need to edit a scene’s illustration or headline? <a href="/studio">Open the full creator.</a></p><p id="reel-preparation" class="prepared-summary" role="status" aria-live="polite"></p><div id="reel-fit" class="pacing-panel" role="status" aria-live="polite"></div><div id="create-error" class="inline-error" role="alert"></div>
+      </fieldset>
+      <div class="dialog-footer"><div><span class="quote-label">SERVER RENDER QUOTE</span><strong id="quote-value" aria-live="polite">Add your script</strong><small id="quote-balance"></small></div><button id="submit-render" type="submit" class="button button-primary" disabled><svg class="icon"><use href="#i-spark"/></svg><span>Queue render</span></button></div>
+    </form>
+  </dialog>
+
+  <dialog id="preview-dialog" aria-labelledby="preview-title" class="preview-dialog"><div class="dialog-heading"><div><p class="eyebrow">YOUR FINISHED REEL</p><h2 id="preview-title">Preview</h2></div><button class="icon-button" type="button" data-close-dialog="preview-dialog" aria-label="Close preview"><svg class="icon"><use href="#i-close"/></svg></button></div><video id="preview-video" controls playsinline preload="metadata"></video><div id="preview-timing" class="pacing-panel" hidden></div><div id="preview-visual-sync" class="pacing-panel" hidden></div><div class="preview-footer"><span class="muted">1080p · Portrait</span><a id="preview-download" class="button button-primary button-small" download><svg class="icon"><use href="#i-download"/></svg>Download MP4</a><a id="preview-captions" class="text-button" download>Captions SRT</a></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

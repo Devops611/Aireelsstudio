@@ -1,0 +1,139 @@
+{
+  "release": "2.6.0",
+  "release_date": "2026-12-17",
+  "timezone": "Asia/Dhaka",
+  "title": "Style Library & Production Review",
+  "status": "runnable_private_pilot",
+  "unit_tests": {
+    "release": "2.6.0",
+    "tests": 582,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "elapsed_seconds": 114.73,
+    "successful": true,
+    "source_unchanged": true,
+    "source_sha256": "04f43aa51631225794319ee597a8ccab3ecec77e5c086f3207fa75c40b01434e",
+    "source_file_count": 789,
+    "scope": "Python suites, real loopback API/worker checks and controlled JavaScript DOM/request tests; no live external providers"
+  },
+  "catalog": {
+    "recipes": 630,
+    "families": 15,
+    "source_revision": "839fc738a85513fc7bd14fb36076029e3d6ac89f",
+    "license": "MIT",
+    "native_programs_bundled": false
+  },
+  "media": {
+    "result": "passed",
+    "renders": 2,
+    "duration_seconds_each": 16.7,
+    "frames_each": 501,
+    "profile": "1080x1920 H.264 30fps + AAC 48000Hz stereo",
+    "max_gop_seconds": 2,
+    "decoded_audio_identical": true,
+    "scene_timing_identical": true,
+    "per_scene_palette_checks": [
+      {
+        "scene": 1,
+        "sampled_frame": 12,
+        "mode": "palette",
+        "same_pixels_as_control": false,
+        "expected_background": "1F2425",
+        "measured_rgb": [
+          31.0,
+          38.0,
+          38.0
+        ]
+      },
+      {
+        "scene": 2,
+        "sampled_frame": 129,
+        "mode": "palette",
+        "same_pixels_as_control": false,
+        "expected_background": "202529",
+        "measured_rgb": [
+          32.0,
+          39.0,
+          41.0
+        ]
+      },
+      {
+        "scene": 3,
+        "sampled_frame": 268,
+        "mode": "reference",
+        "same_pixels_as_control": true,
+        "expected_background": "101124",
+        "measured_rgb": [
+          16.0,
+          19.0,
+          35.0
+        ]
+      },
+      {
+        "scene": 4,
+        "sampled_frame": 408,
+        "mode": "unselected",
+        "same_pixels_as_control": true,
+        "expected_background": "101124",
+        "measured_rgb": [
+          16.0,
+          19.0,
+          35.0
+        ]
+      }
+    ],
+    "billing": {
+      "used_sandbox_credits": 8,
+      "reserved": 0
+    },
+    "acceptance_elapsed_seconds": 34.087
+  },
+  "studio_workflow": [
+    "Script/Direction/Look/Sound/Review navigation",
+    "Per-scene recipe reference and explicit palette mode",
+    "Preparation and quote freshness",
+    "Production checks including muted audio and estimated captions",
+    "Planning map tied to current media settings",
+    "Measured chapters for selected completed video"
+  ],
+  "visual_review": {
+    "sampled_seconds": [
+      2,
+      6,
+      10,
+      14
+    ],
+    "scope": "Four authored scenes compared with sampled video frames; no listening or manual word-onset assessment"
+  },
+  "browser_qa": {
+    "actual_desktop_mobile": "not_completed",
+    "reason": "Connected-browser setup timed out; cloud browser could not reach executor-local server. No policy workaround attempted.",
+    "controlled_dom_request_tests": "passed"
+  },
+  "compatibility": {
+    "max_duration_seconds": 240,
+    "fps": 30,
+    "database_tables": 39,
+    "new_sql_migration": false,
+    "unselected_legacy_request_fingerprints": "preserved",
+    "style_selected_worker_result": "requires validated visual_sync before capture",
+    "scene_manifest_schema": "ai-reels-studio.scene-manifest.v2.6"
+  },
+  "not_verified": [
+    "Arbitrary visual/semantic matching",
+    "Natural voice quality and Bengali pronunciation",
+    "Manual English/Bengali word alignment",
+    "Native C++ recipe geometry/material/lighting/motion",
+    "Live external model or GPU inference",
+    "Live social publication",
+    "Payments, SMTP delivery or cloud storage writes",
+    "Public production deployment"
+  ],
+  "test_environment": {
+    "python": "3.12",
+    "numpy": "2.3.5",
+    "opencv_python_headless": "4.14.0.94",
+    "cryptography": "50.0.0"
+  }
+}

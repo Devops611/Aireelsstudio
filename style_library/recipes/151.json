@@ -1,0 +1,87 @@
+{
+  "id": "23c",
+  "number": 151,
+  "style": "Reverse perspective supper",
+  "title": "No Seconds",
+  "action": "A child pushes away a bowl of soup that swells on its journey to a pair of enormous waiting hands.",
+  "mechanism": "Enlarge the table as it recedes while keeping every object on one depth datum. Anchor the bowl and its cast shadow to one scale so its rim stays round and the hands catch it.",
+  "risk": "Too much variation across one object pinches a face or deforms the bowl. Check where the fingers first wrap the foot.",
+  "poster": 94,
+  "control": "STUDY_CONTROL=1 changes the projection slope to make distant objects diminish.",
+  "transfer": "A jeweller passing a tiny watch across a workbench.",
+  "sha256": "35be98b4b3d28edd293bc11ffc899075fea0c276a6f92e77a9904d2c02b70476",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Locked",
+    "movement": "Transformation",
+    "light": "Studio",
+    "tags": [
+      "reverse perspective",
+      "tempera",
+      "gold leaf",
+      "soup",
+      "bowl",
+      "hands",
+      "child",
+      "supper",
+      "icon painting",
+      "forced perspective"
+    ],
+    "signature": "Red table edges open into the distance and a bowl grows large enough to feed a giant.",
+    "form": "Place every prop on one table plane. Give a complex form one scale about its centre to preserve round rims and recognisable faces.",
+    "surface": "Reserve punched gold diamonds for the border and alternate thin gold rings with cobalt panels around the bowl.",
+    "optics": "Scale by 1.288 minus 0.82 times depth plus 0.127 times depth squared. Use positive depth towards the viewer and keep conventional occlusion.",
+    "timing": "Move 1.421 depth units over frames 23 to 96. Let the fingertips close before lifting both hands and vessel by 0.121 units.",
+    "frame": 94,
+    "check": "The waiting fingers should be larger than the child's forearm. A pointed rim indicates that scale was evaluated separately at each vertex.",
+    "bypass": "Diminishing perspective",
+    "source": "soup.hpp Supper::reverse and Supper::basin"
+  },
+  "description": "A child sits with arms folded as two huge hands cradle a blue soup bowl across the red table.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Reuse Paint from pigment.hpp and call reset on each frame to clear alternate before installing any scene-specific projection.",
+    "start": "soup.hpp:230",
+    "keep": "Preserve reverse with its separate depth and scale calculations so the enlarged far side still sorts correctly against nearby objects.",
+    "change": "Replace basin around soup and set local to 2 for that draw so every part uses the centre depth for magnification."
+  },
+  "visual": {
+    "hue": 24.34,
+    "colour": "Orange",
+    "brightness": 37.4,
+    "saturation": 40.3,
+    "palette": [
+      "#bd8243",
+      "#76222c",
+      "#317067",
+      "#bd342b",
+      "#292d4c"
+    ],
+    "motion": 1.327,
+    "place": [
+      0.1818,
+      0.1364
+    ],
+    "path": 5,
+    "near": [
+      "153b",
+      "32a",
+      "34a",
+      "05d",
+      "30b",
+      "33d",
+      "35c",
+      "45c",
+      "138b",
+      "136b"
+    ]
+  },
+  "variant": {
+    "sha256": "809520c2e933bf1466be7b4cb6d314afc276276da85525a480f7e0651192f801",
+    "label": "Diminishing perspective"
+  },
+  "simple": false
+}

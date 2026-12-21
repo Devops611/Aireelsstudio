@@ -1,0 +1,90 @@
+{
+  "id": "157b",
+  "number": 626,
+  "style": "Neumorphic controls",
+  "title": "Neumorphic controls",
+  "action": "A satin slider presses in and glides from moon to sun. The crescent sinks into the panel as the sun rises out of it.",
+  "mechanism": "Make every part from the same pale material. The only sign of a change of state is a reversal of relief, followed by a shift in the temperature of the light.",
+  "risk": "Watch the sun as its centre passes through flush. The surface should disappear for a beat, then light on the opposite edge with no change of paint.",
+  "poster": 115,
+  "transfer": "Replace the two distance fields with new symbols and offset the spring timing to match the travel.",
+  "sha256": "4a56b47bec78267f90e7286a24e4f0473b5002d624f8ec4c1513aa3f1db3a9eb",
+  "collection": "Graphics",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Quiet",
+    "scale": "Macro",
+    "camera": "Push in",
+    "movement": "Gesture",
+    "light": "Studio",
+    "tags": [
+      "neumorphism",
+      "soft UI",
+      "satin panel",
+      "day night switch",
+      "slider",
+      "interface animation",
+      "relief",
+      "emboss",
+      "deboss"
+    ],
+    "signature": "Make every part from the same pale material. The only sign of a change of state is a reversal of relief, followed by a shift in the temperature of the light.",
+    "form": "Revolve a low disc with rounded shoulders. Carve a racetrack and two symbols into a shared height field so either symbol can pass through flush.",
+    "surface": "Keep the channel satin and the top of the disc gently domed. Pair a soft dark pocket along the far wall with a white lip on the near one.",
+    "optics": "Tilt a long lens enough to show the disc’s side. Let a broad upper-left key cool the crescent and warm the sun.",
+    "timing": "Sink the disc before letting it travel. Flatten the moon on departure and raise the sun late, giving its rays a small spring as the disc seats.",
+    "frame": 115,
+    "check": "Watch the sun as its centre passes through flush. The surface should disappear for a beat, then light on the opposite edge with no change of paint.",
+    "bypass": "Two printed icons beside a flat switch",
+    "source": "main.cpp Switch::relief shapes the panel, Switch::puck revolves the moving top and Stage::material shades the paired lips."
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep one material and the opposing light directions on convex and concave edges.",
+    "change": "Replace the two distance fields with new symbols and offset the spring timing to match the travel.",
+    "shared": "The channel, disc, light temperature and icon heights share a single press and release curve.",
+    "start": "main.cpp:3",
+    "main": "main.cpp:129"
+  },
+  "buildSha256": "0baead4a2e74a890c55c44a086436975e0c01834ccc53165f3880a7c197325c8",
+  "description": "A satin slider presses in and glides from moon to sun. The crescent sinks into the panel as the sun rises out of it.",
+  "visual": {
+    "hue": 380.72,
+    "colour": "Neutral",
+    "brightness": 86.3,
+    "saturation": 7.3,
+    "palette": [
+      "#f6f5ec",
+      "#e9e3d1",
+      "#d1cbb8",
+      "#a9a496",
+      "#77746a"
+    ],
+    "motion": 0.499,
+    "place": [
+      1.0,
+      0.0
+    ],
+    "path": 154,
+    "near": [
+      "135a",
+      "131b",
+      "158b",
+      "141c",
+      "135d",
+      "156d",
+      "132a",
+      "154d",
+      "155c",
+      "155a"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "soft interface",
+    "soft UI",
+    "neumorphic design",
+    "embossed toggle",
+    "raised and recessed controls"
+  ]
+}

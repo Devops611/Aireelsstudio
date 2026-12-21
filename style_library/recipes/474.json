@@ -1,0 +1,97 @@
+{
+  "id": "65a",
+  "number": 474,
+  "style": "Wet-plate collodion portraiture",
+  "title": "One Second Too Long",
+  "action": "A black backing slides behind a family portrait and reveals the double profile of a sister who turned to laugh.",
+  "mechanism": "Accumulate a fixed studio view during the turn, weighting blue sensitivity. Use that exposure for silver density on tilted glass, balancing scattering against transmitted window light as the backing slides.",
+  "risk": "Excessive silver or an oversized reflected window can obliterate the second face at the right edge.",
+  "poster": 72,
+  "control": "STUDY_CONTROL=1 slides a white backing behind the same silver deposits.",
+  "transfer": "A patron unfolds a velvet case to find that a dog moved during an otherwise perfect hunting portrait.",
+  "sha256": "d1cbd0d2210dc6546cf3e62344aa1616254a6c7ce0328653dd4a7a5181d20c0d",
+  "collection": "Cinema",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Tender",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Reveal",
+    "light": "Transmitted",
+    "tags": [
+      "ambrotype",
+      "glass plate portrait",
+      "wet plate photography",
+      "wet collodion",
+      "silver",
+      "long exposure",
+      "double image",
+      "studio portrait",
+      "velvet",
+      "family"
+    ],
+    "signature": "An oblique edge turns a luminous negative into a silver positive while a moving sitter keeps two profiles.",
+    "form": "Hold the studio camera fixed and vary one pose through four samples. Set the emulsion on the near face of a 5.2 mm glass slab.",
+    "surface": "Weight squared exposure towards blue and green. Use the resulting density for silver scatter, letting clear patches transmit light through a scalloped margin.",
+    "optics": "Intersect the view ray with the backing 10 mm behind the glass centre. Narrow the window reflection enough to preserve the ghost profile.",
+    "timing": "Give the held poses 37% and 46.9% of the exposure. Move the backing across the plate over frames 12–115.",
+    "frame": 72,
+    "check": "One face should remain negative beside three positives. If the hair stays light on the dark side, reduce transmission behind the slide.",
+    "bypass": "White backing behind the plate",
+    "source": "plate.cpp Negative::density and Glass::run"
+  },
+  "classic": {
+    "tradition": "Wet-plate collodion portraiture",
+    "category": "Cinematography",
+    "aliases": [
+      "ambrotype",
+      "glass plate portrait",
+      "wet plate photography"
+    ],
+    "direction": "Treat the portrait as an accumulation of light during a long sitting. Reveal a tiny involuntary movement when the backing changes."
+  },
+  "description": "Two hands hold a monochrome family portrait with a faint double profile on the pale right side.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep studio.hpp for cast and lighting and remove unused calls in main.cpp before linking a single scene because each has its own object file.",
+    "start": "plate.cpp:92",
+    "keep": "Keep Negative::density based on weighted squared exposures and use the backing intersection in Glass::run to switch between reflected and transmitted light.",
+    "change": "Replace sitter and studioBackground inside Negative, using phase for movement because the four temporary Stage objects all have time zero."
+  },
+  "visual": {
+    "hue": 369.87,
+    "colour": "Neutral",
+    "brightness": 41.1,
+    "saturation": 7.2,
+    "palette": [
+      "#1c1d1f",
+      "#e9e3c9",
+      "#535451",
+      "#a6a08f",
+      "#6a3d2b"
+    ],
+    "motion": 3.755,
+    "place": [
+      0.4545,
+      0.4545
+    ],
+    "path": 294,
+    "near": [
+      "65c",
+      "96a",
+      "49a",
+      "36b",
+      "61c",
+      "91c",
+      "63a",
+      "90c",
+      "91a",
+      "87a"
+    ]
+  },
+  "variant": {
+    "sha256": "89c5d6657a253f8f7fd84eba1ab8faad063a14e49e92ea87b5bd703c26747f09",
+    "label": "White backing behind the plate"
+  },
+  "simple": false
+}

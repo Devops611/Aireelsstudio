@@ -1,0 +1,87 @@
+{
+  "id": "26d",
+  "number": 242,
+  "style": "Roulette engraving",
+  "title": "A Turn for Luck",
+  "action": "A Ferris wheel stalls high over the fair and a striped scarf whips round a post as the gondola swings.",
+  "mechanism": "Roll staggered tracks of diamond pits along each spoke, seam and rail. Open the bands wider on their shaded sides, leaving a strip of bare paper between them.",
+  "risk": "A reversing tail can cut through the seat. Feed only the free length beyond the last wrap and check the tips against the post and rail.",
+  "poster": 109,
+  "control": "STUDY_CONTROL=1 retains the same shade bands, swinging seat and cloth but replaces every run of pits with a solid band of equal mean coverage.",
+  "transfer": "Roll short tracks along a diver’s suit and breathing hose as they slide over the side of a launch.",
+  "sha256": "0ca183895e1dc9f38a4ebef769e9e005591abee4d7d9f706e4eb5b9ff7a02f9c",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Print",
+    "mood": "Kinetic",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Balance",
+    "light": "Daylight",
+    "tags": [
+      "roulette",
+      "engraving",
+      "intaglio",
+      "diamond pits",
+      "roller",
+      "Ferris wheel",
+      "fairground",
+      "scarf",
+      "stripes",
+      "gondola"
+    ],
+    "signature": "Rows of punched diamonds curve around the rails and open into broader tracks under the swinging car.",
+    "form": "Sweep rails in arc length coordinates. Wind a ribbon around a post in a helix and transport its width along the free tail.",
+    "surface": "Stagger alternate rows of diamonds by half the 1.26 unit pitch. Leave every fourth row bare and widen tracks in shadow.",
+    "optics": "Reserve bare paper between tracks. Blend distant pits towards their exact area coverage as the lens closes on the passenger.",
+    "timing": "Brake over frames 51–63. Start a damped swing on frame 56, then wind the scarf once round the post over frames 62–115.",
+    "frame": 94,
+    "check": "Follow the brass rail between the hands. You should see diamond teeth curling round it, with a narrow paper gap between tracks.",
+    "bypass": "Solid bands at mean ink coverage",
+    "source": "roulette.hpp rouletteTrack and roulette.hpp scarf"
+  },
+  "description": "A passenger grips a Ferris wheel safety bar as her striped scarf flutters around a blue post.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Reuse Stage from stage.hpp and the helpers in atelier.hpp, and pass frame numbers to each pose constructor by multiplying normalised time by 143.",
+    "start": "roulette.hpp:195",
+    "keep": "Keep rouletteTrack with the lens and normal correction in draw so rows of pits merge into tone as the wheel recedes.",
+    "change": "Restage rider inside cabin and keep the hero in seat zero unless you also change the camera anchor Turn::hub."
+  },
+  "visual": {
+    "hue": 36.32,
+    "colour": "Orange",
+    "brightness": 55.4,
+    "saturation": 17.3,
+    "palette": [
+      "#3b4a60",
+      "#f8ebcf",
+      "#7e7570",
+      "#be996e",
+      "#b44c40"
+    ],
+    "motion": 24.975,
+    "place": [
+      0.2727,
+      0.0
+    ],
+    "path": 9,
+    "near": [
+      "26b",
+      "29d",
+      "28d",
+      "26c",
+      "67c",
+      "26a",
+      "28c",
+      "24b",
+      "79a",
+      "29a"
+    ]
+  },
+  "variant": {
+    "sha256": "5d4f69cd61952727d1986e333127d37fbdf5fb3a1122d6bbbcabbc80fd97069d",
+    "label": "Solid bands at mean ink coverage"
+  },
+  "simple": false
+}

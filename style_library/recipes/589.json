@@ -1,0 +1,90 @@
+{
+  "id": "148a",
+  "number": 589,
+  "style": "Dappled daylight",
+  "title": "Dappled daylight",
+  "action": "Leaf shadows drift across a terracotta jug and a lone poppy nods into a pool of sun.",
+  "mechanism": "A pattern of leaves bends over a rounded jug, opens into a pool of light and softens on the plaster behind it. One stem moves with the same breeze.",
+  "risk": "Follow one leaf shadow across the shoulder. It must change shape with the curved receiver and soften over the distant plaster. Keep the handle physically joined at both ends.",
+  "poster": 91,
+  "transfer": "Replace the clay and flower with another broad form and a smaller responsive detail, then aim one opening in the canopy across them.",
+  "sha256": "c194811ccc81474eb4d5d82039cd97fc9fde870891c9d17bdfaeb3c435ae4d96",
+  "collection": "Cinematography",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Quiet",
+    "scale": "Intimate",
+    "camera": "Locked",
+    "movement": "Flow",
+    "light": "Daylight",
+    "tags": [
+      "dappled sunlight",
+      "leaf shadows",
+      "warm daylight",
+      "terracotta",
+      "poppy",
+      "still life",
+      "soft penumbra",
+      "ceramics",
+      "natural lighting"
+    ],
+    "signature": "A pattern of leaves bends over a rounded jug, opens into a pool of light and softens on the plaster behind it. One stem moves with the same breeze.",
+    "form": "Turn a hollow clay profile, roll the lip and join a single thick loop to the shoulder. Curl six corrugated petals around a head on a flexible stem.",
+    "surface": "Break the ochre clay with fine ridges and iron specks. Keep the wall pale and chalky, with a cool fill from the open sky.",
+    "optics": "Project six swaying branches from the sun onto the whole set. Interpolate between two penumbra widths using surface depth and test the cast shadow of the jug separately.",
+    "timing": "Stagger the branches so shafts of light cross at different speeds. Give the poppy a deeper nod around frame 50 and let the stem recover in the second gust.",
+    "frame": 91,
+    "check": "Follow one leaf shadow across the shoulder. It must change shape with the curved receiver and soften over the distant plaster. Keep the handle physically joined at both ends.",
+    "bypass": "Remove the moving canopy from the light path",
+    "source": "canopy.hpp Canopy::develop and Canopy::light, then main.cpp Terrace::urn, Terrace::flower and Terrace::shade"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the breeze, cool shadow fill and changing penumbra from foreground to wall.",
+    "change": "Replace the clay and flower with another broad form and a smaller responsive detail, then aim one opening in the canopy across them.",
+    "shared": "The light coordinates link the branches, vessel, wall and tabletop while the same gust bends the flower.",
+    "start": "main.cpp:11",
+    "main": "main.cpp:136"
+  },
+  "buildSha256": "a01e84cbe6d372d41dcd53680e789b957513d5559b46e48d004be8c816484ab6",
+  "description": "Leaf shadows drift across a terracotta jug and a lone poppy nods into a pool of sun.",
+  "visual": {
+    "hue": 36.76,
+    "colour": "Orange",
+    "brightness": 69.4,
+    "saturation": 21.8,
+    "palette": [
+      "#e5d1a6",
+      "#b4ac93",
+      "#777d74",
+      "#d76235",
+      "#6d3b24"
+    ],
+    "motion": 1.41,
+    "place": [
+      0.44,
+      0.12
+    ],
+    "path": 299,
+    "near": [
+      "147d",
+      "126a",
+      "154b",
+      "143b",
+      "150a",
+      "156b",
+      "90a",
+      "155b",
+      "58c",
+      "126d"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "dappled sunlight",
+    "moving leaf shadows",
+    "window daylight",
+    "natural light still life",
+    "foliage gobo"
+  ]
+}

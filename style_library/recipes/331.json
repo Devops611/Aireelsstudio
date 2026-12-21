@@ -1,0 +1,87 @@
+{
+  "id": "89d",
+  "number": 331,
+  "style": "Rain writes in dust",
+  "title": "A Tree in Three Toes",
+  "action": "A raindrop throws up a crown of dust and a shower fills the three toes of a rhinoceros track with one reflected acacia.",
+  "mechanism": "Add ballistic grains and a diffusing wet halo to a displaced bed. Blend local craters into a common level solved by volume and project a mirrored tree through decaying waves.",
+  "risk": "Glare can erase the fine thorns as the reflected canopy reaches the heel. Inspect the last twenty frames.",
+  "poster": 141,
+  "control": "STUDY_CONTROL=1 confines water to local craters and removes the shared level while preserving the rain and reflection source.",
+  "transfer": "Let thawing ice pockets on a roof gather into one reflection of a passing train.",
+  "sha256": "996b536aa17d62e7414c65722d11a2cd96e5651a5630eb46192e241438df5566",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Quiet",
+    "scale": "Intimate",
+    "camera": "Pull back",
+    "movement": "Reveal",
+    "light": "Reflected",
+    "tags": [
+      "rhinoceros",
+      "track",
+      "footprint",
+      "acacia",
+      "puddle",
+      "reflection",
+      "splash crown",
+      "ripples",
+      "rain",
+      "porous soil"
+    ],
+    "signature": "The shape of a vanished animal becomes legible in the branches of an upside down tree.",
+    "form": "Sink three toe depressions and a notched pad into a common bed. Add a raised annular lip around each impact and launch grains along parabolic paths.",
+    "surface": "Expand wet halos with the square root of elapsed time. Use 12 bisections to solve the pooled level from stored volume as the hollows join.",
+    "optics": "Render a mirrored three dimensional tree from the moving camera. Offset its reflection with ripple slopes and blur only where those slopes are steep.",
+    "timing": "Strike once at frame 17, then introduce the shower from frame 31. Let each ripple decay over 26 frames before the final clear reflection.",
+    "frame": 141,
+    "check": "All three toe prints should hold the same canopy across their saddles. A scatter of isolated reflections indicates a missed level solve.",
+    "bypass": "Isolated crater pools",
+    "source": "track.hpp runoff, acacia and shadeGround"
+  },
+  "description": "Dark tree branches reflect in a puddle filling a three-toed rhinoceros footprint in sandy ground.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Call initNoise before the Study constructor and retain marsh.hpp for a, c and d, while Filament draws its strands directly into frame buffers.",
+    "start": "track.hpp:249",
+    "keep": "Keep runoff and shower driven by the same hits list, then let shadeGround sample the sharp and blurred versions of the reflection from acacia.",
+    "change": "Redraw crater and move the strikes in bake, since runoff counts only drops inside the depression and the constructor caches the bed once."
+  },
+  "visual": {
+    "hue": 31.68,
+    "colour": "Orange",
+    "brightness": 46.4,
+    "saturation": 25.4,
+    "palette": [
+      "#cb9a60",
+      "#755535",
+      "#483729",
+      "#cdd3c6",
+      "#787c77"
+    ],
+    "motion": 8.328,
+    "place": [
+      0.5455,
+      0.3636
+    ],
+    "path": 198,
+    "near": [
+      "82c",
+      "95d",
+      "95b",
+      "93a",
+      "13b",
+      "92d",
+      "85b",
+      "84d",
+      "92c",
+      "130b"
+    ]
+  },
+  "variant": {
+    "sha256": "9edb5694ab1c1352a318dd38363a2acd3752ef25a30fa83b19da0c724fab055c",
+    "label": "Isolated crater pools"
+  },
+  "simple": false
+}

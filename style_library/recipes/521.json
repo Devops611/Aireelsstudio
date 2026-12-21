@@ -1,0 +1,93 @@
+{
+  "id": "131a",
+  "number": 521,
+  "style": "Variable-width kinetic typography",
+  "title": "Variable-width kinetic typography",
+  "action": "WIDE draws itself taller and tighter, then a ripple opens each letter until the word spans the blue field.",
+  "mechanism": "A heavy sans headline changes proportion from one end to the other. Three thin bands run around the dark edges and show the depth of the bend.",
+  "risk": "Can you still separate the I from its neighbours in the deepest bend? Follow the inner contour of the D to check that both the counter and the edge stripes survive the squeeze.",
+  "poster": 63,
+  "transfer": "Replace the four letter builders and adjust the compact and open advances in Slug to fit the new word.",
+  "sha256": "f4e2bd4f161acd7883fe533926e58b5a20d5e53b2183d5aea421455a8fa91d48",
+  "collection": "Graphics",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Kinetic",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Unfold",
+    "light": "Studio",
+    "tags": [
+      "kinetic type",
+      "variable width",
+      "grotesk",
+      "lettering",
+      "bold headline",
+      "electric blue",
+      "acid yellow",
+      "striped edges",
+      "extrusion",
+      "motion design"
+    ],
+    "signature": "A heavy sans headline changes proportion from one end to the other. Three thin bands run around the dark edges and show the depth of the bend.",
+    "form": "Set each corner in units of cap height, advance and stem weight. Rebuild the bowls and spacing at every height, then carry the solids through a travelling bend.",
+    "surface": "Use a nearly solid citron face against ultramarine. Inlay three narrow citron strips along the thickness, including inside the bowls.",
+    "optics": "Orbit through the normal of the face so the edges trade sides. Cast a soft blue shadow onto the field and sample the fastest bends at three instants per exposure.",
+    "timing": "Store tension in a tall condensed setting for one second. Open the W first, carry the bend across the other three capitals and let the last corner settle into the expanded setting.",
+    "frame": 63,
+    "check": "Can you still separate the I from its neighbours in the deepest bend? Follow the inner contour of the D to check that both the counter and the edge stripes survive the squeeze.",
+    "bypass": "A headline stretched as a single flat rectangle",
+    "source": "In main.cpp, Slug sets the width curves, W, I, D and E cut the four solids, map bends them and render samples the shutter. Studio in press.hpp resolves depth."
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep stroke weight independent of width, generous counters and the delay from one capital to the next.",
+    "change": "Replace the four letter builders and adjust the compact and open advances in Slug to fit the new word.",
+    "shared": "The same bend and width table drive the front face, the inlaid returns and the projected shadow.",
+    "start": "main.cpp:99",
+    "main": "main.cpp:153"
+  },
+  "buildSha256": "6557aef9dfbe88d168f65fcf0ce6604be17ff27a240137674f543a1198dcfe98",
+  "description": "WIDE draws itself taller and tighter, then a ripple opens each letter until the word spans the blue field.",
+  "visual": {
+    "hue": 238.44,
+    "colour": "Blue",
+    "brightness": 33.3,
+    "saturation": 70.5,
+    "palette": [
+      "#1f24e4",
+      "#e0f519",
+      "#505b25",
+      "#2d3535",
+      "#2b318f"
+    ],
+    "motion": 3.281,
+    "place": [
+      1.0,
+      0.56
+    ],
+    "path": 522,
+    "near": [
+      "140d",
+      "71c",
+      "76b",
+      "158a",
+      "66a",
+      "70a",
+      "132b",
+      "15c",
+      "107b",
+      "141d"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "kinetic headline",
+    "extruded typography",
+    "motion type",
+    "variable font animation",
+    "condensed sans serif",
+    "stretch lettering",
+    "brutalist typography"
+  ]
+}

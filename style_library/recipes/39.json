@@ -1,0 +1,84 @@
+{
+  "id": "09c",
+  "number": 39,
+  "style": "Gilded flower porcelain",
+  "title": "One Lump, Madame?",
+  "action": "A swan lifts the lid of the sugar bowl, wears it as a bonnet and steals the only pink cube.",
+  "mechanism": "Turn the fluted vessel and fit the swan’s neck with a gilt and turquoise socket. Apply curled porcelain roses, reflect the windows in the glaze and draw the service again from below the marble.",
+  "risk": "Watch the corner of the sugar cube under the lower bill as the swan lifts it.",
+  "poster": 119,
+  "control": "STUDY_CONTROL=1 removes the window reflections, metal response, applied roses and polished table reflection.",
+  "transfer": "A toy cavalry regiment crossing a ballroom floor as the chandeliers go out.",
+  "sha256": "7f431ab14047f2eeafcdfefcb26cbacdf908a22df5e224906734cdd55aff937d",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Elegant",
+    "scale": "Intimate",
+    "camera": "Pull back",
+    "movement": "Reveal",
+    "light": "Studio",
+    "tags": [
+      "porcelain",
+      "gilding",
+      "china",
+      "tea service",
+      "swan",
+      "sugar",
+      "glaze"
+    ],
+    "signature": "A lid carries its reflected window light from vessel to headdress.",
+    "form": "Turn fluted vessel profiles and apply petals along the rim. Nest the swan’s neck in a gilt-edged turquoise socket at the bend, with a spherical cap beneath the upper section.",
+    "surface": "Wrap gold piping around fired edges and keep small relief flowers proud of the glaze.",
+    "optics": "Render a mirrored view into the marble top with a depth fade reaching a 22.4% blend.",
+    "timing": "Lift at 20.7–43.4% and begin reaching at 42.1%. Lock the cube to the turning bill at 71.4% so the pinch holds through the return.",
+    "frame": 60,
+    "check": "Check the bright window shapes across the curved bowl and the softer inverted base below. Restore the mirror pass if it floats.",
+    "bypass": "Plain finish without roses or reflection",
+    "source": "c.hpp Service and marble"
+  },
+  "description": "A white swan wearing the lid of a turquoise sugar bowl holds a pink cube in its beak.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep Pic from atelier.hpp for camera projection, drawing and print, treating positive depth in buf as inverse distance when compositing new layers.",
+    "start": "c.hpp:381",
+    "keep": "Retain kiln through glaze for the porcelain reflections and use ring for raised metallic rims on thrown profiles.",
+    "change": "Replace the pieces in both drawing passes of shoot, sharing cap and brim with bonnet so the mirrored view follows the same pose."
+  },
+  "visual": {
+    "hue": 34.13,
+    "colour": "Orange",
+    "brightness": 65.1,
+    "saturation": 13.8,
+    "palette": [
+      "#cac4b7",
+      "#9c9082",
+      "#599488",
+      "#965754",
+      "#beae83"
+    ],
+    "motion": 3.712,
+    "place": [
+      0.5455,
+      0.0909
+    ],
+    "path": 173,
+    "near": [
+      "78c",
+      "62b",
+      "157c",
+      "41d",
+      "99d",
+      "132d",
+      "09d",
+      "02b",
+      "140c",
+      "45b"
+    ]
+  },
+  "variant": {
+    "sha256": "6f4a66bda6a2a5102c954ed826889a0e59cff3b840625d4bc063d6c7d882b5d4",
+    "label": "Plain finish without roses or reflection"
+  },
+  "simple": false
+}

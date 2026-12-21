@@ -1,0 +1,87 @@
+{
+  "id": "92b",
+  "number": 401,
+  "style": "Sand wings",
+  "title": "Negative Space",
+  "action": "A buried ray beats its fins, rolling two clouds of sand aside and leaving its shape on the seabed.",
+  "mechanism": "Release the covering grains by distance across the ray and wrap them around two opposing vortex axes. Accumulate the displaced material again from above to shade the bed.",
+  "risk": "Watch the first arc of suspended sand and whether the tail stays rooted through the heave.",
+  "poster": 56,
+  "control": "STUDY_CONTROL=1 lifts the grains in straight curtains and bypasses their rotation.",
+  "transfer": "Throw a train’s wake through drifts of powdered snow.",
+  "sha256": "eb6ecbd843a57c95a4723bac08d17d1cf03e0734f156edcfc868053ad32684a1",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Kinetic",
+    "scale": "Intimate",
+    "camera": "Tilt",
+    "movement": "Release",
+    "light": "Underwater",
+    "tags": [
+      "ray",
+      "stingray",
+      "sand",
+      "sediment",
+      "vortices",
+      "underwater",
+      "density",
+      "particles",
+      "seabed",
+      "imprint"
+    ],
+    "signature": "A pair of sand scrolls exposes a matching hollow where the swimmer had been.",
+    "form": "Use the same changing width function for the fish, the bed depression and the grains’ starting positions. Release the outer edge first.",
+    "surface": "Assign each of 98100 grains a stable size and crosswise coordinate. Roll larger radii more slowly and settle heavy grains first.",
+    "optics": "Accumulate optical depth in the camera and on a 321 by 96 overhead grid. Use the second image to darken the floor.",
+    "timing": "Raise the camera after 38 percent of the shot. The low angle first shows the rotation, then the high angle reveals the imprint.",
+    "frame": 56,
+    "check": "Look for a hollow spiral at each tip. If both sides become solid pillars, vary the turn angle across the lifted sheet.",
+    "bypass": "Vertical curtains without roll",
+    "source": "shoal.hpp Cloud::entrain and shoal.hpp Beat::point"
+  },
+  "description": "A ray with bright blue spots raises its fins between two curling clouds of sand above the seabed.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Pass frame numbers to take and preserve the rewind check in quilt::take, which replaces its static Pool when the requested frame precedes the simulated one.",
+    "start": "shoal.hpp:175",
+    "keep": "Use breadth for Beat::point, the depression in groove and the grain origins in Cloud::entrain so all three outlines agree.",
+    "change": "Redesign the lift in Beat and adjust the age calculation in entrain to match, since the release delay runs from the outer edge towards the centre."
+  },
+  "visual": {
+    "hue": 182.95,
+    "colour": "Teal",
+    "brightness": 46.6,
+    "saturation": 22.4,
+    "palette": [
+      "#297a7f",
+      "#8d8f6c",
+      "#656a52",
+      "#2b544b",
+      "#dbc68e"
+    ],
+    "motion": 2.997,
+    "place": [
+      0.8182,
+      0.3182
+    ],
+    "path": 247,
+    "near": [
+      "82a",
+      "87c",
+      "13a",
+      "87d",
+      "88a",
+      "85a",
+      "91b",
+      "81c",
+      "137a",
+      "06a"
+    ]
+  },
+  "variant": {
+    "sha256": "b3e5e17d1e86d9359d8aacd8f35930bed52ca764f6f11c1dfaa2911acdc7bb9d",
+    "label": "Vertical curtains without roll"
+  },
+  "simple": false
+}

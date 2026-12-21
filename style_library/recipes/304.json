@@ -1,0 +1,87 @@
+{
+  "id": "118d",
+  "number": 304,
+  "style": "Stratified age",
+  "title": "The Patience of Clay",
+  "action": "A potter presses wet clay beneath an ancient broken rim and the fractures close in a wave of gold.",
+  "mechanism": "Warp a split turning profile around shared seams. Use height to blend the wet foot into aged glaze and move the two sides of each fracture back to the same coordinates.",
+  "risk": "Check the lip for separated shards after the gold wave passes and the thumb for a gap during pressure.",
+  "poster": 87,
+  "control": "STUDY_CONTROL=1 turns a single wet shell at uniform age beneath the same thumb.",
+  "transfer": "The fresh roots of a bridge arch draw the weathered masonry at its crest back into place.",
+  "sha256": "711d0f79f0a3b5a797e97b2031a48dc1ab295ae0af19a2b68766babe212dd658",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Tender",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Transformation",
+    "light": "Chiaroscuro",
+    "tags": [
+      "pottery",
+      "ceramics",
+      "clay",
+      "kintsugi",
+      "wheel",
+      "glaze",
+      "age",
+      "repair",
+      "cracks",
+      "hand"
+    ],
+    "signature": "The foot still gives under pressure as fractures in the fired shoulder close and leave fine gold seams.",
+    "form": "Split one hollow turning into 11 angular sectors and five height bands. Distort their common boundaries before separating the shards.",
+    "surface": "Use the turning coordinates for slip ridges, crazing and gold inlay. Fade from wet clay into glaze across heights 0.279 to 0.514.",
+    "optics": "Catch a cool barred window in the shoulder and balance it with a warm kiln behind the hand. Let the lip interrupt both reflections.",
+    "timing": "Brake the wheel into thumb contact. From 38% to 81% of the shot, lower the repair front down the existing seam graph.",
+    "frame": 87,
+    "check": "The lip has rejoined above open cracks. If gold floats over a hole, give the light and shard displacement the same repair coordinate.",
+    "bypass": "One wet age throughout",
+    "source": "urn.hpp Vessel::at, mend and glazeAt"
+  },
+  "description": "A potter steadies a cracked turquoise vase with fine gold decoration beside a glowing kiln.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Pass Salon a normalised clock and a scale of two for expose, and retain any shutter samples around the scene before the single call to emit.",
+    "start": "urn.hpp:210",
+    "keep": "Pass the boundary distance and opening from Vessel::at to glazeAt so the gold lies on the actual repaired edges.",
+    "change": "Reshape the turning in radius and move the thumb in potter to match, keeping fingerHeight aligned with the deformation in squeeze."
+  },
+  "visual": {
+    "hue": 19.88,
+    "colour": "Orange",
+    "brightness": 29.6,
+    "saturation": 25.0,
+    "palette": [
+      "#1b2c2e",
+      "#4f2b1c",
+      "#b35d2b",
+      "#52adc4",
+      "#8fd1c4"
+    ],
+    "motion": 5.251,
+    "place": [
+      0.2727,
+      0.9091
+    ],
+    "path": 356,
+    "near": [
+      "41a",
+      "17d",
+      "02d",
+      "105d",
+      "36c",
+      "62a",
+      "102d",
+      "115d",
+      "07a",
+      "87b"
+    ]
+  },
+  "variant": {
+    "sha256": "2de8daca5b6d2b273bcd5fe674aede2a1167c7d14cbcca9d547337a99496140f",
+    "label": "One wet age throughout"
+  },
+  "simple": false
+}

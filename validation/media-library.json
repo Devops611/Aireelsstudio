@@ -1,0 +1,32 @@
+[
+  {
+    "id": "85319adfbb6f463d9a1bf71cb1e52256",
+    "name": "Workspace-reference.png",
+    "kind": "image",
+    "mime_type": "image/png",
+    "extension": ".png",
+    "bytes": 718120,
+    "sha256": "31dd7c576c61319fa2f1b2326c907d425d4fc3acf03ec2615ef5977dec38bab8",
+    "created_at": 1797515549,
+    "width": 1919,
+    "height": 871,
+    "duration": 0.0,
+    "codec": "png",
+    "has_audio": false
+  },
+  {
+    "id": "2700cd0513b34bcfb76224aaa2fb9936",
+    "name": "Workflow-source.mp4",
+    "kind": "video",
+    "mime_type": "video/mp4",
+    "extension": ".mp4",
+    "bytes": 83347,
+    "sha256": "4611707f423e07c0ac9dccab10b8e457cc7c81c9245fc4e4dfff86fae0c258a7",
+    "created_at": 1797515549,
+    "width": 1080,
+    "height": 1920,
+    "duration": 3.0,
+    "codec": "h264",
+    "has_audio": true
+  }
+]

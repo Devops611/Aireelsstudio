@@ -1,0 +1,88 @@
+{
+  "id": "100d",
+  "number": 217,
+  "style": "Unfolded fault atlas",
+  "title": "Water in the Fold",
+  "action": "Two halves of a desert canyon slip past each other and swing apart, spilling a turquoise spring into a brass dish.",
+  "mechanism": "Cut the relief on an inclined plane and rotate the solids around separate survey edges. Sample the folded beds in local coordinates and launch the stream from the exposed aquifer.",
+  "risk": "Check the strata where the two rims meet and the point where the stream leaves the rock as the camera pushes in.",
+  "poster": 109,
+  "control": "STUDY_CONTROL=1 keeps the slip and the camera move while the sections stay closed over the spring.",
+  "transfer": "Open a cutaway of a subway junction to reveal where a buried culvert crosses an older line.",
+  "sha256": "d01e32ab209769f8484ba9f17a6ce5bc62cc07fcf7f2ecbae8e9ca7359cc476a",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Awe",
+    "scale": "Landscape",
+    "camera": "Push in",
+    "movement": "Unfold",
+    "light": "Studio",
+    "tags": [
+      "geology",
+      "fault",
+      "sandstone",
+      "cross section",
+      "stratigraphy",
+      "aquifer",
+      "canyon",
+      "desert",
+      "spring",
+      "groundwater",
+      "topographic model"
+    ],
+    "signature": "An entire canyon opens on its survey marks and a blue seam in the cut face turns into running water.",
+    "form": "Shear both rims by 0.164 units per unit of height. Build each wall up to its own terrain samples so the cut fits the relief.",
+    "surface": "Transform each visible point back into its block. Subtract a shared fold from height before looking up the coloured beds and the water table.",
+    "optics": "Frame both rear pivots through the opening. Let a grazing key light find the stepped rims before moving down to the stream.",
+    "timing": "Slip the blocks over frames 3 to 41. Swing them 0.982 radians each over frames 40 to 87 and allow 17 frames for the fall.",
+    "frame": 109,
+    "check": "The jet should join the blue seam and reach the dish. A drifting source means the launch point needs the same transform as the section.",
+    "bypass": "Fault slipped, sections closed",
+    "source": "fault.hpp Leaf::sculpt, fold, Leaf::current and spring"
+  },
+  "description": "Turquoise water pours from a split model canyon of layered red rock into a round brass dish.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include bench.hpp and call take with frame, width and height in that order, rebuilding the static Domain or Almanac if the underlying site changes.",
+    "start": "fault.hpp:247",
+    "keep": "Keep faultX common to Leaf::sculpt and the inverse map used for shading so the exposed strata align with the sheared terrain.",
+    "change": "Change the split and pivot in Leaf, keeping spring attached to the right half and recomputing the basin from current at the final opening."
+  },
+  "visual": {
+    "hue": 16.57,
+    "colour": "Orange",
+    "brightness": 26.3,
+    "saturation": 26.6,
+    "palette": [
+      "#113335",
+      "#af4527",
+      "#5a2c23",
+      "#ce884d",
+      "#73bfb3"
+    ],
+    "motion": 4.867,
+    "place": [
+      0.6364,
+      0.8636
+    ],
+    "path": 432,
+    "near": [
+      "103c",
+      "141a",
+      "103d",
+      "97d",
+      "96d",
+      "102b",
+      "104c",
+      "101d",
+      "98a",
+      "12c"
+    ]
+  },
+  "variant": {
+    "sha256": "7fc919abdf9fa07b68fcfb1d136e55d832fe17598def3db62ae814c699d20e7b",
+    "label": "Fault slipped, sections closed"
+  },
+  "simple": false
+}

@@ -1,0 +1,87 @@
+{
+  "release": "2.2.0",
+  "result": "passed",
+  "database": "sqlite",
+  "pipeline": "real HTTP \u2192 durable queue \u2192 offline speech \u2192 FFmpeg \u2192 authenticated download",
+  "external_provider_calls": 0,
+  "live_charges": 0,
+  "real_social_posts": 0,
+  "maximum_supported_video_seconds": 240,
+  "outputs": [
+    {
+      "requested_seconds": 17,
+      "scene_count": 1,
+      "credit_cost": 1,
+      "complete_script_and_captions": true,
+      "timing": {
+        "duration": 17.0,
+        "actual_frames": 510,
+        "fps": 30,
+        "narration_seconds": 7.72525,
+        "timing_mode": "target",
+        "container_duration": 17.0
+      },
+      "media": {
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "video_frames": 510,
+        "video_packets": 510,
+        "video_duration": 17.0,
+        "container_duration": 17.0,
+        "audio_duration": 17.0,
+        "audio_channels": 2,
+        "audio_sample_rate": 48000,
+        "keyframe_count": 9,
+        "max_keyframe_gap_seconds": 2.0,
+        "bytes": 2740272,
+        "sha256": "57c7b1762244e14fc2e6e67dca80b7b21ccf5f6236d4cf29789a49eb944f52ce"
+      }
+    },
+    {
+      "requested_seconds": 240,
+      "scene_count": 10,
+      "credit_cost": 10,
+      "complete_script_and_captions": true,
+      "timing": {
+        "duration": 240.0,
+        "actual_frames": 7200,
+        "fps": 30,
+        "narration_seconds": 146.40025,
+        "timing_mode": "target",
+        "container_duration": 240.0
+      },
+      "media": {
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "video_frames": 7200,
+        "video_packets": 7200,
+        "video_duration": 240.0,
+        "container_duration": 240.0,
+        "audio_duration": 240.0,
+        "audio_channels": 2,
+        "audio_sample_rate": 48000,
+        "keyframe_count": 124,
+        "max_keyframe_gap_seconds": 2.0,
+        "bytes": 45270788,
+        "sha256": "802367b3e76ad0227b69065b326a7d37309e6fff1b790ff555948dd7102a6d16"
+      }
+    }
+  ],
+  "unfit_narration": {
+    "status": "failed",
+    "message": "The complete narration and scene minimums need at least 8 seconds, but the selected duration is 1 seconds. Choose at least 8 seconds (maximum 240), or shorten the script or reduce scene minimums. No narration was cut. Reserved credits released.",
+    "output_video_created": false,
+    "credits_captured": 0
+  },
+  "credits": {
+    "captured": 11,
+    "reserved_after_completion": 0
+  },
+  "elapsed_seconds": 183.12
+}

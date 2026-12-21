@@ -1,0 +1,85 @@
+# Local SQLite development profile: one API and scalable render workers.
+# Strict production mode requires the separate deploy/compose.pilot.yaml profile.
+x-studio-env: &studio-env
+  STUDIO_STATE: /data
+  PUBLIC_ORIGIN: ${PUBLIC_ORIGIN:-http://127.0.0.1:8000}
+  SECURE_COOKIE: ${SECURE_COOKIE:-0}
+  STUDIO_TIMEZONE: ${STUDIO_TIMEZONE:-Asia/Dhaka}
+  STUDIO_ENV: ${STUDIO_ENV:-development}
+  REQUIRE_EMAIL_VERIFICATION: ${REQUIRE_EMAIL_VERIFICATION:-0}
+  STUDIO_SECRET_KEY: ${STUDIO_SECRET_KEY:-}
+  MAIL_MODE: ${MAIL_MODE:-file}
+  SMTP_HOST: ${SMTP_HOST:-}
+  SMTP_PORT: ${SMTP_PORT:-587}
+  SMTP_SECURITY: ${SMTP_SECURITY:-starttls}
+  SMTP_USERNAME: ${SMTP_USERNAME:-}
+  SMTP_PASSWORD: ${SMTP_PASSWORD:-}
+  MAIL_FROM: ${MAIL_FROM:-reels@localhost}
+  DATABASE_URL: ''
+  TRUSTED_PROXY_CIDRS: ''
+  BILLING_MODE: ${BILLING_MODE:-sandbox}
+  STORAGE_DRIVER: local
+  ADMIN_USER_IDS: ${ADMIN_USER_IDS:-}
+  LOCAL_RENDER_WORKERS: '0'
+  STRIPE_SECRET_KEY: ${STRIPE_SECRET_KEY:-}
+  STRIPE_WEBHOOK_SECRET: ${STRIPE_WEBHOOK_SECRET:-}
+  STRIPE_PRICE_CREATOR: ${STRIPE_PRICE_CREATOR:-}
+  STRIPE_PRICE_PRO: ${STRIPE_PRICE_PRO:-}
+  STRIPE_PRICE_AGENCY: ${STRIPE_PRICE_AGENCY:-}
+  OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+  OPENAI_MODEL: ${OPENAI_MODEL:-}
+  MODEL_CONNECTION_KEY: ${MODEL_CONNECTION_KEY:-}
+  MODEL_ALLOWED_ORIGINS: ${MODEL_ALLOWED_ORIGINS:-}
+  SOCIAL_TOKEN_KEY: ${SOCIAL_TOKEN_KEY:-}
+  YOUTUBE_CLIENT_ID: ${YOUTUBE_CLIENT_ID:-}
+  YOUTUBE_CLIENT_SECRET: ${YOUTUBE_CLIENT_SECRET:-}
+  FACEBOOK_CLIENT_ID: ${FACEBOOK_CLIENT_ID:-}
+  FACEBOOK_CLIENT_SECRET: ${FACEBOOK_CLIENT_SECRET:-}
+  INSTAGRAM_CLIENT_ID: ${INSTAGRAM_CLIENT_ID:-}
+  INSTAGRAM_CLIENT_SECRET: ${INSTAGRAM_CLIENT_SECRET:-}
+  LINKEDIN_CLIENT_ID: ${LINKEDIN_CLIENT_ID:-}
+  LINKEDIN_CLIENT_SECRET: ${LINKEDIN_CLIENT_SECRET:-}
+  FACEBOOK_LOGIN_CONFIG_ID: ${FACEBOOK_LOGIN_CONFIG_ID:-}
+  INSTAGRAM_LOGIN_CONFIG_ID: ${INSTAGRAM_LOGIN_CONFIG_ID:-}
+  META_API_VERSION: ${META_API_VERSION:-v27.0}
+  LINKEDIN_API_VERSION: ${LINKEDIN_API_VERSION:-}
+  ENABLE_LIVE_PUBLISH: ${ENABLE_LIVE_PUBLISH:-0}
+  PUBLISH_CONCURRENCY: ${PUBLISH_CONCURRENCY:-2}
+  PUBLISH_LEASE_SECONDS: ${PUBLISH_LEASE_SECONDS:-90}
+services:
+  api:
+    build: .
+    ports:
+      - '127.0.0.1:8000:8000'
+    volumes:
+      - studio-data:/data
+    environment:
+      <<: *studio-env
+      PUBLISH_WORKER: ${PUBLISH_WORKER:-1}
+      MAIL_WORKER: ${MAIL_WORKER:-1}
+    healthcheck:
+      test: ['CMD', 'python', '-c', "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/readyz', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      start_period: 15s
+      retries: 3
+    init: true
+    restart: unless-stopped
+    stop_grace_period: 20s
+  worker:
+    build: .
+    command: ['python', 'render_worker.py']
+    depends_on:
+      api:
+        condition: service_healthy
+    environment:
+      <<: *studio-env
+      RENDER_TIMEOUT_SECONDS: ${RENDER_TIMEOUT_SECONDS:-1800}
+      RENDER_LEASE_SECONDS: ${RENDER_LEASE_SECONDS:-60}
+    volumes:
+      - studio-data:/data
+    init: true
+    restart: unless-stopped
+    stop_grace_period: 20s
+volumes:
+  studio-data:

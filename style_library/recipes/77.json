@@ -1,0 +1,84 @@
+{
+  "id": "19c",
+  "number": 77,
+  "style": "Haunted parquet",
+  "title": "No Guest on This Floor",
+  "action": "The double doors open and a woman approaches in the reflection alone, putting out the lamps as she passes.",
+  "mechanism": "Build the corridor twice across the plane of the floor and put the moving figure only in the lower room. Warp the reflected rays with the grain of each board and let grazing light carry the silhouette past the reflected doorway.",
+  "risk": "As the figure nears the lens, check that her hands and head stay legible against the darkening boards.",
+  "poster": 91,
+  "control": "STUDY_CONTROL=1 removes the figure below the floor while preserving the doors, reflected lights and their failure.",
+  "transfer": "Let a window in a hospital carriage reflect someone who left at the last stop.",
+  "sha256": "a13ca405affda3e2a3a0f5d4f639380ce233047f9394c74da441cf35a7bec5cb",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Eerie",
+    "scale": "Room",
+    "camera": "Push in",
+    "movement": "Reveal",
+    "light": "Reflected",
+    "tags": [
+      "ghost",
+      "mirror",
+      "parquet",
+      "hallway",
+      "reflection",
+      "haunting",
+      "doors"
+    ],
+    "signature": "A polished floor reveals an occupant missing from the room above.",
+    "form": "Mirror a corridor of repeating 3.49-unit bays across the floor and place a figure exclusively below it.",
+    "surface": "Perturb the reflected view along individual wood boards so the silhouette shares the grain of reflected lamps.",
+    "optics": "Contrast amber sconces with a cold opening at the far end and lower the framing as the figure advances.",
+    "timing": "Open the doors over 13.5–42.1% of the shot. Let the reflected figure emerge after 21% and turn her wrist across the cold light as she approaches.",
+    "frame": 96,
+    "check": "Compare the doorway above and below the threshold. Restrict the figure to the reflected pass if both rooms contain her.",
+    "bypass": "Empty reflected corridor",
+    "source": "night.hpp Hall::widow and draw"
+  },
+  "description": "A woman’s upside-down reflection appears on the polished wooden floor of an otherwise empty corridor.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep film.hpp for Frame depth and Buffer filtering, passing integer frame numbers to draw so each scene can derive its own time scale.",
+    "start": "night.hpp:325",
+    "keep": "Keep both set calls and Hall::render decoding material IDs from packed normal length before the floor distortion.",
+    "change": "Replace widow after negative is set for a reflection-only figure, using CLOTH or HAIR because normal encodes them above the mask threshold of 28."
+  },
+  "visual": {
+    "hue": 366.05,
+    "colour": "Neutral",
+    "brightness": 25.2,
+    "saturation": 8.2,
+    "palette": [
+      "#221e1e",
+      "#3d312c",
+      "#465f6d",
+      "#bddce3",
+      "#927658"
+    ],
+    "motion": 2.901,
+    "place": [
+      0.4091,
+      0.5
+    ],
+    "path": 279,
+    "near": [
+      "77d",
+      "51a",
+      "87a",
+      "96b",
+      "54a",
+      "110a",
+      "81a",
+      "109d",
+      "94b",
+      "73d"
+    ]
+  },
+  "variant": {
+    "sha256": "ec29a3f9264dc5eab8b159814943b2b12e01eb4f02080fd2a640c8f4542c383d",
+    "label": "Empty reflected corridor"
+  },
+  "simple": false
+}

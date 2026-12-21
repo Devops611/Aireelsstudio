@@ -1,0 +1,97 @@
+{
+  "id": "58c",
+  "number": 292,
+  "style": "Climbing photography",
+  "title": "You’ve Got Me",
+  "action": "A climber blows a curl aside, looks down at her belayer and smiles as she takes a higher grip.",
+  "mechanism": "Hang a wide lens over the lip and let the hands frame a second action far below. Bring a rope wave back from the belayer, seat each pad separately on a raised seam and lift the shoulder against the fixed hand.",
+  "risk": "Watch whether each right fingertip stays fixed when the shoulder takes the weight after the last catch.",
+  "poster": 88,
+  "control": "STUDY_CONTROL=1 raises the lower shelf and its belayer towards the camera while keeping the upper grip and the rope timing.",
+  "transfer": "A crane operator manoeuvres a steel beam above a ground crew.",
+  "sha256": "76e8a82f7682b3498926d5dafaef97b839956869d5a9472fe44f1c700a277896",
+  "collection": "Cinema",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Tense",
+    "scale": "Landscape",
+    "camera": "Handheld",
+    "movement": "Balance",
+    "light": "Daylight",
+    "tags": [
+      "climbing photography",
+      "adventure photography",
+      "expedition",
+      "mountain",
+      "belayer",
+      "rope",
+      "grip",
+      "chalk",
+      "granite",
+      "wide angle"
+    ],
+    "signature": "The taped fingertips nearly touch the lens while the other end of the rope dwindles to a speck.",
+    "form": "Solve the elbows with 260 and 233 mm links. Plant the fingertips on one height field and solve each inner joint backwards.",
+    "surface": "Sample the same raised granite seam for lighting and pad compression. Keep chalk and woven tape in finger coordinates during flexion.",
+    "optics": "Aim a 16.83 mm lens across the holds. Put the partner 11.54 metres below the lip with a winding river much deeper.",
+    "timing": "Send a kink up the rope. Seat the four pads at frames 109, 112, 116 and 121 before lifting the shoulder at 122.",
+    "frame": 88,
+    "check": "Follow the bright strand from the arm to the red jacket. If the belayer rivals the face, increase vertical separation.",
+    "bypass": "Lower ledge brought up close",
+    "source": "ridge.hpp Mantle::catchFinger, Mantle::arm and Mantle::partner"
+  },
+  "classic": {
+    "tradition": "Climbing photography",
+    "category": "Cinematography",
+    "aliases": [
+      "adventure photography",
+      "expedition photography",
+      "mountain sports cinematography"
+    ],
+    "direction": "Put the lens close to a load-bearing grip. Keep an unbroken view down past that grip to a tiny reference for the height."
+  },
+  "description": "A smiling climber in a turquoise helmet grips a rocky ledge high above a winding river.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Lens::f for frame cues and Stage::t for normalised travel, setting any custom focus after Lens::camera because it resets focus to the aim distance.",
+    "start": "ridge.hpp:165",
+    "keep": "Keep catchFinger sampling crest and top on the same ledge as granite and preserve the near hand framing in run to exaggerate the drop.",
+    "change": "Retarget the four landing points and times in catchFinger with the wrist path in Mantle, respecting the 260 and 233 mm links in arm."
+  },
+  "visual": {
+    "hue": 30.1,
+    "colour": "Orange",
+    "brightness": 51.1,
+    "saturation": 20.3,
+    "palette": [
+      "#ad9680",
+      "#5c6e75",
+      "#b97f4e",
+      "#3b302f",
+      "#e2b72b"
+    ],
+    "motion": 3.302,
+    "place": [
+      0.5,
+      0.2273
+    ],
+    "path": 187,
+    "near": [
+      "93d",
+      "55a",
+      "60c",
+      "60d",
+      "58b",
+      "148a",
+      "90d",
+      "126a",
+      "153d",
+      "60a"
+    ]
+  },
+  "variant": {
+    "sha256": "2bf8f95872258364289757dd4b38d1fe8be94c512ab5f3c7b332f7ce958c9bd4",
+    "label": "Lower ledge brought up close"
+  },
+  "simple": false
+}

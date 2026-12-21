@@ -1,0 +1,87 @@
+{
+  "id": "51b",
+  "number": 89,
+  "style": "Foreground precipice",
+  "title": "No Safety Net",
+  "action": "An aviator clears an alley and the camera slides aside to reveal the tenements on a trestle.",
+  "mechanism": "Line up a hollow foreground model with two larger practical decks at a single viewpoint. Start the dolly only after the performer fights for her footing.",
+  "risk": "Watch the returning roof edge against the boot on takeoff and the apparent height of the model street.",
+  "poster": 42,
+  "control": "STUDY_CONTROL=1 removes the model, its cars and its timber supports.",
+  "transfer": "A lighthouse keeper leans down to light a candle inside a distant harbour.",
+  "sha256": "abe532b014a9d95d99425151aa1748a7c43fc78fb0a324da67c5a0c2bcdc4987",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Playful",
+    "scale": "Street",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Sunset",
+    "tags": [
+      "forced perspective",
+      "miniature",
+      "stunt",
+      "jump",
+      "parallax",
+      "rooftop",
+      "camera trick",
+      "architecture",
+      "tenement",
+      "model"
+    ],
+    "signature": "Two precarious rooftops come apart sideways into a street model and a pair of modest stunt platforms.",
+    "form": "Shrink the façades towards the camera node by a factor of 0.34. Leave the model roofs open so the performer can cross the seam.",
+    "surface": "Use the same coping stones at both scales. Scale the brick courses with the walls and give the model a road on a rake.",
+    "optics": "Hold both scales in focus. Keep the lens centre fixed while following the arc with a slight tilt.",
+    "timing": "Land at frame 59. Let the actor recover for 18 frames before tracking 3.27 metres right and 2.61 metres back.",
+    "frame": 42,
+    "check": "The coping must continue around both corners. If it crosses a boot, trim the return wall and keep the model hollow.",
+    "bypass": "Practical decks alone",
+    "source": "precipice.hpp miniature, runner and shot"
+  },
+  "description": "An aviator in goggles and a trailing scarf leaps between two flat rooftops high above a city street.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Include people.hpp before the shot headers to bring in theatre.hpp and keep Stage at 2× sampling because the floor reflection indexes half-resolution pixels.",
+    "start": "precipice.hpp:224",
+    "keep": "Keep miniature scaled about node and leave the camera there until expose starts to separate the two sets.",
+    "change": "Restage runner over set and match the gap in both scales, updating the hard-coded brick scale in shot if shrink changes."
+  },
+  "visual": {
+    "hue": 25.36,
+    "colour": "Orange",
+    "brightness": 42.3,
+    "saturation": 16.1,
+    "palette": [
+      "#353e49",
+      "#6c5b50",
+      "#c0bea1",
+      "#b58e6a",
+      "#8e4633"
+    ],
+    "motion": 5.398,
+    "place": [
+      0.5,
+      0.2727
+    ],
+    "path": 196,
+    "near": [
+      "19d",
+      "146a",
+      "58b",
+      "61c",
+      "90a",
+      "56a",
+      "75c",
+      "53d",
+      "144a",
+      "146c"
+    ]
+  },
+  "variant": {
+    "sha256": "92b7674806fa85646ffce96fa39fce33613390901e6b453021079b3fe97a9f7b",
+    "label": "Practical decks alone"
+  },
+  "simple": false
+}

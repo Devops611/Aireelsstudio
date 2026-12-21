@@ -1,0 +1,87 @@
+{
+  "id": "90c",
+  "number": 352,
+  "style": "Wing leather at dawn",
+  "title": "Five More Minutes",
+  "action": "A hanging bat opens her wing to the light and a smaller face emerges, yawns and slips back inside.",
+  "mechanism": "Stretch pleats between moving finger rays and track distinct crossings in a light-space depth list. Multiply transmission through each fold before shading the mottled membrane.",
+  "risk": "Check the shadow where the pleats stack and the brief glimpse of the pup’s teeth during the yawn.",
+  "poster": 77,
+  "control": "STUDY_CONTROL=1 caps the optical path at one sheet even where several layers overlap.",
+  "transfer": "Hang a pleated red parasol above a market and let it fold in the last sun.",
+  "sha256": "91503c8aee99d4aed0b17e08dbcc0fca91bdae949017b5d92b70036398bfc053",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Tender",
+    "scale": "Intimate",
+    "camera": "Pull back",
+    "movement": "Unfold",
+    "light": "Transmitted",
+    "tags": [
+      "bat",
+      "pup",
+      "yawn",
+      "membrane",
+      "translucency",
+      "wing",
+      "pleats",
+      "transmission",
+      "dawn",
+      "backlight"
+    ],
+    "signature": "Warm light passes through stretched skin but the stacked folds cast wine-red bands on one another.",
+    "form": "Span each pair of finger curves with 34 by 49 quads. Push the folds back across the light as the fingers gather.",
+    "surface": "Anchor grain and veins in the fabric coordinates. Keep the dark ribs separate so they hold a hard edge as the skin flattens.",
+    "optics": "Store up to nine depths per light ray. Count distinct crossings before the visible point and attenuate each colour channel exponentially.",
+    "timing": "Allow almost two seconds to spread the wing. Time the pup’s yawn to the pause before the fingers gather again.",
+    "frame": 8,
+    "check": "Look for a dark triangular shadow across the right wing. If the whole membrane stays orange, count earlier folds in light space.",
+    "bypass": "Single layer transmission",
+    "source": "dawn.hpp Gown::layers and dawn.hpp Wing::draw"
+  },
+  "description": "Two furry bats hang upside down together, sunlight glowing through the larger bat’s outstretched orange wing.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Call the chosen take with a frame index and preserve its Stage::resolve boundary, since several takes add fine details directly to the shaded image.",
+    "start": "dawn.hpp:212",
+    "keep": "Send both wings through Gown::face on one shared instance so Gown::layers can count every fold between each point and the light.",
+    "change": "Repose Wing::finger or the two animals in dawn::take, allowing for the nine stored depths per Ray if you add more overlapping folds."
+  },
+  "visual": {
+    "hue": 20.09,
+    "colour": "Orange",
+    "brightness": 34.3,
+    "saturation": 32.0,
+    "palette": [
+      "#3c1f16",
+      "#80482e",
+      "#cc5a2e",
+      "#e7b066",
+      "#f9f3be"
+    ],
+    "motion": 2.524,
+    "place": [
+      0.3636,
+      0.4545
+    ],
+    "path": 292,
+    "near": [
+      "36b",
+      "91c",
+      "87b",
+      "147a",
+      "121c",
+      "65a",
+      "54a",
+      "119a",
+      "111b",
+      "130d"
+    ]
+  },
+  "variant": {
+    "sha256": "f2a5c2ae5e452c75f377dfe3b4b0716922d294bb639e350e1704ca2520b1c08e",
+    "label": "Single layer transmission"
+  },
+  "simple": false
+}

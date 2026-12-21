@@ -1,0 +1,98 @@
+{
+  "id": "50b",
+  "number": 482,
+  "style": "Feature CGI with squash and stretch",
+  "title": "Short Stack, Tall Order",
+  "action": "A young cook absorbs a tower of falling pancakes on a plate before the last one peels off the ceiling onto her hat.",
+  "mechanism": "Compress the cook along the torso and head axes while expanding both cross axes to preserve volume. Stagger a second distortion through the cakes as they land.",
+  "risk": "Check that the shoulders follow the bend, the knees stay beneath the apron and the upper cakes compress after the lower ones.",
+  "poster": 67,
+  "control": "STUDY_CONTROL=1 holds local scale and cake curvature fixed through the same skeletal catch.",
+  "transfer": "Let an exhausted astronaut catch an inflatable rover on a springy landing pad.",
+  "sha256": "a932ceb423cfeff700b1ab003ece3593b684c68a3e95a274534c2e1f47f7c6a0",
+  "collection": "Animation",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Kinetic",
+    "scale": "Room",
+    "camera": "Follow",
+    "movement": "Impact",
+    "light": "Daylight",
+    "tags": [
+      "3D character animation",
+      "computer animation",
+      "squash and stretch",
+      "animated feature",
+      "cook",
+      "pancakes",
+      "kitchen",
+      "volume preservation",
+      "apron",
+      "character acting"
+    ],
+    "signature": "The cook stretches into the reach and broadens under the landing as a second squeeze travels up the stack.",
+    "form": "Scale the local vertical by k and both cross axes by one over the square root of k. Correct the normals with inverse scale.",
+    "surface": "Use reference disc coordinates for the toasted crust and two bands of noise for pores. Fit woven apron vertices over the bent legs.",
+    "optics": "Track the toss into warm side light. Bring both feet into the frame for impact and keep the background beyond a 1.34 unit focus band.",
+    "timing": "Start the catch at frame 75 and delay compression by 1.267 frames per layer. Rebuild stack height from the compressed thicknesses before the rebound.",
+    "frame": 84,
+    "check": "The middle cakes should spread while the face widens above bent knees. A rigid tower means each layer needs its own impact clock.",
+    "bypass": "Fixed scale and flat cakes",
+    "source": "kitchen.hpp distort, Move and flapjacks"
+  },
+  "classic": {
+    "tradition": "Feature CGI with squash and stretch",
+    "category": "Animation",
+    "aliases": [
+      "3D character animation",
+      "computer animation",
+      "squash and stretch",
+      "animated feature"
+    ],
+    "direction": "Carry a near-constant volume from anticipation through contact. Pass the compression into a second form a fraction of a beat later."
+  },
+  "description": "A cook in a red spotted apron holds a plate beneath a tall stack of airborne pancakes.",
+  "entry": {
+    "main": "studio.cpp:17",
+    "shared": "Keep all four scene headers before light.hpp or trim both Stage::background and Stage::material, since they reference the balcony horizon and all four paint functions.",
+    "start": "kitchen.hpp:469",
+    "keep": "Retain the local volume compensation and inverse normal scaling in distort and sum compressed thicknesses in flapjacks before placing the next layer.",
+    "change": "Rewrite Move::food with the new launch and catch positions, updating the index 7 exception in flapjacks if the last object should land on the stack."
+  },
+  "visual": {
+    "hue": 21.38,
+    "colour": "Orange",
+    "brightness": 46.9,
+    "saturation": 29.4,
+    "palette": [
+      "#814427",
+      "#535f4b",
+      "#908f6d",
+      "#d26c3b",
+      "#f2e5a5"
+    ],
+    "motion": 14.076,
+    "place": [
+      0.1364,
+      0.4545
+    ],
+    "path": 306,
+    "near": [
+      "19d",
+      "118b",
+      "60c",
+      "130c",
+      "44d",
+      "57b",
+      "112b",
+      "111b",
+      "65c",
+      "60a"
+    ]
+  },
+  "variant": {
+    "sha256": "e12dbc1d236ba2a9271d9b9eb723a2e9aa3a74c82b79861b34a68e5071c8b316",
+    "label": "Fixed scale and flat cakes"
+  },
+  "simple": false
+}

@@ -1,0 +1,87 @@
+{
+  "id": "89c",
+  "number": 324,
+  "style": "Virga over the badlands",
+  "title": "Nothing Reached the Wash",
+  "action": "A violet rain shaft stoops over a dry wash, then a gust draws the evaporating fringe across the sunlit mesas.",
+  "mechanism": "Trace through the low cloud deck and invert a curved wind path at successive depths to locate each bundle of falling water. Integrate extinction from its remaining cross section after evaporation.",
+  "risk": "The rain can resemble a solid brushstroke. Keep light between the lower filaments and the valley readable through their ends.",
+  "poster": 100,
+  "control": "STUDY_CONTROL=1 keeps the wind and source distribution and suppresses evaporation above the desert floor.",
+  "transfer": "Follow a dissolving plume of pigment through currents above a pale ceramic basin.",
+  "sha256": "0fd53c778b60357ee7a575c9811c1da18fb2525ca08eb93f8515b24de1c76c6c",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Atmosphere",
+    "mood": "Awe",
+    "scale": "Landscape",
+    "camera": "Track",
+    "movement": "Flow",
+    "light": "Sunset",
+    "tags": [
+      "virga",
+      "rain",
+      "evaporation",
+      "desert",
+      "storm",
+      "badlands",
+      "mesas",
+      "wind shear",
+      "clouds",
+      "volumetric light"
+    ],
+    "signature": "The high curtain deepens to purple while its lowest fibres turn gold and vanish above the ridge.",
+    "form": "Carve terraces into an adaptive terrain mesh. Above it, invert a quadratic wind displacement at each depth to recover a shared cloud source.",
+    "surface": "Sample fine noise across the source and coarse noise along the fall. Multiply density by remaining drop area after the dry descent.",
+    "optics": "Take 15 depth slices spaced 0.388 units apart and stop at terrain depth. Use exponential transmittance over a much warmer horizon.",
+    "timing": "Build the falling front through frame 63. Raise the evaporation coefficient from 0.043 to 0.101 while increasing the wind beneath the shelf.",
+    "frame": 136,
+    "check": "The central ridgeline should reappear beneath a hooked fringe. If the whole shaft fades, accumulate the dry path from the top down.",
+    "bypass": "Evaporation disabled",
+    "source": "virga.hpp rain and heavens"
+  },
+  "description": "Purple streaks of rain curve over a winding riverbed between sunlit red cliffs.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Call initNoise before the Study constructor and retain marsh.hpp for a, c and d, while Filament draws its strands directly into frame buffers.",
+    "start": "virga.hpp:213",
+    "keep": "Preserve the inverse wind displacement in rain and bound its samples by the terrain depth so the falling threads stay behind the ridge.",
+    "change": "Retune wind, heat and build in Virga::draw, aligning the source height in rain with cloudBase if the cloud shelf moves."
+  },
+  "visual": {
+    "hue": 9.47,
+    "colour": "Red",
+    "brightness": 36.1,
+    "saturation": 22.9,
+    "palette": [
+      "#533655",
+      "#68373b",
+      "#a54b3e",
+      "#e09c7a",
+      "#f7edc2"
+    ],
+    "motion": 0.936,
+    "place": [
+      0.5909,
+      0.2727
+    ],
+    "path": 87,
+    "near": [
+      "83d",
+      "115c",
+      "83a",
+      "83c",
+      "120d",
+      "12a",
+      "83b",
+      "130d",
+      "151a",
+      "105d"
+    ]
+  },
+  "variant": {
+    "sha256": "b26bdf17849b70a1e337b857a7ec98f9d7d34d82392ea57a4861cf8849ee430c",
+    "label": "Evaporation disabled"
+  },
+  "simple": false
+}

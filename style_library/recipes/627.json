@@ -1,0 +1,90 @@
+{
+  "id": "157c",
+  "number": 627,
+  "style": "Turned wooden toys",
+  "title": "Turned wooden toys",
+  "action": "A beech duck rocks onto its bill and taps an acorn. The acorn spins on its tip as the duck rocks back to rest.",
+  "mechanism": "Let a few turned volumes and one spot of paint carry the character. Give the grain a direction through the solid and let the curved base dictate the movement.",
+  "risk": "Trace the curved foot against the floor. As the duck dips, its centre should advance by the radius times the angle, and the acorn should wait for the tap before spinning.",
+  "poster": 54,
+  "transfer": "Carve a new animal from a few turned profiles and solve its reach against a new spinning prop.",
+  "sha256": "121e43761421c71b5f14ec0ad743f5a634b3a78765e62536540333a58b96ea42",
+  "collection": "Materials",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Balance",
+    "light": "Studio",
+    "tags": [
+      "woodturning",
+      "beech",
+      "wood grain",
+      "end grain",
+      "rocking toy",
+      "acorn",
+      "duck",
+      "weighted base",
+      "walnut",
+      "lathe"
+    ],
+    "signature": "Let a few turned volumes and one spot of paint carry the character. Give the grain a direction through the solid and let the curved base dictate the movement.",
+    "form": "Turn a spherical rocker into a plump body. Fit a beech head, pivoting oak wing and lacquered bill above it, then cut shallow flutes around the acorn cap.",
+    "surface": "Cut slow growth rings and long fine fibres through each piece of timber. Let the end grain curve around the belly, with one bright reflection in the dark bead eye.",
+    "optics": "Look just over the contact point to separate the two silhouettes. Keep the bill and the top of the acorn sharp against a plain sage backdrop.",
+    "timing": "Draw back and roll forward until the bill meets the cap on frame 54. Give the acorn two short hops and a long spin while the heavier rocker makes a few shrinking swings.",
+    "frame": 54,
+    "check": "Trace the curved foot against the floor. As the duck dips, its centre should advance by the radius times the angle, and the acorn should wait for the tap before spinning.",
+    "bypass": "Uniform brown toy rotating about a fixed pivot",
+    "source": "main.cpp Rocker::lathe turns the wood, Rocker::body and Rocker::acorn set the two pivots, and timber samples the fibres."
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Preserve the rolling contact, local grain direction and different decay times for the two objects.",
+    "change": "Carve a new animal from a few turned profiles and solve its reach against a new spinning prop.",
+    "shared": "One tilt angle drives the rocker’s displacement and orientation while each piece carries its own wood coordinates.",
+    "start": "main.cpp:5",
+    "main": "main.cpp:159"
+  },
+  "buildSha256": "aa2cf0b65411afa0e54f580cde2eb355ae1a2c8082d351e5fb02a3b7f60bf383",
+  "description": "A beech duck rocks onto its bill and taps an acorn. The acorn spins on its tip as the duck rocks back to rest.",
+  "visual": {
+    "hue": 35.66,
+    "colour": "Orange",
+    "brightness": 69.3,
+    "saturation": 20.1,
+    "palette": [
+      "#aecab0",
+      "#76aba1",
+      "#ecca86",
+      "#94794f",
+      "#be743b"
+    ],
+    "motion": 1.609,
+    "place": [
+      0.52,
+      0.12
+    ],
+    "path": 287,
+    "near": [
+      "09c",
+      "132d",
+      "62b",
+      "78c",
+      "102c",
+      "41d",
+      "74a",
+      "41a",
+      "149c",
+      "150a"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "wooden rocker",
+    "lathe turned wood",
+    "carved wooden toy",
+    "wood grain toy animation"
+  ]
+}

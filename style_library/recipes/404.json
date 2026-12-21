@@ -1,0 +1,89 @@
+{
+  "id": "62c",
+  "number": 404,
+  "style": "Cloud in broth",
+  "title": "Silk by the Spoonful",
+  "action": "A stream of egg curls into golden veils in dark broth and a spoon lifts a translucent knot.",
+  "mechanism": "Turn 22 ribbons through a current that follows the spoon. Sum their optical thickness on either side of the rippling surface, then attach set folds to the moving scoop.",
+  "risk": "Watch the transition through the surface. Loose ends should trail while the gathered folds hold their shape.",
+  "poster": 111,
+  "control": "STUDY_CONTROL=1 leaves the egg circulating in the broth while the spoon rises on the same path.",
+  "transfer": "Follow a silk scarf as it catches on a submerged branch and emerges from a millrace.",
+  "sha256": "e1364d0a29ec14daf28f457277a40495970fce02dc5ff13faf679ebcdd2abe15",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Elegant",
+    "scale": "Macro",
+    "camera": "Follow",
+    "movement": "Flow",
+    "light": "Transmitted",
+    "tags": [
+      "egg drop soup",
+      "broth",
+      "ribbon",
+      "porcelain",
+      "food",
+      "advection",
+      "absorption",
+      "refraction",
+      "translucency",
+      "spoon",
+      "liquid",
+      "folds"
+    ],
+    "signature": "A pale fringe glows against amber folds, then rises through the glittering surface while a thin thread of broth drains away.",
+    "form": "Emit 22 strips along a moving pour. Advance the centre lines every half frame with circulation, eddies and drag from a passing solid.",
+    "surface": "Vary the width and twist by emission time. Splat the folds into 2 mm cells along the light direction to shade the interior.",
+    "optics": "Sum optical thickness separately above and below the water. Refract the lower image by the surface slope and lay the dry folds over it.",
+    "timing": "Capture local coordinates at frame 76 and lift through 122. Weight the attachment by age and distance to the scoop so loose ends lag.",
+    "frame": 111,
+    "check": "At 111 the control carries only liquid. If all the ribbons lift together, taper attachment outside 1.12 times the scoop radius.",
+    "bypass": "Folds keep circulating",
+    "source": "infusion.hpp RibbonPot::flow, RibbonPot::lift, Scatter and Pool::integrate"
+  },
+  "description": "Dark broth drips from a spoon holding thin golden folds of egg above a blue bowl.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep kitchen::Counter and its Lens in millimetres, using Counter::f for frame cues and setting the camera before constructing any pass that caches the view.",
+    "start": "infusion.hpp:294",
+    "keep": "Keep Scatter lighting the folds and Pool::integrate collecting wet and dry thickness separately so only submerged folds refract in liquid.",
+    "change": "Edit pour and the spoon path in Passage, updating catchPose and the frame 76 cutoffs in lift and ribbons together if pickup moves."
+  },
+  "visual": {
+    "hue": 33.43,
+    "colour": "Orange",
+    "brightness": 27.3,
+    "saturation": 18.4,
+    "palette": [
+      "#56472f",
+      "#221216",
+      "#cab685",
+      "#c7954e",
+      "#8b562a"
+    ],
+    "motion": 7.066,
+    "place": [
+      0.2273,
+      0.7727
+    ],
+    "path": 360,
+    "near": [
+      "56c",
+      "62a",
+      "02d",
+      "78d",
+      "105d",
+      "02a",
+      "17d",
+      "102d",
+      "62d",
+      "52b"
+    ]
+  },
+  "variant": {
+    "sha256": "41f7cd6ed47bc8cf5770c9dea0fca3c66472b8ec014ab1337b505a6ee4bfd349",
+    "label": "Folds keep circulating"
+  },
+  "simple": true
+}

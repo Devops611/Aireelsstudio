@@ -1,0 +1,87 @@
+{
+  "id": "24b",
+  "number": 172,
+  "style": "Lifted aquatint",
+  "title": "A Coat of Snow",
+  "action": "A brown bear clambers out of a black pool and shakes the ink from its coat.",
+  "mechanism": "Cut a pitted wash into the hide coordinates and propagate a torsional shake along the spine. Lift colour wherever local peak acceleration exceeds the resistance of the wash.",
+  "risk": "The pale islands must stay attached to the hide once the loose tufts settle.",
+  "poster": 103,
+  "control": "STUDY_CONTROL=1 keeps the pits, the flying water and the shake while leaving the brown wash in place.",
+  "transfer": "A silk circus canopy sheds stars of pale colour as its ropes pull taut.",
+  "sha256": "f01ac72cf2b0f109ffd1202134df164860e4c9cf66164e35e3f8ef8751de0a0f",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Print",
+    "mood": "Playful",
+    "scale": "Landscape",
+    "camera": "Follow",
+    "movement": "Release",
+    "light": "Overcast",
+    "tags": [
+      "aquatint",
+      "etching",
+      "lift ground",
+      "ink wash",
+      "bear",
+      "animal",
+      "fur",
+      "water droplets",
+      "winter",
+      "sepia"
+    ],
+    "signature": "A rolling shiver strips connected islands of colour out of a finely pitted coat.",
+    "form": "Rotate successive cross sections of the hide and tip the 4,050 tapered tufts outwards during the shake.",
+    "surface": "Compare retained angular acceleration with four scales of resist in skin coordinates. Preserve the fine pits inside lifted regions.",
+    "optics": "Keep the bank pale and the water almost black. Blend two lighter shutter samples at offsets of 0.152 frames around the shake.",
+    "timing": "Delay the last section by 26 frames. Give the spray the local surface velocity at launch before integrating gravity.",
+    "frame": 88,
+    "check": "A pale broken swathe should reach from the shoulder to the rump. If it pulses with each shiver, retain the peak acceleration.",
+    "bypass": "Brown wash with pits intact",
+    "source": "aquatint.hpp Lifting and aquatint.hpp Animal::hide"
+  },
+  "description": "A brown bear with rough white streaks across its back steps out of black water among pale birches.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Load atelier.hpp before the chosen scene for Stage and the sampling helpers, passing normalised time to draw and frame units to its animation code.",
+    "start": "aquatint.hpp:12",
+    "keep": "Preserve the peak acceleration stored by Lifting and the grain in skin coordinates so released regions stay pale as the motion subsides.",
+    "change": "Reshape hide and retime pulse, keeping the 26-frame delay along the body matched in axis, hide and Lifting."
+  },
+  "visual": {
+    "hue": 33.95,
+    "colour": "Orange",
+    "brightness": 57.9,
+    "saturation": 23.2,
+    "palette": [
+      "#d8bf96",
+      "#f2dfb4",
+      "#755037",
+      "#b4906b",
+      "#3d2a22"
+    ],
+    "motion": 9.578,
+    "place": [
+      0.3182,
+      0.0455
+    ],
+    "path": 11,
+    "near": [
+      "26c",
+      "28d",
+      "26b",
+      "29d",
+      "29a",
+      "52d",
+      "67c",
+      "50d",
+      "21a",
+      "26a"
+    ]
+  },
+  "variant": {
+    "sha256": "002ea6e57ec1b22b80f22811ede274492d492c689f0d1a9fa611972de2fe2b22",
+    "label": "Brown wash with pits intact"
+  },
+  "simple": false
+}

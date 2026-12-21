@@ -1,0 +1,87 @@
+{
+  "id": "84c",
+  "number": 184,
+  "style": "A shield of turning bees",
+  "title": "Turn the Shield",
+  "action": "A hornet skims a leaking comb until two waves of upturned abdomens send it wheeling away.",
+  "mechanism": "Propagate activation through occupied sites on a sagging comb. Roll each abdomen out toward the lens to expose a dark belly while the feet remain on the wax.",
+  "risk": "Watch the thin wing rims where one wave splits around the patch of honey.",
+  "poster": 94,
+  "control": "STUDY_CONTROL=1 suppresses the defensive pitch and keeps the wing motion and the hornet’s course.",
+  "transfer": "Send a cheer round a stadium whose spectators unfold dark umbrellas in sequence.",
+  "sha256": "48697f2722cf4c95552864feaab651f57c063f4f77b752ce466a92db5bb7db9d",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Tense",
+    "scale": "Macro",
+    "camera": "Orbit",
+    "movement": "Turn",
+    "light": "Daylight",
+    "tags": [
+      "bees",
+      "hornet",
+      "shimmering",
+      "defence",
+      "swarm",
+      "honeycomb",
+      "honey",
+      "crowd wave",
+      "abdomen",
+      "insects"
+    ],
+    "signature": "The same crowd changes from bronze stripes to a dark raised crescent as the sign of alarm passes.",
+    "form": "Place a thorax at each occupied site on a curved hexagonal wall. Connect only neighbours within 0.674 units, leaving open cells around the leak.",
+    "surface": "Stripe each abdomen in its own coordinates and keep its underside nearly black. Combed hairs on the stationary thorax help anchor the turn.",
+    "optics": "Arc the camera round the comb so the raised profiles of the second wave sit against a brighter patch of wax.",
+    "timing": "Propagate arrival times by shortest paths. Flip up to 2.614 radians over seven frames and send a weaker echo 45 frames later.",
+    "frame": 79,
+    "check": "Check for two fronts bending round the uncovered wax. A dark band travelling straight through the gap indicates excessive connection range.",
+    "bypass": "Resting abdomen angles",
+    "source": "sceneC.hpp Curtail::sites and Curtail::worker"
+  },
+  "description": "A large hornet with brown wings hovers beside a golden honeycomb crowded with rows of striped bees.",
+  "entry": {
+    "main": "studio.cpp:15",
+    "shared": "When extracting Stage::run, keep Fiddlers::mirror between raster passes for d and Pharos::scatter between resolve and print for b.",
+    "start": "sceneC.hpp:71",
+    "keep": "Keep the neighbour relaxation in sites and subtract each arrival time in worker so the disturbance travels around missing cells.",
+    "change": "Move the initial delay seed in sites or reshape gap before building hive, checking that neighbouring positions remain within 0.674 units."
+  },
+  "visual": {
+    "hue": 28.2,
+    "colour": "Orange",
+    "brightness": 25.6,
+    "saturation": 22.2,
+    "palette": [
+      "#52301b",
+      "#241a20",
+      "#814f25",
+      "#664c65",
+      "#bb8235"
+    ],
+    "motion": 14.891,
+    "place": [
+      0.5909,
+      0.5
+    ],
+    "path": 206,
+    "near": [
+      "85d",
+      "93c",
+      "86d",
+      "94d",
+      "86c",
+      "84a",
+      "05a",
+      "86a",
+      "125c",
+      "82c"
+    ]
+  },
+  "variant": {
+    "sha256": "a8756ed3333ec0bbdcb81903eec4066c4953ca0511a1e7e09a27ff4515d90815",
+    "label": "Resting abdomen angles"
+  },
+  "simple": false
+}

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Style Library · AI Reels Studio 2.7</title>
+  <link rel="stylesheet" href="/account.css"><link rel="stylesheet" href="/style-library.css">
+  <script src="/style-library-client.js" defer></script><script src="/style-library.js" defer></script>
+</head>
+<body class="style-library-page">
+<a class="library-skip" href="#library-browser">Skip to style recipes</a>
+<main class="manage-shell library-shell">
+  <nav class="manage-nav row spread" aria-label="Studio navigation">
+    <a class="brandword" href="/"><span class="brandmark" aria-hidden="true">▶</span>reelsstudio <span class="version">2.7</span></a>
+    <div class="row"><a class="btn" href="/">Dashboard</a><a class="btn" href="/studio">Video Creator</a><a class="btn" href="/style-library" aria-current="page">Style Library</a><a class="btn" href="/models">Model Connections</a><button id="logout" type="button">Sign out</button></div>
+  </nav>
+  <header class="library-heading">
+    <div><p class="eyebrow">STYLE LIBRARY</p><h1>Find a direction for every scene.</h1><p class="library-intro">Explore 630 recipes for materials, light, movement and color. Review a recipe beside your narration in Video Creator, then choose how to use it.</p></div>
+    <div class="library-context"><strong id="workspace-name">Loading workspace…</strong><span id="role-badge" class="badge">Loading</span><p id="role-note"></p></div>
+  </header>
+  <p id="status" class="status" role="status" aria-live="polite"></p>
+  <div id="reload-notice" class="notice" hidden>Workspace selection changed. <a href="/style-library">Reload Style Library</a> before continuing.</div>
+  <section class="library-explainer" aria-label="How style references work">
+    <div><span class="recipe-label">DEFAULT</span><h2>Reference only</h2><p>Save a direction for the scene while keeping its current colors, narration, subject and headline.</p></div>
+    <div><span class="recipe-label">EXPLICIT CHOICE</span><h2>Apply palette colors</h2><p>Use the recipe’s colors on an existing local illustration. The foreground may be adjusted for readable contrast.</p></div>
+    <p class="library-boundary">Construction, materials, lighting and movement remain creative references. Recipe geometry is not generated. The swatches below show palette colors; a completed video is reviewed in the actual render preview.</p>
+  </section>
+  <section class="library-content" aria-labelledby="catalog-heading">
+    <div class="row spread"><div><p class="eyebrow">630 SOURCE RECIPES</p><h2 id="catalog-heading">Browse the collection</h2></div><a class="btn" href="/studio">Open Video Creator</a></div>
+    <div id="library-browser" tabindex="-1"><p class="recipe-empty">Loading the authenticated Style Library…</p></div>
+  </section>
+  <p class="footnote">AI Reels Studio 2.7 · Source recipes from cpp-3d-styles by Peter Gostev. Each recipe links to its pinned source revision. Apply a recipe to individual prepared scenes in Video Creator.</p>
+</main>
+</body>
+</html>

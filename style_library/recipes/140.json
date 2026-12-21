@@ -1,0 +1,87 @@
+{
+  "id": "98a",
+  "number": 140,
+  "style": "Side-scan acoustic shadows",
+  "title": "What the Sound Could Reach",
+  "action": "One pass stretches a shadow across the drowned playground and a second pass finds the tricycle beneath it.",
+  "mechanism": "Project each shallow fan along its travel direction and compare the return to the nearest mesh intersection. Colour the exposed returns by grazing angle and range.",
+  "risk": "Too steep a first fan shortens the handlebar shadow until the discovery is obvious from the start.",
+  "poster": 81,
+  "control": "STUDY_CONTROL=1 admits returns through obstacles and keeps both passes, incidence and range.",
+  "transfer": "Find a snapped propeller behind the submerged pier of an old ferry terminal.",
+  "sha256": "b1f11d039478ff393e834902aabb56f00d369053eeed8cfdbdd90e4c962463b2",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Eerie",
+    "scale": "Street",
+    "camera": "Orbit",
+    "movement": "Reveal",
+    "light": "False colour",
+    "tags": [
+      "side scan sonar",
+      "seabed",
+      "sonar",
+      "acoustic shadow",
+      "underwater",
+      "tricycle",
+      "playground",
+      "echo",
+      "silt",
+      "bathymetry"
+    ],
+    "signature": "Gold echoes skim a black seabed and a second scan dismantles the long shadow of a tiny object.",
+    "form": "Model spokes, treads and open basket weaves as solids. Set each tyre against a separate height sample of the rippled bed.",
+    "surface": "Use two 2392 pixel depth maps in acoustic space. Tie the echo grain to object coordinates and the scan lines to head travel.",
+    "optics": "Start with a 0.281 rise per unit of lateral range. Turn the second head almost perpendicular to recover the hidden surfaces.",
+    "timing": "Begin the second pass at frame 46 and move the listening line 0.11 units per frame. Lower the camera as it crosses the subject.",
+    "frame": 81,
+    "check": "The exposed front wheel should stand clear of a detached black wedge. If both disappear, test the two depth maps separately.",
+    "bypass": "All occluded returns admitted",
+    "source": "sonar.hpp Head::scan, Head::read and take"
+  },
+  "description": "A small tricycle with a front basket casts a long dark shadow across a grainy amber playground.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use the Press mesh tools from bench.hpp and pass the frame first to take, preserving the separate Detector pass in baggage.hpp that sums all face crossings.",
+    "start": "sonar.hpp:154",
+    "keep": "Retain each Head::scan map and the directional shadow test in read so the second pass can reveal surfaces hidden from the first.",
+    "change": "Replace bike and its ground contacts in ground, rebuilding both scans for moving geometry because the static Bed caches them once."
+  },
+  "visual": {
+    "hue": 28.51,
+    "colour": "Orange",
+    "brightness": 25.1,
+    "saturation": 17.7,
+    "palette": [
+      "#543c28",
+      "#724e2e",
+      "#382d24",
+      "#0d161f",
+      "#b3814d"
+    ],
+    "motion": 7.719,
+    "place": [
+      0.5909,
+      0.8182
+    ],
+    "path": 449,
+    "near": [
+      "97d",
+      "102b",
+      "98d",
+      "128d",
+      "110d",
+      "103c",
+      "103d",
+      "101d",
+      "141a",
+      "100d"
+    ]
+  },
+  "variant": {
+    "sha256": "13847b2ea0ed56ff872c1ca7ecc09144d052c094f0d1262edf0a11ec3e358002",
+    "label": "All occluded returns admitted"
+  },
+  "simple": false
+}

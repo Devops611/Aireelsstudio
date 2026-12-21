@@ -1,0 +1,87 @@
+{
+  "id": "78d",
+  "number": 442,
+  "style": "Staggered shear in pastry",
+  "title": "The Custard Stair",
+  "action": "A porcelain fork presses on the glaze and tips over as the millefeuille slips into a staircase.",
+  "mechanism": "Fold each amber pastry edge into nine thin returns. Pass the sideways impulse down through the piping and shed fragments where the slabs lose support.",
+  "risk": "If the falling fork clears its shadow the last step will look weightless.",
+  "poster": 84,
+  "control": "STUDY_CONTROL=1 replaces the folded puff pastry with smooth wafers and removes the loose flakes.",
+  "transfer": "Shear a stack of gilded book pages bound with flexible wax.",
+  "sha256": "e08f9c9bcdc0926ad2802bc39f2569060a9d0d970d1a28c54d43aa8e9e6de553",
+  "collection": "Design",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Mischievous",
+    "scale": "Macro",
+    "camera": "Orbit",
+    "movement": "Release",
+    "light": "Studio",
+    "tags": [
+      "still life",
+      "millefeuille",
+      "puff pastry",
+      "dessert",
+      "porcelain fork",
+      "flaking",
+      "gloss",
+      "custard",
+      "glaze",
+      "crumbs"
+    ],
+    "signature": "Pastry slabs slide one after another. Cream stretches into tilted columns, still attached to the glossy layers above and below.",
+    "form": "Alternate six pastry decks with piped cushions. Bind each cushion to both neighbours and interpolate the offset smoothly from base to tip.",
+    "surface": "Give each 7.4 mm edge nine separate curled lips. Vary their return depth with three scales of noise and darken the folds.",
+    "optics": "Rake the key from upper left against an espresso ground. Orbit across the face and lift the camera to find the fork.",
+    "timing": "Release each deck eleven frames after the previous one. Overshoot its 14.9 mm translation by 2.71 mm before settling.",
+    "frame": 84,
+    "check": "Three levels should have yielded while the lowest piping still stands upright. Look for actual gaps of shadow in the exposed pastry.",
+    "bypass": "Smooth solid wafers",
+    "source": "d.hpp Slice, puff, cream and flakes"
+  },
+  "description": "A white fork touches the chocolate glaze atop a leaning stack of golden pastry and cream.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Stage with frame numbers from 0 to 143 and include kitchen.hpp explicitly when isolating b, c or d, since a.hpp currently supplies kitchen::Set for all four.",
+    "start": "d.hpp:140",
+    "keep": "Retain the cumulative offsets in Slice and the interpolation in cream that bends each filling by the slip of the layer above.",
+    "change": "Replace puff and adjust release times in Slice, calling cream only below the last deck because it reads the next entry in both height and slip arrays."
+  },
+  "visual": {
+    "hue": 25.01,
+    "colour": "Orange",
+    "brightness": 25.5,
+    "saturation": 21.5,
+    "palette": [
+      "#401f15",
+      "#1f110f",
+      "#ad6627",
+      "#956f4c",
+      "#e4c897"
+    ],
+    "motion": 2.435,
+    "place": [
+      0.2727,
+      0.8182
+    ],
+    "path": 361,
+    "near": [
+      "02a",
+      "62c",
+      "41a",
+      "99d",
+      "77b",
+      "17d",
+      "102d",
+      "15a",
+      "62a",
+      "42d"
+    ]
+  },
+  "variant": {
+    "sha256": "a9401d1331509bcf0484931eba3f1adb9ccffb60d2053c6d9c952cd62cac6c76",
+    "label": "Smooth solid wafers"
+  },
+  "simple": true
+}

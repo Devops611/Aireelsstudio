@@ -1,0 +1,141 @@
+{
+  "schema": "ai-reels-studio.scene-manifest.v2.3",
+  "integration_status": "Internal interchange; native HyperFrames execution pending",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "max_duration_seconds": 240,
+  "target_seconds": 240,
+  "pacing_mode": "natural",
+  "style": "cinematic",
+  "transition": "fade",
+  "scenes": [
+    {
+      "duration": 15.2,
+      "transition": "fade",
+      "visual": "orbit",
+      "text": "Every good video begins with a clear idea. Before choosing colors, music, or motion, decide what the audience should understand when the final frame appears. A short announcement may need only a few seconds. A practical explanation needs more room.",
+      "start_frame": 0,
+      "end_frame": 456,
+      "frames": 456,
+      "narration_seconds": 14.6166875,
+      "added_hold_seconds": 0.5833125
+    },
+    {
+      "duration": 17.7,
+      "transition": "slide",
+      "visual": "grid",
+      "text": "Choose the time that serves your message, up to four minutes. Write your story as one complete script. Start with a question that matters, explain the situation, offer useful steps, and close with a clear next action. Keep the language direct. Use familiar words and specific examples.",
+      "start_frame": 456,
+      "end_frame": 987,
+      "frames": 531,
+      "narration_seconds": 17.1485625,
+      "added_hold_seconds": 0.5514375
+    },
+    {
+      "duration": 15.433333333333334,
+      "transition": "zoom",
+      "visual": "pulse",
+      "text": "Read each sentence aloud so that the story sounds natural when someone hears it for the first time. Now prepare the scenes. The studio divides the script into manageable sections while keeping the words in order. You can review each scene before rendering begins.",
+      "start_frame": 987,
+      "end_frame": 1450,
+      "frames": 463,
+      "narration_seconds": 14.856,
+      "added_hold_seconds": 0.5773333333333334
+    },
+    {
+      "duration": 12.166666666666666,
+      "transition": "fade",
+      "visual": "orbit",
+      "text": "Give the opening enough space to establish the idea. Let the middle explain it with useful detail. Reserve a moment at the end for the audience to remember it. Choose a visual style that supports the message.",
+      "start_frame": 1450,
+      "end_frame": 1815,
+      "frames": 365,
+      "narration_seconds": 11.59125,
+      "added_hold_seconds": 0.5754166666666667
+    },
+    {
+      "duration": 15.633333333333333,
+      "transition": "slide",
+      "visual": "grid",
+      "text": "Consistent colors and simple movement help the viewer follow the story without making the screen feel crowded. Captions make the spoken words visible. Keep them readable against the background and watch the complete preview to check the timing before sharing your finished video.",
+      "start_frame": 1815,
+      "end_frame": 2284,
+      "frames": 469,
+      "narration_seconds": 15.0616875,
+      "added_hold_seconds": 0.5716458333333333
+    },
+    {
+      "duration": 13.933333333333334,
+      "transition": "zoom",
+      "visual": "pulse",
+      "text": "Narration takes real time. The renderer creates the voice first and measures its length. A script that cannot fit the chosen duration needs your attention. You can shorten that script or select a longer duration within the four minute limit.",
+      "start_frame": 2284,
+      "end_frame": 2702,
+      "frames": 418,
+      "narration_seconds": 13.3735625,
+      "added_hold_seconds": 0.5597708333333333
+    },
+    {
+      "duration": 13.566666666666666,
+      "transition": "fade",
+      "visual": "orbit",
+      "text": "The studio will explain the mismatch instead of cutting the sentence in the middle. When the voice fits, the remaining time gives each scene room to breathe. The final video follows your selected timing mode while preserving the complete spoken story.",
+      "start_frame": 2702,
+      "end_frame": 3109,
+      "frames": 407,
+      "narration_seconds": 12.9871875,
+      "added_hold_seconds": 0.5794791666666667
+    },
+    {
+      "duration": 12.6,
+      "transition": "slide",
+      "visual": "grid",
+      "text": "Background music can add continuity between scenes. Sound effects can mark a change. Keep their volume low enough that the narration remains easy to understand. Review the rendered video from beginning to end.",
+      "start_frame": 3109,
+      "end_frame": 3487,
+      "frames": 378,
+      "narration_seconds": 12.0369375,
+      "added_hold_seconds": 0.5630625
+    },
+    {
+      "duration": 14.266666666666667,
+      "transition": "zoom",
+      "visual": "pulse",
+      "text": "Look for clear captions, comfortable pacing, complete narration, and a closing frame that matches your intended message. Different publishing destinations have different requirements. Check the selected platform before uploading.",
+      "start_frame": 3487,
+      "end_frame": 3915,
+      "frames": 428,
+      "narration_seconds": 13.715125,
+      "added_hold_seconds": 0.5515416666666667
+    },
+    {
+      "duration": 16.633333333333333,
+      "transition": "fade",
+      "visual": "orbit",
+      "text": "A longer studio video may need a separate shorter version for a particular destination. Save the finished video and its captions with your project. Reuse the script when you need another version, then choose a duration that suits the next audience. You control the story and the time it needs.",
+      "start_frame": 3915,
+      "end_frame": 4414,
+      "frames": 499,
+      "narration_seconds": 16.0799375,
+      "added_hold_seconds": 0.5533958333333333
+    },
+    {
+      "duration": 6.533333333333333,
+      "transition": "slide",
+      "visual": "grid",
+      "text": "Start with one idea, keep the words clear, and turn one complete script into a finished video.",
+      "start_frame": 4414,
+      "end_frame": 4610,
+      "frames": 196,
+      "narration_seconds": 5.971375,
+      "added_hold_seconds": 0.5619583333333333
+    }
+  ],
+  "actual_frames": 4610,
+  "duration": 153.66666666666666,
+  "timing_mode": "natural",
+  "narration_seconds": 147.438312,
+  "added_hold_seconds": 6.228354,
+  "unused_target_seconds": 86.333333
+}

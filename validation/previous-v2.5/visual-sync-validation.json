@@ -1,0 +1,251 @@
+{
+  "release": "2.5.0",
+  "result": "passed",
+  "scope": "real authenticated local API, worker, PCM, captions and encoded media",
+  "external_provider_calls": false,
+  "live_publication": false,
+  "semantic_match_automatically_verified": false,
+  "word_alignment_reference_measured": false,
+  "renders": [
+    {
+      "name": "Same-Script-Natural",
+      "mode": "natural",
+      "target_seconds": 17,
+      "probe": {
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "video_frames": 233,
+        "video_packets": 233,
+        "video_duration": 7.766667,
+        "container_duration": 7.766667,
+        "audio_duration": 7.766667,
+        "audio_channels": 2,
+        "audio_sample_rate": 48000,
+        "keyframe_count": 5,
+        "max_keyframe_gap_seconds": 2.0,
+        "bytes": 611918,
+        "sha256": "f403bdd789059a5128f6faa60b1371fa14a1d125b6a8ae160882af2fe72936f4"
+      },
+      "narration_text_preserved": true,
+      "source_pcm_preservation": "checked by renderer regression tests; worker intermediates are cleaned after completion",
+      "caption_words_preserved": true,
+      "visual_subjects": [
+        "workflow",
+        "model"
+      ],
+      "hold_ratio": 0.143576,
+      "audio_rms_dbfs": -17.935,
+      "boundary_subject_visibility": [
+        {
+          "frame": 0,
+          "subject_contrast": 217
+        },
+        {
+          "frame": 104,
+          "subject_contrast": 217
+        },
+        {
+          "frame": 121,
+          "subject_contrast": 217
+        },
+        {
+          "frame": 216,
+          "subject_contrast": 217
+        }
+      ],
+      "baseline_comparison": {
+        "baseline": "AI-Reels-Studio-v2.4-Bridge-Demo.mp4",
+        "decoded_audio_identical": true,
+        "baseline_decoded_sha256": "f11d7f0c0afc33be4d8414dde2498367a4a2fd499fa56a01fb7046ec5a29a82b",
+        "new_decoded_sha256": "f11d7f0c0afc33be4d8414dde2498367a4a2fd499fa56a01fb7046ec5a29a82b"
+      },
+      "files": {
+        "AI-Reels-Studio-v2.5-Same-Script-Natural-project.json": {
+          "bytes": 3899,
+          "sha256": "794cea6a1ab1c3845bb32bcb57017956c46eb1df01e446b7e3a4452c92647def"
+        },
+        "AI-Reels-Studio-v2.5-Same-Script-Natural.mp4": {
+          "bytes": 611918,
+          "sha256": "f403bdd789059a5128f6faa60b1371fa14a1d125b6a8ae160882af2fe72936f4"
+        },
+        "AI-Reels-Studio-v2.5-Same-Script-Natural.srt": {
+          "bytes": 271,
+          "sha256": "fa93206b686d0dcc29a2457c090fdfdeae7f2b7a14de828e31e07f72d4036afa"
+        },
+        "AI-Reels-Studio-v2.5-Same-Script-Natural-manifest.json": {
+          "bytes": 3384,
+          "sha256": "7d34863276e749f1974df2e120702692e4678f8078a56a30fba047330232e4fd"
+        }
+      }
+    },
+    {
+      "name": "Same-Script-Exact",
+      "mode": "exact",
+      "target_seconds": 17,
+      "probe": {
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "video_frames": 510,
+        "video_packets": 510,
+        "video_duration": 17.0,
+        "container_duration": 17.0,
+        "audio_duration": 17.0,
+        "audio_channels": 2,
+        "audio_sample_rate": 48000,
+        "keyframe_count": 10,
+        "max_keyframe_gap_seconds": 2.0,
+        "bytes": 1133473,
+        "sha256": "db7c0755380a809e3b3fbc422b9bea9ff248b8d282ac24b29b6f6281c3df050d"
+      },
+      "narration_text_preserved": true,
+      "source_pcm_preservation": "checked by renderer regression tests; worker intermediates are cleaned after completion",
+      "caption_words_preserved": true,
+      "visual_subjects": [
+        "workflow",
+        "model"
+      ],
+      "hold_ratio": 0.608732,
+      "audio_rms_dbfs": -21.183,
+      "boundary_subject_visibility": [
+        {
+          "frame": 0,
+          "subject_contrast": 221
+        },
+        {
+          "frame": 104,
+          "subject_contrast": 221
+        },
+        {
+          "frame": 267,
+          "subject_contrast": 221
+        },
+        {
+          "frame": 362,
+          "subject_contrast": 221
+        }
+      ],
+      "baseline_comparison": {
+        "baseline": "AI-Reels-Studio-v2.4-Direct-Demo.mp4",
+        "decoded_audio_identical": true,
+        "baseline_decoded_sha256": "cbe2ae0f7d5d2c31f42ac5d0c6481347711b0535c9fd5ec206e08551363163f7",
+        "new_decoded_sha256": "cbe2ae0f7d5d2c31f42ac5d0c6481347711b0535c9fd5ec206e08551363163f7"
+      },
+      "files": {
+        "AI-Reels-Studio-v2.5-Same-Script-Exact.srt": {
+          "bytes": 271,
+          "sha256": "0b43ea7e1eb8a25ac3f2b07e5d13011305776f7b43a5c160b70602e30b9dc839"
+        },
+        "AI-Reels-Studio-v2.5-Same-Script-Exact-project.json": {
+          "bytes": 3929,
+          "sha256": "bbb309fc4fd4a10484a37f30d10264305afa881a62986a6d80bd4edd7ed6cef2"
+        },
+        "AI-Reels-Studio-v2.5-Same-Script-Exact-manifest.json": {
+          "bytes": 3448,
+          "sha256": "5b6cf33468e74e21f5f4997ed12e74e957b028875971ab7dec12b4eda1699cdd"
+        },
+        "AI-Reels-Studio-v2.5-Same-Script-Exact.mp4": {
+          "bytes": 1133473,
+          "sha256": "db7c0755380a809e3b3fbc422b9bea9ff248b8d282ac24b29b6f6281c3df050d"
+        }
+      }
+    },
+    {
+      "name": "Storyboard-Demo",
+      "mode": "natural",
+      "target_seconds": 30,
+      "probe": {
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "video_frames": 501,
+        "video_packets": 501,
+        "video_duration": 16.7,
+        "container_duration": 16.7,
+        "audio_duration": 16.7,
+        "audio_channels": 2,
+        "audio_sample_rate": 48000,
+        "keyframe_count": 10,
+        "max_keyframe_gap_seconds": 2.0,
+        "bytes": 1359526,
+        "sha256": "dcd4a86b0fe325383dd341f259562f7356586b4803d0091b890ad1e795fa6ffd"
+      },
+      "narration_text_preserved": true,
+      "source_pcm_preservation": "checked by renderer regression tests; worker intermediates are cleaned after completion",
+      "caption_words_preserved": true,
+      "visual_subjects": [
+        "idea",
+        "model",
+        "voice",
+        "publishing"
+      ],
+      "hold_ratio": 0.136856,
+      "audio_rms_dbfs": -18.418,
+      "boundary_subject_visibility": [
+        {
+          "frame": 0,
+          "subject_contrast": 221
+        },
+        {
+          "frame": 99,
+          "subject_contrast": 221
+        },
+        {
+          "frame": 117,
+          "subject_contrast": 221
+        },
+        {
+          "frame": 238,
+          "subject_contrast": 221
+        },
+        {
+          "frame": 256,
+          "subject_contrast": 221
+        },
+        {
+          "frame": 378,
+          "subject_contrast": 221
+        },
+        {
+          "frame": 396,
+          "subject_contrast": 221
+        },
+        {
+          "frame": 484,
+          "subject_contrast": 221
+        }
+      ],
+      "baseline_comparison": null,
+      "files": {
+        "AI-Reels-Studio-v2.5-Storyboard-Demo-manifest.json": {
+          "bytes": 5639,
+          "sha256": "08700d1ce1b970bc572f3c076a91fd9c3d92a443be26b3543fbb3073cc5ca078"
+        },
+        "AI-Reels-Studio-v2.5-Storyboard-Demo.mp4": {
+          "bytes": 1359526,
+          "sha256": "dcd4a86b0fe325383dd341f259562f7356586b4803d0091b890ad1e795fa6ffd"
+        },
+        "AI-Reels-Studio-v2.5-Storyboard-Demo-project.json": {
+          "bytes": 6150,
+          "sha256": "82345395b4cf910a63245b7b4164597ca2b7fb26e62bf3bb45561e30a5828d87"
+        },
+        "AI-Reels-Studio-v2.5-Storyboard-Demo.srt": {
+          "bytes": 541,
+          "sha256": "6f701c973923515d155f6e8d3d8c46ed3246d77c03133a1525610a7fb3d26758"
+        }
+      }
+    }
+  ],
+  "elapsed_seconds": 49.731,
+  "billing": {
+    "used_sandbox_credits": 8,
+    "reserved": 0
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "115a",
+  "number": 199,
+  "style": "Migratory camouflage",
+  "title": "Left at the gate",
+  "action": "A tiger squeezes through two trunks and turns back to find its missing stripes climbing the bark.",
+  "mechanism": "Fit tapered meshes to the moving flanks and reassign their vertices from the first snag outwards. Wind the same meshes round the trunk profiles and fade the exposed undercoat.",
+  "risk": "Watch where the first stripe rolls round the near trunk and check that the cat looks back at the bare flank.",
+  "poster": 80,
+  "control": "STUDY_CONTROL=1 fixes every stripe to the tiger and keeps the original coat colour.",
+  "transfer": "Plaid from a passenger’s scarf wraps itself around a tram pole.",
+  "sha256": "6c069a9fe4468cb13db3a86d8e71315345a4e14187966eebfb024c0c1f310fec",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Surrealism",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Follow",
+    "movement": "Transformation",
+    "light": "Daylight",
+    "tags": [
+      "tiger",
+      "stripes",
+      "fur",
+      "forest",
+      "cat",
+      "camouflage",
+      "pattern transfer",
+      "bark",
+      "jungle"
+    ],
+    "signature": "Black stripes peel from a passing flank and wind themselves around two trees while the pale undercoat keeps walking.",
+    "form": "Sweep a variable elliptical torso. Fit eleven tapering patches per side to its actual radius, splitting every third patch into a fork.",
+    "surface": "Use six cells across each mark and 31 down its length. Reuse their coordinates on the bark and offset them above the grooves.",
+    "optics": "Track alongside the contact, keeping the foreground trunk sharp. Separate black markings from warm bark with pale fur and cooler distant foliage.",
+    "timing": "Start the pull near 58 percent of each mark. Let the endpoints lag, then move the detached pattern another 49 units up the bark.",
+    "frame": 80,
+    "check": "The exposed shoulder should be bare while stripes curl around both trunks. If they vanish inside, interpolate cylinder angles before converting to positions.",
+    "bypass": "Stripes stay on the coat",
+    "source": "a.hpp Tiger::coat, Tiger::stripe and Tiger::migration"
+  },
+  "description": "A pale tiger with a striped tail steps between two tree trunks marked with black stripes.",
+  "entry": {
+    "main": "main.cpp:11",
+    "shared": "Keep Film in tools.hpp for the frame clock and four-hit expose pass, adding player.hpp only where the scene uses the Player head rig.",
+    "start": "a.hpp:261",
+    "keep": "Keep stripe blending from coat to migration at each vertex so the middle catches before the ends peel free.",
+    "change": "Change the body profile in shape and the destination in trunk, moving the owner threshold in stripe with the tree’s X position."
+  },
+  "visual": {
+    "hue": 33.35,
+    "colour": "Orange",
+    "brightness": 41.7,
+    "saturation": 28.1,
+    "palette": [
+      "#3c5637",
+      "#6f4f2c",
+      "#9dac73",
+      "#d68a33",
+      "#21261a"
+    ],
+    "motion": 9.726,
+    "place": [
+      0.1364,
+      0.5
+    ],
+    "path": 343,
+    "near": [
+      "121b",
+      "113c",
+      "119c",
+      "45a",
+      "118c",
+      "114b",
+      "117c",
+      "114d",
+      "118a",
+      "123d"
+    ]
+  },
+  "variant": {
+    "sha256": "71051a4d7a759ac58afdb7adfad9b991415c2251733d27445454c72a6882374e",
+    "label": "Stripes stay on the coat"
+  },
+  "simple": false
+}

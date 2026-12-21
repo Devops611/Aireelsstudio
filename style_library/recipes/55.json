@@ -1,0 +1,84 @@
+{
+  "id": "01d",
+  "number": 55,
+  "style": "Wind-cut salt relief",
+  "title": "The Long Crossing",
+  "action": "A six-legged citadel stamps across a salt lake and a second city comes into view between its feet.",
+  "mechanism": "Score the stone in local coordinates and catch light on the high lip of each carved contour. Lock each sole to the ground through stance and release a windblown volume of powder at touchdown.",
+  "risk": "Look for sliding feet under the near arch and watch whether dust hides the wheel of the distant city.",
+  "poster": 21,
+  "control": "STUDY_CONTROL=1 drops the carved grain, salt fissures and airborne powder while keeping the articulated walk.",
+  "transfer": "Follow a sculptor cutting a furrow into a block of soapstone with a steel gouge.",
+  "sha256": "fc55885735d340dd26243cf20388abd2c3c81bc57f43ac476b7340b09bfe789c",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Awe",
+    "scale": "Monumental",
+    "camera": "Fly through",
+    "movement": "Pursuit",
+    "light": "Sunset",
+    "tags": [
+      "salt",
+      "relief",
+      "walking city",
+      "stone",
+      "mechanical legs",
+      "dust",
+      "engraving"
+    ],
+    "signature": "A carved palace steps over the lens and leaves powder suspended behind each sole.",
+    "form": "Solve hip and knee against a rolling pad and bind carved vertices to each articulated segment.",
+    "surface": "Warp directional grooves with low frequency veins in segment space and darken a narrow cut beside each ridge.",
+    "optics": "Open the view from 57 to 69 degrees beneath the chassis and keep the distant sun visible through the joints.",
+    "timing": "Hold ground contact for 62.2% of a 2.73 second stride and lift the pad on a squared sine arc.",
+    "frame": 120,
+    "check": "Compare the nearest sole to a salt crack across three frames. Correct drift by cancelling body travel during stance.",
+    "bypass": "Walk without grooves, cracks or dust",
+    "source": "salt.h rig and salt.h bind"
+  },
+  "description": "A grey fortress with red flags stands on jointed metal legs against an enormous red sun.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use studio.h for Scene geometry and Raster depth, with develop for single surfaces and Crystal's own print for layered glass.",
+    "start": "salt.h:441",
+    "keep": "Use bind on each moving part so surface can recover its local coordinates from attachment and keep grooves fixed to the segment.",
+    "change": "Restage the payload in city or the gait in rig, keeping solid parts local until walker applies world and leaving dust in world space."
+  },
+  "visual": {
+    "hue": 34.26,
+    "colour": "Orange",
+    "brightness": 69.4,
+    "saturation": 20.3,
+    "palette": [
+      "#cbbba0",
+      "#ead7b3",
+      "#978977",
+      "#6a5f56",
+      "#e9623e"
+    ],
+    "motion": 11.597,
+    "place": [
+      0.3636,
+      0.0909
+    ],
+    "path": 14,
+    "near": [
+      "09b",
+      "26b",
+      "145b",
+      "44c",
+      "38a",
+      "28d",
+      "48d",
+      "81b",
+      "136d",
+      "46a"
+    ]
+  },
+  "variant": {
+    "sha256": "9f61a6639117427a80bf29931228ae2fc54923a9ecb1e714ccf053fb8af9b3b8",
+    "label": "Walk without grooves, cracks or dust"
+  },
+  "simple": false
+}

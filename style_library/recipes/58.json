@@ -1,0 +1,84 @@
+{
+  "id": "19a",
+  "number": 58,
+  "style": "Transonic telephoto",
+  "title": "Fifty Feet from the Fence",
+  "action": "A low jet flowers into a white cone above the runway and banks away on two burning engines.",
+  "mechanism": "Pan a long lens from a fixed eye at the airfield perimeter. March the sightline up to the airframe through a turbulent condensation shell, then let two thinner trails follow the previous positions of the wingtips.",
+  "risk": "Watch for the near wing disappearing into white as the cone reaches its widest point.",
+  "poster": 68,
+  "control": "STUDY_CONTROL=1 dries the air, removing the cone and tip trails while keeping engine heat and the panning shutter.",
+  "transfer": "Catch the pressure release as a steam valve opens under a glass factory roof.",
+  "sha256": "a57e0d5ae4a6f77980203f05d929f200db1ec111fb8eaef99cd72366d16cf727",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Atmosphere",
+    "mood": "Kinetic",
+    "scale": "Landscape",
+    "camera": "Pan",
+    "movement": "Flight",
+    "light": "Backlit",
+    "tags": [
+      "jet",
+      "airfield",
+      "condensation",
+      "vapour",
+      "aircraft",
+      "telephoto",
+      "wingtip"
+    ],
+    "signature": "A passing aircraft writes its bank into two thinning threads of moisture.",
+    "form": "Loft the fuselage through shaped rings and rotate tapered foils and vapour coordinates around a shared axis.",
+    "surface": "Shade in inverse aircraft coordinates and reconstruct previous wingtip positions for the trailing filaments.",
+    "optics": "Pan from a fixed long lens and integrate turbulent density only as far as the visible airframe.",
+    "timing": "Raise condensation from 20.8–46.1% and fade over 54.4–76.3% to reveal the bank.",
+    "frame": 72,
+    "check": "Check that vapour partially veils the fin while the nose stays sharp. Clip the march at surface depth if the canopy clouds over.",
+    "bypass": "Dry air without cone or trails",
+    "source": "flight.hpp Jet and draw"
+  },
+  "description": "A cone of white vapour surrounds the wings of a dark jet flying low over a runway.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep film.hpp for Frame depth and Buffer filtering, passing integer frame numbers to draw so each scene can derive its own time scale.",
+    "start": "flight.hpp:300",
+    "keep": "Preserve Jet::inv for local shading and rollAt for the earlier bank angles sampled along both wingtip trails.",
+    "change": "Replace Jet::build and rekey the path in draw, updating the trail delay too because it divides local travel by the original speed of 185."
+  },
+  "visual": {
+    "hue": 373.43,
+    "colour": "Neutral",
+    "brightness": 56.0,
+    "saturation": 7.0,
+    "palette": [
+      "#8e8b89",
+      "#c9beb2",
+      "#5e656b",
+      "#72674b",
+      "#282d36"
+    ],
+    "motion": 7.022,
+    "place": [
+      0.6364,
+      0.1818
+    ],
+    "path": 160,
+    "near": [
+      "61a",
+      "12a",
+      "83b",
+      "52c",
+      "83a",
+      "81b",
+      "61d",
+      "61c",
+      "115c",
+      "61b"
+    ]
+  },
+  "variant": {
+    "sha256": "839141719db223209560042ff60913c0d26809cf07652a66697f2d6f6a32edd4",
+    "label": "Dry air without cone or trails"
+  },
+  "simple": false
+}

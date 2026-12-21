@@ -1,0 +1,55 @@
+{
+  "completed_checks": [
+    "two_second_closed_gop_idr_boundaries",
+    "whole_image_padding",
+    "measured_profile_and_duration",
+    "no_audio_rejected_early"
+  ],
+  "ffmpeg_version": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "idr_nal_units": 3,
+  "keyframe_seconds": [
+    0.0,
+    2.0,
+    4.0
+  ],
+  "landscape_padding_verified": true,
+  "live_provider_calls": 0,
+  "missing_audio_rejected_before_queueing": true,
+  "normalized": {
+    "audio_bit_rate": 191638,
+    "audio_channels": 2,
+    "audio_codec": "aac",
+    "audio_profile": "LC",
+    "audio_sample_rate": 48000,
+    "duration": 5.015,
+    "field_order": "progressive",
+    "format": "mp4",
+    "fps": 30.0,
+    "height": 1920,
+    "pixel_format": "yuv420p",
+    "size": 903061,
+    "video_codec": "h264",
+    "width": 1080
+  },
+  "normalized_sha256": "41b48d503156bc5a3a27c7303d7da715ef59da60acd135d65e6a2d1dafccf408",
+  "scope": "Real FFmpeg normalization and FFprobe/bitstream inspection; generated local media only",
+  "source": {
+    "audio_bit_rate": 64379,
+    "audio_channels": 1,
+    "audio_codec": "aac",
+    "audio_profile": "LC",
+    "audio_sample_rate": 44100,
+    "duration": 5.0,
+    "field_order": "progressive",
+    "format": "mp4",
+    "fps": 24.0,
+    "height": 180,
+    "pixel_format": "yuv420p",
+    "size": 425543,
+    "video_codec": "h264",
+    "width": 320
+  },
+  "source_sha256": "c9bd69b917546481e3a1d42336afaf087a63de4ae30a39fe7bb2f08a36704bd2",
+  "successful": true,
+  "validated_at": "2026-12-14T16:54:21.969575+00:00"
+}

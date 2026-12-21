@@ -1,0 +1,17 @@
+{
+  "source_scene_characters": 294,
+  "text": "The studio will explain the mismatch instead of cutting the sentence in the middle. When the voice fits, the remaining time gives each scene room to breathe. The final video uses the chosen duration while preserving the complete spoken story. Background music can add continuity between scenes.",
+  "layout": {
+    "text": "The studio will explain the\nmismatch instead of cutting\nthe sentence in the middle.\nWhen the voice fits, the\nremaining time gives each\nscene room to breathe. The\nfinal video uses the chosen\nduration while preserving\nthe complete spoken story.\nBackground music can add\ncontinuity between scenes.",
+    "font_size": 46,
+    "line_spacing": 10,
+    "estimated_width": 864.7999999999997,
+    "estimated_height": 991
+  },
+  "timing": {
+    "duration": 16.0,
+    "actual_frames": 480,
+    "narration_seconds": 15.448688,
+    "container_duration": 16.0
+  }
+}

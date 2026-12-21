@@ -1,0 +1,90 @@
+{
+  "id": "145b",
+  "number": 578,
+  "style": "Haitian cut iron sculpture",
+  "title": "Haitian cut iron sculpture",
+  "action": "A crested bird pecks a fruit on a wrought branch. The stem bows under its bill and springs back through the openwork leaves.",
+  "mechanism": "Dark pierced foliage holds a raised metal bird. Bright punched marks catch the light directly while the open slots leave a second, softer pattern on the plaster.",
+  "risk": "Look through a leaf as the camera turns. Can you see the wall, both sides of the cut edge and a moving shadow? Watch the fruit give under the beak before it rebounds.",
+  "poster": 74,
+  "transfer": "Replace the bird and fruit with another pair of connected forms and solve the new point of contact before adding spring motion.",
+  "sha256": "ab7882e7f1edac3eaf997ccde67426aeeacc8b0ce856219a0ddb7379eb9b006a",
+  "collection": "Sculpture",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Gesture",
+    "light": "Daylight",
+    "tags": [
+      "Haiti",
+      "cut iron",
+      "openwork",
+      "repoussé",
+      "hammered steel",
+      "chisel marks",
+      "crested bird",
+      "foliage",
+      "plaster wall"
+    ],
+    "signature": "Dark pierced foliage holds a raised metal bird. Bright punched marks catch the light directly while the open slots leave a second, softer pattern on the plaster.",
+    "form": "Camber the sheet, cut two rows of slanted openings on either side of each rib and give the cut edges thickness. Hammer the breast and fruit forward and join the branch with curled stems.",
+    "surface": "Break up the blackened steel with shallow hammer facets, warm patches of oxide and brighter metal where the chisel or punch has worked the edge.",
+    "optics": "Pass from one side of the breast to the other under high oblique light. Leave enough air behind the iron to show the change in spacing between a leaf and its shadow.",
+    "timing": "Lift the head, bend the neck and ease the fruit away at first contact. Fan the stamped wing as the bill withdraws, then let the stem return in smaller arcs.",
+    "frame": 74,
+    "check": "Look through a leaf as the camera turns. Can you see the wall, both sides of the cut edge and a moving shadow? Watch the fruit give under the beak before it rebounds.",
+    "bypass": "A black silhouette with painted-on openings",
+    "source": "In main.cpp, Metal::blade cuts the slots, garden forms the branch and bird solves the beak contact. Studio::sample in iron.hpp shades the worn iron and plaster."
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the perforations open, the ribs connected and the punched marks raised into the light.",
+    "change": "Replace the bird and fruit with another pair of connected forms and solve the new point of contact before adding spring motion.",
+    "shared": "The same bent strips and domed bosses form the feathers, foliage and fruit, all seen in a single depth and shadow pass.",
+    "start": "main.cpp:142",
+    "main": "main.cpp:237"
+  },
+  "buildSha256": "008ea46baeb1d3f92506469ba11f1fc1a9fd0a39ff7422b29d182353fc27cd6b",
+  "description": "A crested bird pecks a fruit on a wrought branch. The stem bows under its bill and springs back through the openwork leaves.",
+  "visual": {
+    "hue": 46.46,
+    "colour": "Gold",
+    "brightness": 65.9,
+    "saturation": 10.6,
+    "palette": [
+      "#f2ebcf",
+      "#c6c0a8",
+      "#373631",
+      "#968e7a",
+      "#635d51"
+    ],
+    "motion": 1.543,
+    "place": [
+      0.32,
+      0.08
+    ],
+    "path": 181,
+    "near": [
+      "136d",
+      "69c",
+      "46a",
+      "132c",
+      "38a",
+      "134c",
+      "15d",
+      "148a",
+      "52d",
+      "01d"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "Haitian metal art",
+    "cut steel drum",
+    "pierced steel relief",
+    "repoussé bird",
+    "hammered wall sculpture"
+  ]
+}

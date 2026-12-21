@@ -1,0 +1,87 @@
+{
+  "id": "121a",
+  "number": 367,
+  "style": "Hollow antlers",
+  "title": "Outrun by Winter",
+  "action": "A stag strikes a frozen shelf and a luminous impression of his antlers breaks away to race ahead.",
+  "mechanism": "Rebuild the moving haunches and chest as one smooth surface. Cut the rack into the shelf from below and carry its light through fissures to the hanging ice.",
+  "risk": "Check the front wrists under load and watch for the recessed tips losing contact with the roof.",
+  "poster": 127,
+  "control": "STUDY_CONTROL=1 fills the travelling cuts and switches off the light they send into the shelf.",
+  "transfer": "The missing teeth of a giant key scurry ahead of it through the stone inside a lock.",
+  "sha256": "5ac359a6fa987c73a0f9afb37b70592f66c69bbfc7d88f4d0379f44cce80fbd3",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Kinetic",
+    "scale": "Landscape",
+    "camera": "Track",
+    "movement": "Pursuit",
+    "light": "Transmitted",
+    "tags": [
+      "ice",
+      "carving",
+      "antlers",
+      "stag",
+      "deer",
+      "snow",
+      "subtraction",
+      "negative space",
+      "gallop",
+      "forest"
+    ],
+    "signature": "The branching hollow left by a stag’s antlers runs ahead of him through a shelf of ice.",
+    "form": "Lay the branching rack flat beneath a slab and merge tapered cuts by taking the deepest sample. Use surface nets to blend the animal’s moving muscles.",
+    "surface": "Displace the fine centre of a 322 by 274 mesh. Anchor the icicle fringe and the fracture pattern to the original lower surface.",
+    "optics": "Rake light across the cut at a shallow angle. Darken the lip at depth 0.066 and brighten the thinner ice towards 0.169.",
+    "timing": "Lag the recess by 12.53 frames. Add 5.124 units of travel between frames 42 and 94 to carry it past the animal.",
+    "frame": 127,
+    "check": "Look for the entire turquoise rack ahead of the eye. Let nearby fissures and icicles pick up its light to establish contact.",
+    "bypass": "Unbroken ice",
+    "source": "glacier.h Stamp::recess, Body::surface and Winter::surface"
+  },
+  "description": "A red stag walks beneath a second set of antlers glowing blue in the ice overhead.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep mirror.h for Shape and Print and include solid.h through cravat.h when extracting the study that uses Negative for volume subtraction.",
+    "start": "glacier.h:545",
+    "keep": "Build both antlers and Stamp from rack and take the deepest overlapping cut in recess so branch junctions stay continuous.",
+    "change": "Redraw the branches in rack and adjust squash in the Stamp constructor, widening the bounds in recess if the shape extends farther."
+  },
+  "visual": {
+    "hue": 205.57,
+    "colour": "Blue",
+    "brightness": 47.4,
+    "saturation": 35.5,
+    "palette": [
+      "#236193",
+      "#818ca4",
+      "#bd655e",
+      "#4fb7d7",
+      "#eecfa7"
+    ],
+    "motion": 11.222,
+    "place": [
+      0.7727,
+      0.2727
+    ],
+    "path": 180,
+    "near": [
+      "71d",
+      "137a",
+      "60b",
+      "59b",
+      "85a",
+      "121d",
+      "37a",
+      "38c",
+      "22b",
+      "124d"
+    ]
+  },
+  "variant": {
+    "sha256": "72e91a31b31671d1244df79d65b2973d43e93b1a26254c8830343aa07259d58e",
+    "label": "Unbroken ice"
+  },
+  "simple": false
+}

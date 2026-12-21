@@ -1,0 +1,87 @@
+{
+  "id": "101d",
+  "number": 245,
+  "style": "Inside-out pipe drawing",
+  "title": "Over the Weld",
+  "action": "A black rubber gasket catches on a raised bead as the copper elbow unfolds beneath it.",
+  "mechanism": "Cut a swept tube at the crown. Reduce the turning angle while increasing the sectional radius in inverse proportion, keeping the floor and the arc length of each section fixed.",
+  "risk": "A drifting patch of corrosion would betray the change of radius as the tube opens.",
+  "poster": 36,
+  "control": "STUDY_CONTROL=1 preserves the camera and the flexing ring inside the closed elbow.",
+  "transfer": "Unroll the bark of a living tree to follow a tunnel beneath it.",
+  "sha256": "5b107659ea11c771c67b740965f078859ea260402fe1b1c6f693f3fa2b06f8b5",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Tense",
+    "scale": "Macro",
+    "camera": "Follow",
+    "movement": "Unfold",
+    "light": "Reflected",
+    "tags": [
+      "pipe",
+      "cutaway",
+      "copper",
+      "unrolling",
+      "gasket",
+      "elastic",
+      "weld",
+      "corrosion",
+      "engineering drawing",
+      "cross section"
+    ],
+    "signature": "The wall peels into a floor, carrying its pits, lamps and raised weld with it.",
+    "form": "Slit each section opposite the contact. Multiply its sweep by a factor falling from 1 to 0.006 and divide its radius by that factor.",
+    "surface": "Find distance along the bend and invert the local curling angle at every pixel. Sample the oxide pattern in these two material coordinates.",
+    "optics": "Follow the bend from inside. Raise the eye by 0.641 as the slit opens, keeping the camera inside the original tube.",
+    "timing": "Open through frames 16–66. Delay one sector of the rubber ring at the ridge, then release the strain over frames 91–103.",
+    "frame": 91,
+    "check": "The yellow stripe should bend against the high side of the weld. If it sinks, sample the highest point under the rubber footprint.",
+    "bypass": "Closed copper elbow",
+    "source": "elbow.hpp Pipe::section, Pipe::surface and Pipe::shape"
+  },
+  "description": "A yellow and black rubber ring stands inside a copper pipe stained with specks of turquoise.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Pass normalised time to the study constructor, which builds the geometry and calls Lab::shoot to composite ghost over live and print the frame.",
+    "start": "elbow.hpp:7",
+    "keep": "Map fixtures through section and normalAt, keeping curl positive because it divides the section radius as the pipe opens.",
+    "change": "Replace the travelling loop in shape and gasket, keeping d as the distance along axis that also steers the camera."
+  },
+  "visual": {
+    "hue": 30.01,
+    "colour": "Orange",
+    "brightness": 39.4,
+    "saturation": 26.0,
+    "palette": [
+      "#61442b",
+      "#a47346",
+      "#2c3231",
+      "#dec76f",
+      "#628c76"
+    ],
+    "motion": 15.674,
+    "place": [
+      0.5909,
+      0.7727
+    ],
+    "path": 451,
+    "near": [
+      "97d",
+      "101c",
+      "97a",
+      "98a",
+      "104c",
+      "100d",
+      "103c",
+      "102b",
+      "103d",
+      "11b"
+    ]
+  },
+  "variant": {
+    "sha256": "d1a34b1d1f3500ef5ad96ac42b5e40b3b15d042aca665f31864d58ad8c3ec25c",
+    "label": "Closed copper elbow"
+  },
+  "simple": false
+}

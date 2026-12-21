@@ -1,0 +1,84 @@
+{
+  "id": "08b",
+  "number": 17,
+  "style": "Attic red figure",
+  "title": "The Escape of the Galley",
+  "action": "An octopus sail fills, the galley pulls away from its amphora and the wave border floods the room.",
+  "mechanism": "Wrap the hull, rigging and oars around the turned pot in shallow relief, then ease each section out into its sailing position from the bow aft. Carry the reserved clay and black slip through the unfolding meshes, including the scrolls of surf.",
+  "risk": "Look for the oar blades crossing the lip of the wave band as it first opens.",
+  "poster": 105,
+  "control": "STUDY_CONTROL=1 omits the black slip patterns on the pot, sail, hull and sea.",
+  "transfer": "Grow the palmettes on the rim of a drinking cup into a grove of date palms.",
+  "sha256": "2286fa4402f6adbcb1011c36861e650b61a9b53617f971cbcc3560bf88b35be9",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Elegant",
+    "scale": "Room",
+    "camera": "Push in",
+    "movement": "Transformation",
+    "light": "Studio",
+    "tags": [
+      "amphora",
+      "clay",
+      "pottery",
+      "black figure",
+      "ship",
+      "oars",
+      "octopus"
+    ],
+    "signature": "A painted sea leaves its pot with the ship still rowing across it.",
+    "form": "Wrap the hull around a turned vessel and release its sections from bow to stern.",
+    "surface": "Carry black slip motifs on the clay meshes, repeating the wave curl in the vessel decoration.",
+    "optics": "Push between the handles under warm side light. Ease the eye left by 0.688 units as the oars spread, separating the two raised ends of the ship from the handles.",
+    "timing": "Raise the bow first and let the stern follow. Open the oars from 42.6 to 71 percent as the sea unrolls.",
+    "frame": 84,
+    "check": "Check for an octopus bending with the sail. If it slides, evaluate the slip in sail coordinates.",
+    "bypass": "Undecorated clay",
+    "source": "amphora.hpp Journey and amphora.hpp design"
+  },
+  "description": "A galley with a black octopus on its orange sail rides curling waves in front of a large vase.",
+  "entry": {
+    "main": "frames.cpp:6",
+    "shared": "Create a fresh Screen from media.hpp per frame and pass material IDs and surface coordinates through Sample for the study’s own print callback.",
+    "start": "amphora.hpp:102",
+    "keep": "Preserve design and the local coordinates on each Hit so slip bands and meander lines follow the clay.",
+    "change": "Replace galley with geometry transformed by Journey, whose release blends from drum to vesselPoint at times that vary with local x."
+  },
+  "visual": {
+    "hue": 19.62,
+    "colour": "Orange",
+    "brightness": 20.0,
+    "saturation": 20.5,
+    "palette": [
+      "#241413",
+      "#4d271b",
+      "#804126",
+      "#bb6132",
+      "#f2984a"
+    ],
+    "motion": 8.207,
+    "place": [
+      0.2727,
+      0.9545
+    ],
+    "path": 408,
+    "near": [
+      "47b",
+      "74b",
+      "71b",
+      "72d",
+      "111a",
+      "14c",
+      "41b",
+      "40c",
+      "38d",
+      "41a"
+    ]
+  },
+  "variant": {
+    "sha256": "ed58f07baf4098a39eb3e8a2e98a4f3c6ffe0f02d174ef4d89e656472b6ef5a9",
+    "label": "Undecorated clay"
+  },
+  "simple": false
+}

@@ -1,0 +1,84 @@
+{
+  "id": "01b",
+  "number": 32,
+  "style": "Limewash automata",
+  "title": "The Street Lets Go",
+  "action": "An entire waterfront tips up on two axles for a little orange sailboat and settles back behind it.",
+  "mechanism": "Bevel the houses like chipped plaster and pin pores to each moving block. Render the inverted harbour again and break it into coloured strokes using the slopes of the boat’s wake.",
+  "risk": "The water can glitter too hard and the inside corners of the houses need to clear the sail.",
+  "poster": 65,
+  "control": "STUDY_CONTROL=1 removes the plaster grain and broken reflections while keeping the moving water and cast shadows.",
+  "transfer": "Put a travelling fairground beside a rain puddle and turn the ride lights on.",
+  "sha256": "edc5a25c3f5a3bf5eb68008d369252d6da80cce522692b2d68e1ba59d41ef45f",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Playful",
+    "scale": "Street",
+    "camera": "Track",
+    "movement": "Unfold",
+    "light": "Daylight",
+    "tags": [
+      "limewash",
+      "drawbridge",
+      "sailboat",
+      "canal",
+      "plaster",
+      "reflection",
+      "automata"
+    ],
+    "signature": "A painted waterfront hinges open above its shattered reflection.",
+    "form": "Parent complete houses and their window boxes to two opposed axles at water level.",
+    "surface": "Layer coarse plaster noise with pores near 72 samples per unit and fade the finest layer between 7 and 34 units.",
+    "optics": "Render the harbour inverted and displace the reflected image with wake slopes for broken colour.",
+    "timing": "Tilt through 1.239 radians by 47% and wait until 71% to close behind the passing subject.",
+    "frame": 120,
+    "check": "Look below the blue bow. If the reflection reads as a solid copy, increase the wake contribution to distortion.",
+    "bypass": "Plain plaster and unreflected water",
+    "source": "harbour.h road and harbour.h reflection"
+  },
+  "description": "A boat with orange sails passes between two waterfront buildings tilted back on blue and yellow wheels.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use studio.h for Scene geometry and Raster depth, with develop for single surfaces and Crystal's own print for layered glass.",
+    "start": "harbour.h:171",
+    "keep": "Run reflection before sea so water can sample the inverted town with offsets from the moving surface normals.",
+    "change": "Build new scenery on hinge in road before the tag loop so the material group still selects the matching transform in gates."
+  },
+  "visual": {
+    "hue": 194.53,
+    "colour": "Teal",
+    "brightness": 51.3,
+    "saturation": 28.6,
+    "palette": [
+      "#5ba7b4",
+      "#304f72",
+      "#d3bc97",
+      "#5a5e57",
+      "#c3573a"
+    ],
+    "motion": 11.608,
+    "place": [
+      0.9091,
+      0.0455
+    ],
+    "path": 103,
+    "near": [
+      "120a",
+      "75b",
+      "119d",
+      "07b",
+      "124d",
+      "106c",
+      "116b",
+      "107a",
+      "54d",
+      "15d"
+    ]
+  },
+  "variant": {
+    "sha256": "eeac9c8b7f3fe34d405682d234aab3772b1fbcc916430930fb0c820512ed5f30",
+    "label": "Plain plaster and unreflected water"
+  },
+  "simple": false
+}

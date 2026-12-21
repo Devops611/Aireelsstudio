@@ -1,0 +1,85 @@
+{
+  "id": "05b",
+  "number": 18,
+  "style": "Chased silver",
+  "title": "The Pin",
+  "action": "An egret steps towards a ripple, strikes through its reflection and lifts a fish by the gills.",
+  "mechanism": "Cut grooves along each curved vane and reflect narrow strips of light across the silver. A neck of 192 equal links unwinds above a second camera looking up through the disturbed surface.",
+  "risk": "Check for a kink at the base of the neck during the strike and for the fish slipping as the bill rolls sideways.",
+  "poster": 87,
+  "control": "STUDY_CONTROL=1 replaces the strip lights and directional silver reflections with diffuse light.",
+  "transfer": "A dressmaker steers a pleated sleeve through a sewing machine.",
+  "sha256": "9a73253bb99c2331b783c898053a40b9d2797a31ea78692cff1cf76a0b25dc06",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Tense",
+    "scale": "Intimate",
+    "camera": "Follow",
+    "movement": "Impact",
+    "light": "Chiaroscuro",
+    "tags": [
+      "silver",
+      "heron",
+      "fish",
+      "metal",
+      "engraving",
+      "reflection",
+      "water",
+      "bird"
+    ],
+    "signature": "Thin silver highlights trace a coiled neck into a black pool.",
+    "form": "Fit 192 equal links between shoulder and skull by varying the amplitude of a cosine bend.",
+    "surface": "Run fine grooves along curved feather vanes and use the local tangent to steer scratched silver highlights.",
+    "optics": "Reflect a narrow strip across the metal and sample a second view through rippled water below.",
+    "timing": "Drive the dive from 38.9% to 48.3% of the shot and close the grip between 47.6% and 51.4%.",
+    "frame": 69,
+    "check": "Check that a bright line bends through the neck into the head. If it vanishes, widen the reflected strip slightly.",
+    "bypass": "Diffuse metal",
+    "source": "b.hpp Hunt and b.hpp Work::light"
+  },
+  "description": "A silvery egret holds a small fish in its beak above concentric ripples in black water.",
+  "entry": {
+    "main": "main.cpp:12",
+    "shared": "Reuse field.hpp for Cam, Raster and Frame, keeping any nested includes in place because bcatch.hpp supplies methods inside Work and chitin.hpp sits inside agate.",
+    "start": "b.hpp:21",
+    "keep": "Pass a surface tangent and groove strength to Work::light so silvered can steer the reflected strips along a curved part.",
+    "change": "Rekey skull and angle in Hunt and check grip at contact because backbone in bcatch.hpp uses that point to attach the catch."
+  },
+  "visual": {
+    "hue": 362.17,
+    "colour": "Neutral",
+    "brightness": 9.1,
+    "saturation": 1.1,
+    "palette": [
+      "#0a0b0c",
+      "#232526",
+      "#45494a",
+      "#6e7273",
+      "#a9adaf"
+    ],
+    "motion": 2.564,
+    "place": [
+      0.5,
+      0.5909
+    ],
+    "path": 483,
+    "near": [
+      "129a",
+      "151c",
+      "47b",
+      "14c",
+      "41b",
+      "102d",
+      "13c",
+      "143c",
+      "40c",
+      "03c"
+    ]
+  },
+  "variant": {
+    "sha256": "39733a8783983881bf891554f17b05b79678c97d3fef29360e0df6709533e624",
+    "label": "Diffuse metal"
+  },
+  "simple": true
+}

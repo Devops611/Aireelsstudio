@@ -1,0 +1,87 @@
+{
+  "id": "101c",
+  "number": 238,
+  "style": "Ghost casing and solid air",
+  "title": "The Lost Stop",
+  "action": "An organ pedal sends a striped sock tumbling through the air until its cuff catches on a neighbouring pipe.",
+  "mechanism": "Resolve the ceramic shell in a separate depth buffer and sweep a pleated parcel through the narrowing flue. Once the cuff slips over the brass lip, send a fold along the sock to its trailing toe.",
+  "risk": "Check that the moving cap meets the heel before launch and the cuff settles on the green pipe before the ankle buckles.",
+  "poster": 76,
+  "control": "STUDY_CONTROL=1 makes the bellows and organ pipe opaque.",
+  "transfer": "Follow a piston’s exhaust back through a bank of silencers.",
+  "sha256": "cce3f54a1632e512facbb7a14217fe0daf70e2daecdd4558444499e7a5ffcaba",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Tilt",
+    "movement": "Release",
+    "light": "Transmitted",
+    "tags": [
+      "organ",
+      "bellows",
+      "pressure",
+      "air flow",
+      "sock",
+      "x-ray",
+      "ghost drawing",
+      "pneumatics",
+      "transparent",
+      "cutaway"
+    ],
+    "signature": "The mechanism is nearly transparent while its invisible working fluid has a pleated silhouette.",
+    "form": "Give contents and casing separate depth buffers. Route both along one centreline, including a quarter bend of radius 0.44.",
+    "surface": "Keep collars and pins opaque. Blend the ceramic face at 9% base opacity, increasing it sharply towards grazing incidence.",
+    "optics": "Look through the folds as they close, then tilt past the reed. Separate the moving cyan volume from the amber pipes.",
+    "timing": "Launch on contact at frame 76. Catch the cuff at 117, then delay the downward fold by six more frames towards the toe.",
+    "frame": 76,
+    "check": "The cyan cap should touch the stocking inside the bore. Tie its height to the lowest point on the knitted mesh.",
+    "bypass": "Opaque bellows and flue",
+    "source": "breath.hpp Organ::wind, Organ::sock, Organ::perch and Organ::layer"
+  },
+  "description": "A red striped sock floats above blue bellows in a glass tube among tall organ pipes.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Pass normalised time to the study constructor, which builds the geometry and calls Lab::shoot to composite ghost over live and print the frame.",
+    "start": "breath.hpp:9",
+    "keep": "Run flue and wind along centre with a common bore, leaving the ceramic in ghost for the rim blend in layer.",
+    "change": "Rework the catch in sock and perch together, using post and yPost as the shared landing point."
+  },
+  "visual": {
+    "hue": 20.66,
+    "colour": "Orange",
+    "brightness": 28.4,
+    "saturation": 21.0,
+    "palette": [
+      "#37231a",
+      "#7a4429",
+      "#7e7e61",
+      "#74e6e6",
+      "#de433c"
+    ],
+    "motion": 12.94,
+    "place": [
+      0.5909,
+      0.8636
+    ],
+    "path": 452,
+    "near": [
+      "102b",
+      "97a",
+      "101d",
+      "98a",
+      "103c",
+      "96d",
+      "97d",
+      "103d",
+      "104c",
+      "06b"
+    ]
+  },
+  "variant": {
+    "sha256": "0ee0cd29569a2bffca65addfca0007f5363faf8e54609757486eb38816ca12a3",
+    "label": "Opaque bellows and flue"
+  },
+  "simple": false
+}

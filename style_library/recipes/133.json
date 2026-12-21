@@ -1,0 +1,86 @@
+{
+  "id": "97d",
+  "number": 133,
+  "style": "Strip camera sculpture",
+  "title": "Spokes in a Bind",
+  "action": "A wheel feeds a rack of curved metal traces through a light gate until the brake straightens them into parallel bars.",
+  "mechanism": "Intersect every rotating spoke with a fixed vertical slit. Extrude the intersection down a ruled bed by its age and use the same integrated angular velocity for the tyre, gate and moving traces.",
+  "risk": "Fast wheel motion can alias into reverse motion at low playback rates.",
+  "poster": 103,
+  "control": "STUDY_CONTROL=1 takes the entire bed from the current instant.",
+  "transfer": "Draw the changing wake of a hydrofoil as glass ribs behind its rudder.",
+  "sha256": "2aea7a2ce94ed8a129beee8530f40feebe603fcd1f03b90a3ca7175262510428",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Kinetic",
+    "scale": "Intimate",
+    "camera": "Pull back",
+    "movement": "Flow",
+    "light": "Studio",
+    "tags": [
+      "slit scan",
+      "strip camera",
+      "bicycle wheel",
+      "spokes",
+      "motion trace",
+      "brake",
+      "chronophotography",
+      "metalwork",
+      "time"
+    ],
+    "signature": "The slit draws a solid record of speed that keeps moving after the wheel stops.",
+    "form": "Solve the radius where each spoke crosses a slit 0.759 units from its centre. Clip those intersections to the rim before sweeping wire between samples.",
+    "surface": "Carry each spoke's enamel colour down its strand. Add a thin metal highlight and leave room for a separate shadow on the ruled bed.",
+    "optics": "Start nearly square to the slit. Move round the mechanism during braking to expose the depth between wire and paper.",
+    "timing": "Integrate angular speed to a stop between frames 75 and 98. Give the bed 53 frames of travel to preserve the final bend.",
+    "frame": 103,
+    "check": "Parallel bars by the brake should turn into fans at the far end. If the whole bed straightens at once, sample by age again.",
+    "bypass": "Every slice from the same instant",
+    "source": "shutter.hpp Shutter::phase, Shutter::chart and Shutter::wheel"
+  },
+  "description": "Curved coloured wires cross a gridded panel beside a large spoked wheel with a red brake lever.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Pass normalised time to the selected Lab subclass and let its constructor call shoot once, including athlete.hpp explicitly if you separate Rink from ranks.hpp.",
+    "start": "shutter.hpp:9",
+    "keep": "Preserve phase for both wheel and the earlier times in chart so a change in angular speed is recorded at the correct position on the bed.",
+    "change": "Change the speed ramps in phase and the slit offset in Shutter, keeping slit inside 0.937 times the radius to leave a real chord for chart."
+  },
+  "visual": {
+    "hue": 39.4,
+    "colour": "Gold",
+    "brightness": 34.2,
+    "saturation": 17.2,
+    "palette": [
+      "#263b2c",
+      "#5d5539",
+      "#a89a6e",
+      "#926c3d",
+      "#cba151"
+    ],
+    "motion": 9.09,
+    "place": [
+      0.6364,
+      0.7727
+    ],
+    "path": 450,
+    "near": [
+      "98a",
+      "104c",
+      "103c",
+      "101d",
+      "100d",
+      "107c",
+      "105b",
+      "142a",
+      "102b",
+      "117d"
+    ]
+  },
+  "variant": {
+    "sha256": "f609e2a1d9bbbaacadd400bde26cd6a0389beec7dce88fa38cd34d9a3df8a2de",
+    "label": "Every slice from the same instant"
+  },
+  "simple": false
+}

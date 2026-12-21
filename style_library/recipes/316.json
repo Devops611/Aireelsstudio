@@ -1,0 +1,87 @@
+{
+  "id": "74b",
+  "number": 316,
+  "style": "Pressed powder architecture",
+  "title": "City on a Brush",
+  "action": "A white fan brush sweeps the terraces out of a compact and rises with the streets striped across its tips.",
+  "mechanism": "Press a stepped city into a pigment height field. Bend the tufts against its surviving contours and integrate the removed powder along each fibre path.",
+  "risk": "Low relief weakens the disappearing skyline, while a fixed brush silhouette would skim the highest terraces.",
+  "poster": 52,
+  "control": "STUDY_CONTROL=1 levels the city before the sweep while preserving the colour plan.",
+  "transfer": "Run a flour brush through a model terraced vineyard and load it with the colour of each plot.",
+  "sha256": "b0f83842dca51c1002e3bc4d95f20d44c0a0961a78507527c53844f6db361da0",
+  "collection": "Design",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Playful",
+    "scale": "Macro",
+    "camera": "Push in",
+    "movement": "Transformation",
+    "light": "Studio",
+    "tags": [
+      "pressed powder",
+      "makeup",
+      "fan brush",
+      "cosmetics",
+      "cityscape",
+      "terraces",
+      "miniature",
+      "compact",
+      "colour transfer",
+      "pigment"
+    ],
+    "signature": "A city of pressed colour disappears into the sweep and its avenues return in the lifted bristles.",
+    "form": "Cut an octagonal pan from a 292 by 280 height grid. Nest seven diminishing platforms around a central crossing.",
+    "surface": "Share the pigment coordinates between the pan and 595 tufts. Weight twelve colour samples along each path by the available powder depth.",
+    "optics": "Rake light across the step faces. Climb above the sweep to see the missing city, then drop level with the loaded fringe.",
+    "timing": "Spread the fan under pressure from frame 21. Remove relief to a 0.102 base and lift across frames 98–133.",
+    "frame": 43,
+    "check": "Find distinct stair shadows on either side of the gold street. Lower the lamp if the city reads like the flat control.",
+    "bypass": "Level pan with the same colours",
+    "source": "b.hpp FilmB::height and FilmB::brush"
+  },
+  "description": "A white fan brush sweeps a miniature city of pink, orange and gold powder in a compact.",
+  "entry": {
+    "main": "film.cpp:7",
+    "shared": "Include studio.hpp first and reuse Stage::run to reset geometry before setup and call composite after resolve, with t equal to frame divided by 143.",
+    "start": "b.hpp:140",
+    "keep": "Project brush ends onto remaining and weight their pigment samples by the original height above the powder base to retain the swept pattern.",
+    "change": "Change the relief in height and its colours in pigment, updating the sampling threshold in brush if the base in remaining changes."
+  },
+  "visual": {
+    "hue": 23.75,
+    "colour": "Orange",
+    "brightness": 31.2,
+    "saturation": 28.5,
+    "palette": [
+      "#190f1b",
+      "#733c35",
+      "#bb493e",
+      "#cb8030",
+      "#bda487"
+    ],
+    "motion": 5.968,
+    "place": [
+      0.1818,
+      0.8182
+    ],
+    "path": 407,
+    "near": [
+      "08b",
+      "72d",
+      "153a",
+      "38c",
+      "38d",
+      "71b",
+      "111a",
+      "41a",
+      "14c",
+      "49b"
+    ]
+  },
+  "variant": {
+    "sha256": "5bcf1825977ca5396e4fde169a23839c95b4a5267bb4064d3e75bbd676c32b5a",
+    "label": "Level pan with the same colours"
+  },
+  "simple": false
+}

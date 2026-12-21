@@ -1,0 +1,86 @@
+{
+  "id": "36d",
+  "number": 104,
+  "style": "Flameworked glass calligraphy",
+  "title": "Seven Replies",
+  "action": "A wool-headed mallet strikes a glass harp twice and the bright strokes on the wall echo out of step.",
+  "mechanism": "Bend seven flattened glass reeds in delayed damped modes. Trace parallel rays through both faces of each elliptic section and collect their light on pleated plaster.",
+  "risk": "Check the two contacts on the long reed and watch the fine caustics for flicker as the glass twists.",
+  "poster": 48,
+  "control": "STUDY_CONTROL=1 diffuses the same transmitted flux across a broad patch of plaster.",
+  "transfer": "Turn a rotating chandelier above a ballroom floor into a changing lace of water lilies.",
+  "sha256": "0e8678c57b0d5eab4b5ae6316b96d4dc098cb84980c94e22fd362ca913fd2d20",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Elegant",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Impact",
+    "light": "Transmitted",
+    "tags": [
+      "caustics",
+      "refraction",
+      "glass harp",
+      "glasswork",
+      "flameworking",
+      "light painting",
+      "plaster",
+      "mallet",
+      "musical instrument"
+    ],
+    "signature": "Each bent glass sliver writes a different quivering line on the wall.",
+    "form": "Sweep tapering elliptical sections along each flexing reed. Make the section thickness roughly its squared half-width divided by the desired focus distance.",
+    "surface": "Fit the gold filaments to the same moving sections. Add two rolled glass edges to catch grazing highlights.",
+    "optics": "Refract 78 samples per section at index 1.492. Solve the exit intersection analytically, then mix 76% fine flux and 24% broad glow.",
+    "timing": "Put impacts at frames 25 and 89. Stagger the first response by 4.6 frames per neighbour and increase its angular frequency along the row.",
+    "frame": 48,
+    "check": "Check that the amber and mint strokes separate near the top. When increasing resolution, scale each ray’s strength inversely with sample count.",
+    "bypass": "Diffuse return at equal flux",
+    "source": "bells.hpp Organ::caustic and Organ::section"
+  },
+  "description": "A mallet hovers beside a turquoise glass harp as streaks of coloured light glow on the purple backdrop.",
+  "entry": {
+    "main": "main.cpp:8",
+    "shared": "Construct Stage with the integer frame and two samples per axis, then apply finish after any extra light pass so glow and focus include its contribution.",
+    "start": "bells.hpp:188",
+    "keep": "Use Organ::section for both the tines and Organ::caustic so the two refractions use the changing width, thickness and angle of each slice.",
+    "change": "Retime Organ::strike with mallet and match the seven-element loops in inscribe and take if you change the instrument’s range."
+  },
+  "visual": {
+    "hue": 183.68,
+    "colour": "Teal",
+    "brightness": 26.6,
+    "saturation": 14.4,
+    "palette": [
+      "#2a2235",
+      "#513347",
+      "#488286",
+      "#735039",
+      "#98d5db"
+    ],
+    "motion": 2.083,
+    "place": [
+      1.0,
+      0.9091
+    ],
+    "path": 486,
+    "near": [
+      "74d",
+      "55c",
+      "108b",
+      "09a",
+      "131d",
+      "109d",
+      "96b",
+      "94b",
+      "80b",
+      "94a"
+    ]
+  },
+  "variant": {
+    "sha256": "49eded098fdfd52b9d7299296cae7679fe7f2a5a5af543cc4456dd2435d68003",
+    "label": "Diffuse return at equal flux"
+  },
+  "simple": false
+}

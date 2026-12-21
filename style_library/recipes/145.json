@@ -1,0 +1,86 @@
+{
+  "id": "53b",
+  "number": 145,
+  "style": "Balloon cathedral",
+  "title": "The Air Inside",
+  "action": "A burner fires between two crew members and the slack stripes above them climb out of reach.",
+  "mechanism": "Unfold twenty-four sewn gores from the mouth towards the vent. Sum the dye at every cloth crossing, then light the growing chamber with a turbulent burner and the shadows of the crew.",
+  "risk": "A discontinuity in a seam can admit a fleck of clear sky while the balloon fills.",
+  "poster": 34,
+  "control": "STUDY_CONTROL=1 lights only the first opaque skin of the envelope.",
+  "transfer": "An underwater diver opens a striped silk parasol inside a submerged ballroom.",
+  "sha256": "0d841ef759650f14f7eb18db97533e1954d85700d91c4137514e191eaf8de628",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Textile",
+    "mood": "Awe",
+    "scale": "Monumental",
+    "camera": "Push in",
+    "movement": "Unfold",
+    "light": "Transmitted",
+    "tags": [
+      "ripstop",
+      "hot air balloon",
+      "translucent fabric",
+      "transmission",
+      "sewing",
+      "shadow",
+      "burner",
+      "inflation",
+      "silk"
+    ],
+    "signature": "Slack stripes deepen where folds overlap, then separate into luminous vaults as the air takes the load.",
+    "form": "Sew 24 radial gores to a common vent. Displace the slack surface both along and across the axis so folds actually overlap.",
+    "surface": "Accumulate dye before the depth test at each cloth crossing, including the overlapping hems. Attenuate red, green and blue with exponents 0.82, 1.07 and 1.16.",
+    "optics": "Cast the crew silhouettes from behind the nozzle. Integrate the glowing plume in 18 steps along its axis, stopping at the nearest solid.",
+    "timing": "Ignite on frame 15. Start tightening at the mouth on 29 and delay the crown by 47 frames. Release the left grip on 37 and the right on 53, with each boot planted.",
+    "frame": 34,
+    "check": "The warm folds should glow through one another with darker overlaps. If the seams disappear, add a second narrow strip across the join.",
+    "bypass": "Opaque first layer",
+    "source": "balloon.hpp Lift::shell and Lift::plume, theatre.hpp Stage::raster"
+  },
+  "description": "Two figures hold open a striped balloon as a burner shoots a yellow flame between them.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use the local theatre.hpp via people.hpp because Stage::raster accumulates absorption at cloth crossings before it discards hidden fragments.",
+    "start": "balloon.hpp:158",
+    "keep": "Allocate absorption before develop and keep SILK on both shell layers so overlapping hems add dye even behind the nearest fold.",
+    "change": "Redesign Lift::fabric and its tension wave, leaving the mouth at v = 0 where shell attaches the rim."
+  },
+  "visual": {
+    "hue": 20.43,
+    "colour": "Orange",
+    "brightness": 31.9,
+    "saturation": 32.3,
+    "palette": [
+      "#221d1b",
+      "#773823",
+      "#e1ce5e",
+      "#d84428",
+      "#d57934"
+    ],
+    "motion": 6.528,
+    "place": [
+      0.0455,
+      0.7727
+    ],
+    "path": 325,
+    "near": [
+      "43c",
+      "16b",
+      "115d",
+      "47a",
+      "64d",
+      "115b",
+      "47d",
+      "02c",
+      "111a",
+      "123c"
+    ]
+  },
+  "variant": {
+    "sha256": "fbff47000a1f77c9e915d096c6acce886fd7979bc5157ef4070b947f5d054f57",
+    "label": "Opaque first layer"
+  },
+  "simple": false
+}

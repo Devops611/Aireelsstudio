@@ -1,0 +1,87 @@
+{
+  "id": "108a",
+  "number": 420,
+  "style": "Stylus topography",
+  "title": "The Skip",
+  "action": "A diamond catches a knot of lint, vaults a vinyl ridge and passes the flattened knot one revolution later.",
+  "mechanism": "Sample the sprung diamond along a curved groove and suspend the resulting ruled surface on depth gauges five frames later. Cut to a low optical view for the flight, then expose the jump in the measurement.",
+  "risk": "The readout can hide the loss of contact. Look for clear space beneath the diamond near frame 52 and the landing in the next groove before the wide view.",
+  "poster": 30,
+  "control": "STUDY_CONTROL=1 leaves the original cut exposed beneath the moving stylus.",
+  "transfer": "Follow a rock climber’s grip with a force trace cast into the cliff.",
+  "sha256": "fc06e83922737cc1cf894f46a1b5518712fe8733426895d7e34719bb470741cf",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Kinetic",
+    "scale": "Microscopic",
+    "camera": "Follow",
+    "movement": "Impact",
+    "light": "Reflected",
+    "tags": [
+      "vinyl",
+      "record player",
+      "diamond",
+      "stylus",
+      "surface profile",
+      "groove",
+      "waveform",
+      "copper",
+      "dust",
+      "contact probe"
+    ],
+    "signature": "A calibrated section rises above a curved track and preserves the moment a probe loses contact.",
+    "form": "Bend the tracks onto a 7.91 unit radius. Sample the tip eight times per frame and suspend a ruled profile five frames behind it.",
+    "surface": "Keep striations in disc coordinates. Drop a gauge from every second frame of the ruled profile to the untouched surface below.",
+    "optics": "Set the lens just 1.38 units above its target for the flight. Show the measurement again in the wide view after landing.",
+    "timing": "Lift the tip on a 23 frame parabola at frame 40, land it one pitch away and bring the same obstruction back after 76 frames.",
+    "frame": 71,
+    "check": "Check the air gap at frame 52, then the detached peak spanning two lanes at 71. Keep the lens down through the rebound.",
+    "bypass": "Unfiltered vinyl groove",
+    "source": "a.hpp curve, pickup and scan"
+  },
+  "description": "A pointed blue diamond hangs above glossy black record grooves beside a tangle of golden fibres.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Construct a fresh Stage per frame and keep the study’s own expose, develop and write sequence because some shots merge several depth or colour passes.",
+    "start": "a.hpp:168",
+    "keep": "Retain the delayed pickup samples in scan and bend the profile through curve with the same radius as the record.",
+    "change": "Retune turn and the lift in pickup alongside lane and track, allowing negative sample times because scan reads before frame zero."
+  },
+  "visual": {
+    "hue": 202.19,
+    "colour": "Blue",
+    "brightness": 20.2,
+    "saturation": 15.5,
+    "palette": [
+      "#152530",
+      "#4b3a28",
+      "#a06b34",
+      "#692625",
+      "#7bb1c6"
+    ],
+    "motion": 13.989,
+    "place": [
+      0.8182,
+      0.8182
+    ],
+    "path": 438,
+    "near": [
+      "128d",
+      "97c",
+      "109b",
+      "110c",
+      "18c",
+      "102b",
+      "07d",
+      "105a",
+      "106a",
+      "107c"
+    ]
+  },
+  "variant": {
+    "sha256": "d2a270cc949333a125e079f255d6a156e25ba084cd44bfb8dae729d308bec22f",
+    "label": "Unfiltered vinyl groove"
+  },
+  "simple": false
+}

@@ -1,0 +1,84 @@
+{
+  "id": "09d",
+  "number": 57,
+  "style": "Piped gingerbread",
+  "title": "Last Car to Marzipan",
+  "action": "A gingerbread passenger ducks as a wall of icing catches the cable car, then waves as the icing pours into the gorge.",
+  "mechanism": "Swing a boiled-sweet cabin beneath liquorice sheaves. Roll six-lobed icing into curls and pulled peaks, then throw off tumbling dollops as the front catches the tower and the car.",
+  "risk": "Check the passenger’s frightened expression before the duck and the clearance above the station platform.",
+  "poster": 82,
+  "control": "STUDY_CONTROL=1 removes the rolled icing, fluted piping and fine crumb from the surfaces.",
+  "transfer": "A diver explores a sunken patisserie with éclair corals and schools of sugared almonds.",
+  "sha256": "ec1a22f75579bede5119b4945dafd458a58e4ab5467bc855e904bd1164b90d07",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Tense",
+    "scale": "Landscape",
+    "camera": "Track",
+    "movement": "Pursuit",
+    "light": "Sunset",
+    "tags": [
+      "cookie",
+      "gingerbread",
+      "icing",
+      "meringue",
+      "avalanche",
+      "cable car",
+      "sugar"
+    ],
+    "signature": "Confectionery piping becomes a rolling mountain of snow.",
+    "form": "Suspend the cabin below the wheels. Roll half-folds and full rosettes out of the advancing front. Break off peaked dollops at the middle trestle and again at the rear of the car.",
+    "surface": "Twist a six-lobed section with 19.3% relief along each curve. Carry the section from ring to ring without flipping the ridges as the tips roll edge-on.",
+    "optics": "Pass dark wheel rims against a low white sun to keep the suspension readable.",
+    "timing": "Build alarm at 24.5–37%, burst over the trestle at frame 74 and duck before the second spray at 93. Begin the wave at 88.7% as the icing falls away.",
+    "frame": 96,
+    "check": "Follow the tumbling peaks past the rear cane. The face should still read as the passenger tucks below the rail and the cabin floor should stay clear.",
+    "bypass": "No piping, icing rolls or crumb",
+    "source": "d.hpp avalanche and gondola"
+  },
+  "description": "A gingerbread passenger waves from a red cable car beside a towering wall of swirled white icing.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep Pic from atelier.hpp for camera projection, drawing and print, treating positive depth in buf as inverse distance when compositing new layers.",
+    "start": "d.hpp:365",
+    "keep": "Preserve the transported across and up vectors in avalanche so the six ridges swept by skin stay continuous around bends.",
+    "change": "Redraw fold or the curled path in avalanche and retime front in Sugar, checking its offset from car because the wave height follows the cabin."
+  },
+  "visual": {
+    "hue": 15.89,
+    "colour": "Orange",
+    "brightness": 57.4,
+    "saturation": 16.3,
+    "palette": [
+      "#978787",
+      "#dabbad",
+      "#5b3f55",
+      "#984235",
+      "#d38a47"
+    ],
+    "motion": 15.234,
+    "place": [
+      0.5455,
+      0.1364
+    ],
+    "path": 182,
+    "near": [
+      "02d",
+      "09c",
+      "41d",
+      "11b",
+      "07c",
+      "91d",
+      "56d",
+      "62d",
+      "44d",
+      "11c"
+    ]
+  },
+  "variant": {
+    "sha256": "105b9897ea31bc4e2b3415cd9c7ac9eade26d291cd34c20957db8484a02407e6",
+    "label": "No piping, icing rolls or crumb"
+  },
+  "simple": false
+}

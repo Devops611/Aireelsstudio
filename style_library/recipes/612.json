@@ -1,0 +1,91 @@
+{
+  "id": "153d",
+  "number": 612,
+  "style": "Tilt-shift time-lapse photography",
+  "title": "Tilt-shift time-lapse photography",
+  "action": "A cyclist overtakes the red harbour tram just as a launch speeds past in the opposite direction.",
+  "mechanism": "A high oblique view and a sharply tilted plane of focus turn a whole waterfront into a working model. The traffic sorts itself into bands of different speeds.",
+  "risk": "Pause on the passing cyclist. The tram windows should still resolve individual passengers while the road and launch soften. Check that the wheel rims stay on the paving.",
+  "poster": 81,
+  "transfer": "Choose another busy site and align the lens tilt to the route of the principal vehicle or performer.",
+  "sha256": "1f30111d4272e8a1e329851823b7bc19b5727b39b3a9c0e95e5b6e73bdda89a2",
+  "collection": "Cinematography",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Playful",
+    "scale": "Street",
+    "camera": "Track",
+    "movement": "Pursuit",
+    "light": "Daylight",
+    "tags": [
+      "lens tilt",
+      "shallow focus",
+      "miniature effect",
+      "time-lapse",
+      "tram",
+      "bicycle",
+      "launch",
+      "pedestrians",
+      "quay",
+      "city"
+    ],
+    "signature": "A high oblique view and a sharply tilted plane of focus turn a whole waterfront into a working model. The traffic sorts itself into bands of different speeds.",
+    "form": "Give the vehicles full wheelsets, overhead lines and passengers. Stagger walking cycles along two lanes and pedal the cyclist past them in a third.",
+    "surface": "Use saturated enamel, sun-bleached stone, striped café shades and tiny points of light on water. Cast the wires and pedestrians into the same hard sunlight.",
+    "optics": "Intersect every viewing ray with a sloping focal plane through the tram. Blur by inverse range error so that the launch and the shopfronts fall out of focus on opposite sides.",
+    "timing": "Track the tram more slowly than it travels. Allow the cyclist to catch it halfway along the quay while the launch draws its wake in the other direction.",
+    "frame": 81,
+    "check": "Pause on the passing cyclist. The tram windows should still resolve individual passengers while the road and launch soften. Check that the wheel rims stay on the paving.",
+    "bypass": "All three lanes return to deep focus",
+    "source": "main.cpp TimeLapse::harbor stages traffic.hpp Traffic::tram and Traffic::bicycle against town.hpp Quay::street. lens.hpp Stage::print applies the tilted focus."
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the high vantage, narrow sloping focus and several opposing streams of motion.",
+    "change": "Choose another busy site and align the lens tilt to the route of the principal vehicle or performer.",
+    "shared": "The camera and geometry produce both the shadowed view and the per-sample distances used for blur.",
+    "start": "main.cpp:2",
+    "main": "main.cpp:95"
+  },
+  "buildSha256": "495106fd1db98cc916c365930784171a61887eb9c83bb7e850c128f3428a5144",
+  "description": "A cyclist overtakes the red harbour tram just as a launch speeds past in the opposite direction.",
+  "visual": {
+    "hue": 183.78,
+    "colour": "Teal",
+    "brightness": 48.8,
+    "saturation": 20.8,
+    "palette": [
+      "#766c5b",
+      "#d5c18b",
+      "#404743",
+      "#379ba2",
+      "#49622e"
+    ],
+    "motion": 4.064,
+    "place": [
+      0.72,
+      0.4
+    ],
+    "path": 426,
+    "near": [
+      "143d",
+      "138a",
+      "60c",
+      "154c",
+      "15b",
+      "58c",
+      "126c",
+      "144c",
+      "143a",
+      "112b"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "tilt shift",
+    "miniature photography",
+    "model village",
+    "harbour tram",
+    "time lapse"
+  ]
+}

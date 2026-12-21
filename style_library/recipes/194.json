@@ -1,0 +1,85 @@
+{
+  "id": "55a",
+  "number": 194,
+  "style": "Slit finish",
+  "title": "By a Fold",
+  "action": "Yellow’s outstretched hand crosses first, but the timing strip gives the race to the blue vest.",
+  "mechanism": "Scan the moving meshes through a fixed optical plane. Slide enamel gauges to the first vest crossings and mount a cup on the earlier one.",
+  "risk": "Keep the caliper jaws clear of both faces and the reaching hand. Check the result at 300 pixels wide.",
+  "poster": 84,
+  "control": "STUDY_CONTROL=1 shows the instantaneous race through the same finish.",
+  "transfer": "Sort parcels on a conveyor as a cat reaches between them for one escaping toy.",
+  "sha256": "270a4c752ad28e28ed11d5f7c38b8aee867bf1610b056cf57254489d2496fec5",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Tense",
+    "scale": "Street",
+    "camera": "Follow",
+    "movement": "Pursuit",
+    "light": "Daylight",
+    "tags": [
+      "photo finish",
+      "slit scan",
+      "runners",
+      "track",
+      "timing",
+      "athletics",
+      "race",
+      "temporal distortion"
+    ],
+    "signature": "The runners enter a horizontal record of time, which stretches the planted feet and separates a hand from a winning torso.",
+    "form": "Interpolate half-frame poses and intersect the triangles with the finish plane. Keep the reaching arm low so the leading cloth folds stay visible.",
+    "surface": "Record a depth-tested section per column. Seat two enamel calipers at the measured cloth edges and put the brass cup on the earlier one.",
+    "optics": "Match the image gate to film travel at 1.98% of frame width per frame. Magnify the strip horizontally by 1.744 for inspection.",
+    "timing": "The vest sections arrive at frames 72.73 and 73.42. Withdraw the central scale by frame 101 and seat the winning gauge at frame 112.",
+    "frame": 120,
+    "check": "At 300 pixels wide the blue jaw should lead by seven pixels and carry the cup. Extend the gauges into clear space if the hands confuse the result.",
+    "bypass": "Instantaneous race camera",
+    "source": "slit.hpp Scan, bench::arm, bench::read and shot"
+  },
+  "description": "Two sprinters in blue and yellow cross a white finish line where the red track dissolves into blue streaks.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include people.hpp first and keep the 2× Stage from main, allowing fractional frames in motion functions for the exposure samples.",
+    "start": "slit.hpp:118",
+    "keep": "Keep Scan intersecting the moving mesh at x = 0 and match speedPx to the lateral camera offset in shot so the exposed strip joins the live view.",
+    "change": "Replace Athlete::draw with fixed vertex order across poses and update the CLOTH triangle cutoff in Scan that determines which surface trips the gauges."
+  },
+  "visual": {
+    "hue": 10.74,
+    "colour": "Red",
+    "brightness": 54.1,
+    "saturation": 25.6,
+    "palette": [
+      "#93a9a9",
+      "#c35139",
+      "#4e494c",
+      "#c5977e",
+      "#ca9c46"
+    ],
+    "motion": 4.441,
+    "place": [
+      0.4545,
+      0.2273
+    ],
+    "path": 188,
+    "near": [
+      "58c",
+      "90d",
+      "126a",
+      "59a",
+      "51b",
+      "60c",
+      "118b",
+      "55d",
+      "50b",
+      "15b"
+    ]
+  },
+  "variant": {
+    "sha256": "7b0ccfded260a28048bcb798312e63814b122b02bcbfaf179a2f3067e82ab82f",
+    "label": "Instantaneous race camera"
+  },
+  "simple": true
+}

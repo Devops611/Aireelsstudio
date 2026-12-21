@@ -1,0 +1,87 @@
+{
+  "id": "55c",
+  "number": 208,
+  "style": "Torch calligraphy",
+  "title": "Stand Twelve",
+  "action": "A ground marshal swings two lamps into a glowing cross as an airliner dips on its nose wheel.",
+  "mechanism": "Integrate the two moving tubes over a trailing shutter. Depth test each sample against the marshal and repeat the exposure in the wet apron reflection.",
+  "risk": "Check the raised wrists for broken trails, especially where the two lamps exchange depth.",
+  "poster": 102,
+  "control": "STUDY_CONTROL=1 takes one sample of each lamp and its reflection.",
+  "transfer": "Paint a double helix from the illuminated handlebars of two cyclists descending a spiral ramp.",
+  "sha256": "6ed13f1023c639bdfe0a2a01c17cf3f542a70f9673a2a0554ee39dcb7aab5bb7",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Awe",
+    "scale": "Monumental",
+    "camera": "Push in",
+    "movement": "Gesture",
+    "light": "Emissive",
+    "tags": [
+      "light painting",
+      "long exposure",
+      "calligraphy",
+      "airport",
+      "wands",
+      "night",
+      "reflections",
+      "airliner",
+      "runway",
+      "stop signal"
+    ],
+    "signature": "Each glowing tube writes a broad orange stroke whose fine parallel lines follow the angling wrist.",
+    "form": "Solve the elbows from the two wrists. Offset each lamp from the grip along a second angle that lags the arm by three frames.",
+    "surface": "Carry five bright bands on the shaft. Project each capsule with perspective depth, then repeat below the plane and disturb its reflection in world coordinates.",
+    "optics": "Leave the scene crisp and accumulate a trailing 26 frames of emission. Taper the oldest samples and compress energy where the tips slow.",
+    "timing": "Stagger the early strokes by three frames. Synchronise both arms above the head and compress the forward strut by 28 centimetres around frame 117.",
+    "frame": 102,
+    "check": "Two vaults should meet at a bright X, with separate hands below. If the crossing resembles a V, increase the wrist separation.",
+    "bypass": "One sample per lamp",
+    "source": "marshal.hpp Signal::baton, Shutter::capsule and Shutter::integrate"
+  },
+  "description": "A ground marshal crosses two glowing red batons beneath the nose of an airliner on wet tarmac.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include people.hpp first and keep the 2× Stage from main, allowing fractional frames in motion functions for the exposure samples.",
+    "start": "marshal.hpp:168",
+    "keep": "Use Shutter::integrate to accumulate only the moving capsule emissions and apply the rolloff before adding their glow to the live frame.",
+    "change": "Rewrite both angle curves in Signal::baton and extend them before frame zero because the shutter samples the previous 26 frames."
+  },
+  "visual": {
+    "hue": 204.84,
+    "colour": "Blue",
+    "brightness": 17.0,
+    "saturation": 14.8,
+    "palette": [
+      "#111f2a",
+      "#7ea2b4",
+      "#a14448",
+      "#d14134",
+      "#674433"
+    ],
+    "motion": 1.775,
+    "place": [
+      0.9091,
+      0.8636
+    ],
+    "path": 491,
+    "near": [
+      "96b",
+      "36d",
+      "110a",
+      "108b",
+      "01c",
+      "125d",
+      "94a",
+      "131d",
+      "51a",
+      "72c"
+    ]
+  },
+  "variant": {
+    "sha256": "df37e64ebbefdf995df728a69af804249b374b0691a2f9ebe82afe19e2937317",
+    "label": "One sample per lamp"
+  },
+  "simple": false
+}

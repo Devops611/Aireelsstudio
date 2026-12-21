@@ -1,0 +1,82 @@
+{
+  "id": "640f245e6c0643088f6793c73d35f3b0",
+  "title": "v2.4 direct model connection",
+  "style": "cinematic",
+  "scenes": [
+    "Connection ready. Turn one clear idea into a video.",
+    "Choose your own model and keep the complete narration."
+  ],
+  "storyboard": [
+    {
+      "duration": 0.0,
+      "transition": "fade",
+      "visual": "orbit"
+    },
+    {
+      "duration": 0.0,
+      "transition": "slide",
+      "visual": "grid"
+    }
+  ],
+  "target_seconds": 17,
+  "pacing_mode": "exact",
+  "language": "en",
+  "transition": "fade",
+  "voice_provider": "offline",
+  "voice_gender": "female",
+  "alignment": "native",
+  "caption_mode": "karaoke",
+  "speed": 0,
+  "music": true,
+  "sfx": true,
+  "voice_volume": 1.0,
+  "music_volume": 1.0,
+  "reference_style": null,
+  "publishing": {},
+  "model_source": {
+    "connection_id": "eeae84cc27b449d7b645301930367241",
+    "connection_revision": 1,
+    "route_revision": 1,
+    "adapter": "openai",
+    "transport": "direct",
+    "model": "fixture-model"
+  },
+  "actual_durations": [
+    8.9,
+    8.1
+  ],
+  "duration": 17.0,
+  "actual_frames": 510,
+  "fps": 30,
+  "narration_seconds": 6.651562,
+  "timing_mode": "target",
+  "container_duration": 17.0,
+  "added_hold_seconds": 10.348437,
+  "unused_target_seconds": 0.0,
+  "scene_timing": [
+    {
+      "scene": 1,
+      "frames": 267,
+      "duration": 8.9,
+      "narration_seconds": 3.479625,
+      "added_hold_seconds": 5.420375
+    },
+    {
+      "scene": 2,
+      "frames": 243,
+      "duration": 8.1,
+      "narration_seconds": 3.1719375,
+      "added_hold_seconds": 4.9280625
+    }
+  ],
+  "output_resolution": "1080x1920",
+  "artifact_bytes": {
+    "video.mp4": 2475950,
+    "captions.srt": 709,
+    "scene-manifest.json": 1114
+  },
+  "status": "ready",
+  "progress": 100,
+  "credit_cost": 2,
+  "error": ""
+}

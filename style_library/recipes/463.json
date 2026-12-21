@@ -1,0 +1,97 @@
+{
+  "id": "79c",
+  "number": 463,
+  "style": "Op Art",
+  "title": "Narrow Escapes",
+  "action": "Two movers pull a striped sofa through a pinched doorway and a wave runs across the plaster.",
+  "mechanism": "Compress the cushions with their bands registered to the resting foam. A second field of projecting fins beats against a wider pitch on the wall as the camera trucks past.",
+  "risk": "Excess fin width can turn the optical crest into a solid black patch.",
+  "poster": 71,
+  "control": "STUDY_CONTROL=1 shows solid upholstery and plain walls with the same physical squeeze.",
+  "transfer": "Let a swimmer pass behind the striped glass of a tiled bathhouse.",
+  "sha256": "73338a93109c1f6c66a8b49288cd764a62ba7b0667d78a223102cb1c00e0f817",
+  "collection": "Design",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Kinetic",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Release",
+    "light": "Studio",
+    "tags": [
+      "op art",
+      "optical illusion",
+      "interference",
+      "moiré",
+      "black and white",
+      "stripe",
+      "sofa",
+      "furniture",
+      "movers",
+      "parallax"
+    ],
+    "signature": "The foam actually squeezes while the rigid striped wall only appears to swell.",
+    "form": "Warp the mesh at the doorway after assigning its 128 mm upholstery repeat. Let the middle contract to 31 percent width.",
+    "surface": "Project 91 mm rows of bent fins in front of a 98 mm stripe field. The two pitches make broad travelling bands.",
+    "optics": "Keep the fins near 230 mm from the wall and mix grazing stripes towards half coverage. Give the workers a single warm colour.",
+    "timing": "Move sideways 1.34 metres over frames 52 to 131. Let the interference outlast the release of the cushions by a full second.",
+    "frame": 71,
+    "check": "Compare the pinched backrest against the control. Step forward and watch the dark bulge pass behind the right cap while the plaster stays fixed.",
+    "bypass": "Plain foam and walls",
+    "source": "c.hpp Shape::warp, Shape::wall and stripe"
+  },
+  "classic": {
+    "tradition": "Op Art",
+    "category": "Design",
+    "aliases": [
+      "Optical art",
+      "Optical abstraction",
+      "Op art illusion"
+    ],
+    "direction": "Set an optically unstable pattern on a rigid surface. Include a physical reference that lets the eye test which apparent movement is real."
+  },
+  "description": "Two movers in orange pull a striped sofa through a doorway surrounded by curved black and white stripes.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Stage for the supersampled depth passes and include costumes.hpp directly for c or d, since both use actors through a.hpp.",
+    "start": "c.hpp:177",
+    "keep": "Keep the stripe coordinate from cushion before Shape::warp and retain the footprint fade in stripe to avoid flicker in the distance.",
+    "change": "Replace sofa and the travel keys in c::run, aligning the compression in warp with the opening defined by throat in the fixed wall."
+  },
+  "visual": {
+    "hue": 368.5,
+    "colour": "Neutral",
+    "brightness": 35.4,
+    "saturation": 6.4,
+    "palette": [
+      "#706f6f",
+      "#1e1c23",
+      "#b8b6af",
+      "#6b2a17",
+      "#b63c18"
+    ],
+    "motion": 6.665,
+    "place": [
+      0.6364,
+      0.7273
+    ],
+    "path": 405,
+    "near": [
+      "68d",
+      "21c",
+      "79b",
+      "151b",
+      "128a",
+      "73a",
+      "14c",
+      "78b",
+      "101a",
+      "14d"
+    ]
+  },
+  "variant": {
+    "sha256": "49040f6dd6b16e1bde73bad8fc7e39cfa7f060c72823f133c46dfa2937c36b1f",
+    "label": "Plain foam and walls"
+  },
+  "simple": false
+}

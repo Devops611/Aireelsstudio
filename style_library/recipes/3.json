@@ -1,0 +1,84 @@
+{
+  "id": "03a",
+  "number": 3,
+  "style": "Standing quillwork",
+  "title": "A Bow for the Roses",
+  "action": "A peacock lifts four rows of rolled eyespots, shakes them open and bows to a bed of paper roses.",
+  "mechanism": "Wind each dyed strip on edge and give its two exposed cuts a lighter stock. Spring the shafts upright in a staggered wave so the broad faces give way to lines of colour and tiny shadows inside the coils.",
+  "risk": "In the opening rush, watch for a coil crossing the beak or a thin gold edge flickering.",
+  "poster": 99,
+  "control": "STUDY_CONTROL=1 pares each strip down to its cut edge, leaving the pattern and timing intact.",
+  "transfer": "Build an underground railway interchange from bent ticket strips and light it through the tunnels.",
+  "sha256": "6bc28f629f82012c6f2df146458234464a3db865da78c9e5641a63927d6e95e1",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Paper",
+    "mood": "Elegant",
+    "scale": "Intimate",
+    "camera": "Pull back",
+    "movement": "Unfold",
+    "light": "Studio",
+    "tags": [
+      "quilling",
+      "peacock",
+      "fan",
+      "spiral",
+      "feathers",
+      "paper",
+      "roses"
+    ],
+    "signature": "A shelf of coloured paper turns edge on and blooms into lace.",
+    "form": "Space four ranks of 17, 14, 11 and 8 blades on a common pivot.",
+    "surface": "Wind each centre through roughly 2.4 turns and colour the exposed cuts lighter than the walls.",
+    "optics": "Rake light across the wells and catch the blue head at grazing angles with a soft turquoise rim.",
+    "timing": "Lift the head after the blink as the fan grows from 38 percent width to full between 14 and 65 percent, then bow.",
+    "frame": 24,
+    "check": "Look below the left eyes for deep blue walls. If they look outlined, restore strip depth along the local normal.",
+    "bypass": "Cut edges only",
+    "source": "court.h fan and court.h blade"
+  },
+  "description": "A blue paper peacock spreads a fan of curled turquoise and gold tail feathers above red roses.",
+  "entry": {
+    "main": "film.cpp:6",
+    "shared": "Use Workshop from atelier.h for geometry, shadows and print, and set focus after camera because it resets the focal distance to the target.",
+    "start": "court.h:52",
+    "keep": "Keep curl under petal and roll so a replacement strip still has separate materials for the wall and the cut edge.",
+    "change": "Change fan for the spread and blade for the motif, keeping at least two blades per layer because count minus one sets the spacing."
+  },
+  "visual": {
+    "hue": 184.54,
+    "colour": "Teal",
+    "brightness": 35.0,
+    "saturation": 22.4,
+    "palette": [
+      "#32686d",
+      "#482c4c",
+      "#af5758",
+      "#826b57",
+      "#8e9b7c"
+    ],
+    "motion": 7.687,
+    "place": [
+      0.8636,
+      0.5455
+    ],
+    "path": 150,
+    "near": [
+      "03b",
+      "42a",
+      "39d",
+      "43d",
+      "107c",
+      "39c",
+      "03c",
+      "105b",
+      "38b",
+      "37a"
+    ]
+  },
+  "variant": {
+    "sha256": "912ddc8b6d60b290869c9227f4fc1141512704699c7585efd8b3acef91113c8a",
+    "label": "Cut edges only"
+  },
+  "simple": false
+}

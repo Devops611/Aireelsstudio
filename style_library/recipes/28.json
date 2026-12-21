@@ -1,0 +1,85 @@
+{
+  "id": "13b",
+  "number": 28,
+  "style": "Banded carnelian",
+  "title": "The Last Span",
+  "action": "Gulls scatter as a single keystone drops, then both shoulders of the arch crash into its spray.",
+  "mechanism": "Warp a continuous set of coloured mineral layers through the arch before splitting it into rotating blocks. Echo those bands in the wave crests and drive the spray from the landing time of each block.",
+  "risk": "The bright water can swallow the smallest chips at the first impact.",
+  "poster": 69,
+  "control": "STUDY_CONTROL=1 strips the mineral veins off the same facets.",
+  "transfer": "Cut a long spiral stair through a striped salt mine and send a torch procession down it.",
+  "sha256": "14a12f10c6665e6d02be78041efbf3114493e4c067d3f1230ef7785ccb51c0a2",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Awe",
+    "scale": "Landscape",
+    "camera": "Pull back",
+    "movement": "Rupture",
+    "light": "Daylight",
+    "tags": [
+      "sea arch",
+      "sandstone",
+      "strata",
+      "cliff",
+      "collapse",
+      "waves",
+      "gulls",
+      "spray"
+    ],
+    "signature": "Mineral stripes trace the original arch even as its blocks rotate into surf.",
+    "form": "Cut a continuous warped rock profile into independently turning pieces and retain each original position for colouring.",
+    "surface": "Carry the same bedding coordinates across seams and interrupt fine lines with mineral pits.",
+    "optics": "Use sharp glints on lit facets and repeat the pale bedding colours in narrow bands on the sea.",
+    "timing": "Drop the narrow keystone at frame 30. Release the flanking slabs at 48 and 54, then the shoulders at 57 through 71. Follow each rotating block down to its first contact with the swell and spread spray across its entering face.",
+    "frame": 69,
+    "check": "Check tilted strata on the lowest falling pieces. Horizontal bands there mean the field was sampled after rotation.",
+    "bypass": "Bare rock facets",
+    "source": "cliff.h Piece, Bank::stone and Bank::splash"
+  },
+  "description": "A slab falls from a striped rock arch above turquoise water as gulls circle overhead.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Film from ocean.h and preserve each render loop’s paired jitter offsets and read weights, which accumulate the exposures before glow and print.",
+    "start": "cliff.h:136",
+    "keep": "Compute bedding from rock before Piece::pose and pass it to stone so the veins turn with each block.",
+    "change": "Reshape rock and adjust breakFrame, retaining the rotated bottom face used by contact and splash to locate the first submerged edge."
+  },
+  "visual": {
+    "hue": 33.82,
+    "colour": "Orange",
+    "brightness": 55.9,
+    "saturation": 29.7,
+    "palette": [
+      "#4a9089",
+      "#ddd5a9",
+      "#dbad69",
+      "#a36a48",
+      "#563939"
+    ],
+    "motion": 4.521,
+    "place": [
+      0.5909,
+      0.3182
+    ],
+    "path": 260,
+    "near": [
+      "95b",
+      "92c",
+      "40d",
+      "84d",
+      "120c",
+      "130b",
+      "89d",
+      "93a",
+      "86d",
+      "86b"
+    ]
+  },
+  "variant": {
+    "sha256": "0686198402b0574da6844aced6e5f3a53a55726d3239cabee80ffe8a5371edea",
+    "label": "Bare rock facets"
+  },
+  "simple": false
+}

@@ -1,0 +1,84 @@
+{
+  "id": "18b",
+  "number": 59,
+  "style": "Interference stain",
+  "title": "The Last Strand",
+  "action": "Blue spindle fibres pull two red sets of chromosomes apart until the narrow bridge between the new cells snaps.",
+  "mechanism": "Integrate the chord lengths of the membrane, granules and bent fibres into an optical path and two dye densities. Compare the path along two slightly offset rays for the coloured relief.",
+  "risk": "Watch the equator during the last pinch. Strong interference can bury the fine spindle threads among the granules.",
+  "poster": 75,
+  "control": "STUDY_CONTROL=1 keeps the two stains but removes the difference between the rays.",
+  "transfer": "Follow the fracture of a clear sugar sculpture as a crack reaches an air pocket.",
+  "sha256": "f91f3d4ce3bab19e9f0c6eaf0239ffc8864c4ee0d486b02d185c426c62b6adf4",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Quiet",
+    "scale": "Microscopic",
+    "camera": "Overhead",
+    "movement": "Rupture",
+    "light": "Transmitted",
+    "tags": [
+      "mitosis",
+      "cell",
+      "chromosomes",
+      "stain",
+      "microscope",
+      "interference contrast",
+      "division"
+    ],
+    "signature": "A pale blue cell pinches apart under coloured relief with a thread still joining the halves.",
+    "form": "Calculate membrane and granule chord lengths along each ray and accumulate separate red and blue stain densities.",
+    "surface": "Let bent spindle fibres contribute to optical thickness so detail stays embedded in the cytoplasm.",
+    "optics": "Difference neighbouring ray paths for directional relief while retaining the two dye channels under transmitted light.",
+    "timing": "Ease 11 percent closer as the spindle tightens. Split the membrane between 71.6 and 78 percent, concentrating dye at the tether until it breaks.",
+    "frame": 114,
+    "check": "Check opposite sides of the bridge for relief against cream. Flat dye requires restoring the offset path difference.",
+    "bypass": "Two stains without ray difference",
+    "source": "spindle.hpp Slide and spindle.hpp shoot"
+  },
+  "description": "Fine blue threads stretch towards two clusters of red chromosomes inside a dividing cell.",
+  "entry": {
+    "main": "botanical.cpp:6",
+    "shared": "Reuse Image and write from shared.hpp, with Mesh and Film for the solid studies and Slide accumulating optical channels directly for the cell.",
+    "start": "spindle.hpp:10",
+    "keep": "Keep the offset samples of opt in image for directional relief and reserve its other two channels for stain.",
+    "change": "Restage spindles and bridge around the split in Slide, adding new fibres before image converts accumulated thickness to colour."
+  },
+  "visual": {
+    "hue": 50.05,
+    "colour": "Gold",
+    "brightness": 80.3,
+    "saturation": 12.8,
+    "palette": [
+      "#dfd9bc",
+      "#b8d2cd",
+      "#cdc7af",
+      "#96b9bf",
+      "#9a5160"
+    ],
+    "motion": 1.977,
+    "place": [
+      0.4545,
+      0.0455
+    ],
+    "path": 165,
+    "near": [
+      "98c",
+      "109a",
+      "105c",
+      "152b",
+      "34c",
+      "147b",
+      "157b",
+      "148a",
+      "52d",
+      "141c"
+    ]
+  },
+  "variant": {
+    "sha256": "a3832c7f4918bbd4212d445356c1251b1c6ccec3b9735639a2e9001dd4eba501",
+    "label": "Two stains without ray difference"
+  },
+  "simple": true
+}

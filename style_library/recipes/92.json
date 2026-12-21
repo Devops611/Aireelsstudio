@@ -1,0 +1,87 @@
+{
+  "id": "66b",
+  "number": 92,
+  "style": "Sunshade pictograms",
+  "title": "Mind the Eye",
+  "action": "A diver springs off a saffron board into the pupil of a giant shadow and makes the pool blink.",
+  "mechanism": "Trace a solar ray from rippling tiles to a slatted canopy. Cut the paired profiles around a sliding iris, then bring them together as the diver punches a crown of water through the pupil.",
+  "risk": "If the crest covers both corners of the lid or the shade closes before the hands arrive, the recoil loses its cause.",
+  "poster": 68,
+  "control": "STUDY_CONTROL=1 gives the slats straight edges on the same closing stroke.",
+  "transfer": "A concert hall roof casts a colossal mouth across the audience and sings with a choir.",
+  "sha256": "919ce27a428802d531393d116bdfb53011db8ff1a73604dd1a8eb07474d2bb18",
+  "collection": "Design",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Mischievous",
+    "scale": "Monumental",
+    "camera": "Overhead",
+    "movement": "Impact",
+    "light": "Daylight",
+    "tags": [
+      "eye",
+      "sunshade",
+      "shadow theatre",
+      "swimming pool",
+      "springboard",
+      "diver",
+      "water",
+      "blink",
+      "slats",
+      "pictogram"
+    ],
+    "signature": "A black shadow squints on the rippled pool surface while the swimming lanes and diving board hold still.",
+    "form": "Cut upper and lower banks around an almond with a 3.79 unit half span. Leave space for the iris to move independently.",
+    "surface": "Deflect the receiving point by the water normal before testing the canopy. Let grout, caustics and contact shadows keep their own coordinates.",
+    "optics": "Trace the sun ray to the canopy at height 6.4 and evaluate each 0.169 wide blade there. Feather the cut by 0.02.",
+    "timing": "Release the board on frame 32. Follow the diver with the iris, then close the lids over frames 77 to 95.",
+    "frame": 68,
+    "check": "Fingertips should meet the reflected highlight just before entry. A rigid eye means the receiving normal has dropped out of the solar lookup.",
+    "bypass": "Straight sunshade slats",
+    "source": "lido.hpp occlusion, poolheight, swimmer and splash"
+  },
+  "description": "A diver in red leaps from a yellow board towards a giant eye in a turquoise pool.",
+  "entry": {
+    "main": "main.cpp:23",
+    "shared": "Include kit.hpp and pair set in Stage::run with surface in Stage::material under the same id in main.cpp.",
+    "start": "lido.hpp:12",
+    "keep": "Keep the ray intersection in occlusion and pass in the point displaced by the WAVE normal in surface so ripples distort the canopy shadow.",
+    "change": "Redraw the cut and lashes in occlusion or retime swimmer and splash, matching poolheight and the close cue to the new landing."
+  },
+  "visual": {
+    "hue": 168.6,
+    "colour": "Teal",
+    "brightness": 67.3,
+    "saturation": 20.4,
+    "palette": [
+      "#cae7d6",
+      "#6bb3a5",
+      "#172134",
+      "#f7e036",
+      "#d86040"
+    ],
+    "motion": 7.349,
+    "place": [
+      0.7727,
+      0.0455
+    ],
+    "path": 111,
+    "near": [
+      "67d",
+      "139a",
+      "21d",
+      "155a",
+      "121d",
+      "72b",
+      "133b",
+      "101b",
+      "134c",
+      "157d"
+    ]
+  },
+  "variant": {
+    "sha256": "f4f793810601d0f840f7d304df37253186a7dc75cef80477d4ed86f914d0c3ef",
+    "label": "Straight sunshade slats"
+  },
+  "simple": false
+}

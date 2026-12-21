@@ -1,0 +1,87 @@
+{
+  "id": "59d",
+  "number": 327,
+  "style": "Woven rebound",
+  "title": "Through the Bed",
+  "action": "Two bare feet press a trampoline into twin hollows and spring back towards a glass roof.",
+  "mechanism": "Advance a tension mesh with two elliptical contact patches. Filter each projected thread by local spacing, alternating the upper yarn at crossings and dimpling the pads between strands.",
+  "risk": "Dense crossings can shimmer as the bed returns. Check the heel outline and the stationary roof through the fine grid.",
+  "poster": 72,
+  "control": "STUDY_CONTROL=1 holds warp and weft spacing at the unloaded projection while the performer keeps the same bounce.",
+  "transfer": "A cat presses a hammock into four little hollows before leaping away.",
+  "sha256": "87461a8e8467032e430881ecac00e58312826c19f81efd0c3b9d7526da51ffec",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Textile",
+    "mood": "Kinetic",
+    "scale": "Intimate",
+    "camera": "Locked",
+    "movement": "Release",
+    "light": "Backlit",
+    "tags": [
+      "trampoline",
+      "gymnast",
+      "elastic fabric",
+      "tension mesh",
+      "weave",
+      "warp and weft",
+      "low angle",
+      "spring",
+      "athletics",
+      "pressure"
+    ],
+    "signature": "The ceiling stays fixed as black threads rush towards the lens in two hollows beneath the landing.",
+    "form": "Pin a 96 by 60 tension mesh at its edges. Enforce two 54 by 131 mm half axes and pull neighbouring knots towards each loaded sole.",
+    "surface": "Alternate warp and weft at crossings and narrow each stretched yarn by the square root of its local extension. Dimple skin into the holes.",
+    "optics": "Place the lens 1198 mm below the bed. Use neighbouring projected coordinates to filter each yarn and soften the roof as contact approaches.",
+    "timing": "Apply the load from frame 44 to 105. Bow the fabric 654 mm at the deepest point and let the unloaded network rebound on its own.",
+    "frame": 72,
+    "check": "The holes under both arches should open while the centre pinches. If the weave crawls, widen the filter with the projected coordinate gradient.",
+    "bypass": "Unloaded thread spacing",
+    "source": "bed.hpp Net::location, Net::warp and weave"
+  },
+  "description": "Seen from below, two bare feet stretch the black mesh of a trampoline into deep hollows.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Feed Film normalised time and include pit.hpp intact for the foam study because it pulls grip.hpp, arms.hpp and schedule.hpp into namespace pit in dependency order.",
+    "start": "bed.hpp:223",
+    "keep": "Keep Net::warp encoding knot coordinates and stretch in each Point for weave to filter the yarns over the already exposed scene.",
+    "change": "Rework athlete and footprint together and update the repeated 123 and 21 offsets in Net::location so knots pull towards the new contacts."
+  },
+  "visual": {
+    "hue": 20.93,
+    "colour": "Orange",
+    "brightness": 44.8,
+    "saturation": 14.0,
+    "palette": [
+      "#839898",
+      "#486063",
+      "#1a262d",
+      "#c5c9b7",
+      "#a26647"
+    ],
+    "motion": 7.908,
+    "place": [
+      0.4545,
+      0.1818
+    ],
+    "path": 82,
+    "near": [
+      "37d",
+      "47a",
+      "37b",
+      "115b",
+      "47c",
+      "42b",
+      "37c",
+      "43c",
+      "48a",
+      "82d"
+    ]
+  },
+  "variant": {
+    "sha256": "b4120debaad23a204a38dd069fe97d09f75f26ada61c3f7d20bb2ec49efbeb8a",
+    "label": "Unloaded thread spacing"
+  },
+  "simple": false
+}

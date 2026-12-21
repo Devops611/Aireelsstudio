@@ -1,0 +1,89 @@
+{
+  "id": "125d",
+  "number": 500,
+  "style": "Electrical contact drawing",
+  "title": "The Last Load",
+  "action": "When the laundrette lights fail, a spark catches on an unseen seal’s whiskers and follows its dive into the drum.",
+  "mechanism": "Branch arcs from the steel rim to a wet, flexing conductor. Trace its tangencies and moving channels in light, then reflect the strongest paths in metal.",
+  "risk": "Keep filaments separate around the eyes and clip the far flipper against the nearer shoulder as the body turns.",
+  "poster": 57,
+  "control": "STUDY_CONTROL=1 bridges opposing points on the rim directly and leaves the hidden swimmer uncharged.",
+  "transfer": "A trolley wire flashes and traces a flock of swifts crossing an empty square.",
+  "sha256": "e9d9016602b98998a2e181e6048004f04dacee9e78a1c2de14f8c9f435e2e81d",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Playful",
+    "scale": "Room",
+    "camera": "Push in",
+    "movement": "Flight",
+    "light": "Emissive",
+    "tags": [
+      "electricity",
+      "lightning",
+      "seal",
+      "whiskers",
+      "invisible",
+      "laundrette",
+      "washing machine",
+      "chrome",
+      "discharge",
+      "arcs",
+      "glow",
+      "filaments"
+    ],
+    "signature": "A fork of light catches on wet whiskers and draws a smiling swimmer out of the dark.",
+    "form": "Sweep a tapered body along a flexing spine. Select nearby contact points for three rim discharges, giving one of them a choice of 14 whisker tips.",
+    "surface": "Interpolate normal crossings for the contour and drift 13 irregular paths along the coat. Share energy where short segments meet to avoid bright beads.",
+    "optics": "Use the hidden mesh as a depth stop for distant strokes. Reflect the strongest arcs in steel by measuring distances from reflected rays to line segments.",
+    "timing": "Dim the room over frames 11 to 23. Charge the face first and the body by frame 42, leaving time for a blink before the dive.",
+    "frame": 57,
+    "check": "Both eyes and the split smile should survive the glow. If the far whiskers disappear into the rim, turn the muzzle towards the lens earlier.",
+    "bypass": "Arcs cross the empty drum",
+    "source": "seal.hpp FilmD::ignite, outline and strokeLight, d.hpp FilmD::reflection"
+  },
+  "description": "Blue sparks outline a whiskered seal beside an open washing machine in a dark laundrette.",
+  "entry": {
+    "main": "studio.cpp:12",
+    "shared": "Keep the hidden mesh out of the geometry that direct leaves for Stage::run to draw, since resolve calls mist with the visible depths already in place.",
+    "start": "d.hpp:258",
+    "keep": "Run ignite before room to isolate the conductor mesh, then let discharge restore its depth before strokeLight blends the arcs at their junctions.",
+    "change": "Restage headPath and skin in seal.hpp around hub and washer, updating nearest because the first two arcs seek whiskers and a flipper before frame 98."
+  },
+  "visual": {
+    "hue": 210.59,
+    "colour": "Blue",
+    "brightness": 14.7,
+    "saturation": 11.2,
+    "palette": [
+      "#0e111a",
+      "#1b2b3f",
+      "#4a6c8b",
+      "#86b7d2",
+      "#464f8b"
+    ],
+    "motion": 9.353,
+    "place": [
+      0.8636,
+      0.7727
+    ],
+    "path": 494,
+    "near": [
+      "110a",
+      "96b",
+      "72c",
+      "01c",
+      "80b",
+      "09a",
+      "55c",
+      "108b",
+      "73d",
+      "125b"
+    ]
+  },
+  "variant": {
+    "sha256": "7f3baba661940f6136ecf4cf5e35decaee12250ae8e1496d8326df760c95ec0f",
+    "label": "Arcs cross the empty drum"
+  },
+  "simple": false
+}

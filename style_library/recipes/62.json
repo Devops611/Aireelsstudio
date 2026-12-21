@@ -1,0 +1,87 @@
+{
+  "id": "11d",
+  "number": 62,
+  "style": "Refracted blue",
+  "title": "The Red Tag",
+  "action": "A freediver takes a red tag from the depth plate, tucks into a turn and kicks back towards the light.",
+  "mechanism": "Refract a dense grid of rays through a moving wave surface and collect the concentrations of light on the suit, seabed and mask. Sample the same light along the camera rays to build shafts in the water.",
+  "risk": "The edge of the plate and the lifted tag overlap during the turn. Watch the gloved fingers as they take the loop.",
+  "poster": 99,
+  "control": "STUDY_CONTROL=1 replaces the refracted light field with a uniform value and removes the shafts.",
+  "transfer": "Follow a glassblower through the coloured light beneath a buckled glass skylight.",
+  "sha256": "c088acad2cf3d4bd821d1e9a42b377c64ea0a61565fb66a1fa9b8af1c0f1306a",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Tense",
+    "scale": "Intimate",
+    "camera": "Follow",
+    "movement": "Gesture",
+    "light": "Underwater",
+    "tags": [
+      "shared surface caustics",
+      "diver",
+      "caustics",
+      "freediving",
+      "ribbon",
+      "water",
+      "light shafts",
+      "fins",
+      "surface light",
+      "deep water"
+    ],
+    "signature": "One pattern of light reaches the descending swimmer and the marker below, even as they move apart.",
+    "form": "Loft the suit through cross sections and solve the arm to a grip target using lengths 0.301 and 0.374.",
+    "surface": "Accumulate refracted rays from the moving surface on a 400 wide grid and sample it across mask, suit and seabed.",
+    "optics": "Integrate the same light field along viewing rays for shafts and tilt toward the surface on ascent.",
+    "timing": "Reach the marker at frame 48, close the thumb by 53, test the loop over 55–60 and carry it clear by 71.",
+    "frame": 48,
+    "check": "Trace one band of light from the moving suit to the stone. The pale thumb should close across the finger pads and lift the loop with the wrist.",
+    "bypass": "Uniform underwater light without shafts",
+    "source": "depth.hpp glove and depth.hpp water"
+  },
+  "description": "A freediver holding a red tag reaches towards the sunlit surface, a broad fin trailing below.",
+  "entry": {
+    "main": "render.cpp:7",
+    "shared": "Keep Lens and Film from lens.hpp for tagged geometry and output, plus aperture.hpp when isolating gild or ringer for their depth blur.",
+    "start": "depth.hpp:65",
+    "keep": "Reuse one Flux grid for head and water so refracted highlights on the mask and the surrounding scene share a clock.",
+    "change": "Rekey path and grip in Pose, updating the pickup in ribbon too because it switches from marker to tip over frames 47 and 48."
+  },
+  "visual": {
+    "hue": 195.77,
+    "colour": "Blue",
+    "brightness": 36.6,
+    "saturation": 44.3,
+    "palette": [
+      "#0f5272",
+      "#072b42",
+      "#1e82ab",
+      "#2eb9e6",
+      "#53f6fb"
+    ],
+    "motion": 9.226,
+    "place": [
+      0.9091,
+      0.3636
+    ],
+    "path": 223,
+    "near": [
+      "13a",
+      "20d",
+      "85c",
+      "119d",
+      "87c",
+      "95a",
+      "90b",
+      "82a",
+      "85a",
+      "11a"
+    ]
+  },
+  "variant": {
+    "sha256": "76d8713e63d559cd1dffe98dc19dbe969aa2d5f3fce628d997f28aca718a32b0",
+    "label": "Uniform underwater light without shafts"
+  },
+  "simple": false
+}

@@ -1,0 +1,94 @@
+{
+  "id": "156b",
+  "number": 622,
+  "style": "Product colourway lineup",
+  "title": "Product colourway lineup",
+  "action": "A midnight blue suitcase turns to reveal mint and coral versions. The three travel handles click up in sequence.",
+  "mechanism": "One product gives way to a shallow fan of identical forms in three finishes. Dark fittings, the width of the reflections and a common contact shadow tie them together.",
+  "risk": "Compare the three handles and count the ribs at the end. All product dimensions must match, the wheels must touch the same sweep and no colour should leak through the lead shell at the start.",
+  "poster": 132,
+  "transfer": "Substitute another product in Luggage::body and use a characteristic working part in place of the telescopic handle.",
+  "sha256": "6685eb94d5be00167cc18f9506be0db83b351d4b24aed0f16fcffbb19078c7df",
+  "collection": "Cinematography",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Elegant",
+    "scale": "Room",
+    "camera": "Pull back",
+    "movement": "Reveal",
+    "light": "Studio",
+    "tags": [
+      "colourways",
+      "product family",
+      "packshot",
+      "suitcase",
+      "product animation",
+      "fluting",
+      "softbox",
+      "catalogue",
+      "luggage",
+      "mint",
+      "coral",
+      "navy"
+    ],
+    "signature": "One product gives way to a shallow fan of identical forms in three finishes. Dark fittings, the width of the reflections and a common contact shadow tie them together.",
+    "form": "Instance one rounded shell with seven moulded ribs and a zip following the corner radius. Seat two telescopic stages in a socket and fit a pair of tyres to each swivelling castor.",
+    "surface": "Swap only the polymer pigment. Match the gloss and rolloff on every raised flute, keep the tyres nearly matte and let a thin strip of white reflect in the metal uprights.",
+    "optics": "Start square to the front so the colours behind stay hidden. Pull back and raise the view as the two outer cases roll into position, leaving headroom for the handles.",
+    "timing": "Turn the centre case first. Let each outer case clear the centre before it rolls forward. Lift the handles left to right with a small recoil at full extension.",
+    "frame": 132,
+    "check": "Compare the three handles and count the ribs at the end. All product dimensions must match, the wheels must touch the same sweep and no colour should leak through the lead shell at the start.",
+    "bypass": "One isolated packshot in a single finish",
+    "source": "main.cpp Motion, Luggage::body, ribbedFace, castor, handles, sweep and showroom with atelier.hpp Model::surface"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep one set of dimensions, one lighting rig and an identical camera scale for every colour.",
+    "change": "Substitute another product in Luggage::body and use a characteristic working part in place of the telescopic handle.",
+    "shared": "Motion gives every instance its floor position, turn, wheel travel and extension and places its shadow on the same surface.",
+    "start": "main.cpp:112",
+    "main": "main.cpp:191"
+  },
+  "buildSha256": "de5e82df819b5118fc965d99d537b52485a588ff0393cd19b3b0269b57ceadf3",
+  "description": "A midnight blue suitcase turns to reveal mint and coral versions. The three travel handles click up in sequence.",
+  "visual": {
+    "hue": 15.03,
+    "colour": "Orange",
+    "brightness": 72.5,
+    "saturation": 13.2,
+    "palette": [
+      "#eceae3",
+      "#84afa0",
+      "#26384e",
+      "#da6949",
+      "#a2523b"
+    ],
+    "motion": 2.188,
+    "place": [
+      0.68,
+      0.04
+    ],
+    "path": 295,
+    "near": [
+      "127b",
+      "156a",
+      "126d",
+      "63b",
+      "154d",
+      "132d",
+      "147d",
+      "148a",
+      "140c",
+      "78c"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "product colorway lineup",
+    "product family",
+    "colour variants",
+    "catalogue packshot",
+    "product range",
+    "studio product photography"
+  ]
+}

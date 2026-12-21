@@ -1,0 +1,87 @@
+{
+  "id": "85b",
+  "number": 205,
+  "style": "Black sand handwriting",
+  "title": "Four Fingers of Magnetite",
+  "action": "Two gusts send sand over a dune, leaving a dark fork that divides again around two exposed rock fins.",
+  "mechanism": "Carry two grades of grains across a tilted grid as resting and rolling layers. Faster removal of the pale grains reveals concentrated black sand and the displaced sand casts fresh shadows.",
+  "risk": "A stain painted from speed alone will vanish behind the front. Check that the first dark strokes stay on the dune.",
+  "poster": 110,
+  "control": "STUDY_CONTROL=1 gives both fractions the same entrainment and deposition rates, keeping the gusts, ripples and buried obstacles.",
+  "transfer": "Trace veins of garnet emerging from pale beach sand as a wave retreats between shells.",
+  "sha256": "a82d861df2cb426b3631dcb6c0f030471214d8b42ee389f56b7c6d313a58aa9d",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Elegant",
+    "scale": "Intimate",
+    "camera": "Follow",
+    "movement": "Flow",
+    "light": "Sunset",
+    "tags": [
+      "black sand",
+      "magnetite",
+      "sand dune",
+      "granular flow",
+      "erosion",
+      "sediment sorting",
+      "ripples",
+      "golden hour",
+      "saltation",
+      "desert"
+    ],
+    "signature": "Dark grains stay behind in branching strokes while a pale rolling front works its way around buried rock.",
+    "form": "Maintain separate resting and rolling masses for two grain types on an 18 mm grid. Include buried fins in the downhill gradient.",
+    "surface": "Start with 12% dark grains by thickness. Entrain them at 7.1% of the pale rate and shade the remaining mixture.",
+    "optics": "Rebuild relief from both layers at every frame. Rake warm light across the raised lips and soften the distant ripples.",
+    "timing": "Move mass between neighbouring cells three times per frame. Start the second gust at frame 23 so it reinforces the original fork.",
+    "check": "At frame 110 look for four spreading tips below the stones. If they reunite immediately, reduce lateral mixing around obstacles.",
+    "bypass": "Equal grain mobility",
+    "source": "slip.hpp Slip::advance, Slip::expose and Slip::sand",
+    "frame": 110
+  },
+  "description": "Two jagged rocks split dark streaks in the rippled golden sand of a dune.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Reuse the Study across increasing frame numbers, but recreate Slip on a backward seek because advance only moves its grain simulation forward.",
+    "start": "slip.hpp:103",
+    "keep": "Carry both grain fractions through the fixed and rolling stores in advance so expose can give sand the composition left behind each moving front.",
+    "change": "Change the two gust windows in advance and the bed in shape, converting ticks to frames with substeps when retiming the wind."
+  },
+  "visual": {
+    "hue": 29.85,
+    "colour": "Orange",
+    "brightness": 46.3,
+    "saturation": 47.8,
+    "palette": [
+      "#de9e45",
+      "#c97934",
+      "#612f21",
+      "#9c512a",
+      "#3c231d"
+    ],
+    "motion": 2.594,
+    "place": [
+      0.3182,
+      0.2727
+    ],
+    "path": 264,
+    "near": [
+      "93a",
+      "84d",
+      "89d",
+      "84a",
+      "85d",
+      "130d",
+      "95b",
+      "40d",
+      "82c",
+      "92c"
+    ]
+  },
+  "variant": {
+    "sha256": "caadcaf32896bd811edfb97425ee87c35fffa50b64730404cb6ac4eef1383e77",
+    "label": "Equal grain mobility"
+  },
+  "simple": false
+}

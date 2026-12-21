@@ -1,0 +1,87 @@
+{
+  "id": "77a",
+  "number": 393,
+  "style": "Translucent candy electronics",
+  "title": "Too Much Spring",
+  "action": "Pressing a violet key sends a rainbow cassette somersaulting out of a tiny player into a waiting palm.",
+  "mechanism": "A red rocker trips a yellow latch below a tinted shell. Two torsion arms impart spin and a spring kick carries the tape into curled fingers.",
+  "risk": "Glare over the pivot can hide the instant the catch releases.",
+  "poster": 43,
+  "control": "STUDY_CONTROL=1 moulds the same tinted shell in opaque plastic.",
+  "transfer": "Follow a pinball through a cherry acrylic ramp and reveal the flipper’s return spring winding beneath it.",
+  "sha256": "d0b4c8c930eafbb7d4d70c13875dfa4630a22ecc36fc2602c03abbab6078f1a6",
+  "collection": "Design",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Pull back",
+    "movement": "Flight",
+    "light": "Transmitted",
+    "tags": [
+      "candy colours",
+      "transparent plastic",
+      "injection moulding",
+      "polycarbonate",
+      "refraction",
+      "cassette",
+      "rocker",
+      "thumb",
+      "spring",
+      "retro electronics"
+    ],
+    "signature": "A clear violet case turns the release mechanism into the most colourful part of the toy.",
+    "form": "Cover a working lever with rounded housings and two clear pivot windows. Blend the receiving hand’s tapered bones and soft pads into a single skin.",
+    "surface": "Render the mechanism separately. Sample it through the shell with a normal offset of 1.6 pixels plus 4.21 times the grazing factor.",
+    "optics": "Keep window tint at 6.1% and let the outer shell reach 35.9% near the silhouette. Catch a hard strip on each radius.",
+    "timing": "Clear the latch over frames 49–57. Wind up for 11 frames, fly for 31 and stagger the closing fingers across the landing.",
+    "frame": 43,
+    "check": "Both silver pins should bracket the red rocker. Reduce glare over the centre until you can trace its path to the yellow catch.",
+    "bypass": "Opaque tinted case",
+    "source": "a.hpp Toy::acrylic, Sunroom::surface and A::shot, catch.hpp Cup::sculpt"
+  },
+  "description": "A finger with a red nail presses a violet key beside a rainbow cassette in a tiny tape player.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Include optics.hpp and hand.hpp before the chosen scene so its Actor inherits the mesh tools, then pass shot a frame index divided by 143.",
+    "start": "a.hpp:197",
+    "keep": "Expose the moving parts before calling Toy::acrylic and keep that frame alive in Sunroom::base so the clear panels can sample what lies behind them.",
+    "change": "Replace cassette and edit the launch path in A::shot, aligning the flight endpoint with catchPalm and its separate curl timing."
+  },
+  "visual": {
+    "hue": 38.42,
+    "colour": "Orange",
+    "brightness": 60.1,
+    "saturation": 43.1,
+    "palette": [
+      "#e8bf54",
+      "#d57d55",
+      "#52578a",
+      "#a1b9ba",
+      "#9768d1"
+    ],
+    "motion": 6.836,
+    "place": [
+      0.4545,
+      0.1364
+    ],
+    "path": 170,
+    "near": [
+      "02c",
+      "87b",
+      "41d",
+      "102c",
+      "11c",
+      "05c",
+      "70d",
+      "73c",
+      "43c",
+      "02b"
+    ]
+  },
+  "variant": {
+    "sha256": "967db5c519cbe6385baa66e9e9cead787aaf78a7c77eeadd55e57f4d51467433",
+    "label": "Opaque tinted case"
+  },
+  "simple": false
+}

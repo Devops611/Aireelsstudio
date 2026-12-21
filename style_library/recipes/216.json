@@ -1,0 +1,86 @@
+{
+  "id": "40d",
+  "number": 216,
+  "style": "Split bamboo thunder",
+  "title": "Two Places to Land",
+  "action": "An acrobat lands on a bamboo pole and steadies herself as the stalk tears in two under her feet.",
+  "mechanism": "Drive the fracture down to the first node and bend the two halves as circular arcs of constant length. Pin each shoe to a different rim and solve both knees from the moving footholds.",
+  "risk": "Watch for sliding shoes or torn fibres appearing ahead of the descending crack.",
+  "poster": 135,
+  "control": "STUDY_CONTROL=1 replaces jointed stems and torn fibres with smooth tubes of constant wall thickness and straight split edges.",
+  "transfer": "A reed thicket buckles in stages under a stampede of giant cranes.",
+  "sha256": "1c7dc8694d01e344ad697d6f2a9b65f5a2bb99f88ec7a1c74a447013abb1a76b",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Tense",
+    "scale": "Landscape",
+    "camera": "Follow",
+    "movement": "Balance",
+    "light": "Sunset",
+    "tags": [
+      "bamboo",
+      "split cane",
+      "internodes",
+      "fibres",
+      "acrobat",
+      "balance",
+      "fracture",
+      "inverse kinematics",
+      "dancer"
+    ],
+    "signature": "Two curling rims carry a dancer’s weight while the split runs down a hollow stem and stops at a swollen joint.",
+    "form": "Use two half cylinders around a 37 mm radius. Vary wall thickness around the circumference and thicken it near each fibrous diaphragm.",
+    "surface": "Map streaks in circumferential distance and stem height. Grow uneven fibres from both broken edges as the tip passes.",
+    "optics": "Place a gold rim light behind the stalk. Frame the first node and the raised hands together once the split opens.",
+    "timing": "Advance the crack 172 mm from frames 72 to 87. Bend each half along a circular arc and attach the ankles before solving the knees.",
+    "frame": 92,
+    "check": "Magnify the split from the ballet slippers to the first bamboo node. The fibres should end there. If the feet skate, derive their position from each half’s rotated top section.",
+    "bypass": "Smooth tubes with square edges",
+    "source": "bamboo.hpp Reed::segment and Reed::section, silk.hpp Dancer::plant and Dancer::legs"
+  },
+  "description": "An acrobat in red balances with one foot on each half of a split bamboo stalk.",
+  "entry": {
+    "main": "main.cpp:8",
+    "shared": "Keep studio.hpp before the selected scene header because its nested headers build the moving subject with Stage and Frame in scope.",
+    "start": "valley.hpp:102",
+    "keep": "Use Reed::segment and Reed::shoe to anchor the feet on the curling rims in Dancer::plant before solving the knees in Dancer::legs.",
+    "change": "Place new supports in Valley::take, retaining reed index −1 for launch and zero for the split unless you change the tests in Reed."
+  },
+  "visual": {
+    "hue": 45.44,
+    "colour": "Gold",
+    "brightness": 54.5,
+    "saturation": 22.9,
+    "palette": [
+      "#4a6e63",
+      "#ebd794",
+      "#86855b",
+      "#662524",
+      "#a83523"
+    ],
+    "motion": 4.847,
+    "place": [
+      0.3182,
+      0.2273
+    ],
+    "path": 266,
+    "near": [
+      "92c",
+      "13b",
+      "120c",
+      "92d",
+      "93a",
+      "84d",
+      "86c",
+      "130b",
+      "05a",
+      "76d"
+    ]
+  },
+  "variant": {
+    "sha256": "f745f7c8176d5bfbd9397d9c0629abe5b5d6ddc9381fead33cc1b4a1c405f68c",
+    "label": "Smooth tubes with square edges"
+  },
+  "simple": false
+}

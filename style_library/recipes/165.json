@@ -1,0 +1,86 @@
+{
+  "id": "24a",
+  "number": 165,
+  "style": "Watercolour backruns",
+  "title": "Rinse Day",
+  "action": "A laundress unwinds a cobalt shirt and pale branching blooms spread from its pressure folds.",
+  "mechanism": "Unwind a gathered fabric grid between the wrists. Route pigment through fibres of varying resistance, retaining a dark scalloped edge wherever clear water advances.",
+  "risk": "Check the shoulder seams as the grips reverse and the pale wash as adjacent patches join.",
+  "poster": 105,
+  "control": "STUDY_CONTROL=1 keeps the wetness field and the wringing motion but suppresses pigment transport.",
+  "transfer": "Raindrops spread over the sail of a fishing boat at sea.",
+  "sha256": "35dd4421b14c7a78e2ca55e4961cd222e5a7e7e6f976911d1584486f617f23d8",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Flow",
+    "light": "Daylight",
+    "tags": [
+      "watercolour",
+      "watercolor",
+      "backruns",
+      "cauliflower edges",
+      "laundry",
+      "blue shirt",
+      "pigment",
+      "cloth",
+      "wringing"
+    ],
+    "signature": "Clear blooms race up the cloth and pool blue pigment around their irregular margins.",
+    "form": "Gather the garment around the line joining the wrists. Reduce its hanging span by 82.9 percent at full compression.",
+    "surface": "Seed six short wet creases on a 251 by 189 grid. Route mobile pigment towards later arrivals and bind a fraction at every step.",
+    "optics": "Hold a pale sky behind the cloth. Sample the wash before lighting each fold so its wet edge stays legible in shadow.",
+    "timing": "Unwind between frames 50 and 75. Stagger the six sources between frames 58 and 78 to let the first marks establish scale.",
+    "frame": 111,
+    "check": "Look for navy tidelines around increasingly pale centres. If they slide across folds, sample the field in fabric coordinates.",
+    "bypass": "Wetness without moving pigment",
+    "source": "laundry.hpp Run and laundry.hpp Wash::wrinkle"
+  },
+  "description": "A woman in a red headscarf stretches out a dark blue shirt with pale branching patches.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Load atelier.hpp before the chosen scene for Stage and the sampling helpers, passing normalised time to draw and frame units to its animation code.",
+    "start": "laundry.hpp:16",
+    "keep": "Keep the ordered pigment transfer in Run and sample solution with the SILK surface coordinates so the stain follows the wrinkles.",
+    "change": "Move the seed triples in Run or reshape shirt, keeping seed rows at least ten cells from the top and bottom because the crease loop writes directly into arrival."
+  },
+  "visual": {
+    "hue": 30.55,
+    "colour": "Orange",
+    "brightness": 66.4,
+    "saturation": 24.8,
+    "palette": [
+      "#bbd7cf",
+      "#e0a565",
+      "#1e3e7b",
+      "#a36d62",
+      "#657c91"
+    ],
+    "motion": 3.04,
+    "place": [
+      0.2273,
+      0.0
+    ],
+    "path": 41,
+    "near": [
+      "35c",
+      "112a",
+      "12d",
+      "30c",
+      "08d",
+      "152b",
+      "129c",
+      "33d",
+      "27a",
+      "35b"
+    ]
+  },
+  "variant": {
+    "sha256": "b80df3a0a639bfcec998564f61b79d9c09b745fe3a4a6e4146a3a2699adb596b",
+    "label": "Wetness without moving pigment"
+  },
+  "simple": true
+}

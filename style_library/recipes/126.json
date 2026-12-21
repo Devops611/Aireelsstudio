@@ -1,0 +1,87 @@
+{
+  "id": "97c",
+  "number": 126,
+  "style": "Time as altitude",
+  "title": "The Waist of the Waltz",
+  "action": "Two skaters draw their blades together, clasp hands and release, pinching their luminous trails into an hourglass.",
+  "mechanism": "Sample the blade contact path three times per frame and raise older sections by elapsed time. Extend a ruled ribbon along the edges and mirror the performance beneath scratched ice.",
+  "risk": "A crossing ribbon can hide the clasp, particularly from the low end of the orbit.",
+  "poster": 130,
+  "control": "STUDY_CONTROL=1 collapses the height of both traces to the rink.",
+  "transfer": "Let the migration of two harbour channels rise above a relief map.",
+  "sha256": "c99724b0a9884aee63d9d99156a48086e2c0b0a906445a865d98a5cbdb7e41cf",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Elegant",
+    "scale": "Room",
+    "camera": "Orbit",
+    "movement": "Turn",
+    "light": "Reflected",
+    "tags": [
+      "time axis",
+      "trajectory",
+      "figure skating",
+      "ice",
+      "pair",
+      "helix",
+      "dance",
+      "ribbons",
+      "reflection",
+      "sports"
+    ],
+    "signature": "Two blade marks climb through the roof of their duet, preserving the narrow instant of contact.",
+    "form": "Evaluate the supporting foot on a shared curve. Offset paired edges along the local side vector by 0.147 m and join adjacent samples.",
+    "surface": "Use a faint sheet with solid bright rims and fine cross ribs. Dim the entire sheet over skin and costume at depth crossings.",
+    "optics": "Orbit down from above the rink. Reflect the actual meshes below a mottled ice plane, fading the return at steep sight lines.",
+    "timing": "Raise the trace 0.0268 m per elapsed frame. Tighten the orbit between frames 14 and 62, then increase angular speed through the clasp.",
+    "frame": 130,
+    "check": "The waist should hang above two separated skaters. If the dancers disappear behind the helix, apply the opacity mask to the rims as well.",
+    "bypass": "Tracks stay on the ice",
+    "source": "rink.hpp Rink::sample, Rink::coil and Rink::layer"
+  },
+  "description": "Two skaters in short flared dresses glide beneath intertwined spirals of red and blue light.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Pass normalised time to the selected Lab subclass and let its constructor call shoot once, including athlete.hpp explicitly if you separate Rink from ranks.hpp.",
+    "start": "rink.hpp:19",
+    "keep": "Drive skater and coil from sample so each rising strip begins at the current blade and keeps the local side vector of its earlier poses.",
+    "change": "Change the radius and turn in sample with their slope and velocity, since the trace edges depend on the tangent even during the tightening orbit."
+  },
+  "visual": {
+    "hue": 204.73,
+    "colour": "Blue",
+    "brightness": 18.6,
+    "saturation": 18.3,
+    "palette": [
+      "#0c192a",
+      "#2c4760",
+      "#44bdd8",
+      "#87696a",
+      "#d85a4d"
+    ],
+    "motion": 8.741,
+    "place": [
+      0.8182,
+      0.7727
+    ],
+    "path": 439,
+    "near": [
+      "128d",
+      "07d",
+      "110d",
+      "108a",
+      "109b",
+      "98d",
+      "106a",
+      "17b",
+      "105a",
+      "80b"
+    ]
+  },
+  "variant": {
+    "sha256": "b80ddcd4185cd7ded8b5d6d51ffb07ade403158cbbe4122f1550d2721a1b71c2",
+    "label": "Tracks stay on the ice"
+  },
+  "simple": false
+}

@@ -1,0 +1,86 @@
+{
+  "id": "42a",
+  "number": 251,
+  "style": "Bobbin lace ballroom",
+  "title": "Caught in the Dip",
+  "action": "A dancer falls back into her partner’s arms and her snagged train opens across the ballroom like a rose window.",
+  "mechanism": "Hold one edge at a brass finial and the other at the waist. Carry paired threads through a billowing cloth surface as the diamond ground comes taut.",
+  "risk": "A creeping pin or a fold cutting through the floor can make the lace read as a painted disc.",
+  "poster": 102,
+  "control": "STUDY_CONTROL=1 lays flat ribbons along the same routes without the paired twists or raised crossings.",
+  "transfer": "Unfurl a wedding parasol as its ornate canopy catches a sudden gust.",
+  "sha256": "f87216422b3ee99d6a1b339ec0454622264dd68c69f5bd977b52435e35c39ffa",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Textile",
+    "mood": "Elegant",
+    "scale": "Room",
+    "camera": "Orbit",
+    "movement": "Unfold",
+    "light": "Studio",
+    "tags": [
+      "bobbin lace",
+      "lace train",
+      "picots",
+      "scalloped edge",
+      "twisted thread",
+      "ballroom",
+      "dance",
+      "rose window",
+      "diamond ground"
+    ],
+    "signature": "Two ivory threads repeatedly trade highlights while the air between them opens into a floral window.",
+    "form": "Start with 12 petals and a ring of 24 diamonds, then lift every route through the same sagging surface between two fixed selvedge points.",
+    "surface": "Wind two five-sided thread sections about the route at 1.17 thread radii. Change the overpass height where the diagonal pairs cross.",
+    "optics": "Keep the openwork sharp against dark distant arches. Aim a cool edge light at the twisted cords and a warmer key across the figures.",
+    "timing": "Let the dip lead the opening by 11 frames. Stretch the transverse scale from 0.322 to 0.907 and give the edge one settling ripple.",
+    "frame": 102,
+    "check": "Check the outer diamonds and tiny picots. Each should catch alternating highlights, with air between the cords where the flat ribbon control reads solid.",
+    "bypass": "Flat untwisted ribbons",
+    "source": "dance.hpp Ground::line, Ground::position and Adagio"
+  },
+  "description": "A dancer in navy leans back in her partner’s arms against a large circle of white floral lace.",
+  "entry": {
+    "main": "studio.cpp:17",
+    "shared": "Keep camera.hpp, craft.hpp, lights.hpp and people.hpp with the selected shot and build all strands before Stage::run rasterises shadows and camera hits.",
+    "start": "dance.hpp:240",
+    "keep": "Feed every motif through Ground::line so both threads twist around one centreline after Ground::position applies the tension.",
+    "change": "Redraw Ground::make and restage playersOnFloor using Adagio::pin and Adagio::snag as the endpoints of the stretched span."
+  },
+  "visual": {
+    "hue": 201.09,
+    "colour": "Blue",
+    "brightness": 38.1,
+    "saturation": 15.8,
+    "palette": [
+      "#1b3546",
+      "#576c76",
+      "#b3b1a5",
+      "#a38060",
+      "#883138"
+    ],
+    "motion": 4.077,
+    "place": [
+      0.8182,
+      0.5455
+    ],
+    "path": 149,
+    "near": [
+      "10b",
+      "64d",
+      "03a",
+      "105a",
+      "37a",
+      "42c",
+      "76c",
+      "37b",
+      "107b",
+      "47d"
+    ]
+  },
+  "variant": {
+    "sha256": "f28c5f0be5ebf6f89865025120160ff458a0e596a64015afe13b10bfa33db3e4",
+    "label": "Flat untwisted ribbons"
+  },
+  "simple": false
+}

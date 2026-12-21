@@ -1,0 +1,90 @@
+{
+  "id": "149b",
+  "number": 594,
+  "style": "Newspaper comic strip",
+  "title": "Newspaper comic strip",
+  "action": "A hound blows a pink bubble in the first panel, nearly disappears behind it in the second and wears it in the third.",
+  "mechanism": "Keep the setup, escalation and punch line visible together. Let the earlier characters glance towards the last panel when its action overtakes theirs.",
+  "risk": "Watch each gutter as the third bubble peaks. No pink should leak into the middle frame and all three stages of the joke should still read in the final image.",
+  "poster": 111,
+  "transfer": "Choose a larger consequence for each repeat and give only the last performer the irreversible result.",
+  "sha256": "4dd5d28071acbcaf966971f7d0d651e81548b520a558447f5105e84b9b1834d7",
+  "collection": "Print",
+  "recipe": {
+    "family": "Print",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Locked",
+    "movement": "Rupture",
+    "light": "Studio",
+    "tags": [
+      "comic strip",
+      "newspaper",
+      "gutter",
+      "panels",
+      "halftone",
+      "newsprint",
+      "bubble gum",
+      "puppy",
+      "visual joke",
+      "spot colour"
+    ],
+    "signature": "Keep the setup, escalation and punch line visible together. Let the earlier characters glance towards the last panel when its action overtakes theirs.",
+    "form": "Give three identical sculpts separate poses behind solid gutter rails. Inflate a closed shell from the muzzle and replace it at impact with a draped surface whose lower edge stretches into drops.",
+    "surface": "Use the paper for highlights and reserve near-black for broad contours. Lay a stationary angled dot screen into the shadow tones of all three sets.",
+    "optics": "Use a long lens across three equally spaced stages, each clipped at its own black rails. Leave a cream border around the strip.",
+    "timing": "Start the bubbles at 9, 34 and 61. Let the last one outgrow the middle one before frame 83, then snap the ears up and drag the sticky hem down.",
+    "frame": 111,
+    "check": "Watch each gutter as the third bubble peaks. No pink should leak into the middle frame and all three stages of the joke should still read in the final image.",
+    "bypass": "One close-up with a continuous action",
+    "source": "main.cpp gutter, pup, gum and Stage::material"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Retain the equal gutters, delayed action and held first two poses.",
+    "change": "Choose a larger consequence for each repeat and give only the last performer the irreversible result.",
+    "shared": "One pup rig is posed three times on a common page with independent action clocks.",
+    "start": "main.cpp:82",
+    "main": "main.cpp:157"
+  },
+  "buildSha256": "1b6e4c21131d670d497c789c18498441badb93bad07f1f72fb3707d603be2610",
+  "description": "A hound blows a pink bubble in the first panel, nearly disappears behind it in the second and wears it in the third.",
+  "visual": {
+    "hue": 33.39,
+    "colour": "Orange",
+    "brightness": 65.9,
+    "saturation": 34.9,
+    "palette": [
+      "#e4a457",
+      "#efe8ce",
+      "#7a5748",
+      "#70bcaf",
+      "#de6086"
+    ],
+    "motion": 1.097,
+    "place": [
+      0.28,
+      0.04
+    ],
+    "path": 176,
+    "near": [
+      "145d",
+      "140a",
+      "128c",
+      "140b",
+      "26c",
+      "52d",
+      "156c",
+      "28d",
+      "135d",
+      "155d"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "Sunday funnies",
+    "three panel gag",
+    "newspaper cartoon",
+    "comic strip animation"
+  ]
+}

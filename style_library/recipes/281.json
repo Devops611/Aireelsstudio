@@ -1,0 +1,86 @@
+{
+  "id": "73a",
+  "number": 281,
+  "style": "Magnetic flip signs",
+  "title": "Either Way",
+  "action": "A cyclist finds the arrow pointing both ways and knocks the last cluster into line.",
+  "mechanism": "Sink two-faced discs on diagonal spindles in a dark box. Sweep a reset and a write pulse across the array, holding the old tip on its yellow side until the knock.",
+  "risk": "The late pins can read as an ordinary redraw if the double arrow never fits inside the frame.",
+  "poster": 65,
+  "control": "STUDY_CONTROL=1 switches flat square tiles instantly at their local signal time.",
+  "transfer": "Fill a market clock with turning discs that settle into a portrait at noon.",
+  "sha256": "ef409a36082e31011cb03c8919193551c445aa84df71ca7d112321a45dbeda02",
+  "collection": "Design",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Mischievous",
+    "scale": "Street",
+    "camera": "Push in",
+    "movement": "Impact",
+    "light": "Daylight",
+    "tags": [
+      "flip-dot",
+      "magnetic display",
+      "flipping discs",
+      "arrow",
+      "bicycle",
+      "courier",
+      "electromechanical",
+      "sign",
+      "dot matrix"
+    ],
+    "signature": "A misplaced direction survives the first clattering wave and disappears only when the frame shakes.",
+    "form": "Space the spindles by 0.117 units. Give each disc a radius of 0.0541, an eccentric diagonal pivot and a dark cylindrical edge.",
+    "surface": "Bind black and yellow to opposite faces so that edge-on vanes expose pins and slots. Light them from upper left.",
+    "optics": "Start wide enough to count both arrowheads. Drive obliquely into the stalled cluster for the tap and let the far edge soften.",
+    "timing": "Sweep 0.58 frame per column in small uneven groups. Let a blocked patch begin one frame after contact with the frame.",
+    "frame": 92,
+    "check": "The left tip should show brass pins, slivers and full circles at once. A uniform fade usually means both faces share the same normal.",
+    "bypass": "Instant square tiles",
+    "source": "a.hpp Depot::sign and Depot::courier"
+  },
+  "description": "A helmeted cyclist faces a huge sign where dots of yellow light form a double-headed arrow.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include optics.hpp before the shot headers, passing normalised time to shot and preserving triangle order wherever patchUV reconstructs grid coordinates.",
+    "start": "a.hpp:17",
+    "keep": "Keep the two snap pulses in Depot::sign so shared pixels flip through black before the new symbol appears on the reverse face.",
+    "change": "Redraw arrow and the stuck region in sign, lining up the frame vibration and the delayed turn with the hit target in courier."
+  },
+  "visual": {
+    "hue": 53.68,
+    "colour": "Gold",
+    "brightness": 31.4,
+    "saturation": 17.8,
+    "palette": [
+      "#25302f",
+      "#715941",
+      "#5c7f79",
+      "#cdc211",
+      "#97832d"
+    ],
+    "motion": 11.814,
+    "place": [
+      0.5455,
+      0.5455
+    ],
+    "path": 210,
+    "near": [
+      "151b",
+      "72b",
+      "76a",
+      "21c",
+      "76d",
+      "79c",
+      "134b",
+      "117a",
+      "70d",
+      "73c"
+    ]
+  },
+  "variant": {
+    "sha256": "5db2b439805f965d7782c10f81bcaf77c2071308ae3c23dc3cbf4720b4dc309b",
+    "label": "Instant square tiles"
+  },
+  "simple": false
+}

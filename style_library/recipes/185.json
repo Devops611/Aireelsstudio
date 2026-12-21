@@ -1,0 +1,88 @@
+{
+  "id": "114c",
+  "number": 185,
+  "style": "Weather through a pocket",
+  "title": "Windproof",
+  "action": "A cyclist folds a thunderstorm into her raincoat and rides off trailing a loose fork of lightning.",
+  "mechanism": "Project a second sky through the stitched opening. Join a tapered funnel to its miniature continuation at the same point on the welt and trap the last fork under the flap.",
+  "risk": "The glove must stay on the raised flap without masking the windmill. Verify the join at the lower left corner as the coat moves.",
+  "poster": 58,
+  "control": "STUDY_CONTROL=1 keeps an ordinary lined pocket and lets the weather disperse above the road.",
+  "transfer": "A conductor opens a ticket wallet to let a full train disappear into a distant valley.",
+  "sha256": "9976f961afaa31952ae56152dbbd5a6948f2956cda21ee9dd59bfdc4c7fe0c38",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Flow",
+    "light": "Overcast",
+    "tags": [
+      "pocket",
+      "storm",
+      "portal",
+      "miniature sky",
+      "windmill",
+      "raincoat",
+      "bicycle",
+      "cycling",
+      "lightning",
+      "rain",
+      "funnel"
+    ],
+    "signature": "A storm shrinks to the width of a stitch and swells back out above a windmill inside the coat.",
+    "form": "Attach the flap and gloved fingertips to one hinge. Use a rounded opening with half extents of 0.174 and 0.099 units.",
+    "surface": "Wrap 168 lobes around a narrowing curved path. Start the smaller cloud and the branching discharge at the same point in the stitched border.",
+    "optics": "Project the opening in 84 segments. Replace only samples behind its plane, preserving the glove and flap as real foreground occluders.",
+    "timing": "Lift the flap from frames 37 to 56. Bring the funnel to the seam by 61 and close on the last branch from 106 to 117.",
+    "frame": 82,
+    "check": "Follow the bolt through the left seam to the houses. If the second sky covers the glove, compare depths against the moving opening plane.",
+    "bypass": "Ordinary pocket lining",
+    "source": "c.hpp gale::weather and gale::interior, loom.hpp Stage::entryPlane for the foreground test"
+  },
+  "description": "A cyclist looks back at a windmill on her yellow raincoat as a dark cloud trails behind her.",
+  "entry": {
+    "main": "main.cpp:20",
+    "shared": "Keep each scene paired with its sky, shade and finish functions, since light.hpp dispatches by id and Stage::run calls the selected finish after resolve.",
+    "start": "c.hpp:454",
+    "keep": "Keep apertureMask and entryPlane together in interior so objects in front of the pocket can occlude the world inside.",
+    "change": "Restage weather and interior around mouth in the coordinates of Ride::L, since the camera closes in on the moving pocket."
+  },
+  "visual": {
+    "hue": 46.25,
+    "colour": "Gold",
+    "brightness": 54.2,
+    "saturation": 23.0,
+    "palette": [
+      "#8093a1",
+      "#aba87b",
+      "#6b80be",
+      "#383950",
+      "#ccab36"
+    ],
+    "motion": 14.786,
+    "place": [
+      0.2727,
+      0.4091
+    ],
+    "path": 290,
+    "near": [
+      "12b",
+      "66c",
+      "117a",
+      "57d",
+      "111b",
+      "114a",
+      "49d",
+      "64a",
+      "63a",
+      "49a"
+    ]
+  },
+  "variant": {
+    "sha256": "4685f385b5dcef676d133fc6b3c7c140cda673bea48431f3c8fadbb4f27f2746",
+    "label": "Ordinary pocket lining"
+  },
+  "simple": false
+}

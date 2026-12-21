@@ -1,0 +1,86 @@
+{
+  "id": "51c",
+  "number": 96,
+  "style": "Burning back projection",
+  "title": "Keep the Meter Running",
+  "action": "A taxi driver wrestles the wheel as the avenue behind him sticks in the projector and burns away.",
+  "mechanism": "Photograph a second three-dimensional set onto a bowed screen. Arrest that camera, let blisters eat through its emulsion and reflect the evolving light in the chrome and bonnet.",
+  "risk": "An overexposed cheek or an isolated white patch on the glass can give the trick away too early.",
+  "poster": 91,
+  "control": "STUDY_CONTROL=1 keeps the projector running through the same driving performance.",
+  "transfer": "A rocking railway carriage keeps lurching after its projected snowstorm melts.",
+  "sha256": "0d8b2e90e7420fa2d5405fd35da975a7f43a254f017b449bacf266d2a47a7c1b",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Locked",
+    "movement": "Rupture",
+    "light": "Backlit",
+    "tags": [
+      "rear projection",
+      "burning film",
+      "film gate",
+      "taxi",
+      "driver",
+      "neon",
+      "chrome",
+      "emulsion",
+      "cinema"
+    ],
+    "signature": "A travelling street sticks, blisters and floods the painted bonnet with light while the driver carries on.",
+    "form": "Build the cab and street as separate sets. Photograph the street at three quarters of output width and map it onto a concave screen.",
+    "surface": "Displace three expanding blister fronts with noise fixed to the film. Lead each clear hole with red reduction and a charred curl.",
+    "optics": "Read the same changing projection through the windows and along reflected view vectors on chrome. Average twelve screen samples for coloured rim light.",
+    "timing": "Stop travel at frame 62. Leave ten frames of still projection before the first blister and keep both hands turning the wheel throughout.",
+    "frame": 91,
+    "check": "The red fringe should surround a clear hole behind the pillar and its light should run across the bonnet. Check that both sample the same gate.",
+    "bypass": "Continuous film transport",
+    "source": "projection.hpp Gate::burn, cab and shot"
+  },
+  "description": "A moustached driver grips the wheel of a yellow taxi as an orange flare lights the rear window.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Include people.hpp before the shot headers to bring in theatre.hpp and keep Stage at 2× sampling because the floor reflection indexes half-resolution pixels.",
+    "start": "projection.hpp:214",
+    "keep": "Feed the screen, reflected rays and rim field from the same Gate::read samples so Gate::burn changes all three together.",
+    "change": "Replace the street inside Gate and the action in pilot, using the clamped time only for the projected scene so the foreground keeps moving."
+  },
+  "visual": {
+    "hue": 31.01,
+    "colour": "Orange",
+    "brightness": 46.0,
+    "saturation": 32.8,
+    "palette": [
+      "#363a44",
+      "#d59231",
+      "#875b4a",
+      "#d2c8b7",
+      "#c23e27"
+    ],
+    "motion": 4.411,
+    "place": [
+      0.4091,
+      0.3182
+    ],
+    "path": 190,
+    "near": [
+      "90a",
+      "19d",
+      "07c",
+      "90d",
+      "57c",
+      "60d",
+      "58c",
+      "60a",
+      "154b",
+      "146a"
+    ]
+  },
+  "variant": {
+    "sha256": "5be15ff0a8d0a9bb9a552f5fb201f50a7b6512e5f114ead28b51fd5e77528f8d",
+    "label": "Continuous film transport"
+  },
+  "simple": false
+}

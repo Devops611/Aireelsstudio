@@ -1,0 +1,88 @@
+{
+  "id": "62a",
+  "number": 390,
+  "style": "Blister mosaic",
+  "title": "The Thirty-Six Pockets",
+  "action": "A cook presses one blister flat, its neighbour swells and the whole round of bread puffs up over the griddle.",
+  "mechanism": "Open seams between 36 cells when local strain rises. Move toasted patches and seeds with the stretching surface as neighbouring air spaces unite into a single cap.",
+  "risk": "Look for lost contact beneath the tongs and stretched markings near the rim of the inflated bread.",
+  "poster": 106,
+  "control": "STUDY_CONTROL=1 seals the passages between cells while preserving the squeeze and the camera move.",
+  "transfer": "Trace a puncture through the connected air bladders of a rescue raft.",
+  "sha256": "f1c0d145247d95ef9356fae1b1e6ccf6a2ed30f12a52596f61590944f1834e9e",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Awe",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Growth",
+    "light": "Backlit",
+    "tags": [
+      "bread",
+      "flatbread",
+      "pita",
+      "steam",
+      "inflation",
+      "macro food",
+      "cooking",
+      "griddle",
+      "blisters",
+      "tongs",
+      "toasting"
+    ],
+    "signature": "One pressed blister feeds its neighbour before the smaller blisters lift into a single dome.",
+    "form": "Connect 36 irregular cells across seams shorter than 36.6 mm. Send the displaced charge to one neighbour before strain starts opening other seams.",
+    "surface": "Bake the contact marks in material coordinates. Bend radial lines through 1.36 radians as the cap fills so the edge pattern stays compact.",
+    "optics": "Orbit from a 68 mm to a 62 mm view. Keep the griddle dark and let a warm rear source rake the relief.",
+    "timing": "Compress from frames 24 to 41, then withdraw the tongs. Wait until most cells communicate before the large envelope reaches its full height.",
+    "frame": 106,
+    "check": "At frame 106, compare the one intact dome with the separate bumps in the control. Anchor any sliding seeds to the same deformed material coordinates.",
+    "bypass": "All intercell passages sealed",
+    "source": "pocket.hpp Membrane::shape, Membrane::material and Tawa::puff"
+  },
+  "description": "A round flatbread speckled with seeds and dark brown blisters puffs into a dome on a griddle.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep kitchen::Counter and its Lens in millimetres, using Counter::f for frame cues and setting the camera before constructing any pass that caches the view.",
+    "start": "pocket.hpp:14",
+    "keep": "Preserve the transfer through neighbours and the separate shape and material maps so the baked pattern stays attached as cells merge.",
+    "change": "Place the first two cells in Membrane by hand and position tongs from mark because charge always moves from cell 0 to cell 1 first."
+  },
+  "visual": {
+    "hue": 26.31,
+    "colour": "Orange",
+    "brightness": 29.8,
+    "saturation": 24.4,
+    "palette": [
+      "#532b23",
+      "#241518",
+      "#86471f",
+      "#8e6c4c",
+      "#c49859"
+    ],
+    "motion": 4.694,
+    "place": [
+      0.3182,
+      0.7727
+    ],
+    "path": 354,
+    "near": [
+      "62c",
+      "02a",
+      "105d",
+      "15a",
+      "78d",
+      "02d",
+      "17d",
+      "07a",
+      "102d",
+      "99d"
+    ]
+  },
+  "variant": {
+    "sha256": "f702b87213c52cc6f0549981be98a691a31fbaa2c96ac49b9925118b578e85f3",
+    "label": "All intercell passages sealed"
+  },
+  "simple": false
+}

@@ -1,0 +1,89 @@
+{
+  "id": "157d",
+  "number": 628,
+  "style": "Long-shadow graphics",
+  "title": "Long-shadow graphics",
+  "action": "As the light drops, a red chess pawn casts a long blue shadow. Five points open into a queen’s crown.",
+  "mechanism": "Tie a small, bright object to an oversized diagonal shadow. Reserve the strongest detail for the far end of that shadow, where an unexpected second image comes into focus.",
+  "risk": "Cover the red object at the last frame and count five distinct finials. Check that the dark shape remains joined to the foot as the angle of the light changes.",
+  "poster": 126,
+  "transfer": "Replace both radial profiles and size the terminal detail so it fits the first object’s transverse span.",
+  "sha256": "f6e9dcc27577f79090251df3c88f0483d2276776bee89c5755659f8a58f0d089",
+  "collection": "Graphics",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Pull back",
+    "movement": "Reveal",
+    "light": "Daylight",
+    "tags": [
+      "hard shadow",
+      "chess",
+      "graphic design",
+      "anamorphic sculpture",
+      "promotion",
+      "silhouette",
+      "queen",
+      "pawn",
+      "negative space"
+    ],
+    "signature": "Tie a small, bright object to an oversized diagonal shadow. Reserve the strongest detail for the far end of that shadow, where an unexpected second image comes into focus.",
+    "form": "Intersect two silhouettes along different viewing directions. Run five tapered shafts from a narrow crossbar in the foot, ending each at the centre of its own bead.",
+    "surface": "Use a faint rolled highlight on the red object. Keep its cast shadow a single uninterrupted navy against pale aqua.",
+    "optics": "Look straight down and pull back as the sun lowers. Let the composition tilt until the crown clears the top edge with room to spare.",
+    "timing": "Show the pawn alone with a short shadow. As the light lowers, fan the five shafts out between frames 68 and 88 and hold the complete crown for a second.",
+    "frame": 126,
+    "check": "Cover the red object at the last frame and count five distinct finials. Check that the dark shape remains joined to the foot as the angle of the light changes.",
+    "bypass": "Ordinary pawn with a short contact shadow",
+    "source": "main.cpp Slice builds paired sections of the casting volume. Projection::run clips the cells above the receiver and casts them at the animated sun angle."
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep one fixed cross axis for both silhouettes and a shadow ridge that meets the foot of the visible object.",
+    "change": "Replace both radial profiles and size the terminal detail so it fits the first object’s transverse span.",
+    "shared": "The span unions drive the camera intersections and the sun projection of the same solid.",
+    "start": "main.cpp:41",
+    "main": "main.cpp:148"
+  },
+  "buildSha256": "6f502252186a7329f86e1d0c0680bc4083122999b81fd70ce4da18264a746b1e",
+  "description": "As the light drops, a red chess pawn casts a long blue shadow. Five points open into a queen’s crown.",
+  "visual": {
+    "hue": 181.41,
+    "colour": "Teal",
+    "brightness": 77.6,
+    "saturation": 18.6,
+    "palette": [
+      "#cbebea",
+      "#143761",
+      "#ec3140",
+      "#7695a9",
+      "#b85f70"
+    ],
+    "motion": 0.649,
+    "place": [
+      0.88,
+      0.04
+    ],
+    "path": 626,
+    "near": [
+      "154d",
+      "155a",
+      "155c",
+      "156d",
+      "135a",
+      "131c",
+      "67d",
+      "131b",
+      "135d",
+      "132a"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "long shadow design",
+    "hard-edged cast shadow",
+    "graphic chess transformation",
+    "two-colour silhouette"
+  ]
+}

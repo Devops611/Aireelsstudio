@@ -1,0 +1,84 @@
+{
+  "id": "04b",
+  "number": 19,
+  "style": "Folded brass automata",
+  "title": "The Pin Thief",
+  "action": "A clockwork magpie grips a gold pin, hoists the entire pincushion and drops it in alarm.",
+  "mechanism": "Fold the flight feathers over raised quills, bolt a contracting brass iris into the cheek and tarnish the hammered sheet in local coordinates. Reflect the workshop lights across each moving facet.",
+  "risk": "The lower mandible has to clear the shaft at release. Watch the gap between the raised wing and the eye.",
+  "poster": 80,
+  "control": "Set STUDY_CONTROL=1 to replace the workshop reflections with a constant and remove the tarnish.",
+  "transfer": "A row of miniature trumpeters turns to greet a late conductor.",
+  "sha256": "2f3cc85b0b927f5238655796a646aa6bb664fdb2945e4ca8f88b06916a923163",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Puppetry",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Locked",
+    "movement": "Release",
+    "light": "Studio",
+    "tags": [
+      "brass",
+      "clockwork",
+      "automaton",
+      "magpie",
+      "pincushion",
+      "metal",
+      "gears"
+    ],
+    "signature": "Bent metal feathers split a broad workshop reflection into moving slivers.",
+    "form": "Fold the feathers around raised quills. Share the grip point between the pin and the beak until frame 105, then separate their paths.",
+    "surface": "Anchor tarnish to each plate and recess slotted bolt heads inside contrasting rings.",
+    "optics": "Reflect warm windows and cool strips across the chest to expose the turn of each facet.",
+    "timing": "Lift over frames 68–81. Let the spring give at 101, release into free fall at 106 and squash against the bench at 116.",
+    "frame": 84,
+    "check": "Check that neighbouring feather faces alternate bright and dark. Restore directional reflections if the fan reads as one sheet.",
+    "bypass": "Constant reflection without tarnish",
+    "source": "pinch.hpp feather and Move"
+  },
+  "description": "A clockwork magpie with exposed brass cogs holds a red pincushion by a pin in its beak.",
+  "entry": {
+    "main": "studio.cpp:15",
+    "shared": "Keep Stage::run and light.hpp for the two raster passes and material shading, including burnish.hpp and crumb.hpp even if you isolate a single scene.",
+    "start": "pinch.hpp:122",
+    "keep": "Keep feather passing the unrotated sheet point into Vertex so lathe::metal can shade local wear as the plate turns.",
+    "change": "Replace the grip action in Move and build new parts in bird, coupling tip to pin through letGo before animating them independently."
+  },
+  "visual": {
+    "hue": 20.02,
+    "colour": "Orange",
+    "brightness": 24.8,
+    "saturation": 21.3,
+    "palette": [
+      "#252a2b",
+      "#533424",
+      "#843523",
+      "#956a39",
+      "#4b6c87"
+    ],
+    "motion": 2.709,
+    "place": [
+      0.0909,
+      0.9091
+    ],
+    "path": 317,
+    "near": [
+      "39a",
+      "46c",
+      "04d",
+      "46b",
+      "36a",
+      "133d",
+      "04a",
+      "04c",
+      "03d",
+      "78d"
+    ]
+  },
+  "variant": {
+    "sha256": "c1231a0b3a76b4a1cd645264b2eec54d402183477777b860813dcff641b0319d",
+    "label": "Constant reflection without tarnish"
+  },
+  "simple": false
+}

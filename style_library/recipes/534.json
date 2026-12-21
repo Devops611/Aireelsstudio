@@ -1,0 +1,95 @@
+{
+  "id": "134b",
+  "number": 534,
+  "style": "One-bit ordered dithering",
+  "title": "One-bit ordered dithering",
+  "action": "A lighthouse sweeps a row of puffins. Two duck in time and the third waits until the beam catches its face.",
+  "mechanism": "Every dot is ivory or midnight. An eight by eight threshold screen turns the rotating shaft of light into a procession of increasingly dense chequers.",
+  "risk": "Step through the lit cheeks. Eyes should survive the brightest pass and the chequer pattern should stay still as the cone moves through it.",
+  "poster": 40,
+  "transfer": "Replace the birds and tower with contrasting silhouettes, then stagger their responses along the new path of the light.",
+  "sha256": "4e6cecd995d82f9b85dd0483bce2ec36780a7dd09e3d135746f91fbb070e5e80",
+  "collection": "Graphics",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Mischievous",
+    "scale": "Landscape",
+    "camera": "Locked",
+    "movement": "Gesture",
+    "light": "Night",
+    "tags": [
+      "one bit",
+      "Bayer matrix",
+      "puffins",
+      "seabirds",
+      "lighthouse",
+      "beam",
+      "two inks",
+      "pixel art",
+      "fog",
+      "dither"
+    ],
+    "signature": "Every dot is ivory or midnight. An eight by eight threshold screen turns the rotating shaft of light into a procession of increasingly dense chequers.",
+    "form": "Build a tapered tower on the far side of a water plane. Give each bird a pivoting body, planted toes, an independent head and a banded horn bill.",
+    "surface": "Light the solid forms in greyscale. Average each group of four samples, compare it with a fixed Bayer threshold and print a single two-pixel square in one ink.",
+    "optics": "Intersect the camera ray with a rotating cone in the mist and stop the integral at the nearest surface. Reserve the darkest ink for eyes and mantle feathers.",
+    "timing": "Set the first two crouches just ahead of the passing light. Give the last bird an extra half beat upright in the glare before it tucks its head.",
+    "frame": 40,
+    "check": "Step through the lit cheeks. Eyes should survive the brightest pass and the chequer pattern should stay still as the cone moves through it.",
+    "bypass": "Continuous grey shading in the mist",
+    "source": "main.cpp Beacon::fog, Picture::auk, tower, rock and frame"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the fixed dot pitch, the two contrasting inks and a travelling light that draws a luminous shape in the air.",
+    "change": "Replace the birds and tower with contrasting silhouettes, then stagger their responses along the new path of the light.",
+    "shared": "Beacon supplies a single cone for surface illumination, the mist integral and the reflection on the water.",
+    "start": "main.cpp:140",
+    "main": "main.cpp:332"
+  },
+  "buildSha256": "8b59f2d3f98b08d0906dc99879fa301f2661d5a4db71741b64a88c133c7735e6",
+  "description": "A lighthouse sweeps a row of puffins. Two duck in time and the third waits until the beam catches its face.",
+  "visual": {
+    "hue": 366.99,
+    "colour": "Neutral",
+    "brightness": 29.1,
+    "saturation": 3.7,
+    "palette": [
+      "#0c131a",
+      "#444949",
+      "#747771",
+      "#a2a398",
+      "#21272b"
+    ],
+    "motion": 1.689,
+    "place": [
+      0.68,
+      0.88
+    ],
+    "path": 458,
+    "near": [
+      "134a",
+      "143a",
+      "134d",
+      "15c",
+      "141d",
+      "73a",
+      "151c",
+      "66d",
+      "87d",
+      "151b"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "black and white pixel art",
+    "dithering",
+    "1 bit",
+    "dithered",
+    "1-bit",
+    "Bayer dither",
+    "monochrome pixel art",
+    "two-colour bitmap",
+    "ordered dither"
+  ]
+}

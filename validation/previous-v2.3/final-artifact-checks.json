@@ -1,0 +1,44 @@
+{
+  "release": "2.3.0",
+  "result": "passed",
+  "verified_with_final_frozen_code": true,
+  "source_files_still_match_full_suite": 121,
+  "outputs": [
+    {
+      "target_seconds": 17,
+      "pacing_mode": "exact",
+      "actual_frames": 510,
+      "duration": 17.0,
+      "scene_count": 1,
+      "complete_receipt_accepted": true,
+      "current_video_audio_checks_passed": true
+    },
+    {
+      "target_seconds": 17,
+      "pacing_mode": "natural",
+      "actual_frames": 249,
+      "duration": 8.3,
+      "scene_count": 1,
+      "complete_receipt_accepted": true,
+      "current_video_audio_checks_passed": true
+    },
+    {
+      "target_seconds": 240,
+      "pacing_mode": "exact",
+      "actual_frames": 7200,
+      "duration": 240.0,
+      "scene_count": 11,
+      "complete_receipt_accepted": true,
+      "current_video_audio_checks_passed": true
+    },
+    {
+      "target_seconds": 240,
+      "pacing_mode": "natural",
+      "actual_frames": 4610,
+      "duration": 153.66666666666666,
+      "scene_count": 11,
+      "complete_receipt_accepted": true,
+      "current_video_audio_checks_passed": true
+    }
+  ]
+}

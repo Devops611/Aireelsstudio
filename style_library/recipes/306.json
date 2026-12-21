@@ -1,0 +1,87 @@
+{
+  "id": "59a",
+  "number": 306,
+  "style": "Sliding clay",
+  "title": "Inside by a Thread",
+  "action": "A tennis shoe slides up to the tramline beside a bouncing ball, then lifts to reveal a herringbone print.",
+  "mechanism": "Shear a loose granular height field under the sole. Push two berms to the edges, give grit ballistic arcs and use the actual tread function for the pressure cut.",
+  "risk": "Look for the toe creeping through the white and grit crawling after it comes to rest.",
+  "poster": 67,
+  "control": "STUDY_CONTROL=1 keeps the ball, shoe and flying particles while leaving the clay height field undisturbed.",
+  "transfer": "A rubber stamp presses a crest into a flour-dusted loaf.",
+  "sha256": "abbcf7283289fdcb8fe6e18e553e7870692743844f145dd70e768821dd8a8f26",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Kinetic",
+    "scale": "Macro",
+    "camera": "Follow",
+    "movement": "Impact",
+    "light": "Daylight",
+    "tags": [
+      "tennis",
+      "red clay",
+      "herringbone",
+      "footprint",
+      "granular material",
+      "track",
+      "athletics",
+      "slow motion",
+      "grit",
+      "sports photography"
+    ],
+    "signature": "The amber spray leaves two narrow ridges and light rakes a herringbone hollow as the heel comes up.",
+    "form": "Sample a rocker profile at 17 stations. Cut a 13.5 mm repeating herringbone into the sole and press the same function into a ground mesh.",
+    "surface": "Thin the loose layer by 2.3 mm under a sweep. Mask the white with displaced material, then freeze each grain after its second ballistic arc.",
+    "optics": "Keep the lens 86 mm above the tracking target during the slide. Rise 463 mm on departure to expose the full tread under sidelight.",
+    "timing": "Slow the sole quadratically to frame 83. Start lifting around a fixed toe at frame 94, then peel the whole shoe away.",
+    "frame": 121,
+    "check": "The print should be sharp beneath the lifted toe and taper towards the heel. If it swims, retain the last planted transform when lifting.",
+    "bypass": "Loose grit over an unchanged court",
+    "source": "clay.hpp Bed::deformation and step, trainer.hpp rubber"
+  },
+  "description": "A blue and white tennis shoe kicks up red clay beside a yellow ball near the tramline.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Feed Film normalised time and include pit.hpp intact for the foam study because it pulls grip.hpp, arms.hpp and schedule.hpp into namespace pit in dependency order.",
+    "start": "clay.hpp:10",
+    "keep": "Use footwear::rubber in both shoe and Bed::deformation to keep each tread ridge aligned with its dent through the slide.",
+    "change": "Edit slide and step together, leaving slide stationary during the toe pivot since Bed uses its final position for the print."
+  },
+  "visual": {
+    "hue": 19.83,
+    "colour": "Orange",
+    "brightness": 39.2,
+    "saturation": 34.2,
+    "palette": [
+      "#b74f21",
+      "#385543",
+      "#c1a885",
+      "#6f4c31",
+      "#111e3f"
+    ],
+    "motion": 5.947,
+    "place": [
+      0.2727,
+      0.7273
+    ],
+    "path": 370,
+    "near": [
+      "62d",
+      "11c",
+      "07a",
+      "56b",
+      "02c",
+      "02d",
+      "44d",
+      "05c",
+      "93d",
+      "62c"
+    ]
+  },
+  "variant": {
+    "sha256": "f17dee22b73edee4bc295390c591f8fc97159d536a42be3277a44612fd653fd4",
+    "label": "Loose grit over an unchanged court"
+  },
+  "simple": true
+}

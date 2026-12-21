@@ -1,0 +1,97 @@
+{
+  "id": "48c",
+  "number": 433,
+  "style": "1930s rubber hose animation",
+  "title": "A Bushel of Bounce",
+  "action": "A kangaroo clears the hedge, snags his tail in a fork and springs back under three apples falling into his hat.",
+  "mechanism": "Loft an unbroken dark sleeve around each reversing cubic curve. Plant the tail in the branch, bend the glove cuffs into the tangent and sculpt a wedge out of each pupil.",
+  "risk": "Look for a readable gap between the taut tail and the kicking shoe before the recoil.",
+  "poster": 63,
+  "control": "STUDY_CONTROL=1 swaps each flexible sleeve for two straight segments meeting at an articulated joint.",
+  "transfer": "Stage a moonlit tug of war between an accordion player and his own suspenders.",
+  "sha256": "68b2a44f403d0e2d6c42a84414f775440f7fb67fe48a51041e1d010a48cac64b",
+  "collection": "Animation",
+  "recipe": {
+    "family": "Puppetry",
+    "mood": "Mischievous",
+    "scale": "Landscape",
+    "camera": "Follow",
+    "movement": "Release",
+    "light": "Daylight",
+    "tags": [
+      "rubber hose",
+      "rubberhose cartoons",
+      "early sound cartoons",
+      "pie eyes",
+      "white gloves",
+      "black and white",
+      "kangaroo",
+      "apples",
+      "orchard",
+      "bowler hat"
+    ],
+    "signature": "Unbroken black curves reverse direction on the beat while the gloves and shoes hang a fraction behind.",
+    "form": "Loft sleeves along 29 segments with a transported frame. Aim two independent handles in opposite directions and pin both ends to the acting pose.",
+    "surface": "Take a wedge out of the black eyes. Use pale cuffs as stops between a glossy black sleeve and a many-fingered glove.",
+    "optics": "Expose a silver orchard behind the performer, darken the nearby silhouettes and add a little warm printable grain.",
+    "timing": "Play on twos with a 24-frame pulse. Keep the tail caught through the reversal at frame 73 and then let it curl.",
+    "frame": 63,
+    "check": "Check both wrists against the sky and trace each S bend. More handle travel should eliminate the hinged elbows visible in the control.",
+    "bypass": "Jointed sleeves and shins",
+    "source": "bounce.hpp orchard::pipe and orchard::bounce"
+  },
+  "classic": {
+    "tradition": "1930s rubber hose animation",
+    "category": "Animation",
+    "aliases": [
+      "rubber hose",
+      "rubberhose cartoons",
+      "early sound cartoons"
+    ],
+    "direction": "Carry an elastic curve through the length of a limb. Reverse its bend on a clear beat, letting the heavier hands or shoes lag behind."
+  },
+  "description": "A black and white cartoon kangaroo in a little hat leaps with its tail caught in a branch.",
+  "entry": {
+    "main": "studio.cpp:17",
+    "shared": "Keep fleece.hpp when isolating a shot or remove the call to Stage::fibres from lens.hpp, since Stage::resolve still references it even for other take IDs.",
+    "start": "bounce.hpp:158",
+    "keep": "Use orchard::pipe for continuous curved limbs and preserve the take c branch of Stage::finish for the silver tones and depth outlines.",
+    "change": "Rewrite the hip arc and hand targets in orchard::bounce and move fork with the snag so the tail and scenery meet on the reversal."
+  },
+  "visual": {
+    "hue": 372.91,
+    "colour": "Neutral",
+    "brightness": 53.8,
+    "saturation": 4.0,
+    "palette": [
+      "#7b7a72",
+      "#a8a59b",
+      "#cfccc0",
+      "#4b4a45",
+      "#1f1f1c"
+    ],
+    "motion": 11.307,
+    "place": [
+      0.7273,
+      0.0909
+    ],
+    "path": 161,
+    "near": [
+      "40b",
+      "46d",
+      "46c",
+      "60a",
+      "04a",
+      "50a",
+      "112a",
+      "31b",
+      "143d",
+      "116c"
+    ]
+  },
+  "variant": {
+    "sha256": "644058a66d51ff98a6be14724d1879ae65296d7127970366a4695efe0712de43",
+    "label": "Jointed sleeves and shins"
+  },
+  "simple": true
+}

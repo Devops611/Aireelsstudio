@@ -1,0 +1,17 @@
+{
+  "release": "2.6.0",
+  "controlled_dom_tests": "passed focused tests; complete suite result in unit-tests.json",
+  "actual_rendered_browser_qa": "not_completed",
+  "attempts": [
+    {
+      "surface": "Connected browser plugin",
+      "result": "Tool request timed out during setup"
+    },
+    {
+      "surface": "Cloud browser",
+      "result": "Local preview URL http://127.0.0.1:8766 returned ERR_CONNECTION_REFUSED; browser could not reach the executor-local server. Error-tab observation was blocked by URL policy. No workaround attempted."
+    }
+  ],
+  "mobile_viewport_qa": false,
+  "known_scope": "Responsive rules and actual UI scripts tested with controlled DOM/request fixtures; no screenshot-based desktop/mobile layout certification."
+}

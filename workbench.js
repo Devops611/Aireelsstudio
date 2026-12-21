@@ -1,0 +1,301 @@
+/* One authoring controller, an integrated studio workspace, real media and jobs. */
+(() => {
+  'use strict';
+  const C = window.StudioCreator, V = window.StudioVideo, B = window.StudioWorkbench;
+  const $ = id => document.getElementById(id);
+  if (!C || !V || !B) { if ($('status')) $('status').textContent = 'Studio controls did not load. Reload the page.'; return; }
+  const node = (tag,text,cls) => { const element = document.createElement(tag); if (text !== undefined) element.textContent = text; if (cls) element.className = cls; return element; };
+  const button = (text,action,cls) => { const element = node('button',text,cls); element.type = 'button'; element.onclick = action; return element; };
+  const history = B.history(60);
+  let current = null, selected = 0, panel = 'library', right = 'director', assets = [], drafts = [], initialized = false;
+  let historyTimer = null, historyRestoring = false, lastDocument = '', lastTimeline = '', lastActivity = '', lastLibrary = '', pendingAssets = false, importing = false;
+  let currentDraft = null, savedFingerprint = null, saving = null, autosaveTimer = null, draftEpoch = 0, loadingDraft = false, conflict = false, failedSave = null;
+  const editable = () => !!current?.canEdit && !current.busy && !current.blocked && !current.loading;
+  const documentFingerprint = () => V.stable(C.document());
+  const dirty = () => savedFingerprint !== documentFingerprint();
+  function say(text,error=false) { C.message(text,error); }
+  function all(selector) { return Array.from(document.querySelectorAll(selector)); }
+  function showPanel(name,focus=false) {
+    if (!['library','script','scenes','look','sound','captions'].includes(name)) return;
+    panel = name;
+    for (const value of ['library','script','scenes','look','sound','captions']) $('wb-panel-'+value).hidden = value !== name;
+    for (const element of all('[data-panel]')) { const active = element.dataset.panel === name; element.classList.toggle('active',active); element.setAttribute('aria-pressed',String(active)); }
+    if (focus) { const target = $(name === 'script' ? 's' : name === 'library' ? 'wb-library-search' : name === 'scenes' ? 'editor-scene-'+selected : name === 'look' ? 'style' : name === 'sound' ? 'voice_provider' : 'caption_mode'); target?.focus(); }
+  }
+  function showRight(name) {
+    if (!['director','review'].includes(name)) return;
+    right = name; $('wb-right-director').hidden = name !== 'director'; $('wb-right-review').hidden = name !== 'review';
+    for (const element of all('[data-right-tab]')) { const active = element.dataset.rightTab === name; element.classList.toggle('active',active); element.setAttribute('aria-pressed',String(active)); }
+    if (window.matchMedia?.('(max-width:1020px)').matches) $('wb-right-'+name).scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  function libraryTab(name) {
+    $('wb-library').hidden = name !== 'assets'; $('wb-projects').hidden = name !== 'projects';
+    for (const element of all('[data-library-tab]')) { const active = element.dataset.libraryTab === name; element.classList.toggle('active',active); element.setAttribute('aria-selected',String(active)); element.tabIndex = active ? 0 : -1; }
+  }
+  function selectScene(index,{seek=true,reveal=true}={}) {
+    if (!current || !Number.isInteger(index) || index < 0 || index >= current.scenes.length) return;
+    selected = index; if (reveal) showPanel('scenes');
+    renderSelection(); C.selectScene(index,seek);
+  }
+  function renderSelection() {
+    const count = current?.scenes.length || 0;
+    selected = Math.max(0,Math.min(selected,count-1));
+    for (let index=0;index<count;index++) { const card = $('editor-scene-'+index); if (card) card.hidden = index !== selected; }
+    for (const element of $('wb-tracks').querySelectorAll('[data-scene]')) { const active = Number(element.dataset.scene) === selected; element.classList.toggle('selected',active); element.setAttribute('aria-pressed',String(active)); }
+    $('wb-selected-scene').textContent = count ? 'Scene '+(selected+1)+' of '+count+' · visual + narration linked' : 'Prepare a script to add scenes.';
+    $('wb-move-left').disabled = !editable() || selected <= 0 || !count;
+    $('wb-move-right').disabled = !editable() || selected >= count-1 || !count;
+    $('wb-remove-scene').disabled = !editable() || !count;
+    renderAssets();
+  }
+  function commitHistory() {
+    clearTimeout(historyTimer); historyTimer = null;
+    if (current && !historyRestoring && !current.loading) history.record(C.document());
+    renderHistory();
+  }
+  function renderHistory() { $('wb-undo').disabled = !editable() || !history.canUndo; $('wb-redo').disabled = !editable() || !history.canRedo; }
+  function stepHistory(direction) {
+    if (!editable() || loadingDraft) return;
+    commitHistory(); const value = history[direction](); if (!value) return;
+    historyRestoring = true;
+    try { C.restore(value); } catch (error) { say(error.message,true); }
+    finally { historyRestoring = false; renderHistory(); }
+  }
+  function moveScene(offset) {
+    if (!editable() || !current?.scenes[selected] || selected+offset < 0 || selected+offset >= current.scenes.length) return;
+    commitHistory(); const from = selected; selected += offset; C.reorder(from,selected); commitHistory(); renderSelection();
+  }
+  function drawTimeline() {
+    if (!current) return;
+    const plan = B.timeline(current), identity = V.stable({plan,disabled:!editable(),assets:assets.map(asset=>[asset.id,asset.name])});
+    if (identity === lastTimeline) { renderSelection(); return; }
+    lastTimeline = identity;
+    const tracks = $('wb-tracks'), ruler = $('wb-ruler'); tracks.replaceChildren(); ruler.replaceChildren();
+    $('wb-timing-label').textContent = plan.label; $('wb-timing-label').title = plan.label;
+    const markers = node('div',undefined,'wb-ruler-markers');
+    if (plan.total !== null) for (let tick=0;tick<=8;tick++) { const mark = node('span',B.clock(plan.total*tick/8),'wb-ruler-mark'); mark.style.left = (tick/8*100)+'%'; markers.append(mark); }
+    else markers.append(node('span',plan.clips.length ? 'SCENE ORDER · NO MEASURED TIMING YET' : 'YOUR COMPOSITION STARTS HERE','wb-untimed'));
+    ruler.append(markers);
+    const lane = (code,label,kind) => { const row = node('div',undefined,'wb-track wb-track-'+kind), heading = node('div',undefined,'wb-track-label'); heading.append(node('strong',code),node('small',label)); const content = node('div',undefined,'wb-track-clips'); row.append(heading,content); tracks.append(row); return content; };
+    const visual = lane('V1','Visuals','visual'), voice = lane('A1',plan.voiceMuted ? 'Voice · muted' : 'Voice','voice');
+    for (const clip of plan.clips) {
+      const scene = clip.scene, asset = assets.find(item => item.id === scene.media_asset_id);
+      const title = scene.headline || scene.narration;
+      const make = (track,label,kind) => {
+        const item = button(undefined,() => selectScene(clip.index), 'wb-clip wb-clip-'+kind); item.dataset.scene = String(clip.index); item.style.width = (clip.width*100)+'%';
+        item.title = 'Scene '+(clip.index+1)+': '+label+(clip.seconds !== null ? ' · '+clip.seconds.toFixed(2)+' seconds ('+plan.basis+')' : ' · timing not prepared');
+        item.setAttribute('aria-label',item.title); item.append(node('span',label,'wb-clip-title'),node('small',clip.seconds === null ? 'Scene '+(clip.index+1) : B.clock(clip.seconds,true)+(plan.basis === 'estimated' ? ' est.' : ''),'wb-clip-time'));
+        if (kind === 'visual') {
+          const source = node('span',scene.media_asset_id ? asset?.name || 'Imported media' : V.VISUAL_LABELS[scene.visual_kind || scene.visual_review?.kind || 'auto'] || 'Illustration','wb-clip-source'); item.append(source);
+          item.draggable = editable(); item.ondragstart = event => { if (!editable()) return event.preventDefault(); event.dataTransfer.setData('application/x-reels-scene',String(clip.index)); event.dataTransfer.effectAllowed = 'move'; };
+          item.ondragover = event => { if (editable() && Array.from(event.dataTransfer.types).includes('application/x-reels-scene')) { event.preventDefault(); event.dataTransfer.dropEffect = 'move'; } };
+          item.ondrop = event => { event.preventDefault(); const raw = event.dataTransfer.getData('application/x-reels-scene'); if (!editable() || !/^\d+$/.test(raw)) return; commitHistory(); C.reorder(Number(raw),clip.index); selected = clip.index; commitHistory(); renderSelection(); };
+        }
+        track.append(item);
+      };
+      make(visual,title,'visual'); make(voice,scene.narration,'voice');
+    }
+    if (!plan.clips.length) { visual.append(node('p','Prepare your script, then choose a visual for each scene.','wb-lane-empty')); voice.append(node('p','The complete narration stays attached to the scene.','wb-lane-empty')); }
+    const music = lane('A2','Music','music'), sfx = lane('A3','Effects','sfx'), captions = lane('CC','Captions','captions');
+    music.append(button(plan.music ? (plan.musicMuted ? 'Muted · ' : '')+'Generated background score' : 'Music is off · open Sound',() => showPanel('sound',true),'wb-sound-strip'+(!plan.music || plan.musicMuted ? ' muted' : '')));
+    if (plan.sfx && plan.clips.length > 1) {
+      for (const clip of plan.clips.slice(1)) { const mark = button('◇',() => showPanel('sound',true),'wb-sfx-marker'); mark.style.left = (clip.offset*100)+'%'; mark.title = 'Generated transition accent · scene '+(clip.index+1)+(plan.musicMuted ? ' · muted' : ''); sfx.append(mark); }
+    } else sfx.append(node('p',plan.sfx ? 'Accents follow scene boundaries' : 'Scene effects are off','wb-lane-empty'));
+    for (const clip of plan.clips) { const item = button(plan.captions ? clip.scene.narration : 'Off',() => { selectScene(clip.index,{reveal:false}); showPanel('captions'); },'wb-clip wb-clip-caption'+(!plan.captions ? ' muted' : '')); item.style.width = (clip.width*100)+'%'; item.title = 'Scene '+(clip.index+1)+' captions · '+(plan.captions ? 'phrase/word timing is determined by the voice engine' : 'burned captions off'); item.append(node('small',plan.captions ? 'Timing at render' : 'SRT remains available')); captions.append(item); }
+    renderSelection(); updateTransport();
+  }
+  function updateTransport() {
+    const video = $('v'), project = current?.projects.find(item => item.id === current.active), ready = project?.status === 'ready' && !video.hidden;
+    $('wb-preview-empty').hidden = !!ready;
+    $('wb-play').disabled = !ready; $('wb-play').setAttribute('aria-label',video.paused ? 'Play completed render' : 'Pause completed render');
+    $('wb-play').classList.toggle('playing',!!ready && !video.paused);
+    const duration = Number.isFinite(video.duration) ? video.duration : project?.duration;
+    $('wb-time').textContent = (ready ? B.clock(video.currentTime || 0,true) : '0:00.0')+' / '+(ready ? B.clock(duration,true) : '—');
+    const plan = current && B.timeline(current), playhead = $('wb-playhead');
+    playhead.hidden = !(ready && plan?.seekable && plan.total > 0);
+    if (!playhead.hidden) playhead.style.left = 'calc(var(--wb-track-label, 60px) + (100% - var(--wb-track-label, 60px)) * '+Math.min(1,(video.currentTime || 0)/plan.total)+')';
+  }
+  function renderAssets() {
+    const query = $('wb-library-search').value.trim().toLocaleLowerCase(), kind = $('wb-library-filter').value;
+    const filtered = assets.filter(asset => (kind === 'all' || asset.kind === kind) && asset.name.toLocaleLowerCase().includes(query));
+    const fingerprint = V.stable({assets:filtered,selected,canUse:editable() && !!current?.scenes[selected],pending:pendingAssets,importing});
+    if (fingerprint === lastLibrary) return; lastLibrary = fingerprint;
+    const host = $('wb-library-list'); host.replaceChildren();
+    for (const asset of filtered) {
+      const card = node('article',undefined,'wb-asset-card'), preview = node(asset.kind === 'image' ? 'img' : 'video');
+      preview.src = asset.url; if (asset.kind === 'image') { preview.alt = asset.name; preview.loading = 'lazy'; }
+      else { preview.muted = true; preview.playsInline = true; preview.preload = 'metadata'; preview.setAttribute('aria-label','Source preview: '+asset.name); }
+      card.append(preview,node('h3',asset.name),node('p',asset.width+' × '+asset.height+' · '+(asset.kind === 'video' ? B.clock(asset.duration) : 'Still image')));
+      const use = button(current?.scenes.length ? 'Use in scene '+(selected+1) : 'Prepare scenes first',() => { try { commitHistory(); C.useMedia(selected,asset); commitHistory(); showPanel('scenes'); } catch (error) { say(error.message,true); } }); use.disabled = !editable() || !current.scenes[selected];
+      const open = node('a','Preview source ↗'); open.href = asset.url; open.target = '_blank'; open.rel = 'noopener'; open.className = 'wb-asset-source';
+      card.append(use,open); host.append(card);
+    }
+    if (!filtered.length) { const empty = node('div',undefined,'wb-empty'); empty.append(node('h3',pendingAssets ? 'Loading your media…' : assets.length ? 'No media matches this search.' : 'Your media, in one place.'),node('p',assets.length ? 'Try a different name or media type.' : 'Import a PNG, JPEG, MP4, MOV or WebM, then place it in a scene.')); host.append(empty); }
+    if (!importing) $('wb-assets-status').textContent = pendingAssets ? 'Loading workspace media…' : assets.length+' imported '+(assets.length === 1 ? 'asset' : 'assets')+' · source audio stays muted';
+  }
+  async function refreshAssets() {
+    if (pendingAssets || current?.blocked) return;
+    pendingAssets = true; renderAssets();
+    try { const result = await C.api('/api/studio/media'); if (!Array.isArray(result)) throw new Error('Media library could not be read.'); assets = result.map(B.media).filter(Boolean); }
+    catch (error) { say(error.message,true); }
+    finally { pendingAssets = false; lastLibrary = ''; renderAssets(); lastTimeline = ''; drawTimeline(); }
+  }
+  async function importMedia() {
+    const file = $('wb-upload').files[0]; if (!file || !editable() || importing) return;
+    if (file.size > 100*1024*1024 || !file.size) { say('Choose a non-empty media file of up to 100 MiB.',true); $('wb-upload').value = ''; return; }
+    importing = true; $('wb-import').disabled = true; $('wb-assets-status').textContent = 'Importing and checking '+file.name+'…';
+    try {
+      const result = await C.api('/api/studio/media',file,{raw:true,timeout:90000,headers:{'X-File-Name':encodeURIComponent(file.name),'X-Media-Kind':'auto','Content-Type':file.type || 'application/octet-stream'}});
+      const asset = B.media(result); if (!asset) throw new Error('The server returned unsupported media metadata. Refresh the library before importing again.');
+      assets.unshift(asset); showPanel('library'); libraryTab('assets'); say('Imported “'+asset.name+'”. Choose Use in scene to place it in the composition.');
+    } catch (error) { say(error.message+' Refresh the media library before repeating an import.',true); }
+    finally { importing = false; $('wb-upload').value = ''; $('wb-import').disabled = !editable(); lastLibrary = ''; renderAssets(); }
+  }
+  function renderActivity() {
+    const tasks = (current?.projects || []).map(B.task).filter(Boolean).slice(0,8);
+    const identity = V.stable({tasks,canEdit:editable()}); if (identity === lastActivity) return; lastActivity = identity;
+    const host = $('wb-activity'); host.replaceChildren();
+    for (const task of tasks) {
+      const item = node('article',undefined,'wb-job '+task.status); item.append(node('h4',task.title),node('p',task.label));
+      if (task.progress !== null) { const bar = node('progress'); bar.value = task.progress; bar.max = 100; bar.setAttribute('aria-label','Actual render progress for '+task.title); item.append(bar); }
+      const controls = node('div',undefined,'row'), open = button(task.status === 'ready' ? 'Preview' : 'Details',() => { C.viewProject(task.id); if (task.status !== 'ready') { showPanel('library'); libraryTab('projects'); } }); controls.append(open);
+      for (const [enabled,action,label] of [[task.cancel,'cancel','Cancel'],[task.retry,'retry','Retry render']]) if (enabled) { const control = button(label,() => C.jobAction(task.id,action)); control.disabled = !editable(); controls.append(control); }
+      item.append(controls); host.append(item);
+    }
+    if (!tasks.length) host.append(node('p','Your render queue is empty. Prepare scenes, then use Review & export to start a render.','muted-note'));
+  }
+  function renderDraftStatus() {
+    const text = loadingDraft ? 'Opening draft…' : saving ? 'Saving…' : conflict ? 'Save conflict · copy available' : failedSave === documentFingerprint() ? 'Save needs attention' : currentDraft ? dirty() ? 'Unsaved changes' : 'Saved · revision '+currentDraft.revision : 'Unsaved draft';
+    $('wb-save-state').textContent = text; $('wb-save-state').title = text;
+    $('wb-save-draft').disabled = !editable() || !!saving || loadingDraft || conflict;
+    $('wb-save-draft').title = currentDraft ? 'Save this draft. Later changes save automatically.' : 'Save a new workspace draft and enable autosave.';
+    if ($('wb-new-draft')) $('wb-new-draft').disabled = !editable() || !!saving || loadingDraft;
+    if ($('wb-save-copy')) { $('wb-save-copy').hidden = !conflict; $('wb-save-copy').disabled = !editable() || !!saving || loadingDraft; }
+    $('wb-drafts').disabled = !!saving || loadingDraft || !!current?.busy || !!current?.blocked;
+  }
+  function renderDrafts() {
+    const select = $('wb-drafts'); select.replaceChildren(); const blank = node('option','Choose a saved draft…'); blank.value = ''; select.append(blank);
+    for (const draft of drafts) { const option = node('option',(draft.title || 'Untitled project')+' · v'+draft.revision); option.value = draft.id; select.append(option); }
+    select.value = currentDraft?.id || ''; renderDraftStatus();
+  }
+  async function refreshDrafts() {
+    try { const result = await C.api('/api/studio/drafts'); if (!Array.isArray(result)) throw new Error('Draft list could not be read.'); drafts = result.filter(value => B.id(value.id) && Number.isInteger(value.revision) && value.revision > 0); renderDrafts(); }
+    catch (error) { say(error.message,true); }
+  }
+  function scheduleAutosave() {
+    clearTimeout(autosaveTimer);
+    if (!currentDraft || !dirty() || conflict || saving || loadingDraft || !editable() || failedSave === documentFingerprint()) return;
+    autosaveTimer = setTimeout(() => { saveDraft(false,true).catch(error => say(error.message,true)); },1800);
+  }
+  async function saveDraft(asCopy=false,automatic=false) {
+    if (saving) return saving;
+    if (!editable() || loadingDraft || conflict && !asCopy) { if (!automatic) throw new Error(conflict ? 'This draft changed in another tab. Save a copy to preserve your edits.' : 'Wait for the current operation before saving.'); return null; }
+    clearTimeout(autosaveTimer); commitHistory();
+    const document = C.document(), fingerprint = V.stable(document), epoch = draftEpoch, previous = asCopy ? null : currentDraft;
+    const body = {document,...(previous ? {id:previous.id,expected_revision:previous.revision} : {})};
+    if (previous && savedFingerprint === fingerprint) return previous;
+    saving = C.api('/api/studio/drafts',body).then(result => {
+      if (!B.id(result.id) || !Number.isInteger(result.revision) || result.revision !== (previous ? previous.revision+1 : 1) || previous && result.id !== previous.id) throw new Error('The save response is inconsistent. Keep this page open and check saved drafts.');
+      if (epoch !== draftEpoch) return result;
+      currentDraft = result; savedFingerprint = fingerprint; conflict = false; failedSave = null;
+      const summary = {id:result.id,title:result.title,revision:result.revision,updated_at:result.updated_at}; drafts = [summary,...drafts.filter(value => value.id !== result.id)];
+      renderDrafts(); if (!automatic) say('Draft saved in your workspace. Further edits will save automatically.'); return result;
+    }).catch(error => {
+      failedSave = fingerprint;
+      if (/changed|revision|conflict/i.test(error.message) && !current?.blocked) conflict = true;
+      throw error;
+    }).finally(() => { saving = null; renderDraftStatus(); scheduleAutosave(); });
+    renderDraftStatus(); return saving;
+  }
+  async function loadDraft(id) {
+    if (!B.id(id) || loadingDraft || current?.busy || current?.blocked) return;
+    try {
+      clearTimeout(autosaveTimer);
+      await preserveBeforeReplace();
+      const epoch = ++draftEpoch, fingerprint = documentFingerprint(); loadingDraft = true; renderDraftStatus();
+      const result = await C.api('/api/studio/drafts/'+id);
+      if (epoch !== draftEpoch || current?.blocked || fingerprint !== documentFingerprint()) throw new Error('The editor changed while the draft was opening. Your current edits were kept.');
+      if (result.id !== id || !Number.isInteger(result.revision) || result.revision < 1) throw new Error('The draft response is inconsistent.');
+      historyRestoring = true; C.restore(result.document,!current.canEdit); historyRestoring = false;
+      currentDraft = result; savedFingerprint = documentFingerprint(); conflict = false; selected = 0;
+      history.reset(C.document()); renderDrafts(); renderHistory(); showPanel('script'); say('Opened “'+result.title+'”. Prepare scenes when you are ready to render.');
+    } catch (error) { say(error.message,true); }
+    finally { historyRestoring = false; loadingDraft = false; $('wb-drafts').value = currentDraft?.id || ''; renderDraftStatus(); }
+  }
+  async function newDraft() {
+    if (!editable() || loadingDraft) return;
+    try {
+      await preserveBeforeReplace();
+      clearTimeout(autosaveTimer); draftEpoch++; currentDraft = null; savedFingerprint = null; conflict = false;
+      const document = C.document(); document.settings.title = 'Untitled story'; document.settings.script = ''; document.scenes = [];
+      historyRestoring = true; C.restore(document); historyRestoring = false; history.reset(C.document()); selected = 0; renderDrafts(); renderHistory(); showPanel('script',true);
+    } catch (error) { historyRestoring = false; say(error.message,true); }
+  }
+  async function preserveBeforeReplace() {
+    if (saving) await saving;
+    if (current?.canEdit && dirty() && lastDocument) await saveDraft();
+    if (current?.canEdit && dirty()) throw new Error('Your edits changed while saving. They remain in the editor. Save them, then open the draft or copy again.');
+  }
+  function receive(snapshot) {
+    const previous = current; current = snapshot;
+    $('wb-project-title').textContent = snapshot.document.settings.title || 'Untitled story';
+    $('wb-director-controls').disabled = !editable();
+    $('wb-import').disabled = !editable() || importing; $('wb-upload').disabled = !editable() || importing;
+    const fingerprint = V.stable(snapshot.document);
+    if (previous && previous.projectEditEpoch !== snapshot.projectEditEpoch) {
+      clearTimeout(autosaveTimer); draftEpoch++; currentDraft = null; savedFingerprint = null; conflict = false; failedSave = null; selected = 0;
+      history.reset(snapshot.document); renderDrafts();
+    }
+    if (!snapshot.loading && fingerprint !== lastDocument) {
+      if (!lastDocument) history.reset(snapshot.document);
+      else if (!historyRestoring) { clearTimeout(historyTimer); historyTimer = setTimeout(commitHistory,350); }
+      lastDocument = fingerprint;
+    }
+    if (!previous?.scenes.length && snapshot.scenes.length && panel === 'script') showPanel('scenes');
+    drawTimeline(); renderActivity(); updateTransport(); renderDraftStatus(); renderHistory(); scheduleAutosave();
+    if (!initialized && !snapshot.loading && snapshot.context) { initialized = true; refreshAssets(); refreshDrafts(); }
+  }
+  for (const element of all('[data-panel]')) element.addEventListener('click',() => showPanel(element.dataset.panel));
+  for (const element of all('[data-right-tab]')) element.addEventListener('click',() => showRight(element.dataset.rightTab));
+  for (const element of all('[data-library-tab]')) {
+    element.addEventListener('click',() => libraryTab(element.dataset.libraryTab));
+    element.addEventListener('keydown',event => { if (!['ArrowLeft','ArrowRight'].includes(event.key)) return; event.preventDefault(); libraryTab(element.dataset.libraryTab === 'assets' ? 'projects' : 'assets'); (element.dataset.libraryTab === 'assets' ? $('wb-projects-tab') : $('wb-assets-tab')).focus(); });
+  }
+  $('wb-export').onclick = () => showRight('review');
+  $('wb-import').onclick = () => { if (editable()) $('wb-upload').click(); };
+  $('wb-upload').onchange = importMedia;
+  $('wb-library-search').oninput = renderAssets; $('wb-library-filter').onchange = renderAssets;
+  const refreshMedia = button('Refresh library',refreshAssets,'wb-text-button'); refreshMedia.id = 'wb-refresh-assets'; $('wb-assets-status').after(refreshMedia);
+  $('wb-undo').onclick = () => stepHistory('undo'); $('wb-redo').onclick = () => stepHistory('redo');
+  $('wb-move-left').onclick = () => moveScene(-1); $('wb-move-right').onclick = () => moveScene(1);
+  $('wb-remove-scene').onclick = () => { if (!editable()) return; commitHistory(); C.removeScene(selected); commitHistory(); renderSelection(); };
+  $('wb-zoom').oninput = () => { const zoom = Number($('wb-zoom').value); if (Number.isFinite(zoom) && zoom >= 1 && zoom <= 4) $('wb-timeline-content').style.width = (zoom*100)+'%'; };
+  $('wb-play').onclick = async () => { const video = $('v'); if ($('wb-play').disabled) return; try { if (video.paused) await video.play(); else video.pause(); } catch (_) { say('Use the video player to start playback.'); } updateTransport(); };
+  for (const event of ['loadedmetadata','durationchange','timeupdate','play','pause','ended','emptied']) $('v').addEventListener(event,updateTransport);
+  $('wb-ruler').onclick = event => {
+    const plan = current && B.timeline(current); if (!plan?.seekable || !Number.isFinite($('v').duration)) return;
+    const bounds = $('wb-ruler').querySelector('.wb-ruler-markers').getBoundingClientRect();
+    $('v').currentTime = Math.max(0,Math.min(1,(event.clientX-bounds.left)/bounds.width))*Math.min(plan.total,$('v').duration);
+  };
+  $('wb-save-draft').onclick = () => saveDraft().catch(error => say(error.message,true));
+  $('wb-drafts').onchange = () => loadDraft($('wb-drafts').value);
+  if ($('wb-new-draft')) $('wb-new-draft').onclick = newDraft;
+  if ($('wb-save-copy')) $('wb-save-copy').onclick = () => saveDraft(true).catch(error => say(error.message,true));
+  document.addEventListener('click',event => {
+    const link = event.target.closest?.('a[href^="#"]'); if (!link) return;
+    const name = {'#script-heading':'script','#timeline-heading':'scenes','#visual-heading':'look','#voice-heading':'sound'}[link.getAttribute('href')];
+    if (name) { event.preventDefault(); showPanel(name,true); }
+  });
+  document.addEventListener('keydown',event => {
+    if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 's') { event.preventDefault(); saveDraft().catch(error => say(error.message,true)); return; }
+    if (['INPUT','TEXTAREA','SELECT'].includes(event.target.tagName) || event.target.isContentEditable) return;
+    if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'z') { event.preventDefault(); stepHistory(event.shiftKey ? 'redo' : 'undo'); }
+    else if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'y') { event.preventDefault(); stepHistory('redo'); }
+    else if (event.code === 'Space' && !event.ctrlKey && !event.metaKey && !event.altKey && !['BUTTON','A'].includes(event.target.tagName)) { event.preventDefault(); $('wb-play').click(); }
+  });
+  window.addEventListener('beforeunload',event => { if (current?.canEdit && initialized && dirty() && (currentDraft || history.canUndo)) { event.preventDefault(); event.returnValue = ''; } });
+  // Exported only for controlled integration tests and support diagnostics.
+  window.StudioWorkbenchUI = Object.freeze({showPanel,showRight,selectScene,refreshAssets,saveDraft,loadDraft,newDraft,get selected(){return selected;},get draft(){return currentDraft ? {...currentDraft} : null;}});
+  C.beforeProjectEdit(preserveBeforeReplace);
+  C.subscribe(receive);
+})();

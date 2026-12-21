@@ -1,0 +1,6 @@
+test_state_and_request_contracts (test_publishing_frontend.PublishingClient.test_state_and_request_contracts) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.240s
+
+OK

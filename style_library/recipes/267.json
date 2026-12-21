@@ -1,0 +1,87 @@
+{
+  "id": "72c",
+  "number": 267,
+  "style": "Streamlining by light pipe",
+  "title": "The Width of a Brake",
+  "action": "A banking trike opens its rear axle and pulls one amber light into two red hooks.",
+  "mechanism": "Sweep translucent light guides in dark sleeves over linked mudguards. Reflect the moving geometry below the wet floor and blur the return with an anchored roughness map.",
+  "risk": "A thick sleeve can hide the pipe along the outside of the bend or make the inside ends appear joined.",
+  "poster": 59,
+  "control": "STUDY_CONTROL=1 gathers each pipe’s emission into one short end lamp.",
+  "transfer": "Make a rescue craft change its entire night silhouette when its outriggers deploy.",
+  "sha256": "9a170ae564bac4699807da1cdcab16f138f920c6706d804901fbab093070e65e",
+  "collection": "Design",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Kinetic",
+    "scale": "Street",
+    "camera": "Follow",
+    "movement": "Unfold",
+    "light": "Emissive",
+    "tags": [
+      "light guide",
+      "fibre optics",
+      "neon",
+      "braking",
+      "tricycle",
+      "electric vehicle",
+      "wet asphalt",
+      "reflection",
+      "suspension",
+      "garage"
+    ],
+    "signature": "A luminous contour follows the moving suspension and breaks into two broad hooks as the machine rights itself.",
+    "form": "Join spline sections at shell, guard and axle stations. Register both inward tips just 0.046 units apart in the folded pose.",
+    "surface": "Increase the emitter radius from 0.027 to 0.043 over the rear curve. Offset the opaque sleeve inward by 0.057.",
+    "optics": "Mirror the entire mechanism through the floor plane. Broaden the reflection with nine taps spread by radial road roughness.",
+    "timing": "Unbank first. From frames 61 to 101 spread each axle from 0.371 to about 1 unit, then settle the overshoot.",
+    "frame": 59,
+    "check": "Trace unbroken amber around the near guard and across the centre. If it disappears above the axle, recess the dark sleeve.",
+    "bypass": "Concentrated end lamps",
+    "source": "c.hpp FilmC::axle and FilmC::composite"
+  },
+  "description": "An amber light traces the curves of a silver three-wheeler on a wet road lined with striped pillars.",
+  "entry": {
+    "main": "film.cpp:7",
+    "shared": "Include studio.hpp before the take, pass integer frames to Stage::run and keep composite after resolve so it can read the final scene depths.",
+    "start": "c.hpp:97",
+    "keep": "Keep the mirrored vertices and normals in setup and the depth check in composite so the rough road reflection stays below the tyres.",
+    "change": "Rebuild axle from shellPoint to the moving hub, updating span and the matching contact term in composite if the wheels move."
+  },
+  "visual": {
+    "hue": 198.67,
+    "colour": "Blue",
+    "brightness": 17.9,
+    "saturation": 11.2,
+    "palette": [
+      "#152026",
+      "#375560",
+      "#5c4b3e",
+      "#f5ad24",
+      "#9d672f"
+    ],
+    "motion": 7.745,
+    "place": [
+      1.0,
+      0.6818
+    ],
+    "path": 496,
+    "near": [
+      "01c",
+      "110a",
+      "80b",
+      "125d",
+      "96b",
+      "108b",
+      "73d",
+      "09a",
+      "73b",
+      "109d"
+    ]
+  },
+  "variant": {
+    "sha256": "8f24962413529c2af764f65c60a9301ebe05cb946076ebd8eb0dfb9ef77a548e",
+    "label": "Concentrated end lamps"
+  },
+  "simple": false
+}

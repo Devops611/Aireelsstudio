@@ -1,0 +1,92 @@
+{
+  "id": "136d",
+  "number": 544,
+  "style": "Bent wire portraiture",
+  "title": "Bent wire portraiture",
+  "action": "A woman turns and smiles. Her iron eyelids close, a red earring swings and her profile changes again in the shadow on the wall.",
+  "mechanism": "Open wire bends describe a face at several depths. The same curves cast a second portrait with a different view of the ear, brow and cheek.",
+  "risk": "Cover the wall shadow and watch the ear cross the hair coil. If they move as one line, increase their separation in depth and inspect both silhouettes again.",
+  "poster": 46,
+  "transfer": "Redraw the forehead and jaw stations in likeness, then fit the finer returns around the new socket and ear.",
+  "sha256": "b89def78c08abbfed901da506c64b009e4119f3f8d9c6f7885a251f6a2984fc7",
+  "collection": "Sculpture",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Elegant",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Turn",
+    "light": "Studio",
+    "tags": [
+      "wire",
+      "portrait",
+      "profile",
+      "bent iron",
+      "assemblage",
+      "contour",
+      "negative space",
+      "silhouette",
+      "shadow",
+      "earring",
+      "expression"
+    ],
+    "signature": "Open wire bends describe a face at several depths. The same curves cast a second portrait with a different view of the ear, brow and cheek.",
+    "form": "Carry heavy round wire from the forehead under the chin. Bind the thin eyelid and ear returns to the outer bends, then wind a larger helix behind the skull.",
+    "surface": "Pick out narrow glints on blackened wire, loop two small joins in brass and reserve a single saturated colour for the swinging bead.",
+    "optics": "Stand the work clear of pale plaster. Move a side light until its projected profile has room to turn without crossing the near eye.",
+    "timing": "Turn slowly through a third of a right angle. Let the lids meet before the smile, then integrate the earring as a pendulum from the acceleration of its hook.",
+    "frame": 46,
+    "check": "Cover the wall shadow and watch the ear cross the hair coil. If they move as one line, increase their separation in depth and inspect both silhouettes again.",
+    "bypass": "Flatten the wire bends into one depth plane",
+    "source": "main.cpp Portrait::likeness, Portrait::coiffure and Portrait::jewellery"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Preserve the empty spaces, physical wire sections and separation between the face and its cast profile.",
+    "change": "Redraw the forehead and jaw stations in likeness, then fit the finer returns around the new socket and ear.",
+    "shared": "The same head transform drives the wires, the light projection and the acceleration at the earring hook.",
+    "start": "main.cpp:29",
+    "main": "main.cpp:137"
+  },
+  "buildSha256": "834f49e27f4f8877c5e60220f7f12474ed0da6073ae435b46416ade1a53a6557",
+  "description": "A woman turns and smiles. Her iron eyelids close, a red earring swings and her profile changes again in the shadow on the wall.",
+  "visual": {
+    "hue": 35.9,
+    "colour": "Orange",
+    "brightness": 77.7,
+    "saturation": 26.8,
+    "palette": [
+      "#fae8c3",
+      "#d5ad79",
+      "#e6c89d",
+      "#a58565",
+      "#6d675d"
+    ],
+    "motion": 1.445,
+    "place": [
+      0.36,
+      0.08
+    ],
+    "path": 182,
+    "near": [
+      "145b",
+      "155d",
+      "129b",
+      "140c",
+      "131b",
+      "72d",
+      "69c",
+      "01d",
+      "46a",
+      "154d"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "bent wire portrait",
+    "wire sculpture",
+    "wire art",
+    "three-dimensional line drawing",
+    "wire bust"
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "148b",
+  "number": 590,
+  "style": "Split lighting with colour gels",
+  "title": "Split lighting with colour gels",
+  "action": "A fluted scallop opens into opposing coral and blue lights, revealing a pearl that catches both reflections.",
+  "mechanism": "Two opposing strips of coloured light divide a neutral sculpture into warm and cool faces. The ridges break up the boundary and the glossy centre shows both sources.",
+  "risk": "Freeze as the pearl first appears. It should carry one long catchlight before it catches both. Follow the colour change around a rib to confirm the split is coming from the lights.",
+  "poster": 108,
+  "transfer": "Replace the valves and sphere with another tactile sculpture whose recesses and polished details can reveal the two lights in sequence.",
+  "sha256": "aba9068ae6221efad26fe8f7828e904baebc6566f04bd1bcc71169db98b3d865",
+  "collection": "Cinematography",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Elegant",
+    "scale": "Macro",
+    "camera": "Orbit",
+    "movement": "Reveal",
+    "light": "Studio",
+    "tags": [
+      "split lighting",
+      "colour gels",
+      "two lights",
+      "editorial photography",
+      "shell",
+      "pearl",
+      "scallop",
+      "nacre",
+      "fluting",
+      "studio portrait"
+    ],
+    "signature": "Two opposing strips of coloured light divide a neutral sculpture into warm and cool faces. The ridges break up the boundary and the glossy centre shows both sources.",
+    "form": "Build each valve around the same broad hinge, cutting twenty-one radial flutes through both faces. Pair the rough growth lines with one smooth sphere.",
+    "surface": "Keep the material neutral. Modulate the shell with fine concentric bands and make the pearl carry sharper strip reflections over a milky return.",
+    "optics": "Use independent light-space depth maps for the coral and blue sources. Flag their overlap, keep a dark sweep behind the silhouette and let a pale overhead strip touch the pearl.",
+    "timing": "Orbit from one side during the first glint. Ease the shell open between frames 12 and 89 and let the pearl catch the second strip as the viewpoint passes the centre.",
+    "frame": 108,
+    "check": "Freeze as the pearl first appears. It should carry one long catchlight before it catches both. Follow the colour change around a rib to confirm the split is coming from the lights.",
+    "bypass": "Light both sides with a single neutral softbox",
+    "source": "main.cpp Jewel::valve, Jewel::shadeMap, Jewel::layout and Jewel::expose"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the opposing gelled sources, dark sweep and contrast between ridged and glossy materials.",
+    "change": "Replace the valves and sphere with another tactile sculpture whose recesses and polished details can reveal the two lights in sequence.",
+    "shared": "Both shadow cameras receive the same moving geometry that forms the primary picture.",
+    "start": "main.cpp:27",
+    "main": "main.cpp:136"
+  },
+  "buildSha256": "8e400ab95792624dc91fe9fef9bb416200c72b960b0896a5b89d01778a995540",
+  "description": "A fluted scallop opens into opposing coral and blue lights, revealing a pearl that catches both reflections.",
+  "visual": {
+    "hue": 223.4,
+    "colour": "Blue",
+    "brightness": 15.7,
+    "saturation": 18.4,
+    "palette": [
+      "#1f1230",
+      "#100a1e",
+      "#52679c",
+      "#af3d57",
+      "#924f71"
+    ],
+    "motion": 0.982,
+    "place": [
+      0.68,
+      0.8
+    ],
+    "path": 452,
+    "near": [
+      "154a",
+      "127c",
+      "153c",
+      "133c",
+      "142c",
+      "146d",
+      "143a",
+      "126c",
+      "146c",
+      "142d"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "colour gel photography",
+    "colored lights",
+    "editorial split lighting",
+    "two-colour studio light",
+    "red and blue lighting",
+    "dual gel lighting"
+  ]
+}

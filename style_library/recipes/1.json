@@ -1,0 +1,84 @@
+{
+  "id": "01a",
+  "number": 1,
+  "style": "Chased brass marquetry",
+  "title": "The Minute Hand",
+  "action": "A scarlet express breaks into daylight under a station clock just as a second train slips under its viaduct.",
+  "mechanism": "Loft the prow in narrow horizontal bands and carry those gold profiles through the arched hall. Bend a striped reflection field around each metal bevel over a fine vein of dark wood.",
+  "risk": "The gold rails can flash white on the bend and the lower train needs room beneath the arch.",
+  "poster": 45,
+  "control": "STUDY_CONTROL=1 drops the grained veneer and striped reflections while keeping the cast shadows.",
+  "transfer": "Test the same gliding highlights on a harpsichord opening to expose its jacks.",
+  "sha256": "4a10e952ddc810b7593ada821595f12fab203df0daeb83373844e18f026c2ae1",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Elegant",
+    "scale": "Room",
+    "camera": "Pull back",
+    "movement": "Reveal",
+    "light": "Reflected",
+    "tags": [
+      "marquetry",
+      "brass",
+      "train",
+      "railway",
+      "clock",
+      "art deco",
+      "veneer"
+    ],
+    "signature": "Gold bands travel from a streamlined engine into the ribs of a station.",
+    "form": "Stack curved horizontal sections into a prow and repeat its trim radius in the tunnel rings.",
+    "surface": "Combine stretched noise at 12 and 64 cycles per texture unit with a thin sinusoidal vein.",
+    "optics": "Sweep reflection stripes across metal normals while widening the horizontal view from 60 to 74 degrees.",
+    "timing": "Start the lateral retreat at 8% and lower the aim after 66% to expose a second route.",
+    "frame": 84,
+    "check": "Trace the cab trim across the curve. If it merges into the rails, narrow the reflected stripe.",
+    "bypass": "Cast shadows without veneer or stripes",
+    "source": "express.h car and express.h build"
+  },
+  "description": "A red express train with a bright round headlamp emerges from a dark green arch trimmed in gold.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use studio.h for Scene geometry and Raster depth, with develop for single surfaces and Crystal's own print for layered glass.",
+    "start": "express.h:375",
+    "keep": "Retain surface and its reflected skyband, with the verm grain mapped through loco or localCab so it travels with the paint.",
+    "change": "Replace car along track in build and supply a lamp position in bulbs because render projects bulbs[0] for the glow."
+  },
+  "visual": {
+    "hue": 34.71,
+    "colour": "Orange",
+    "brightness": 35.2,
+    "saturation": 20.3,
+    "palette": [
+      "#2d3c34",
+      "#6f5736",
+      "#bf904c",
+      "#b7aa73",
+      "#da5938"
+    ],
+    "motion": 16.97,
+    "place": [
+      0.3636,
+      0.6364
+    ],
+    "path": 380,
+    "near": [
+      "11b",
+      "56b",
+      "11c",
+      "44d",
+      "62d",
+      "99d",
+      "52b",
+      "42d",
+      "45a",
+      "25b"
+    ]
+  },
+  "variant": {
+    "sha256": "371da1cea525604bae2b98ced569f45d0d3fcb1a0db1cc96d6bba6248bfb795d",
+    "label": "Cast shadows without veneer or stripes"
+  },
+  "simple": false
+}

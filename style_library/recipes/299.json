@@ -1,0 +1,113 @@
+{
+  "id": "58d",
+  "number": 299,
+  "style": "Split-level underwater photography",
+  "title": "One Good Eye",
+  "action": "A swimmer pulls one leaking goggle away and grins as the wash magnifies the other eye.",
+  "mechanism": "Trace air and water rays on opposite sides of a travelling meniscus. Refract the submerged field through a flat port and the eye through a second curved shield.",
+  "risk": "During the crest, check that the large submerged eye and the dry eye stay visible on either side of the same moving line.",
+  "poster": 71,
+  "control": "STUDY_CONTROL=1 sets the port to straight rays under the same moving boundary, keeping the ripple and lens glass.",
+  "transfer": "A fishing cat waits with its muzzle in the river.",
+  "sha256": "31a201f8a10fd91ec7a6160bf57fd70eff58b513853b9cd3d266a6a938a6ccf0",
+  "collection": "Cinema",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Locked",
+    "movement": "Reveal",
+    "light": "Underwater",
+    "tags": [
+      "over-under photography",
+      "split shot",
+      "half underwater",
+      "flat port",
+      "refraction",
+      "swimmer",
+      "goggles",
+      "pool",
+      "meniscus",
+      "caustics"
+    ],
+    "signature": "A moving waterline reveals two sizes of the same face, with the dry eye briefly smaller than its submerged twin.",
+    "form": "Build both sides of the boundary in one perspective. Give the eyecup an independent transform and constrain the fingers to its rim.",
+    "surface": "Recover the glass image from a second depth pass. Sweep intersecting bands of caustic light over the underwater image.",
+    "optics": "Refract through a flat port using index 1.333. Bend the reflection across a narrow moving crest. If the camera tilts, centre vertical refraction on the projected horizon and preserve opaque colour and depth for the submerged rays.",
+    "timing": "Peel the eyecup over 27 frames. Bring the crest to one brow as the stream breaks into separate drops.",
+    "frame": 71,
+    "check": "The waterline should divide the two eyes. Compare the submerged rim diameter against the straight-ray control while the dry rim stays fixed.",
+    "bypass": "Straight rays below the surface",
+    "source": "lido.hpp SurfaceBreak::meniscus, SurfaceBreak::glass and SurfaceBreak::water"
+  },
+  "classic": {
+    "tradition": "Split-level underwater photography",
+    "category": "Cinematography",
+    "aliases": [
+      "over-under photography",
+      "split-shot photography",
+      "half underwater photography"
+    ],
+    "direction": "Straddle the water with one lens. Show a recognisable shape changing apparent scale across the moving surface."
+  },
+  "description": "A swimmer in a yellow cap grins through pink goggles, one eye magnified beneath the waterline.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Lens::f for frame cues and Stage::t for normalised travel, setting any custom focus after Lens::camera because it resets focus to the aim distance.",
+    "start": "lido.hpp:224",
+    "keep": "Preserve the glass depth comparison and run meniscus on the focused composite so the waterline refracts the subject and lenses together.",
+    "change": "Replace swimmer and its props inside picture, sharing rimPoint across goggles, fingers and water if the moving seal changes shape."
+  },
+  "visual": {
+    "hue": 189.91,
+    "colour": "Teal",
+    "brightness": 65.9,
+    "saturation": 28.4,
+    "palette": [
+      "#8cd6e1",
+      "#718189",
+      "#dcca97",
+      "#a76d5f",
+      "#edcd4e"
+    ],
+    "motion": 3.56,
+    "place": [
+      0.9545,
+      0.3636
+    ],
+    "path": 225,
+    "near": [
+      "20d",
+      "151d",
+      "135b",
+      "63a",
+      "114a",
+      "93b",
+      "06d",
+      "96a",
+      "122c",
+      "96c"
+    ]
+  },
+  "variant": {
+    "sha256": "e8c2f582599b12f9e78c9bac1ddfb64105f959ca85c4c2780d2720e37f772d97",
+    "label": "Straight rays below the surface"
+  },
+  "other": {
+    "title": "A tiger at the waterline",
+    "note": "Compare the tiger’s eyes as a ripple raises the waterline across its face.",
+    "file": "examples/58d.mp4",
+    "sha256": "fa61f493d432a4f36d8bcadb44c68346c0be6b84aac56e15d59b29830bc81a3b",
+    "frames": 144,
+    "terms": [
+      "tiger",
+      "swimming tiger",
+      "submerged tiger"
+    ],
+    "tile": "examples/58d-88.webp",
+    "poster": 88,
+    "code": "examples/58d.zip",
+    "sourceSha256": "fe2f6d4f4cd069bc30838c9077cf6113a2e119cace479ea0bdf9d21d7c23397d"
+  },
+  "simple": false
+}

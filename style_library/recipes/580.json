@@ -1,0 +1,90 @@
+{
+  "id": "145d",
+  "number": 580,
+  "style": "Polish theatre poster",
+  "title": "Polish theatre poster",
+  "action": "Five typewriter keys rise inside a painted mouth. The lips clamp down on CISZA, the Polish word for silence.",
+  "mechanism": "A single improbable object carries both the image and the lettering. Red brush marks, an almost solid black and the warm colour of the paper hold the whole picture together.",
+  "risk": "Cover the final two seconds. Can you tell what is springing up from the lower lip? Uncover the ending and check that the mouth closes without covering any letter.",
+  "poster": 96,
+  "transfer": "Choose a new pair of objects with a shared action, recut the letters and make the final movement resolve the word as well as the image.",
+  "sha256": "9557090a5c01a4c12222c134656dd4e2b5f0d177c126eae54e079b728f0fdf12",
+  "collection": "Print",
+  "recipe": {
+    "family": "Print",
+    "mood": "Mischievous",
+    "scale": "Macro",
+    "camera": "Push in",
+    "movement": "Assembly",
+    "light": "Studio",
+    "tags": [
+      "theatre poster",
+      "Polish poster",
+      "visual metaphor",
+      "hand lettering",
+      "dry brush",
+      "vermilion",
+      "typewriter",
+      "lips",
+      "surrealism"
+    ],
+    "signature": "A single improbable object carries both the image and the lettering. Red brush marks, an almost solid black and the warm colour of the paper hold the whole picture together.",
+    "form": "Sweep two asymmetric lip volumes around a deep opening. Fit five enamel keys on separate plungers inside it, with individual inclinations and a hand-cut letter on each cap.",
+    "surface": "Run separated brush hairs over the outer edge. Turn the lighting into a few broken masses of red, then let the tooth of the stock interrupt their edges and the black ink.",
+    "optics": "Begin close to square and press in just enough to see the typebars shorten. Keep a broad rim of bare stock outside the open jaw.",
+    "timing": "Give each key a short backswing and a hard stop. Hold the complete word on its stems for a beat, then snap the lips together to turn the keys into teeth.",
+    "frame": 96,
+    "check": "Cover the final two seconds. Can you tell what is springing up from the lower lip? Uncover the ending and check that the mouth closes without covering any letter.",
+    "bypass": "A mouth with a separately printed caption",
+    "source": "In main.cpp, Mouth::lip forms the jaw, key builds the mechanisms and print stages the closure. Studio::sample in press.hpp transfers the brush grain to the print."
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the title on a physical part of the visual metaphor and use one strong painted colour.",
+    "change": "Choose a new pair of objects with a shared action, recut the letters and make the final movement resolve the word as well as the image.",
+    "shared": "The jaw and the rotating keys share one depth test, one paper texture and a common progression from open to closed.",
+    "start": "main.cpp:58",
+    "main": "main.cpp:137"
+  },
+  "buildSha256": "b3df06b0dd83fa05025922c0167d4cdbc5821bda55f1f77ccb63eef2a2d084ca",
+  "description": "Five typewriter keys rise inside a painted mouth. The lips clamp down on CISZA, the Polish word for silence.",
+  "visual": {
+    "hue": 10.81,
+    "colour": "Red",
+    "brightness": 60.7,
+    "saturation": 33.4,
+    "palette": [
+      "#f0deb1",
+      "#e1361e",
+      "#291f1a",
+      "#9b3024",
+      "#a18466"
+    ],
+    "motion": 1.671,
+    "place": [
+      0.36,
+      0.0
+    ],
+    "path": 175,
+    "near": [
+      "149b",
+      "67c",
+      "156c",
+      "140a",
+      "155d",
+      "130a",
+      "28d",
+      "52d",
+      "33a",
+      "26c"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "Polish poster school",
+    "surreal theatre graphics",
+    "painted type",
+    "visual metaphor",
+    "typewriter teeth"
+  ]
+}

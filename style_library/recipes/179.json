@@ -1,0 +1,86 @@
+{
+  "id": "24c",
+  "number": 179,
+  "style": "Combed floating ink",
+  "title": "Nine Teeth",
+  "action": "Nine brass teeth cut through a floating target of scarlet and cream, then catch the folds on the return stroke.",
+  "mechanism": "Each vertex traces the toothed wake backwards through both strokes. The paddle slips sideways by half a pitch before returning, pulling hooked points into chevrons.",
+  "risk": "A full tooth of sideways slip would bring the second stroke back along the first and erase the hooks.",
+  "poster": 100,
+  "control": "STUDY_CONTROL=1 retains both strokes, the broad current, breaking crest and drips while skipping individual tooth wakes.",
+  "transfer": "Draw a comb through a striped sky or a river of molten glass. Keep several fine contrasting lines in the bands so each fold has a spine.",
+  "sha256": "9651343e27fd2341d88bbc36c82fc199e513dedab11504dbae43d2517a3a2960",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Elegant",
+    "scale": "Macro",
+    "camera": "Orbit",
+    "movement": "Flow",
+    "light": "Reflected",
+    "tags": [
+      "marbling",
+      "ebru",
+      "floating ink",
+      "comb",
+      "scarlet",
+      "herringbone",
+      "brass",
+      "waves",
+      "paper marbling"
+    ],
+    "signature": "An offset return stroke forks each ring of floating colour into a feathered chevron.",
+    "form": "Space nine teeth 23 units apart above a 295 by 253 liquid mesh. Raise the crest 25 units just ahead of them.",
+    "surface": "Trace each surface point back through both strokes in reverse order. Sample fine turquoise and gold lines within a broader scarlet repeat.",
+    "optics": "Circle the vat as the lens rises. Reflect the teeth across the moving normals and reserve the brightest shine for the crest.",
+    "timing": "Rake forward on frames 15–61 and back on 64–119. Slip sideways 11.5 units at the turn so the two wakes interlock.",
+    "frame": 137,
+    "check": "The centre should hold sharp, paired hooks while the perimeter keeps its rings. If hooks unwind, check the half pitch slip.",
+    "bypass": "Broad current without tooth wakes",
+    "source": "comb.hpp Paddle::dye and comb.hpp Paddle::point"
+  },
+  "description": "A brass rake draws tight zigzags through glossy rings of red, cream and green.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Load atelier.hpp before the chosen scene for Stage and the sampling helpers, passing normalised time to draw and frame units to its animation code.",
+    "start": "comb.hpp:9",
+    "keep": "Keep dye tracing the return pass before the first stroke, with point and press using the same pitchT for each tooth.",
+    "change": "Edit the two strokes in Paddle and repeat their distances and lateral offsets in dye because its inverse map reconstructs both paths explicitly."
+  },
+  "visual": {
+    "hue": 4.98,
+    "colour": "Red",
+    "brightness": 52.6,
+    "saturation": 34.5,
+    "palette": [
+      "#cc3839",
+      "#decfb6",
+      "#d5936d",
+      "#768876",
+      "#61392b"
+    ],
+    "motion": 21.361,
+    "place": [
+      0.0455,
+      0.0909
+    ],
+    "path": 55,
+    "near": [
+      "31d",
+      "45c",
+      "41d",
+      "31a",
+      "116d",
+      "27c",
+      "27d",
+      "22d",
+      "21a",
+      "30a"
+    ]
+  },
+  "variant": {
+    "sha256": "803e9e17351acfac29d41f3c4d9d97714f2ab96e1c75019852ae2b4cdd3b68ed",
+    "label": "Broad current without tooth wakes"
+  },
+  "simple": false
+}

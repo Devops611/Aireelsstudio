@@ -1,0 +1,87 @@
+{
+  "id": "42b",
+  "number": 258,
+  "style": "Knotted rope architecture",
+  "title": "Closing Time",
+  "action": "A hand pulls the market’s release hitch and a trader squeezes his orange cart under the falling canopy.",
+  "mechanism": "Wind opposite half knots round pairs of standing ends, then redistribute the drop across the catenaries as the trader turns the cart.",
+  "risk": "Inspect the trailing wheel and the top orange where the last hanging cords come down.",
+  "poster": 108,
+  "control": "STUDY_CONTROL=1 keeps the spans and their motion while taking out the binding knots and release loop.",
+  "transfer": "A shipyard lifts a fishing skiff in a knotted cargo net.",
+  "sha256": "6e12f1806fcb65c76fffa001d4a51c0c5069face2f590d6ee47cb21dce4322bf",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Textile",
+    "mood": "Tense",
+    "scale": "Street",
+    "camera": "Track",
+    "movement": "Release",
+    "light": "Sunset",
+    "tags": [
+      "knotted rope",
+      "macramé",
+      "hemp",
+      "square knot",
+      "catenary",
+      "market",
+      "orange cart",
+      "release hitch",
+      "canopy",
+      "awning"
+    ],
+    "signature": "A loaded canopy buckles row by row, with heavy knots marking where one hanging span gives way to the next.",
+    "form": "Bind two standing ends with opposed half knots. Offset alternate rows by half a bay so each working pair can travel to a neighbouring knot.",
+    "surface": "Sweep a six-sided cord on either side of the crossing and keep short dark bands in the rope’s own length coordinates.",
+    "optics": "Open near the release hitch. Widen the shot as the hand falls away, using raking sun to show separation between the bundled cords.",
+    "timing": "Pull the hitch down 0.885 units over frames 8 to 35. Delay each canopy span by 7.6 frames per unit of depth.",
+    "frame": 24,
+    "check": "Find the bundled standing ends above the moving hand. If the knot resembles a disc, move the crossing cords to opposite sides of the core.",
+    "bypass": "Bare crossing cords",
+    "source": "souk.hpp square, crest and arch"
+  },
+  "description": "A bearded trader in a knitted green cap pulls a cart of oranges past a sagging rope net.",
+  "entry": {
+    "main": "studio.cpp:17",
+    "shared": "Keep camera.hpp, craft.hpp, lights.hpp and people.hpp with the selected shot and build all strands before Stage::run rasterises shadows and camera hits.",
+    "start": "souk.hpp:252",
+    "keep": "Keep the delayed crest curve common to the canopy panels, spans and square knots so every crossing sags together.",
+    "change": "Change the route in Escape and the cart in barrow, adjusting the depth offset in crest separately if you move the hitch."
+  },
+  "visual": {
+    "hue": 26.61,
+    "colour": "Orange",
+    "brightness": 52.5,
+    "saturation": 44.6,
+    "palette": [
+      "#df9f5e",
+      "#935438",
+      "#d66b36",
+      "#3f8678",
+      "#2e3535"
+    ],
+    "motion": 11.441,
+    "place": [
+      0.2273,
+      0.2727
+    ],
+    "path": 31,
+    "near": [
+      "47a",
+      "37d",
+      "44c",
+      "37c",
+      "38a",
+      "16b",
+      "47c",
+      "29b",
+      "43a",
+      "43c"
+    ]
+  },
+  "variant": {
+    "sha256": "b8a28c8dbb0c77bbb3e4f944bdd8b7af43850f1606b57653ba1f82535e167bc8",
+    "label": "Bare crossing cords"
+  },
+  "simple": false
+}

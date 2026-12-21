@@ -1,0 +1,86 @@
+{
+  "id": "54c",
+  "number": 180,
+  "style": "Bass bell street",
+  "title": "Bring Up the Rear",
+  "action": "A drummer advances along one flank of a brass horn, disappears over its rolled lip and walks into view still beating time.",
+  "mechanism": "Trace triangle intersections from the varying normals of a bell with a rolled lip and an exponential throat. Reuse the marching figures and the shopfronts in direct and reflected views.",
+  "risk": "The steep throat can break a figure in two. Keep the plume and both boots on the same side until the drummer reaches the rim.",
+  "poster": 36,
+  "control": "STUDY_CONTROL=1 straightens the profile to a cone of slope 0.76.",
+  "transfer": "Follow a racing scull in the reflections of a polished oil can.",
+  "sha256": "4b72d80efa14dbb66783094d59edb78a90621ea047ac27cb577bd0394e985b7a",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Kinetic",
+    "scale": "Street",
+    "camera": "Pull back",
+    "movement": "Reveal",
+    "light": "Reflected",
+    "tags": [
+      "brass",
+      "horn",
+      "parade",
+      "drummer",
+      "marching band",
+      "reflection",
+      "music",
+      "tuba",
+      "curved metal"
+    ],
+    "signature": "A drummer marches down one unbroken strip of brass before stepping into view beside the horn.",
+    "form": "Turn a 47 cm rim down into an 8 cm throat. Use a 1.67 cm exponential decay length to keep steep curvature concentrated inside.",
+    "surface": "Trace the shopfronts and musicians from each visible normal. Warm the return, soften the steepest bends and keep the awnings quieter than the uniform.",
+    "optics": "Lower the bell 6.2 cm to fit both boots. Offset the approach to one side of the throat and reflect through a triangle hierarchy.",
+    "timing": "Pin each shoe for half a 16.5 frame stride. Pull back from frame 54 to 104 as the reflection rounds the rim.",
+    "frame": 36,
+    "check": "Follow the white plume down to the raised shoe on the right. A missing drum means the path has strayed towards the throat.",
+    "bypass": "Straight cone",
+    "source": "brass.hpp bell, drumPose and planted, trace.hpp World"
+  },
+  "description": "The polished bell of a brass horn reflects a red-coated drummer and a curved row of shop windows.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Include atelier.hpp then player.hpp before the scenes and retain the local Stage::imagePoint hook for the projection in Cap.",
+    "start": "brass.hpp:223",
+    "keep": "Retain the curved GLASS grid in bell and trace its normals through ray::World built from the triangles before group.",
+    "change": "Stage new action in parade or drumPose before group is recorded, since later geometry cannot appear in the reflection."
+  },
+  "visual": {
+    "hue": 34.07,
+    "colour": "Orange",
+    "brightness": 41.4,
+    "saturation": 29.5,
+    "palette": [
+      "#57442b",
+      "#2c3e41",
+      "#a59566",
+      "#bd6b31",
+      "#ddaa48"
+    ],
+    "motion": 7.285,
+    "place": [
+      0.3182,
+      0.4545
+    ],
+    "path": 300,
+    "near": [
+      "63a",
+      "54a",
+      "54b",
+      "117a",
+      "57d",
+      "127a",
+      "49a",
+      "111b",
+      "64a",
+      "108d"
+    ]
+  },
+  "variant": {
+    "sha256": "b6a1812fdc3139f8d75701a7e78b5495e156b19c4e0b917eab810fc69e416082",
+    "label": "Straight cone"
+  },
+  "simple": false
+}

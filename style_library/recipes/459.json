@@ -1,0 +1,96 @@
+{
+  "id": "34c",
+  "number": 459,
+  "style": "Suprematism",
+  "title": "The Light End",
+  "action": "A black counterweight shatters a white wall and releases a red block into the space above a balance.",
+  "mechanism": "Lock the uneven beam to an oblique blue pier. Keep each colour a single plane, reserving cool flat facets for the edge of the white wall and the new surfaces exposed as it splits.",
+  "risk": "A wide cast shadow can make the weight read as a model on a tabletop. The red square needs room above it after launch.",
+  "poster": 69,
+  "control": "STUDY_CONTROL=1 restores directional modelling and full shadows across each solid.",
+  "transfer": "Open the gates of a canal using white counterweights and a flotilla of ochre trapezoids.",
+  "sha256": "79feede097e86f1f06f3c5465f89613088c4852d2b5661002e01a64ee3421520",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Elegant",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Balance",
+    "light": "Studio",
+    "tags": [
+      "suprematist painting",
+      "Suprematist abstraction",
+      "nonobjective art",
+      "white on white",
+      "diagonal",
+      "counterweight",
+      "balance",
+      "red square",
+      "geometric painting"
+    ],
+    "signature": "The white ground breaks apart beneath a long black diagonal and releases a square of vermilion.",
+    "form": "Place a hidden pivot 1.53 units from the short end of a 4.80 unit beam. Cross it with a steeper blue support.",
+    "surface": "Fill the white wedges with ivory against warmer paper. Reserve slate and dove grey for the cut faces of the 0.595 unit wall.",
+    "optics": "Track sideways with a long lens. Bring the light near the viewing axis so compact cast shadows separate the forms without changing their pigment.",
+    "timing": "Begin the break as the lower corner hits the sill at frame 59. Spread the fracture over 1.8 frames and release the red block at 50.4%.",
+    "frame": 69,
+    "check": "The black heel should enter a fan of white triangles with visible cool facets. If they vanish, enable casting on the wall and check its thickness.",
+    "bypass": "Full tonal modelling and shadows",
+    "source": "weight.hpp wall, prism and run"
+  },
+  "classic": {
+    "tradition": "Suprematism",
+    "category": "Painting",
+    "aliases": [
+      "Suprematist painting",
+      "Suprematist abstraction",
+      "Suprematist composition"
+    ],
+    "direction": "Give a few geometric planes unequal visual weight in a nearly limitless field. A slight change of angle or overlap should overturn the balance."
+  },
+  "description": "A red square rests on the raised end of a black beam above a shattered white wall.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use atelier.hpp with the local Stage and drive each run function with normalised time, converting frame cues such as impacts by dividing by 143.",
+    "start": "weight.hpp:28",
+    "keep": "Reuse prism to separate each painted face from its EDGE sides so a turn briefly reveals thickness without shading the whole block.",
+    "change": "Restage the beam and traveller in weight::run, then move the hard-coded impact point and frame in wall to the new contact."
+  },
+  "visual": {
+    "hue": 49.25,
+    "colour": "Gold",
+    "brightness": 84.7,
+    "saturation": 9.1,
+    "palette": [
+      "#eeecdc",
+      "#aba9a5",
+      "#1d2020",
+      "#d35628",
+      "#1a4777"
+    ],
+    "motion": 1.364,
+    "place": [
+      0.5909,
+      0.0455
+    ],
+    "path": 116,
+    "near": [
+      "152b",
+      "132a",
+      "156d",
+      "78c",
+      "28b",
+      "25c",
+      "154d",
+      "147b",
+      "127b",
+      "141c"
+    ]
+  },
+  "variant": {
+    "sha256": "9c75bcdbeb194d9e302e30c804223b5cea352717b3ea32f03954b29de29f7f26",
+    "label": "Full tonal modelling and shadows"
+  },
+  "simple": true
+}

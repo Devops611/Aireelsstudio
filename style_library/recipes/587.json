@@ -1,0 +1,91 @@
+{
+  "id": "147c",
+  "number": 587,
+  "style": "Cloud tank effects photography",
+  "title": "Cloud tank effects photography",
+  "action": "A white thunderhead boils up over a mountain observatory, rolls over and spreads into a shelf as the dome closes.",
+  "mechanism": "A live volume of suspended dye becomes a towering thunderhead. A separately lit miniature in front of the plume fixes the apparent scale.",
+  "risk": "Watch the first lobe fold over and spread. A smooth expanding oval means the flow has lost its rotation. No dye should cross the nearby dome.",
+  "poster": 91,
+  "transfer": "Replace the dome and ridges with a different landmark and restage the nozzle centres around its silhouette.",
+  "sha256": "107ea7b46eb50add0420a302bc212c2f88e6ad185cae789a16aad9d74effc667",
+  "collection": "Atmosphere",
+  "recipe": {
+    "family": "Atmosphere",
+    "mood": "Awe",
+    "scale": "Landscape",
+    "camera": "Locked",
+    "movement": "Growth",
+    "light": "Daylight",
+    "tags": [
+      "cloud tank",
+      "storm cloud",
+      "atmospheric effects",
+      "volumetric lighting",
+      "density layers",
+      "observatory",
+      "miniature",
+      "plume",
+      "fluid simulation",
+      "mountain"
+    ],
+    "signature": "A live volume of suspended dye becomes a towering thunderhead. A separately lit miniature in front of the plume fixes the apparent scale.",
+    "form": "Invert a 96 by 58 by 58 tank and send three staggered jets into it. Reverse the buoyancy through a denser lower layer so the cap rolls sideways.",
+    "surface": "Transport dye packets on the projected velocity grid. Restore local rotation after advection and deposit each packet on a finer grid with a cubic kernel.",
+    "optics": "Attenuate a high, oblique key through the volume before integrating along the viewing ray. Hold the metallic dome and three successive mountain ridges sharp against the soft mass.",
+    "timing": "Run 46 steps before the first frame. Turn the dome through the rise and draw the slit shut as the cloud meets the density boundary.",
+    "frame": 91,
+    "check": "Watch the first lobe fold over and spread. A smooth expanding oval means the flow has lost its rotation. No dye should cross the nearby dome.",
+    "bypass": "Let the plume rise in an unstratified tank",
+    "source": "tank.hpp Tank::inject, Tank::step and Cloud::march, then main.cpp View::observatory and View::expose"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the inverted density transition, rolling jet and separate miniature depth.",
+    "change": "Replace the dome and ridges with a different landmark and restage the nozzle centres around its silhouette.",
+    "shared": "The same packet positions drive the light attenuation volume and the inverted camera exposure.",
+    "start": "tank.hpp:25",
+    "main": "main.cpp:118"
+  },
+  "buildSha256": "cbe1e2f81fb4517d4726dcedc690328d20c7fdb7ce795f0285692b8808ebbab0",
+  "description": "A white thunderhead boils up over a mountain observatory, rolls over and spreads into a shelf as the dome closes.",
+  "visual": {
+    "hue": 213.62,
+    "colour": "Blue",
+    "brightness": 42.6,
+    "saturation": 19.9,
+    "palette": [
+      "#234e89",
+      "#b4b1b5",
+      "#688caf",
+      "#6b6a7c",
+      "#2b2122"
+    ],
+    "motion": 0.542,
+    "place": [
+      0.6,
+      0.4
+    ],
+    "path": 490,
+    "near": [
+      "137d",
+      "83a",
+      "83b",
+      "83c",
+      "115c",
+      "142c",
+      "83d",
+      "89c",
+      "149a",
+      "143a"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "cloud tank",
+    "practical effects miniature",
+    "cumulonimbus tank",
+    "miniature photography",
+    "ink in water"
+  ]
+}

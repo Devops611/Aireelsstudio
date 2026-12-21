@@ -1,0 +1,102 @@
+{
+  "id": "128b",
+  "number": 510,
+  "style": "Digital rain",
+  "title": "Digital rain",
+  "action": "A humpback breaches through falling green code, scattering letters from its back before its flukes slip out of sight.",
+  "mechanism": "White-green heads race down columns of dimmer type. A turning body briefly carries the same alphabet on its skin.",
+  "risk": "Pause when a large character crosses the throat. The glowing pleats must still show through, and the smallest code behind the animal must keep its rows.",
+  "poster": 61,
+  "transfer": "Replace whale and give spray the position and tangent of the new subject at each launch time.",
+  "sha256": "f8508475f3e27a8517aefea2992dddb4b349a85d095f4e8803f8b882c374a665",
+  "collection": "Graphics",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Awe",
+    "scale": "Monumental",
+    "camera": "Follow",
+    "movement": "Flow",
+    "light": "Emissive",
+    "tags": [
+      "code rain",
+      "cascading characters",
+      "terminal green",
+      "luminous letters",
+      "glyphs",
+      "whale",
+      "data stream",
+      "typography",
+      "cyberspace"
+    ],
+    "signature": "White-green heads race down columns of dimmer type. A turning body briefly carries the same alphabet on its skin.",
+    "form": "Extrude a small alphabet into six-sided strokes. Set upright columns across five depth ranges and give the type on the moving surface a local frame.",
+    "surface": "Move the light down a column faster than the characters fall. Fade each green tail by distance from its bright head and exchange letters on staggered clocks.",
+    "optics": "Resolve foreground emission separately and soften it by one sample. Track along the arc so the nearest column slides past the much smaller writing behind.",
+    "timing": "Lead with the rising jaw. Roll the flukes into view after the crest and release spinning letters from successively later poses along the spine.",
+    "frame": 61,
+    "check": "Pause when a large character crosses the throat. The glowing pleats must still show through, and the smallest code behind the animal must keep its rows.",
+    "bypass": "Plain black air around the luminous whale",
+    "source": "main.cpp Scene::curtain, Scene::whale and Scene::spray with Font::cast in type.hpp"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the register of Font::cast, the staggered light pulses in curtain and the separate foreground exposure.",
+    "change": "Replace whale and give spray the position and tangent of the new subject at each launch time.",
+    "shared": "film.hpp supplies the camera, triangle depth buffer and two scales of optical glow.",
+    "start": "main.cpp:85",
+    "main": "main.cpp:230"
+  },
+  "buildSha256": "33db68a6881ad8e653f6833fded12fbe1574487ad253a94fe4707208bf27fe1a",
+  "description": "A humpback breaches through falling green code, scattering letters from its back before its flukes slip out of sight.",
+  "visual": {
+    "hue": 144.99,
+    "colour": "Green",
+    "brightness": 12.9,
+    "saturation": 11.4,
+    "palette": [
+      "#030e07",
+      "#0c2e18",
+      "#276c40",
+      "#10504c",
+      "#37a08b"
+    ],
+    "motion": 11.143,
+    "place": [
+      0.76,
+      0.88
+    ],
+    "path": 461,
+    "near": [
+      "134a",
+      "134d",
+      "141d",
+      "107b",
+      "21c",
+      "15c",
+      "14d",
+      "110c",
+      "125d",
+      "72c"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "matrix",
+    "matrix style code",
+    "like the Matrix",
+    "green matrix code",
+    "matrix rain",
+    "digital rain",
+    "code rain",
+    "falling green code",
+    "matrix style",
+    "matrix code",
+    "falling letters",
+    "digital code rain",
+    "green code waterfall",
+    "falling code",
+    "streaming glyphs",
+    "cascading code",
+    "computer code"
+  ]
+}

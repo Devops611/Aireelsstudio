@@ -1,0 +1,84 @@
+{
+  "id": "02c",
+  "number": 46,
+  "style": "Sunlit cells",
+  "title": "Eleven Suns",
+  "action": "Two blades cut a thin wheel from a blood orange and a shaft of sunlight crosses its eleven segments.",
+  "mechanism": "Release the peel locally behind each bevel and align elongated juice cells with the exposed membranes. Sweep transmitted light across the thin wheel while the thick ends remain dark and refract the scene through falling juice.",
+  "risk": "Check that each opening follows its cutting edge and that the finest fibres remain visible in the bright wedges.",
+  "poster": 108,
+  "control": "STUDY_CONTROL=1 switches off light transmitted through the cut wheel.",
+  "transfer": "A red maple leaf unfolds against the sun as rain rolls down its veins.",
+  "sha256": "ea59fdc21c12c0774e37e2e49cbdb37305761b1e7e78a9c5f4d9e42384a65680",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Awe",
+    "scale": "Macro",
+    "camera": "Push in",
+    "movement": "Reveal",
+    "light": "Transmitted",
+    "tags": [
+      "orange",
+      "citrus",
+      "fruit",
+      "translucent",
+      "pulp",
+      "slicing",
+      "juice"
+    ],
+    "signature": "A dark cut face becomes luminous as it turns into the light.",
+    "form": "Divide the shell into three moving pieces, reflect the rind in the passing blades and build a radial cell map for the exposed disc.",
+    "surface": "Store pigment and relief together in each pulp cell and let white membranes widen near the outer ring.",
+    "optics": "Sweep transmitted light across the cut face while keeping the rind opaque and nearby fragments soft.",
+    "timing": "Move the lighting sweep from 1.234 to −1.361 between 48.3% and 92.4% of the shot.",
+    "frame": 108,
+    "check": "Compare the yellow upper sector with the still crimson lower cells. Narrow the light sweep if everything brightens together.",
+    "bypass": "Transmission disabled",
+    "source": "c.hpp Pulp and Take::shell"
+  },
+  "description": "Light shines through the red and orange segments of a blood orange slice surrounded by droplets.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Keep kitchen.hpp for Set geometry and photograph, which reads camera focus and material IDs for blur while draw receives time normalised over 143 intervals.",
+    "start": "c.hpp:376",
+    "keep": "Preserve the colour and height stored together by Pulp::build so the cut surface relief follows the pigment.",
+    "change": "Restage the three transforms in draw and reshape shell, keeping pose[1] for the central slice that spring leaves undeformed."
+  },
+  "visual": {
+    "hue": 23.87,
+    "colour": "Orange",
+    "brightness": 50.2,
+    "saturation": 46.9,
+    "palette": [
+      "#bd370a",
+      "#d8d8bf",
+      "#7d2c0e",
+      "#339a9b",
+      "#e79c2a"
+    ],
+    "motion": 4.915,
+    "place": [
+      0.4091,
+      0.0909
+    ],
+    "path": 169,
+    "near": [
+      "77a",
+      "59a",
+      "87b",
+      "53a",
+      "11c",
+      "02d",
+      "53b",
+      "102c",
+      "05c",
+      "74a"
+    ]
+  },
+  "variant": {
+    "sha256": "9987ebf6578564e739c6699ff4fc1ef93782f1bc33f049d376ebb4c1a1f16707",
+    "label": "Transmission disabled"
+  },
+  "simple": true
+}

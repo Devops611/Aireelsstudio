@@ -1,0 +1,87 @@
+{
+  "id": "22c",
+  "number": 123,
+  "style": "Clocked colour proofs",
+  "title": "The Bag at the Burgundy",
+  "action": "A traveller hurries out of a revolving door, doubles back through her blue impressions and collects the suitcase she left in the rain.",
+  "mechanism": "Repose the full figure at six-frame intervals and overprint each visible relief in cobalt through the rotating panes. Reflect the lobby in a second camera below the wet pavement.",
+  "risk": "Watch the held hand and handle through the bend, especially as the older plates collect above the suitcase.",
+  "poster": 64,
+  "control": "STUDY_CONTROL=1 prints the moving traveller once with the same rotating glass, rain and reflections.",
+  "transfer": "A brass band loses the beat as the conductor turns a page.",
+  "sha256": "5e1c6dd9cc139437fff8451b0e235739601c2ac8603d72cd07f59daeb515b2f6",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Print",
+    "mood": "Playful",
+    "scale": "Street",
+    "camera": "Track",
+    "movement": "Turn",
+    "light": "Transmitted",
+    "tags": [
+      "overprint",
+      "multiple exposure",
+      "clocked proofs",
+      "revolving door",
+      "rain",
+      "art deco",
+      "cobalt",
+      "suitcase",
+      "wet pavement",
+      "travel"
+    ],
+    "signature": "Six cobalt impressions stack into dense ink when the scarlet traveller pauses.",
+    "form": "Anchor each planted shoe to the midpoint of its seven-frame stance. Resample the resulting performance in the current camera for every plate.",
+    "surface": "Multiply the light left by each ink layer. Tint lit folds and metal separately, reserving the live silhouette for scarlet.",
+    "optics": "Test depth against the brass rails. Intersect the sightline with both revolving panes before adding their angled stripes of reflected light.",
+    "timing": "Print at ages 6, 12, 18, 24, 30 and 36 frames. Even spacing in time makes the plates bunch during the stop.",
+    "frame": 64,
+    "check": "Blue hats should emerge in sequence between the door posts. A blue face on the live walker means her depth mask needs restoring.",
+    "bypass": "Single colour impression",
+    "source": "proofs.hpp impressions and proofs.hpp Madame"
+  },
+  "description": "Blue silhouettes trail a woman in red past a yellow suitcase on the wet pavement outside a revolving door.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include atelier.hpp before the scene header and initialise Stage with normalised time, since draw converts it to frames before sampling earlier poses.",
+    "start": "proofs.hpp:27",
+    "keep": "Retain impressions drawing past dress poses into the reduced Stage and accumulating dye against the light left by earlier deposits.",
+    "change": "Rekey place and heading for Madame and keep any shape that should leave a trail inside dress because impressions omits the separate luggage call."
+  },
+  "visual": {
+    "hue": 218.65,
+    "colour": "Blue",
+    "brightness": 47.9,
+    "saturation": 23.2,
+    "palette": [
+      "#85a6a4",
+      "#414856",
+      "#c9b17f",
+      "#26448e",
+      "#bf2a32"
+    ],
+    "motion": 8.306,
+    "place": [
+      0.8636,
+      0.1818
+    ],
+    "path": 239,
+    "near": [
+      "29a",
+      "26c",
+      "79d",
+      "07b",
+      "28d",
+      "24b",
+      "08c",
+      "29d",
+      "132b",
+      "01b"
+    ]
+  },
+  "variant": {
+    "sha256": "ec08cfd2b99f62fef4952a5c236383cca58ac31053b2c4d07999890c83a22416",
+    "label": "Single colour impression"
+  },
+  "simple": false
+}

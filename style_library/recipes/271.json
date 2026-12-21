@@ -1,0 +1,96 @@
+{
+  "id": "57d",
+  "number": 271,
+  "style": "Tilt-shift miniatures",
+  "title": "One for the Road",
+  "action": "A split grocery bag scatters oranges across a busy crossing until a cyclist traps one under a shoe.",
+  "mechanism": "Gather a disk of defocused light on a tilted plane through the crossing. Keep the sharp slice on the moving tyre before carrying it down to the orange and raised foot.",
+  "risk": "A horizontal blur band flattens the street. Check the focus split across both wheels of a single bicycle.",
+  "poster": 63,
+  "control": "STUDY_CONTROL=1 stops down to deep focus across the street.",
+  "transfer": "Luggage porters push brass carts out of focus as a suitcase slides towards the end of a platform.",
+  "sha256": "5a1a16e6af96cdb93a4567e95e80227b7388854b8fb13b5eeaea97bce487ace6",
+  "collection": "Cinema",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Playful",
+    "scale": "Street",
+    "camera": "Follow",
+    "movement": "Pursuit",
+    "light": "Daylight",
+    "tags": [
+      "tilt-shift",
+      "miniature faking",
+      "model village effect",
+      "diorama",
+      "street market",
+      "oranges",
+      "bicycles",
+      "focus plane",
+      "macro lens"
+    ],
+    "signature": "Focus runs through the tyres and fruit while the awnings ahead and behind turn to soft candy stripes.",
+    "form": "Build the whole street, including the foreground roof. Bind wheel rotation to travel divided by a 340 mm tyre radius and knees to opposite pedals.",
+    "surface": "Alternate stripes across bowed awning panels. Break the road surface with two scales of grain and use high chroma on helmets, jerseys and fruit.",
+    "optics": "Use 32 disk samples and signed distance to a tilted plane. Offset focus depth by 0.59 times height and 0.084 times lateral position.",
+    "timing": "Brake the bicycle from frame 74 to 116. Bring the shoe off its crank nine frames before the stop and plant it near frame 126.",
+    "frame": 63,
+    "check": "The rear rows and closest awnings should soften while the crossing stays readable. Compare the fully focused lane to check the effect follows depth.",
+    "bypass": "Deep focus across the market",
+    "source": "village.hpp act and bike, theatre.hpp Film::lens"
+  },
+  "classic": {
+    "tradition": "Tilt-shift miniatures",
+    "category": "Cinematography",
+    "aliases": [
+      "miniature faking",
+      "tilt-shift photography",
+      "model village effect"
+    ],
+    "direction": "Put a narrow, slanted band of sharp detail through a full-sized activity seen from above. Keep the critical contacts inside the sharp strip."
+  },
+  "description": "Seen from above, cyclists ride past a person crouching beside scattered oranges on a zebra crossing.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Set up Film from theatre.hpp with millimetre coordinates and time divided by 143, keeping expose ahead of the contact and lens passes that read depth.",
+    "start": "village.hpp:230",
+    "keep": "Pass the signed tilt through Film::lens after reconstructing each hit from ray and inverse depth so the focus plane stays in world space.",
+    "change": "Replace bike and crossing in act and move target with the new subject because that point anchors both the camera and the focus plane."
+  },
+  "visual": {
+    "hue": 24.68,
+    "colour": "Orange",
+    "brightness": 45.2,
+    "saturation": 32.2,
+    "palette": [
+      "#686151",
+      "#a99165",
+      "#9a4d25",
+      "#e8692c",
+      "#679363"
+    ],
+    "motion": 8.693,
+    "place": [
+      0.2273,
+      0.4545
+    ],
+    "path": 302,
+    "near": [
+      "65c",
+      "54c",
+      "117a",
+      "63a",
+      "49d",
+      "111b",
+      "119b",
+      "64a",
+      "89a",
+      "130c"
+    ]
+  },
+  "variant": {
+    "sha256": "2480e07e6ce0603f38acd4a7f801bce72951966a2122a56777dbeca9c93d3e73",
+    "label": "Deep focus across the market"
+  },
+  "simple": false
+}

@@ -1,0 +1,275 @@
+{
+  "release": "2.6.0",
+  "result": "passed",
+  "renders": [
+    {
+      "name": "Style-Control",
+      "probe": {
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "video_frames": 501,
+        "video_packets": 501,
+        "video_duration": 16.7,
+        "container_duration": 16.7,
+        "audio_duration": 16.7,
+        "audio_channels": 2,
+        "audio_sample_rate": 48000,
+        "keyframe_count": 10,
+        "max_keyframe_gap_seconds": 2.0,
+        "bytes": 1359526,
+        "sha256": "dcd4a86b0fe325383dd341f259562f7356586b4803d0091b890ad1e795fa6ffd"
+      },
+      "narration_text_preserved": true,
+      "caption_words_preserved": true,
+      "audio_rms_dbfs": -18.418,
+      "decoded_audio_sha256": "daf2481aedf258bc2465b4e45083028aca3cab7981c9332aee59d62757512440",
+      "boundary_subject_visibility": [
+        {
+          "frame": 0,
+          "subject_contrast": 221
+        },
+        {
+          "frame": 99,
+          "subject_contrast": 221
+        },
+        {
+          "frame": 117,
+          "subject_contrast": 221
+        },
+        {
+          "frame": 238,
+          "subject_contrast": 221
+        },
+        {
+          "frame": 256,
+          "subject_contrast": 221
+        },
+        {
+          "frame": 378,
+          "subject_contrast": 221
+        },
+        {
+          "frame": 396,
+          "subject_contrast": 221
+        },
+        {
+          "frame": 484,
+          "subject_contrast": 221
+        }
+      ],
+      "style_receipts": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "files": {
+        "AI-Reels-Studio-v2.6-Style-Control.mp4": {
+          "bytes": 1359526,
+          "sha256": "dcd4a86b0fe325383dd341f259562f7356586b4803d0091b890ad1e795fa6ffd"
+        },
+        "AI-Reels-Studio-v2.6-Style-Control-project.json": {
+          "bytes": 6148,
+          "sha256": "b2aa405e1c0a89c9b3f7180b57c431a582e522b754596143c3afea90f2c404bd"
+        },
+        "AI-Reels-Studio-v2.6-Style-Control.srt": {
+          "bytes": 541,
+          "sha256": "6f701c973923515d155f6e8d3d8c46ed3246d77c03133a1525610a7fb3d26758"
+        },
+        "AI-Reels-Studio-v2.6-Style-Control-manifest.json": {
+          "bytes": 5639,
+          "sha256": "2640cc42c6dee5aea7ff3a89b8aa81f7e18333c9acac6d5e2b840b7fa9c5af79"
+        }
+      }
+    },
+    {
+      "name": "Style-Library-Demo",
+      "probe": {
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "video_frames": 501,
+        "video_packets": 501,
+        "video_duration": 16.7,
+        "container_duration": 16.7,
+        "audio_duration": 16.7,
+        "audio_channels": 2,
+        "audio_sample_rate": 48000,
+        "keyframe_count": 10,
+        "max_keyframe_gap_seconds": 2.0,
+        "bytes": 1338570,
+        "sha256": "615fbf761e5aa9f0586ff4fb83fb87e0c567391f2965b5c47408a785d8d6e963"
+      },
+      "narration_text_preserved": true,
+      "caption_words_preserved": true,
+      "audio_rms_dbfs": -18.418,
+      "decoded_audio_sha256": "daf2481aedf258bc2465b4e45083028aca3cab7981c9332aee59d62757512440",
+      "boundary_subject_visibility": [
+        {
+          "frame": 0,
+          "subject_contrast": 218
+        },
+        {
+          "frame": 99,
+          "subject_contrast": 218
+        },
+        {
+          "frame": 117,
+          "subject_contrast": 211
+        },
+        {
+          "frame": 238,
+          "subject_contrast": 212
+        },
+        {
+          "frame": 256,
+          "subject_contrast": 221
+        },
+        {
+          "frame": 378,
+          "subject_contrast": 221
+        },
+        {
+          "frame": 396,
+          "subject_contrast": 221
+        },
+        {
+          "frame": 484,
+          "subject_contrast": 221
+        }
+      ],
+      "style_receipts": [
+        {
+          "id": 503,
+          "title": "Wet streets at night",
+          "mode": "palette",
+          "source_revision": "839fc738a85513fc7bd14fb36076029e3d6ac89f",
+          "source_url": "https://github.com/petergpt/cpp-3d-styles/blob/839fc738a85513fc7bd14fb36076029e3d6ac89f/skills/code-to-video-cpp/library/recipes/503.json",
+          "palette_applied": true,
+          "background": "1F2425",
+          "foreground": "C2B088",
+          "contrast_adjusted": false,
+          "geometry_applied": false,
+          "direction_status": "reference_only"
+        },
+        {
+          "id": 603,
+          "title": "Grey clay render",
+          "mode": "palette",
+          "source_revision": "839fc738a85513fc7bd14fb36076029e3d6ac89f",
+          "source_url": "https://github.com/petergpt/cpp-3d-styles/blob/839fc738a85513fc7bd14fb36076029e3d6ac89f/skills/code-to-video-cpp/library/recipes/603.json",
+          "palette_applied": true,
+          "background": "202529",
+          "foreground": "B8B9B4",
+          "contrast_adjusted": false,
+          "geometry_applied": false,
+          "direction_status": "reference_only"
+        },
+        {
+          "id": 537,
+          "title": "Soft 3D app icon",
+          "mode": "reference",
+          "source_revision": "839fc738a85513fc7bd14fb36076029e3d6ac89f",
+          "source_url": "https://github.com/petergpt/cpp-3d-styles/blob/839fc738a85513fc7bd14fb36076029e3d6ac89f/skills/code-to-video-cpp/library/recipes/537.json",
+          "palette_applied": false,
+          "background": "101124",
+          "foreground": "A78BFA",
+          "contrast_adjusted": false,
+          "geometry_applied": false,
+          "direction_status": "reference_only"
+        },
+        null
+      ],
+      "files": {
+        "AI-Reels-Studio-v2.6-Style-Library-Demo-manifest.json": {
+          "bytes": 7807,
+          "sha256": "3bc3470bad72bf087b6ef2d5ef3e5d8c66cfb1ed1a3d97184e6ffabc147b5c0f"
+        },
+        "AI-Reels-Studio-v2.6-Style-Library-Demo.srt": {
+          "bytes": 541,
+          "sha256": "6f701c973923515d155f6e8d3d8c46ed3246d77c03133a1525610a7fb3d26758"
+        },
+        "AI-Reels-Studio-v2.6-Style-Library-Demo.mp4": {
+          "bytes": 1338570,
+          "sha256": "615fbf761e5aa9f0586ff4fb83fb87e0c567391f2965b5c47408a785d8d6e963"
+        },
+        "AI-Reels-Studio-v2.6-Style-Library-Demo-project.json": {
+          "bytes": 8321,
+          "sha256": "9969adedc934f08c48ff941c79e38722c91b1fbf12702ff8f98131cd8310a6e6"
+        }
+      }
+    }
+  ],
+  "external_provider_calls": false,
+  "live_publication": false,
+  "native_recipe_geometry_rendered": false,
+  "semantic_alignment_automatically_proved": false,
+  "exact_word_alignment_measured": false,
+  "elapsed_seconds": 34.087,
+  "catalog": {
+    "count": 630,
+    "families": 15,
+    "source_revision": "839fc738a85513fc7bd14fb36076029e3d6ac89f"
+  },
+  "decoded_audio_identical": true,
+  "scene_timing_identical": true,
+  "per_scene_palette_checks": [
+    {
+      "scene": 1,
+      "sampled_frame": 12,
+      "mode": "palette",
+      "same_pixels_as_control": false,
+      "expected_background": "1F2425",
+      "measured_rgb": [
+        31.0,
+        38.0,
+        38.0
+      ]
+    },
+    {
+      "scene": 2,
+      "sampled_frame": 129,
+      "mode": "palette",
+      "same_pixels_as_control": false,
+      "expected_background": "202529",
+      "measured_rgb": [
+        32.0,
+        39.0,
+        41.0
+      ]
+    },
+    {
+      "scene": 3,
+      "sampled_frame": 268,
+      "mode": "reference",
+      "same_pixels_as_control": true,
+      "expected_background": "101124",
+      "measured_rgb": [
+        16.0,
+        19.0,
+        35.0
+      ]
+    },
+    {
+      "scene": 4,
+      "sampled_frame": 408,
+      "mode": "unselected",
+      "same_pixels_as_control": true,
+      "expected_background": "101124",
+      "measured_rgb": [
+        16.0,
+        19.0,
+        35.0
+      ]
+    }
+  ],
+  "billing": {
+    "used_sandbox_credits": 8,
+    "reserved": 0
+  }
+}

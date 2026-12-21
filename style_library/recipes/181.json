@@ -1,0 +1,85 @@
+{
+  "id": "39c",
+  "number": 181,
+  "style": "Handsewn glove grotesques",
+  "title": "Curtain Call",
+  "action": "An ogre snaps at the gold fringe and the curtain hoists the puppeteer into view.",
+  "mechanism": "Stretch pleated cheek panels between opposing padded jaws. Drive the bite point from the curtain hem and reduce the folds along the cuff as the wrist follows.",
+  "risk": "Check the gusset at full gape and the position of the fringe as the curtain lifts.",
+  "poster": 42,
+  "control": "STUDY_CONTROL=1 flattens the concertina folds and the pinches in the sleeve. Keep all the stitches and ear piping on both puppets.",
+  "transfer": "A felt pelican tries to swallow an umbrella while someone opens it.",
+  "sha256": "f2daabaf0a95de52d325f09873a3a6866cec4ff6418ad0c2a923ab4167be3ce7",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Puppetry",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Pull back",
+    "movement": "Reveal",
+    "light": "Studio",
+    "tags": [
+      "glove puppet",
+      "ogre",
+      "puppeteer",
+      "sewing",
+      "gusset",
+      "embroidered seams",
+      "curtain",
+      "jaw"
+    ],
+    "signature": "A cloth mouth concertinas into its own cheeks and pulls the cuff taut behind it.",
+    "form": "Swing opposing pads about the same knuckle. Fit the folded cheek with 3.5 waves and open the two jaws by 0.45 radians each.",
+    "surface": "Tuck six winding darts into the sleeve. Sample stitches on the displaced surface and raise them out of the troughs.",
+    "optics": "Use broad front light for the nap. Pull back from 4.22 units to nearly six when the operator rises into the shot.",
+    "timing": "Close over frames 40–46. Hold long enough for a tug before lifting from 67, then let the operator follow 15 frames later.",
+    "frame": 47,
+    "check": "Magnify the cheek behind the tusk. Watch the open jaw at frame 40 close by frame 51. Keep the stitches while the gusset goes flat in the comparison.",
+    "bypass": "Smooth cheek panels and cuff",
+    "source": "c.hpp Act::jaw, Act::ogre and Act::glove"
+  },
+  "description": "A green ogre puppet opens its tusked mouth towards the gold fringe of a red curtain.",
+  "entry": {
+    "main": "studio.cpp:12",
+    "shared": "Leave the two raster passes, resolve and print in Stage::run, and use the selected shoot function only to set up the camera, lights and geometry.",
+    "start": "c.hpp:198",
+    "keep": "Keep the folds in Act::jaw and send seam depth through the third QUILT coordinate to darken the stitches as the mouth opens.",
+    "change": "Replace Act::ogre and Act::player while retaining the wrist and head frame used by Act::glove to stretch the cuff between them."
+  },
+  "visual": {
+    "hue": 214.39,
+    "colour": "Blue",
+    "brightness": 27.3,
+    "saturation": 25.7,
+    "palette": [
+      "#1d2e45",
+      "#d7b357",
+      "#c82637",
+      "#5e664a",
+      "#81aa2e"
+    ],
+    "motion": 4.123,
+    "place": [
+      0.8636,
+      0.5909
+    ],
+    "path": 470,
+    "near": [
+      "39d",
+      "51d",
+      "122d",
+      "04d",
+      "116c",
+      "04a",
+      "110d",
+      "04b",
+      "59c",
+      "03a"
+    ]
+  },
+  "variant": {
+    "sha256": "512b52e10b698486fc79e46d4ba8857dcf6401de5be8553abd7206c08e6e1b62",
+    "label": "Smooth cheek panels and cuff"
+  },
+  "simple": true
+}

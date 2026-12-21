@@ -1,0 +1,86 @@
+{
+  "id": "113b",
+  "number": 150,
+  "style": "Reversed suspension",
+  "title": "Table for two, upstairs",
+  "action": "Two diners, one seated upside down, slurp opposite ends of a noodle until their lips meet.",
+  "mechanism": "Hang a flexible strand between the two animated mouths and reverse its acceleration smoothly across the gap. Reel in the slack before leaning the diners together.",
+  "risk": "Check the contact at the tips of the lips and look for a twitch as the last few segments disappear.",
+  "poster": 32,
+  "control": "STUDY_CONTROL=1 gives the noodle, dangling ends and earrings one downward pull while the diners keep their seats.",
+  "transfer": "Make cables and loose tools reverse weight between two moving space stations.",
+  "sha256": "3674d5bfd69998ff16692ae85103293e365cf0421dcef6b39d3b07775650b202",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Surrealism",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Gesture",
+    "light": "Chiaroscuro",
+    "tags": [
+      "noodle",
+      "kiss",
+      "upside down",
+      "restaurant",
+      "gravity",
+      "inversion",
+      "pasta",
+      "earrings",
+      "chain"
+    ],
+    "signature": "A single strand sags towards two different floors before it pulls the diners into a kiss.",
+    "form": "Bind the ends of a 44-link chain to mouth coordinates. Start a shallow S in the slack and warm the solver for 108 half-frames.",
+    "surface": "Sweep a 14-sided tube along a cubic spline through the chain. Keep small sauce drops on the strand as it shortens.",
+    "optics": "Frame the bright noodle inside a dark circular opening. Put the tableware above and below the two lobes of the curve.",
+    "timing": "Reverse vertical acceleration over 76 units at the centre. Remove the last slack by frame 84 and meet at frame 95.",
+    "frame": 32,
+    "check": "The two bends should curve in opposite directions without a kink. Widen the force transition if the midpoint snaps.",
+    "bypass": "One direction of gravity",
+    "source": "b.hpp Supper::thread, Supper::face and Supper::bowl"
+  },
+  "description": "Two diners with red chopsticks share a curving yellow noodle, one upside down opposite the other.",
+  "entry": {
+    "main": "main.cpp:11",
+    "shared": "Reuse Film::expose with a twofold Stage scale because it reads four hits per output pixel, then call soft and finish before emit.",
+    "start": "b.hpp:281",
+    "keep": "Preserve the warm start and alternating constraint sweeps in thread, with the sign of acceleration set by world X.",
+    "change": "Repose both figures in diner through face and orient, updating lips to pin the ends of the strand to the new mouths."
+  },
+  "visual": {
+    "hue": 20.28,
+    "colour": "Orange",
+    "brightness": 23.4,
+    "saturation": 21.8,
+    "palette": [
+      "#20131f",
+      "#d2673e",
+      "#733e2d",
+      "#25443b",
+      "#e5b259"
+    ],
+    "motion": 3.967,
+    "place": [
+      0.4091,
+      0.9545
+    ],
+    "path": 418,
+    "near": [
+      "114d",
+      "119c",
+      "20c",
+      "120d",
+      "20a",
+      "113d",
+      "117c",
+      "115d",
+      "111d",
+      "113c"
+    ]
+  },
+  "variant": {
+    "sha256": "f2a4382addf45c6f82e6d0990b7692578921eaad9da2cee73eec8c74cef96896",
+    "label": "One direction of gravity"
+  },
+  "simple": false
+}

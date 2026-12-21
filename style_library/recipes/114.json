@@ -1,0 +1,87 @@
+{
+  "id": "82a",
+  "number": 114,
+  "style": "Breathing mosaic skin",
+  "title": "The Rock Looked Back",
+  "action": "A reef stone opens its eyes, flashes a dark band down its back and lunges at a striped shrimp.",
+  "mechanism": "Swell staggered pigment sacs in mantle coordinates over bands of pale reflector cells. Send an independent contraction through warted geometry and a faster wave round the fin.",
+  "risk": "The narrowest fins can lose their cyan outline when they turn through the light.",
+  "poster": 90,
+  "control": "STUDY_CONTROL=1 holds the sacs at resting radius and leaves the peripheral fin unlit.",
+  "transfer": "Run the signal down the pleats of a concertina as a musician pulls it open.",
+  "sha256": "badf037beb6f18947fc707bb8ad0796876e3b1d67b2bad8e12bd91102217d2b5",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Transformation",
+    "light": "Underwater",
+    "tags": [
+      "cuttlefish",
+      "shrimp",
+      "chromatophores",
+      "camouflage",
+      "reef",
+      "mosaic",
+      "pigment",
+      "tentacles",
+      "papillae",
+      "iridescence"
+    ],
+    "signature": "A whole animal changes its pattern while tiny dark pores stay pinned to the folds.",
+    "form": "Build the skin over a smooth rest mesh. Give its rim a separate undulating strip and displace the surface along its normals.",
+    "surface": "Stagger 37 by 39 sacs per unit, jitter their centres and vary their radius from 0.17 to 0.84 of the pitch.",
+    "optics": "Separate the moving silhouettes with a turquoise backlight and let a broad reflection cross the amber iris.",
+    "timing": "Propagate the pressure front at 0.068 units per frame from frame 44. Collapse the physical bumps on a separate clock.",
+    "frame": 68,
+    "check": "A navy band should divide the stones from the bright flank. Freeze the sacs and check that the bumps still subside.",
+    "bypass": "Resting pigment sacs",
+    "source": "sceneA.hpp Lagoon::coat and Lagoon::travelling"
+  },
+  "description": "An orange and turquoise striped cuttlefish stretches its tentacles towards a tiny shrimp above the rocky seabed.",
+  "entry": {
+    "main": "studio.cpp:15",
+    "shared": "Retain stage.hpp and light.hpp for the Stage::paint callback and include fleece.hpp explicitly for d, which gets Pelage through sceneC.hpp.",
+    "start": "sceneA.hpp:184",
+    "keep": "Feed the undisplaced local point into Vertex as the UV value so Lagoon::coat anchors pores while travelling moves the pigment across them.",
+    "change": "Reshape sepia and retime surge in sceneA, adjusting the separate roughness fade in the MANTLE grid if the bumps should flatten with the colour wave."
+  },
+  "visual": {
+    "hue": 190.17,
+    "colour": "Teal",
+    "brightness": 41.6,
+    "saturation": 23.8,
+    "palette": [
+      "#225d6d",
+      "#5f4b46",
+      "#82927c",
+      "#9ad0c4",
+      "#c8633e"
+    ],
+    "motion": 4.404,
+    "place": [
+      0.8182,
+      0.4091
+    ],
+    "path": 249,
+    "near": [
+      "87d",
+      "87c",
+      "92b",
+      "88a",
+      "95a",
+      "18a",
+      "06a",
+      "88d",
+      "85a",
+      "91b"
+    ]
+  },
+  "variant": {
+    "sha256": "607ad478062877eab6cbc8515a40ef9fd452f132a703ec8240a8405e60dba0bd",
+    "label": "Resting pigment sacs"
+  },
+  "simple": false
+}

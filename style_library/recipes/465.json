@@ -1,0 +1,88 @@
+{
+  "id": "124c",
+  "number": 465,
+  "style": "Watchful gantries",
+  "title": "Caught by the Seat",
+  "action": "Harbour cranes turn to watch a crawling thief and one hook lifts him by a red belt loop.",
+  "mechanism": "Swing the braced booms about the cab pedestals, sliding the ballast to balance the turn. Bring the hook through an angled belt ring and use the loaded loop as the shared anchor.",
+  "risk": "Separate the hook from the other boom and check that the hook stays threaded when the thief kicks.",
+  "poster": 118,
+  "control": "STUDY_CONTROL=1 leaves the cabs facing away and plays the hook descent clear of the thief.",
+  "transfer": "A family of reading lamps follows a silverfish and corrals it under one shade.",
+  "sha256": "01b4e22dc85720b1312a2deeb3439613581277398a2665434d76c043bee35825",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Mischievous",
+    "scale": "Street",
+    "camera": "Follow",
+    "movement": "Pursuit",
+    "light": "Sunset",
+    "tags": [
+      "crane",
+      "gantry",
+      "lattice",
+      "hook",
+      "belt",
+      "burglar",
+      "thief",
+      "harbour",
+      "industrial",
+      "dock",
+      "cable"
+    ],
+    "signature": "The swing of the cranes reads as a collective turn of heads, then a single block and tackle tilts down to catch the intruder.",
+    "form": "Give each boom a triangulated spine and an opposing sliding counterweight. Thread a curved hook through a contrasting ring with a 0.084 unit radius.",
+    "surface": "Put enamel and oxidation on the struts, carry the painted stripes with each limb and recess the cab pupils into lit panes.",
+    "optics": "Follow the crawl at hand height and raise the view to include the pulley. Keep a clear sky behind the principal boom.",
+    "timing": "Delay the three turns by three frames each. Land the hook by frame 82 and start lifting at 86, sharing a moving anchor with the belt.",
+    "frame": 115,
+    "check": "Look for uninterrupted cables above the red loop, a planted hook and four limbs clear of the pier. Move secondary trusses away from that contact.",
+    "bypass": "Stationary cranes miss the loop",
+    "source": "c.hpp FilmC::crane, hookUp and thief"
+  },
+  "description": "A yellow harbour crane lifts a masked man in a striped jumper by a red belt loop.",
+  "entry": {
+    "main": "studio.cpp:11",
+    "shared": "Build the scene in direct and preserve the order in Stage::run because resolve invokes mist before lens blur and print invokes finish afterwards.",
+    "start": "c.hpp:242",
+    "keep": "Keep crane before hookUp so the cable starts at the current boom tip and the hook converges on catchPoint.",
+    "change": "Replace thief and recompute catchPoint from the new load in direct, delaying raise until the hook reaches the attachment."
+  },
+  "visual": {
+    "hue": 31.52,
+    "colour": "Orange",
+    "brightness": 45.6,
+    "saturation": 22.1,
+    "palette": [
+      "#856344",
+      "#707f77",
+      "#384245",
+      "#e2c58d",
+      "#bd7d39"
+    ],
+    "motion": 3.84,
+    "place": [
+      0.1364,
+      0.2273
+    ],
+    "path": 75,
+    "near": [
+      "117b",
+      "70d",
+      "124b",
+      "75c",
+      "61c",
+      "44a",
+      "104d",
+      "44b",
+      "100c",
+      "84d"
+    ]
+  },
+  "variant": {
+    "sha256": "b3cc18fb5cc3be619631c21b564cd55d38a126f97128bd1daf468a798f7ab71f",
+    "label": "Stationary cranes miss the loop"
+  },
+  "simple": false
+}

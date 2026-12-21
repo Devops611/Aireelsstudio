@@ -1,0 +1,87 @@
+{
+  "id": "21c",
+  "number": 95,
+  "style": "White correction pen",
+  "title": "Hold That Pose",
+  "action": "A rack extends the bellows of a portrait camera until the upside-down sitter comes into focus and sticks out her tongue.",
+  "mechanism": "Draw broken white nibs on alternate pleats of a fixed-length concertina. Photograph the sitter with another camera, invert the frame on the ground glass and vary the focus with the rack.",
+  "risk": "A broad nib can weld the receding folds together as the camera enters the lens.",
+  "poster": 118,
+  "control": "STUDY_CONTROL=1 closes the gaps and inks the returning folds with equal pressure.",
+  "transfer": "A lift passing landings in the dark shaft of a mine.",
+  "sha256": "ec0c21122a82d911f3f3d6f1eb95c2eb6ef54effd0bd14a29a05830aa33a0de2",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Fly through",
+    "movement": "Reveal",
+    "light": "Chiaroscuro",
+    "tags": [
+      "white ink",
+      "correction fluid",
+      "pen",
+      "black paper",
+      "bellows",
+      "camera",
+      "portrait",
+      "focus",
+      "inverted",
+      "optical illusion"
+    ],
+    "signature": "Interrupted white ridges tunnel into deep black until an upside-down face resolves between them.",
+    "form": "Connect successive rectangular sections with equal folds. Hold the sloping length at 0.14 units and derive the radial offset from each new spacing.",
+    "surface": "Divide a long edge into 23 strokes. Skip about one in ten using the edge number as a seed and leave the return dark.",
+    "optics": "Render an inverted second view on the far plane. Reduce its blur from 2.3% of image width to zero as the lens approaches.",
+    "timing": "Spread the 32 folds over frames 7 to 89. Pass through the opening before the distant subject moves.",
+    "frame": 84,
+    "check": "The lit edges should read as a maze with breathing space between turns. Reduce pen width first if the distant corners merge.",
+    "bypass": "Every edge inked continuously",
+    "source": "nib.hpp Nib::dash and Nib::chamber"
+  },
+  "description": "In an upside-down black and white portrait, a woman with tightly curled hair sticks out her tongue.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Canvas from mark.hpp for projected strokes and paper grain, feeding normalised time to the constructor before shoot works in frames.",
+    "start": "nib.hpp:252",
+    "keep": "Preserve the edge seed through seam and dash so pressure and missing segments stay fixed during the camera move.",
+    "change": "Replace portrait on the plate or extend chamber, retuning the eye depth thresholds in shoot that hide room and iris as the camera enters."
+  },
+  "visual": {
+    "hue": 364.8,
+    "colour": "Neutral",
+    "brightness": 20.0,
+    "saturation": 4.0,
+    "palette": [
+      "#12151f",
+      "#3a3c40",
+      "#646665",
+      "#999a95",
+      "#e5e7dd"
+    ],
+    "motion": 22.073,
+    "place": [
+      0.6818,
+      0.7273
+    ],
+    "path": 404,
+    "near": [
+      "79c",
+      "51d",
+      "128b",
+      "151b",
+      "73a",
+      "107b",
+      "26a",
+      "57a",
+      "134a",
+      "32d"
+    ]
+  },
+  "variant": {
+    "sha256": "f0841704b44a0f76512749bf961ad3927f6a40404ae9e98a9613d172d5f874d8",
+    "label": "Every edge inked continuously"
+  },
+  "simple": false
+}

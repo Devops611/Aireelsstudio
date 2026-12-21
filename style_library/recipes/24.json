@@ -1,0 +1,84 @@
+{
+  "id": "03b",
+  "number": 24,
+  "style": "Fore-edge surfing",
+  "title": "The Undertow of an Atlas",
+  "action": "A wave breaks across an atlas, lifts a folded boat and lets four gulls fly through its hollow.",
+  "mechanism": "Integrate each leaf from its binding at fixed arc length and give successive leaves less curvature. Ink the map in page coordinates and seat the hull on two samples of the rising right page.",
+  "risk": "The gulls can disappear against the window as they enter the curl. Check the keel where the boat pitches down.",
+  "poster": 75,
+  "control": "STUDY_CONTROL=1 leaves just the two printed sheets above the binding and removes the following leaves.",
+  "transfer": "Turn the leaves of a tailor’s pattern book into the train of a dress descending a staircase.",
+  "sha256": "3e0533b8c64fe95a6d01308dba9b162a80410e224ea6f9a98290c611d9ef8dfc",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Paper",
+    "mood": "Awe",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Transformation",
+    "light": "Backlit",
+    "tags": [
+      "atlas",
+      "wave",
+      "origami",
+      "boat",
+      "map",
+      "book",
+      "pages"
+    ],
+    "signature": "A printed coastline climbs the inside of a breaking wave.",
+    "form": "Integrate a 72 by 14 sheet grid from the spine, giving 24 followers progressively less bend.",
+    "surface": "Evaluate the chart in page coordinates so its grid wraps around the crest without sliding.",
+    "optics": "Frame the curl against a bright window and bias focus towards the projected boat by 61 percent.",
+    "timing": "Carry the keel from about 0.23 to 0.74 along the right sheet, surging ahead 0.078 at the break. Pitch the hull from two sheet samples.",
+    "frame": 84,
+    "check": "Count several stepped edges around the opening. A single tube needs decreasing curvature on successive leaves.",
+    "bypass": "Printed sheets alone",
+    "source": "tide.h Atlas and tide.h chart"
+  },
+  "description": "The pages of an open atlas curl into a wave beside a red paper boat with a yellow flag.",
+  "entry": {
+    "main": "film.cpp:6",
+    "shared": "Use Workshop from atelier.h for geometry, shadows and print, and set focus after camera because it resets the focal distance to the target.",
+    "start": "tide.h:255",
+    "keep": "Keep Atlas::paper feeding sheet coordinates to chart through MAP so the printed lines bend with the surface.",
+    "change": "Replace sail and adjust boatplace, supplying a new boat position because tide projects it to set focus."
+  },
+  "visual": {
+    "hue": 188.31,
+    "colour": "Teal",
+    "brightness": 37.7,
+    "saturation": 12.0,
+    "palette": [
+      "#537376",
+      "#1c2629",
+      "#7e8676",
+      "#d5d8b2",
+      "#8a2820"
+    ],
+    "motion": 7.142,
+    "place": [
+      0.8182,
+      0.5909
+    ],
+    "path": 151,
+    "near": [
+      "03a",
+      "53c",
+      "03c",
+      "122b",
+      "95a",
+      "43d",
+      "82a",
+      "15c",
+      "20b",
+      "110d"
+    ]
+  },
+  "variant": {
+    "sha256": "aadbdfed85ea099e6755fec32b8dabacaa0efe2cd66d3fab55362b314516ff4e",
+    "label": "Printed sheets alone"
+  },
+  "simple": false
+}

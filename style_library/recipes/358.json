@@ -1,0 +1,99 @@
+{
+  "id": "75d",
+  "number": 358,
+  "style": "High-tech architecture",
+  "title": "Clearance",
+  "action": "A seaplane taxis between paired hydraulic rams as a hangar wall swings overhead to let in the morning.",
+  "mechanism": "Put the plumbing on the occupied side of the skin. Rotate the lattice and clevis pins together, solve the ram direction between its two pins and bow the hoses across the joint.",
+  "risk": "Check the clearance between the red wing and the light strip under the moving edge.",
+  "poster": 54,
+  "control": "STUDY_CONTROL=1 conceals the moving trusses, cylinders and pipes behind folded steel cladding.",
+  "transfer": "Raise the roof of a concert hall to make room for the pipes of an enormous organ.",
+  "sha256": "3ed8a9eb2f374f6258e784f460c416d096eef2a4e11300792730ba8925820cef",
+  "collection": "Design",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Kinetic",
+    "scale": "Monumental",
+    "camera": "Follow",
+    "movement": "Unfold",
+    "light": "Backlit",
+    "tags": [
+      "High-tech architecture",
+      "Structural Expressionism",
+      "inside-out architecture",
+      "hydraulics",
+      "truss",
+      "hangar",
+      "seaplane",
+      "aviation",
+      "ram",
+      "steel",
+      "services"
+    ],
+    "signature": "Exposed cylinders and coloured service runs show how a whole illuminated wall becomes a roof.",
+    "form": "Mount a 0.61 unit deep lattice inside the skin. Share the rotating basis with its clevis pins and point each cylinder between the actual pins.",
+    "surface": "Use separate alloy sleeves, coloured jackets and flexible hoses. Route each hose as a cubic with end tangents tied to the moving fittings.",
+    "optics": "Follow the wing under the last ram. Project the lower edge along the sun vector to sweep a band of light across the water.",
+    "timing": "Rotate the wall through 1.499 radians from frames 10 to 105. Allow a small damped recoil at the lock.",
+    "frame": 54,
+    "check": "Both bright piston rods should reach the same pivot. Watch for a hose end drifting when the ram changes angle.",
+    "bypass": "Continuous folded cladding",
+    "source": "d.hpp Port::wall and Port::actuator"
+  },
+  "classic": {
+    "tradition": "High-tech architecture",
+    "category": "Design",
+    "aliases": [
+      "High Tech architecture",
+      "Structural Expressionism",
+      "Late modern high-tech",
+      "Inside-out architecture"
+    ],
+    "direction": "Bring pipes, joints and structure into view. Let the audience follow a force from its coloured supply run to the moving part it operates."
+  },
+  "description": "A red seaplane floats beneath a partly raised hangar door held up by yellow hydraulic rams.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Pass normalised time to shot and retain optics.hpp for expose and finish, capturing any reflected views before adding the surfaces that receive them.",
+    "start": "d.hpp:37",
+    "keep": "Build the moving fittings in the gate basis and run actuator between the fixed base and transformed upper pin so the cylinders track the wall.",
+    "change": "Restage craft or retime raise in shot, updating the 1.499 angle multiplier in Channel::surface if the wall opens to a new angle."
+  },
+  "visual": {
+    "hue": 43.69,
+    "colour": "Gold",
+    "brightness": 50.6,
+    "saturation": 17.4,
+    "palette": [
+      "#6a7d80",
+      "#a08c5f",
+      "#d3d3b3",
+      "#213340",
+      "#b05c4d"
+    ],
+    "motion": 9.415,
+    "place": [
+      0.0455,
+      0.2273
+    ],
+    "path": 62,
+    "near": [
+      "06c",
+      "14b",
+      "69d",
+      "75a",
+      "80c",
+      "54d",
+      "80d",
+      "75c",
+      "122a",
+      "107a"
+    ]
+  },
+  "variant": {
+    "sha256": "0ad17b52651a53418d74b25f18abf27b0d4d8351d2c1717832de71d3ce1056bd",
+    "label": "Continuous folded cladding"
+  },
+  "simple": false
+}

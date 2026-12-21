@@ -1,0 +1,86 @@
+{
+  "id": "103c",
+  "number": 294,
+  "style": "Shadow moiré",
+  "title": "The First Stitch to Go",
+  "action": "A braided cord parts above a stitched sleeve and the highest contour stack crosses the diaphragm.",
+  "mechanism": "Project an overhead wire screen along the eye ray and an offset lamp ray for every point on the inflation mesh. Integrate the two openings over a pitch while preserving the visible weave.",
+  "risk": "Watch the tie clear the swelling ridges and the finest wires at the left rim.",
+  "poster": 62,
+  "control": "STUDY_CONTROL=1 keeps the visible grating and admits the lamp without a wire shadow.",
+  "transfer": "Inspect the folds of a parachute as the pilot chute catches air.",
+  "sha256": "c140777fe2576dac6e2b33b446ec12a2457a1f8d5800785591d10ae8f1450487",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Tense",
+    "scale": "Intimate",
+    "camera": "Tilt",
+    "movement": "Rupture",
+    "light": "Studio",
+    "tags": [
+      "moiré",
+      "contour map",
+      "grating",
+      "projected shadows",
+      "pressure",
+      "fabric",
+      "diaphragm",
+      "optical metrology",
+      "cord"
+    ],
+    "signature": "The view through fine wires turns a small height change into broad terraces of light.",
+    "form": "Pin a deformable mesh by its perimeter and soften the two pressure lobes into a common valley. Keep the highest point below the grating.",
+    "surface": "Intersect the eye and light rays with the grating at height 1.144. Divide both intercepts by the same wire pitch of 0.0215.",
+    "optics": "Use the overlap of half-pitch openings for broad bands. Lower the lens to silhouette the cord as the surface rises.",
+    "timing": "Release the central constraint on frame 72 and swing the loose ends clear over 16 frames. Exchange pressure over the next 42 frames.",
+    "frame": 78,
+    "check": "The two ends should separate over a plain central seam. If the control still shows broad bands, remove the projected lamp mask.",
+    "bypass": "Wires without their shadows",
+    "source": "c.hpp Cushion::z and Grating::film"
+  },
+  "description": "Dark concentric rings trace a bulge in orange fabric beside a taut braided cord.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Each scene sets the lens and light before submitting geometry to Pass, supplies its own materials to develop and leaves optics to print.",
+    "start": "c.hpp:56",
+    "keep": "Use Grating::film to project the eye and lamp onto one wire plane and measure both offsets in units of pitch.",
+    "change": "Replace the pressure field in Cushion::z, keeping the cloth below the grating and its edges pinned at spanX and spanY."
+  },
+  "visual": {
+    "hue": 21.93,
+    "colour": "Orange",
+    "brightness": 29.2,
+    "saturation": 27.0,
+    "palette": [
+      "#121d27",
+      "#264f79",
+      "#7e4b35",
+      "#cf6d3b",
+      "#d4b175"
+    ],
+    "motion": 7.461,
+    "place": [
+      0.5455,
+      0.8636
+    ],
+    "path": 448,
+    "near": [
+      "103d",
+      "100d",
+      "97d",
+      "98a",
+      "12c",
+      "102b",
+      "117d",
+      "98d",
+      "104c",
+      "101c"
+    ]
+  },
+  "variant": {
+    "sha256": "aa2965a9c904c0b5a05a9dc4bc711cdbd07a9ae52e90b7fdec28a39b1613961b",
+    "label": "Wires without their shadows"
+  },
+  "simple": false
+}

@@ -1,0 +1,94 @@
+{
+  "id": "149a",
+  "number": 593,
+  "style": "Anime background painting",
+  "title": "Anime background painting",
+  "action": "The shower passes and a gust fills two carp windsocks above the tiled roofs of a seaside town.",
+  "mechanism": "Set hard little notes of roof glaze and dark wire against a broad painted sky. Let one bend of cloth register the same wind as the whole valley.",
+  "risk": "Watch the scale arcs through the deepest bend and the wires against the islands. Sliding paint, rain through a roof or a fixed gap between near and distant forms breaks the illusion.",
+  "poster": 103,
+  "transfer": "Replace the coastal terraces and their wind signs with another inhabited place and choose a small object that catches the change in weather.",
+  "sha256": "16417dd77ea15a34cb1e5843ff1fa9c6633aabc1f4174efcac057ba42c50accf",
+  "collection": "Painting",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Awe",
+    "scale": "Landscape",
+    "camera": "Track",
+    "movement": "Flow",
+    "light": "Daylight",
+    "tags": [
+      "anime",
+      "painted background",
+      "cumulus",
+      "koinobori",
+      "carp streamer",
+      "parallax",
+      "rain",
+      "sunshower",
+      "tiled roof",
+      "coast",
+      "power lines",
+      "summer"
+    ],
+    "signature": "Set hard little notes of roof glaze and dark wire against a broad painted sky. Let one bend of cloth register the same wind as the whole valley.",
+    "form": "Loft the two hollow fish on bending spines. Space roofs, poles, a ferry, ridges and sculpted cloud towers along the receding sight line so that they slip past one another at different speeds.",
+    "surface": "Keep the curved scale marks in cloth coordinates. Break the tree light into yellow-green flecks and put a cooler, broader stipple into the cloud shadows.",
+    "optics": "Track sideways and rise just enough to expose the strip of water. Depth-test the rain trails against the town and let the light spread very slightly around the brightest clouds.",
+    "timing": "Carry the gust from each mouth to the forked tail. Sweep sunlight across the tiles as the shower thins, then hold the open view long enough to watch the ferry move.",
+    "frame": 103,
+    "check": "Watch the scale arcs through the deepest bend and the wires against the islands. Sliding paint, rain through a roof or a fixed gap between near and distant forms breaks the illusion.",
+    "bypass": "A static seascape with two rigid fish",
+    "source": "main.cpp Stage::run, carp.hpp koinobori, summer.hpp cloudBank, terraces.hpp house and shower.hpp shower"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the deep arrangement of crisply drawn near forms, a moving middle distance and softly broken cloud shadows.",
+    "change": "Replace the coastal terraces and their wind signs with another inhabited place and choose a small object that catches the change in weather.",
+    "shared": "One camera and depth map connect the moving cloth, painted town, distant water and transparent rain paths.",
+    "start": "carp.hpp:54",
+    "main": "main.cpp:83"
+  },
+  "buildSha256": "d30d02e225b9aaea161952a9d634e6be6bf89f040715065c33742f238cb5481c",
+  "description": "The shower passes and a gust fills two carp windsocks above the tiled roofs of a seaside town.",
+  "visual": {
+    "hue": 205.99,
+    "colour": "Blue",
+    "brightness": 55.5,
+    "saturation": 39.1,
+    "palette": [
+      "#5b99bd",
+      "#2370bb",
+      "#d2dde1",
+      "#458b4e",
+      "#c76652"
+    ],
+    "motion": 3.413,
+    "place": [
+      0.76,
+      0.32
+    ],
+    "path": 389,
+    "near": [
+      "34d",
+      "85a",
+      "27b",
+      "88b",
+      "152a",
+      "100a",
+      "133b",
+      "123a",
+      "22b",
+      "27a"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "Japanese animation background",
+    "anime scenery",
+    "anime landscape",
+    "painted anime skies",
+    "koinobori",
+    "anime background art"
+  ]
+}

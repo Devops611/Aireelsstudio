@@ -1,0 +1,95 @@
+{
+  "id": "134c",
+  "number": 535,
+  "style": "Isometric pixel art",
+  "title": "Isometric pixel art",
+  "action": "A little steam launch rises in a canal lock. The striped gates swing apart, two lamps turn green and the launch steams through.",
+  "mechanism": "Two pixels across for every one down. Three-tone ramps and an ink-dark contour separate the working parts of a little cutaway world.",
+  "risk": "Follow the coping along both banks at full size. The diagonals must keep their two-to-one rhythm while the curved prow crosses between the gate leaves.",
+  "poster": 97,
+  "transfer": "Replace bank, cottage and boat with a different little working scene, then time its moving parts together in frame.",
+  "sha256": "1bda91617f6794dbcbf1680c4a019d8c7ada5f53e3fe3931d5965527fba4ba36",
+  "collection": "Graphics",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Playful",
+    "scale": "Street",
+    "camera": "Locked",
+    "movement": "Release",
+    "light": "Daylight",
+    "tags": [
+      "pixel art",
+      "isometric",
+      "canal",
+      "lock",
+      "steam launch",
+      "boat",
+      "water",
+      "cottage",
+      "2:1",
+      "sprite",
+      "palette ramps"
+    ],
+    "signature": "Two pixels across for every one down. Three-tone ramps and an ink-dark contour separate the working parts of a little cutaway world.",
+    "form": "Loft a boat from continuous hull sections, hinge the gate leaves at opposite banks and close the cottage gable with a sloping tiled roof. Render into a 256 by 144 depth buffer.",
+    "surface": "Assign a distinct highlight, sun side and shade side to each material. Add brick joints, grouped leaves and isolated foam pixels where the moving bow breaks the surface.",
+    "optics": "Use the orthographic map x minus y, half their sum minus height. Trace a one-pixel contour across depth jumps and enlarge each logical pixel four times.",
+    "timing": "Raise the low water and hull together, swing the gates away from the boat, then change both lamps to green as the channel clears. Bring the wake up with the throttle.",
+    "frame": 97,
+    "check": "Follow the coping along both banks at full size. The diagonals must keep their two-to-one rhythm while the curved prow crosses between the gate leaves.",
+    "bypass": "Continuous shaded geometry with no pixel grid",
+    "source": "main.cpp Lock::eye, bank, water, cottage, gate, boat and frame"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the orthographic grid, three-colour ramps and crisp depth edges at a single native resolution.",
+    "change": "Replace bank, cottage and boat with a different little working scene, then time its moving parts together in frame.",
+    "shared": "The same projected depth test orders the masonry, steam, paired gates, changing water surface and moving hull.",
+    "start": "main.cpp:101",
+    "main": "main.cpp:366"
+  },
+  "buildSha256": "847776c6204137f0b953e603b485b163a1c6071bf75809c7d693b3fd73d016fc",
+  "description": "A little steam launch rises in a canal lock. The striped gates swing apart, two lamps turn green and the launch steams through.",
+  "visual": {
+    "hue": 22.57,
+    "colour": "Orange",
+    "brightness": 73.9,
+    "saturation": 23.5,
+    "palette": [
+      "#f8decb",
+      "#685b61",
+      "#48a5a3",
+      "#ce7057",
+      "#78a54b"
+    ],
+    "motion": 0.956,
+    "place": [
+      0.48,
+      0.04
+    ],
+    "path": 166,
+    "near": [
+      "135d",
+      "148d",
+      "158b",
+      "156d",
+      "150b",
+      "132c",
+      "131b",
+      "157a",
+      "135a",
+      "130a"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "pixel art",
+    "pixelart",
+    "isometric pixel city",
+    "isometric game art",
+    "pixel landscape",
+    "retro game graphics",
+    "pixel diorama",
+    "16-bit pixel art"
+  ]
+}

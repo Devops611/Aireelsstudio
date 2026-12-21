@@ -1,0 +1,97 @@
+{
+  "id": "57c",
+  "number": 264,
+  "style": "Three-strip Technicolor",
+  "title": "The Scarlet Check",
+  "action": "A cloakroom attendant catches a passing cuff and the whole rail swings open in a flash of red before she rings the bell.",
+  "mechanism": "Assign saturated dyes to distinct depths. Rotate indigo wool shells around brass hooks and let the lower stations swing past them, exposing luminous scarlet satin and a warm yellow uniform against turquoise lacquer.",
+  "risk": "The red must emerge on a physical turn. Check the cuff reaching her glove and the delay between rail and hem.",
+  "poster": 92,
+  "control": "STUDY_CONTROL=1 uses matching outer wool for every lining and cuff.",
+  "transfer": "A parade of navy parasols tips open to reveal green silk under a lemon arcade.",
+  "sha256": "0cd74013a4d9102b8e1e7b8fe289d7cfbc788db5490ca0fb8d53d6e1e9b454b9",
+  "collection": "Cinema",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Studio",
+    "tags": [
+      "three-strip Technicolor",
+      "dye transfer",
+      "classic Hollywood",
+      "saturated colour",
+      "wool",
+      "satin",
+      "coats",
+      "bell",
+      "cloakroom",
+      "costume"
+    ],
+    "signature": "A yellow uniform stays still against moving fields of blue while a new primary colour bursts out from inside the cloth.",
+    "form": "Cut two folded shells 4.2 mm apart, open the seam as the hanger turns and bind its edges with gold piping.",
+    "surface": "Pin soft noise to the outside. Inside, stretch a bright strip reflection down the folds and carry the warm satin onto the cuffs.",
+    "optics": "Balance a warm hard key with a cool broad fill. Reserve cyan for the counter and frame the face between complementary colours.",
+    "timing": "Slow the rail from frame 50 to 72. Delay the reveal by ten frames per radian along the rail and damp the hem swing.",
+    "frame": 92,
+    "check": "The first open coats should read as long red folds while the ends still turn. In matching wool the fan loses its centre.",
+    "bypass": "Matching wool inside and out",
+    "source": "dye.hpp wardrobe, light and attendant"
+  },
+  "classic": {
+    "tradition": "Three-strip Technicolor",
+    "category": "Cinematography",
+    "aliases": [
+      "three-strip colour",
+      "dye transfer colour",
+      "classic Hollywood colour"
+    ],
+    "direction": "Assign saturated colours distinct dramatic roles. Separate them in depth and reserve a fresh colour for the turning point."
+  },
+  "description": "A cloakroom attendant in yellow raises a white glove to her mouth in front of red-lined blue coats.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Set up Film from theatre.hpp with millimetre coordinates and time divided by 143, keeping expose ahead of the contact and lens passes that read depth.",
+    "start": "dye.hpp:55",
+    "keep": "Keep both shells on the same section function and reserve SILK for the lining so light draws its highlight along the inside folds.",
+    "change": "Change the hanging forms in wardrobe and retime brake, keeping the response delay tied to off so each hook swings after the rail slows."
+  },
+  "visual": {
+    "hue": 4.63,
+    "colour": "Red",
+    "brightness": 33.8,
+    "saturation": 46.0,
+    "palette": [
+      "#16335e",
+      "#cf2720",
+      "#1f8875",
+      "#d6a33e",
+      "#755c48"
+    ],
+    "motion": 7.876,
+    "place": [
+      0.0909,
+      0.7273
+    ],
+    "path": 309,
+    "near": [
+      "57b",
+      "58b",
+      "60a",
+      "65d",
+      "51c",
+      "146a",
+      "60d",
+      "28a",
+      "90d",
+      "51b"
+    ]
+  },
+  "variant": {
+    "sha256": "338d283d9b9be59526b40775733b6648ad44cdeb0c81a3556da1a3f5c943730c",
+    "label": "Matching wool inside and out"
+  },
+  "simple": false
+}

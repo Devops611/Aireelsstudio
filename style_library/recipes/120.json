@@ -1,0 +1,98 @@
+{
+  "id": "67b",
+  "number": 120,
+  "style": "De Stijl",
+  "title": "A Room Ahead of the Cat",
+  "action": "A vanishing sill leaves a cat in midair until a yellow shelf slides beneath its paws and ferries it into sunlight.",
+  "mechanism": "Extend black rails beyond planes of white plaster and independent primary colours. Run a red wall and a retreating sill on perpendicular tracks, then drive the rescue shelf from a blue cabinet.",
+  "risk": "Check forepaw contact during the last four frames of braking and the clearance between the moving tail and the upper beams.",
+  "poster": 129,
+  "control": "STUDY_CONTROL=1 thickens the planes into enclosed furniture, closes the corner and trims the projecting rails.",
+  "transfer": "A harbour crane clears a ferry through intersecting locks and sluices.",
+  "sha256": "6988a22befc5062cd83553d7d34d6232107717cb6178b9666b2006170de80ec0",
+  "collection": "Design",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Playful",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Flight",
+    "light": "Daylight",
+    "tags": [
+      "De Stijl",
+      "Neoplasticism",
+      "asymmetric composition",
+      "black rails",
+      "primary colours",
+      "sliding walls",
+      "cantilever",
+      "tuxedo cat",
+      "window",
+      "shelf"
+    ],
+    "signature": "A colour plane becomes the floor under four paws as the black lines keep running through the open corner.",
+    "form": "Keep beams, slabs and walls independent. On a shelf 1.651 units wide, project the front rail an extra 0.456 units across both ends.",
+    "surface": "Give painted planes more bounce than the black rails. Reserve warm white for plaster and cool white for the moving subject.",
+    "optics": "Track from a 19 degree view through frontal alignment and round the other side of the corner. Cast hard oblique shadows across the planes.",
+    "timing": "Pull the sill back for 20 frames. Brake the new support on frame 52 between forepaw and hindpaw contact, then carry all four together.",
+    "frame": 129,
+    "check": "Trace the black beam past both ends of the yellow shelf. If it reads as edging, project it further and expose its short return.",
+    "bypass": "Flush cabinets and enclosed walls",
+    "source": "plane.hpp Room::building, Room::plane and Room::animal"
+  },
+  "classic": {
+    "tradition": "De Stijl",
+    "category": "Design",
+    "aliases": [
+      "Neoplasticism",
+      "Neo-Plasticism",
+      "Nieuwe Beelding",
+      "De Stijl architecture"
+    ],
+    "direction": "Extend an orthogonal grid across real depth. Let one coloured plane change its spatial role while a few long black lines hold the composition."
+  },
+  "description": "A green-eyed black and white cat stands on a yellow shelf between bold red and blue panels.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Pass the frame number to each Atelier subclass and call its own print so the finish after develop is preserved.",
+    "start": "plane.hpp:203",
+    "keep": "Reuse plane for independent coloured slabs and projecting rails, keeping blade and battens distinct for their different light returns.",
+    "change": "Rework building and animal around the ledge motion in Room and preserve carry in both the body and planted paws after landing."
+  },
+  "visual": {
+    "hue": 4.9,
+    "colour": "Red",
+    "brightness": 41.1,
+    "saturation": 26.4,
+    "palette": [
+      "#909fa1",
+      "#1d1f27",
+      "#c31f12",
+      "#d4be14",
+      "#0e3690"
+    ],
+    "motion": 8.338,
+    "place": [
+      0.0,
+      0.3182
+    ],
+    "path": 64,
+    "near": [
+      "107a",
+      "49c",
+      "45d",
+      "69d",
+      "122a",
+      "14b",
+      "35b",
+      "80a",
+      "75a",
+      "149d"
+    ]
+  },
+  "variant": {
+    "sha256": "dd3cfff7f1a8fdebd9832358837b87c30df8809c6bc22bdfb72b6dc6ef801ea5",
+    "label": "Flush cabinets and enclosed walls"
+  },
+  "simple": true
+}

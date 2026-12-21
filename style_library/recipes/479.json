@@ -1,0 +1,88 @@
+{
+  "id": "125a",
+  "number": 479,
+  "style": "Flour silhouettes",
+  "title": "Do Not Wake the Dough",
+  "action": "A baker trips, bursts his sack and discovers a sleeping lion whose breath blows the flour from his face.",
+  "mechanism": "Trace a hidden coat through a powder cloud, weighting collection by blast visibility and upward-facing slopes. Shed loose grains under gravity and cut through the cloud along the breath.",
+  "risk": "Excess airborne powder can obscure the closed lashes, whisker pads and the baker’s change of expression.",
+  "poster": 120,
+  "control": "STUDY_CONTROL=1 passes the same burst through the absent collection surface.",
+  "transfer": "A burst of sawdust settles on a sleeping giant in a joiner’s workshop.",
+  "sha256": "7aa93dd81e1c0ed95284d3647948dd8e96dd7447dab93f99a90104470c07870a",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Surrealism",
+    "mood": "Tender",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Reveal",
+    "light": "Firelight",
+    "tags": [
+      "flour",
+      "lion",
+      "powder",
+      "ghost",
+      "baker",
+      "sleep",
+      "dust",
+      "invisibility",
+      "particles",
+      "breath",
+      "mane"
+    ],
+    "signature": "A furrow of eyelashes and a mane of curved locks emerge as airborne flour catches, settles and slides off an invisible coat.",
+    "form": "Model the receiving shape separately from the room. Use 114 tapering swept locks around the face and let the ribs and head rise at different amplitudes.",
+    "surface": "Test powder visibility from the burst, then shade the collected flour from above. Break coverage with rest-space noise and let the loose grains fall.",
+    "optics": "Push in slowly against dark shelves, keeping the fur in cool shadow opposite warm oven light. Resolve the room before sampling the powder.",
+    "timing": "Delay collection by 11.7 frames per unit of distance. Start the breath at frame 90 and clear a cone widening by 0.231 per unit.",
+    "frame": 120,
+    "check": "The baker’s smile should be clear inside the ring of powder. If the snout vanishes too, delay stripping close to the nostrils.",
+    "bypass": "Flour passes through",
+    "source": "a.hpp FilmA::lion, powder and clearing"
+  },
+  "description": "A baker sits beside a sleeping white lion with a flour-dusted mane near a glowing oven.",
+  "entry": {
+    "main": "studio.cpp:12",
+    "shared": "Keep the hidden mesh out of the geometry that direct leaves for Stage::run to draw, since resolve calls mist with the visible depths already in place.",
+    "start": "a.hpp:338",
+    "keep": "Save exposure to blast in the green vertex channel in powder before switching lights, so trace can shade the deposited flour from the oven.",
+    "change": "Resculpt lion and reposition nostril in direct, since clearing aims the breath at the face set by baker."
+  },
+  "visual": {
+    "hue": 28.73,
+    "colour": "Orange",
+    "brightness": 50.8,
+    "saturation": 20.3,
+    "palette": [
+      "#432e27",
+      "#e5d3b9",
+      "#998c80",
+      "#855435",
+      "#f09031"
+    ],
+    "motion": 3.68,
+    "place": [
+      0.5,
+      0.4091
+    ],
+    "path": 84,
+    "near": [
+      "114d",
+      "120d",
+      "123d",
+      "04c",
+      "113b",
+      "111d",
+      "121b",
+      "115a",
+      "119c",
+      "02d"
+    ]
+  },
+  "variant": {
+    "sha256": "69e3796959b54d98be3f65920c8650c5246023e4b2cfccac46dd5ffe86e24146",
+    "label": "Flour passes through"
+  },
+  "simple": false
+}

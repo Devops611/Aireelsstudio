@@ -1,0 +1,84 @@
+{
+  "id": "11c",
+  "number": 45,
+  "style": "Tooled saddle leather",
+  "title": "Two Skips",
+  "action": "A horseshoe tumbles past a fairground wheel, skips twice across stamped hide and catches the stake.",
+  "mechanism": "Fold waxed stitches into a bevelled leather channel and roll brass eyelets around each socket. Cut the rosette into a height field so the punch leaves a dark furrow beside a burnished edge.",
+  "risk": "The heel passes edge-on before the first skip, when only the piping and shadow describe the turn.",
+  "poster": 10,
+  "control": "STUDY_CONTROL=1 removes the stamp, braid, stitches, grommets and conchos while keeping the flight and contact.",
+  "transfer": "Run a seam of embossed scales down the back of a crocodile as it sinks through river weeds.",
+  "sha256": "2be80a1cf54bb0eed54143ee54ef7d6651b0737b9f9a56511a714bfbfb0c91cc",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Follow",
+    "movement": "Impact",
+    "light": "Daylight",
+    "tags": [
+      "leather",
+      "tooling",
+      "stitching",
+      "horseshoe",
+      "brass",
+      "fairground",
+      "embossing"
+    ],
+    "signature": "Waxed stitches and brass eyelets turn a tossed horseshoe into saddlework.",
+    "form": "Sweep a bevelled U section with a 0.073 bend radius and seat raised metal rims around the holes.",
+    "surface": "Place stitches along the curved channel and derive adjacent dark and bright edges from the stamped ground relief.",
+    "optics": "Let the cast shadow lead the landing and bring the camera overhead to expose the stamped rosette.",
+    "timing": "Skip at frames 64 and 81, catch the peg at 89 and pivot through 0.69 radians over 11 frames. Ease out of the final push by 131.",
+    "frame": 84,
+    "check": "Inspect the near rim for separate stitch and shadow lines. Recess the stitches if they float above the bevel.",
+    "bypass": "Bare shoe and unstamped ground",
+    "source": "ringer.hpp iron and ringer.hpp contactMap"
+  },
+  "description": "A stitched brown leather horseshoe hangs in mid-air in front of striped tents and a Ferris wheel.",
+  "entry": {
+    "main": "render.cpp:7",
+    "shared": "Keep Lens and Film from lens.hpp for tagged geometry and output, plus aperture.hpp when isolating gild or ringer for their depth blur.",
+    "start": "ringer.hpp:147",
+    "keep": "Keep rim and Shoe::at common to iron and contactMap so the projected shadow matches the moving outline.",
+    "change": "Remodel the bevels in iron and update the corresponding shadow corners in contactMap, or retime the throw in Shoe using frame units."
+  },
+  "visual": {
+    "hue": 20.58,
+    "colour": "Orange",
+    "brightness": 41.4,
+    "saturation": 26.4,
+    "palette": [
+      "#538478",
+      "#5f3925",
+      "#854028",
+      "#bfa876",
+      "#d86d45"
+    ],
+    "motion": 10.391,
+    "place": [
+      0.3182,
+      0.6818
+    ],
+    "path": 369,
+    "near": [
+      "44d",
+      "59a",
+      "76a",
+      "01a",
+      "05c",
+      "41a",
+      "62d",
+      "11b",
+      "73c",
+      "93d"
+    ]
+  },
+  "variant": {
+    "sha256": "2aad409ccc3fc197ac49c7d88b40b1e9ad3aac329b1ad26f7b1f5d75a49fdce1",
+    "label": "Bare shoe and unstamped ground"
+  },
+  "simple": false
+}

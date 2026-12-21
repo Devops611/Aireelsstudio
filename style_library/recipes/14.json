@@ -1,0 +1,84 @@
+{
+  "id": "14a",
+  "number": 14,
+  "style": "Flock sculpture",
+  "title": "Bird of a Feather",
+  "action": "A scarlet macaw leads a flock over the canopy until the whole flock takes the shape of its leader.",
+  "mechanism": "Fly individual birds towards points on a second, much larger wing rig. Give each small pair of wings a different beat and pull back far enough to see one slow downstroke.",
+  "risk": "The birds cross at high speed around frame 50 and the eye of the giant can break up on a small screen.",
+  "poster": 132,
+  "control": "STUDY_CONTROL=1 scatters the target positions while preserving the flight paths of the lead birds.",
+  "transfer": "Let a convoy of little yellow cabs turn a corner as the hand of a giant clock.",
+  "sha256": "081aee471e7f15db8201c40fddc51ed96964523f9fea1e3eb6d74663d3fba317",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Surrealism",
+    "mood": "Awe",
+    "scale": "Landscape",
+    "camera": "Pull back",
+    "movement": "Assembly",
+    "light": "Daylight",
+    "tags": [
+      "parrot",
+      "macaw",
+      "flock",
+      "birds",
+      "murmuration",
+      "swarm",
+      "recursion"
+    ],
+    "signature": "Hundreds of quick wingbeats describe one slow wingbeat.",
+    "form": "Assign small flying rigs to coloured points on a second articulated bird and vary individual beat phases.",
+    "surface": "Colour by destination, reserving cream and ink silhouettes for facial features and cobalt for the outer wing.",
+    "optics": "Reduce distant blur from 0.4% of frame width as the view widens to resolve the flock.",
+    "timing": "Advance the eye and catchlight by 14 frames and the cheek by five. The lead birds begin joining at frame 42. On the deep downstroke, lift the tail from its root to clear the blue wing.",
+    "frame": 84,
+    "check": "Check for an eye and hooked beak within the swarm. Restore target coordinates if the head disperses.",
+    "bypass": "Scattered flock targets",
+    "source": "flock.hpp small and render"
+  },
+  "description": "Above green treetops, tiny birds form the shape of a scarlet macaw with blue and yellow wings.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep light.hpp for Canvas, reset it with start for each frame and preserve nested headers such as ladybird.hpp inside the pins namespace.",
+    "start": "flock.hpp:275",
+    "keep": "Preserve the seeded insert sequence and small for individual flight so each destination retains its own jitter and wing phase.",
+    "change": "Replace the ell and wp samples in render with the new silhouette in giant coordinates, keeping insertion order stable between frames."
+  },
+  "visual": {
+    "hue": 189.11,
+    "colour": "Teal",
+    "brightness": 59.1,
+    "saturation": 25.0,
+    "palette": [
+      "#528471",
+      "#b9cfbf",
+      "#64afc1",
+      "#b84f33",
+      "#2a5692"
+    ],
+    "motion": 13.984,
+    "place": [
+      0.9545,
+      0.0455
+    ],
+    "path": 109,
+    "near": [
+      "121d",
+      "123a",
+      "114a",
+      "120a",
+      "88b",
+      "144c",
+      "10a",
+      "133b",
+      "114b",
+      "124d"
+    ]
+  },
+  "variant": {
+    "sha256": "99bf7e757fc0776fe68d2c79b9412d857f65f2617159065a2f81b64739a08dad",
+    "label": "Scattered flock targets"
+  },
+  "simple": false
+}

@@ -1,0 +1,86 @@
+{
+  "id": "105a",
+  "number": 336,
+  "style": "Wind tunnel comb",
+  "title": "When the Flow Lets Go",
+  "action": "A hydraulic flap dips behind an inverted racing wing and winds a row of smoke trails into one large vortex.",
+  "mechanism": "Advect five soft strands per injector around the cambered section and moving flap. Integrate their angular velocity about a downstream core and accumulate their density against the tunnel depth.",
+  "risk": "Keep the lowest smoke streams clear of the tunnel floor as the vortex grows.",
+  "poster": 107,
+  "control": "STUDY_CONTROL=1 omits the separated wake while preserving the deflection, actuating rod and injection pulses.",
+  "transfer": "Show a shrimp net filling with a rotating pocket of silt.",
+  "sha256": "e56b6f2523dc3f359a8764d983aae31182608d764fc5746e706b5ef4f1107cd6",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Kinetic",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Flow",
+    "light": "Studio",
+    "tags": [
+      "wind tunnel",
+      "streamlines",
+      "smoke trails",
+      "aerodynamics",
+      "flow separation",
+      "airfoil",
+      "flap",
+      "vortex",
+      "downforce"
+    ],
+    "signature": "Eleven parallel wisps keep their origins in view while the lower sheet rolls into a single coil.",
+    "form": "Give the wing and flap their own thickness functions. Correct each near-wall streamline against the moving sections before integrating the wake.",
+    "surface": "Emit five strands per nozzle. Carry the density modulation downstream at 0.088 units per frame and subdivide stretched segments before deposition.",
+    "optics": "Clip the volume at the model depth. Map summed density to opacity exponentially so overlapping wisps retain separation.",
+    "timing": "Pitch the flap across frames 37–57. Start integrating the downstream angular rate after frame 51 and let its core move away.",
+    "frame": 107,
+    "check": "The wake should already have a dark eye. If the core fills solid, reduce the contribution of the most stretched segments.",
+    "bypass": "Attached flow through the wake",
+    "source": "a.hpp Tunnel::streak and Vapour::expose"
+  },
+  "description": "White smoke trails bend around a yellow wing and curl into a tight spiral behind its orange flap.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Pass for the opaque scene and keep photometry.hpp with darkroom.hpp for the shared windows and metal shading, then let print apply lens effects.",
+    "start": "a.hpp:123",
+    "keep": "Leave Vapour::expose after develop so each sample along Tunnel::streak can use the depth of the solid model.",
+    "change": "Edit section and tail in scene together with the wall correction in freeStream, sharing hinge and thickness to keep smoke outside the wing."
+  },
+  "visual": {
+    "hue": 209.65,
+    "colour": "Blue",
+    "brightness": 31.7,
+    "saturation": 16.7,
+    "palette": [
+      "#172736",
+      "#384c62",
+      "#627991",
+      "#97aabb",
+      "#c29136"
+    ],
+    "motion": 5.304,
+    "place": [
+      0.7727,
+      0.7727
+    ],
+    "path": 440,
+    "near": [
+      "109b",
+      "07d",
+      "141b",
+      "107b",
+      "17b",
+      "105b",
+      "139b",
+      "97c",
+      "106a",
+      "102a"
+    ]
+  },
+  "variant": {
+    "sha256": "51433d511a86e3938a53347057a78279f46f4579d450717c0310f31fc42eae9e",
+    "label": "Attached flow through the wake"
+  },
+  "simple": true
+}

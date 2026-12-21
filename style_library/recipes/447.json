@@ -1,0 +1,88 @@
+{
+  "id": "49a",
+  "number": 447,
+  "style": "Parabolic mirror cabinet",
+  "title": "A Prickle of Doubt",
+  "action": "A magician passes an ivory-tipped brass wand through a running hedgehog, then lifts the upper mirror to reveal the carving below.",
+  "mechanism": "Trace rays through two parabolic dishes against one moving carving. Estimate the image depth from the reflected surface point so the quills can hide part of the brass shaft.",
+  "risk": "Watch the ivory tip disappear behind the quills, then emerge in front while the shaft remains hidden and the face stays clear.",
+  "poster": 39,
+  "control": "STUDY_CONTROL=1 makes the inner face of the upper dish matte, leaving the bottom mirror and the real animal in place.",
+  "transfer": "Put a watchmaker's escapement above a jewellery box and let a passing fingertip interrupt its image.",
+  "sha256": "238ee9340f7678f6f23d036ef5fbe769e089e5dff6d19647ff86abcef02cd6c2",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Pull back",
+    "movement": "Reveal",
+    "light": "Reflected",
+    "tags": [
+      "parabolic mirror",
+      "real image",
+      "optical illusion",
+      "mirascope",
+      "boxwood",
+      "silver",
+      "hedgehog",
+      "velvet gloves",
+      "cabinet",
+      "magician",
+      "brass wand"
+    ],
+    "signature": "A solid-looking miniature at the opening disappears as soon as the upper mirror tilts, leaving its moving source underneath.",
+    "form": "Pair two dishes cut from r squared equals 4fy. Use a separation of 1.684 and an outside radius of 1.414 times that distance.",
+    "surface": "Keep the outer silver brushed. Cut a circular aperture of radius 0.952 in the upper reflector and set the carving on a dark insert.",
+    "optics": "Intersect both dishes and the carving at each bounce. For wand occlusion approximate the image point as minus x, y plus 1.684, minus z.",
+    "timing": "Aim the wand behind the image at frame 22. Bring the ivory tip through by 36, hold until 49 and lift the mirror at 79.",
+    "frame": 39,
+    "check": "The ivory tip shows in front and the quills hide the middle of the shaft. If it floats above, lower the wand towards the focus.",
+    "bypass": "Matte upper reflector",
+    "source": "cabinet.hpp trace, focusCrossing and magician"
+  },
+  "description": "A red-gloved hand holds a gold wand through the spines of a wooden hedgehog on a blue disc.",
+  "entry": {
+    "main": "studio.cpp:21",
+    "shared": "Keep ray.hpp, booth.hpp and cabinet.hpp together because Stage::mirror and light.hpp reference both scenes and fair.hpp borrows cabinet::silver.",
+    "start": "cabinet.hpp:262",
+    "keep": "Retain cabinet::trace for repeated mirror intersections and focusCrossing for the depth test where the wand crosses the apparent image.",
+    "change": "Replace animal before quills.make in cabinet::exhibit so the ray tree contains just the moving miniature when the apparatus is added."
+  },
+  "visual": {
+    "hue": 36.34,
+    "colour": "Orange",
+    "brightness": 35.6,
+    "saturation": 18.8,
+    "palette": [
+      "#203043",
+      "#555b5d",
+      "#b89659",
+      "#842e33",
+      "#d6d5c8"
+    ],
+    "motion": 8.732,
+    "place": [
+      0.3636,
+      0.5455
+    ],
+    "path": 297,
+    "near": [
+      "54b",
+      "66c",
+      "63a",
+      "77d",
+      "127a",
+      "65a",
+      "73d",
+      "65c",
+      "54c",
+      "108d"
+    ]
+  },
+  "variant": {
+    "sha256": "8b743ad29b0a83332de744d66dca80b0917900391620fb36b829490e880bfa15",
+    "label": "Matte upper reflector"
+  },
+  "simple": false
+}

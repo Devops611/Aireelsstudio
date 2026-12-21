@@ -1,0 +1,96 @@
+{
+  "id": "152a",
+  "number": 605,
+  "style": "Glossy eco-futurism",
+  "title": "Glossy eco-futurism",
+  "action": "A clear bubble lifts out of a lagoon and sheds a drop. Two fresh leaves unfold above a tiny lawn inside it.",
+  "mechanism": "A clear glossy sphere magnifies an immaculate piece of nature. Lime foliage, cyan water and rounded white technology share the same bright sky and curved reflections.",
+  "risk": "Look for the droplet falling clear of the sphere and the rings it sends out. The foliage should stay readable under the white glint and its dew should move with the veins.",
+  "poster": 96,
+  "transfer": "Replace the contents of Botanical::garden, fitting the new silhouette inside the sphere with room above it for the moving reflection.",
+  "sha256": "e54d1dba7bb4614dbbbc281a3c6ed821a03150cfebb22fb1740742d4848e291d",
+  "collection": "Optics",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Dreamlike",
+    "scale": "Landscape",
+    "camera": "Track",
+    "movement": "Growth",
+    "light": "Daylight",
+    "tags": [
+      "eco-futurism",
+      "2000s design",
+      "glossy 3D",
+      "bubble glass",
+      "water droplets",
+      "wind turbines",
+      "green technology",
+      "blue sky",
+      "desktop wallpaper",
+      "sprout"
+    ],
+    "signature": "A clear glossy sphere magnifies an immaculate piece of nature. Lime foliage, cyan water and rounded white technology share the same bright sky and curved reflections.",
+    "form": "Place a miniature garden inside a hollow sphere. Unfold two bowed leaves from a curved stem and carry the raised veins and beads of dew with them.",
+    "surface": "Refract through both walls of the sphere and reflect the sky at grazing angles. Keep a broad white arc above the leaves and a cool crescent just inside the lower rim.",
+    "optics": "Move sideways to separate the island, glass and distant skyline. Render a second view from below the lagoon and reflect it across the travelling ripples.",
+    "timing": "Stretch a narrow neck of water as the bubble rises. Release one bead into the pool before the leaves reach their full span and the train glides over the hill.",
+    "frame": 96,
+    "check": "Look for the droplet falling clear of the sphere and the rings it sends out. The foliage should stay readable under the white glint and its dew should move with the veins.",
+    "bypass": "A matte seedling against a grey skyline",
+    "source": "main.cpp Aero::orb and Aero::layer, botanical.hpp Botanical::garden and Botanical::blade, valley.hpp Valley::lagoon"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the transparent shell, clean blue and green palette, sweeping highlight and reflected landscape.",
+    "change": "Replace the contents of Botanical::garden, fitting the new silhouette inside the sphere with room above it for the moving reflection.",
+    "shared": "valley.hpp builds the landscape and its water reflection while main.cpp traces the shell around a separately rendered interior.",
+    "start": "botanical.hpp:74",
+    "main": "main.cpp:158"
+  },
+  "buildSha256": "90c17c1effdd3605401e2879db5db3977d64e2680fbbd6307247780c860bc74c",
+  "description": "A clear bubble lifts out of a lagoon and sheds a drop. Two fresh leaves unfold above a tiny lawn inside it.",
+  "visual": {
+    "hue": 200.91,
+    "colour": "Blue",
+    "brightness": 65.1,
+    "saturation": 57.5,
+    "palette": [
+      "#42b1e3",
+      "#78cf1c",
+      "#45b779",
+      "#afecf1",
+      "#1585e5"
+    ],
+    "motion": 2.977,
+    "place": [
+      1.0,
+      0.24
+    ],
+    "path": 133,
+    "near": [
+      "149a",
+      "81d",
+      "52a",
+      "114a",
+      "151d",
+      "20d",
+      "58d",
+      "90b",
+      "138c",
+      "85a"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "frutiger aero",
+    "aero",
+    "Frutiger Aero",
+    "aero aesthetic",
+    "early 2000s",
+    "glossy nature",
+    "eco futurism",
+    "aqua glass",
+    "bright ecological futurism",
+    "glossy desktop"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "39b",
+  "number": 174,
+  "style": "Rod theatre in carved blackwood",
+  "title": "A Question of Reach",
+  "action": "Two wooden birds lock their sabres until the shorter fencer steps in and lifts his opponent clear of the stage.",
+  "mechanism": "Cut robes and beaks into angled planes and expose the brass pivots. Share a sliding point between the blades, derive the wrist rods from their hilts and solve the arms back to the shoulders.",
+  "risk": "Watch the short fencer’s beak against the guard and check that the lifted feet clear their shadows.",
+  "poster": 110,
+  "control": "STUDY_CONTROL=1 replaces the plane normals and their individual stain with continuous shading.",
+  "transfer": "A market seller tries to carry a tower of bowls through a crowd.",
+  "sha256": "2cb429c337b67f2bbf69f841459e4f090b3c1a15423ac0aafc6120e916e6fc30",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Puppetry",
+    "mood": "Kinetic",
+    "scale": "Intimate",
+    "camera": "Track",
+    "movement": "Balance",
+    "light": "Backlit",
+    "tags": [
+      "rod puppet",
+      "carved wood",
+      "ebony",
+      "stage",
+      "brass joints",
+      "fencing",
+      "bird",
+      "sabre",
+      "facets"
+    ],
+    "signature": "Each blade pulls a brass rod and every carved plane catches the light at a different instant.",
+    "form": "Build tapered limbs with seven sides, then fit visible hinges at the elbows. Treat the hilts as endpoints for two-link arm solves.",
+    "surface": "Blend 96.3 percent toward face normals on each cut. Keep the stain variation fixed to triangle order and grain in local coordinates.",
+    "optics": "Place a bright sun disc behind the blade crossing. A warm rim picks out the dark facets beneath the gilded edges.",
+    "timing": "Bring the blades onto a common curve point by frame 36. Plant the small fencer’s foot by 79 and lift the opponent over 32 frames.",
+    "frame": 19,
+    "check": "Compare the cheek on the right and the extended teal sleeve before the blades meet. Chisel planes should break up their reflections. Keep both heels clear on the lunge.",
+    "bypass": "Smoothly shaded blackwood",
+    "source": "b.hpp Fight::blade and Fight::performer, theatre.hpp Stage::grid"
+  },
+  "description": "Two wooden bird puppets cross curved swords in front of a red sun framed by bamboo.",
+  "entry": {
+    "main": "studio.cpp:12",
+    "shared": "Leave the two raster passes, resolve and print in Stage::run, and use the selected shoot function only to set up the camera, lights and geometry.",
+    "start": "b.hpp:105",
+    "keep": "Use carving and slat with the same cut value so the faceted normals catch light over the BLACKWOOD grain.",
+    "change": "Reblock both sides in Fight::performer and move the bind in Fight::crossing, since each blade measures its curve from that shared point."
+  },
+  "visual": {
+    "hue": 20.93,
+    "colour": "Orange",
+    "brightness": 47.1,
+    "saturation": 49.6,
+    "palette": [
+      "#e09958",
+      "#d95629",
+      "#9c5734",
+      "#5d3b31",
+      "#74887b"
+    ],
+    "motion": 4.425,
+    "place": [
+      0.2273,
+      0.2273
+    ],
+    "path": 50,
+    "near": [
+      "03d",
+      "46d",
+      "04c",
+      "39a",
+      "38a",
+      "46b",
+      "04d",
+      "46c",
+      "36a",
+      "152d"
+    ]
+  },
+  "variant": {
+    "sha256": "96d5efabf1a323b246148e2c2df156d0cb3fc1e1411aefbc1013e3213660928a",
+    "label": "Smoothly shaded blackwood"
+  },
+  "simple": false
+}

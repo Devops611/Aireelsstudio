@@ -1,0 +1,87 @@
+{
+  "id": "28d",
+  "number": 298,
+  "style": "Grease lithograph",
+  "title": "The Cask Rolls Back",
+  "action": "A porter heaves a cask uphill until it rocks free and sends him sprawling with his cap over his eyes.",
+  "mechanism": "Break a greasy tusche wash into branching seams on each curved surface. Grind in the dark crayon at the soles, seat, palms and lowest points of the iron hoops as the weight shifts.",
+  "risk": "Watch the load transfer to the outer hoop and keep the brim clear of the eyes until the cap lands.",
+  "poster": 66,
+  "control": "STUDY_CONTROL=1 removes the broken wash and keeps the crayon, contours and paper grain.",
+  "transfer": "A circus strongman straightens a bent iron bar and discovers a kink in his own hat.",
+  "sha256": "363a1b55f490c8fb8a812591c629184efdf08dd48be83eaa085cb1077232a00e",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Print",
+    "mood": "Mischievous",
+    "scale": "Street",
+    "camera": "Push in",
+    "movement": "Balance",
+    "light": "Daylight",
+    "tags": [
+      "lithography",
+      "tusche",
+      "crayon",
+      "reticulation",
+      "caricature",
+      "barrel",
+      "porter",
+      "cobblestones",
+      "sepia",
+      "slapstick"
+    ],
+    "signature": "Dark seams gather around pale pools in the wash and waxy black strokes bear down wherever the weight falls.",
+    "form": "Set a stocky figure against an inclined street. Crown the load between its ends and solve the height of each iron band against the paving.",
+    "surface": "Warp the surface coordinates of the tusche wash. Deposit ink where the nearest two cell distances differ by less than 0.227 and lighten each centre.",
+    "optics": "Light from high camera left and thin the wash over distant buildings. Preserve the black contour on the figure through the push in.",
+    "timing": "Tip the load through 0.354 radians by frame 69. Use the changing contact normal to press crayon into each hoop as it takes weight.",
+    "frame": 66,
+    "check": "Find a net of dark seams in the waistcoat and a subtler wash on the cheek. If the face breaks up, halve the wash there.",
+    "bypass": "Crayon with a smooth wash",
+    "source": "stone.hpp Lane::cells, Lane::washstone and Porter::Porter"
+  },
+  "description": "A man in a flat cap braces a wooden barrel on a steep cobbled street in sepia tones.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Compile the selected lettered .cpp with a trimmed main.cpp and pass Stage::t in frames from 0 to 143 for Stage::proof.",
+    "start": "stone.hpp:417",
+    "keep": "Keep the gap between the two nearest cell distances in Lane::cells and the contact pressure in Lane::washstone to darken seams and loaded edges.",
+    "change": "Replace Porter in Lane and fill all nine entries of loads in the slope frame so the crayon bears down at the new contacts."
+  },
+  "visual": {
+    "hue": 39.52,
+    "colour": "Gold",
+    "brightness": 66.4,
+    "saturation": 22.3,
+    "palette": [
+      "#e9d5a7",
+      "#c9b48c",
+      "#a38d6c",
+      "#79634c",
+      "#483b37"
+    ],
+    "motion": 7.23,
+    "place": [
+      0.3636,
+      0.0
+    ],
+    "path": 38,
+    "near": [
+      "24b",
+      "52d",
+      "26c",
+      "26b",
+      "08d",
+      "67c",
+      "29d",
+      "26d",
+      "79a",
+      "35c"
+    ]
+  },
+  "variant": {
+    "sha256": "0b361d298242f53ed7907c2c3abf235538aa1ec2a569a4a934c373d328f9fbdd",
+    "label": "Crayon with a smooth wash"
+  },
+  "simple": false
+}

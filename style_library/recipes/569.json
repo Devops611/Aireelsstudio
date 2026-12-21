@@ -1,0 +1,91 @@
+{
+  "id": "143a",
+  "number": 569,
+  "style": "Searchlight in sea fog",
+  "title": "Searchlight in sea fog",
+  "action": "A gull crosses a lighthouse beam and throws its shadow across the lit sails of a pitching cutter.",
+  "mechanism": "A moving cone of light reveals airborne moisture. A wing interrupts the beam and casts one shadow through both fog and canvas.",
+  "risk": "Follow a wing shadow along the beam to its landing place on the sail. If the air glows across the bird or through the hull, check the two occlusion tests.",
+  "poster": 76,
+  "transfer": "Replace the sea, boat and gull with another hazy setting, a receiving surface and a crossing subject.",
+  "sha256": "9337d2bdd29b38dda592913f1885a5500ceb8ddfb9c8181f75bbac7c783b4cf7",
+  "collection": "Cinematography",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Tense",
+    "scale": "Landscape",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Night",
+    "tags": [
+      "fog",
+      "shadow",
+      "searchlight",
+      "lighthouse",
+      "sails",
+      "reflections",
+      "gull",
+      "coastal weather",
+      "waves",
+      "volumetric lighting"
+    ],
+    "signature": "A moving cone of light reveals airborne moisture. A wing interrupts the beam and casts one shadow through both fog and canvas.",
+    "form": "Build an open lantern gallery and a cutter with two bent sails, a braced mast and separate stays. Derive hull pitch from the swell beneath both ends.",
+    "surface": "Give the waves a fine second layer of normals to break up reflections. Transmit enough light through the canvas to read a shadow on its reverse.",
+    "optics": "March the illuminated fog up to the nearest surface. Test a perspective shadow map at each sample and fade the scattered light along the two parts of its journey.",
+    "timing": "Keep the boat dark until the sweep meets the gull. Let the shadow run up the canvas and the bird clear the mast before the cone turns toward the lens.",
+    "frame": 76,
+    "check": "Follow a wing shadow along the beam to its landing place on the sail. If the air glows across the bird or through the hull, check the two occlusion tests.",
+    "bypass": "Only the lit patch on the sail remains",
+    "source": "main.cpp Flash::medium, Flash::shafts and Flash::paint share the cone. watch.hpp Cutter::rig and gull build the moving occluders."
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the single beam moving across several depths, with a lit surface beyond the moving occluder.",
+    "change": "Replace the sea, boat and gull with another hazy setting, a receiving surface and a crossing subject.",
+    "shared": "The shadow map and the scene depth stop scattered light at the same geometry that receives the direct beam.",
+    "start": "main.cpp:11",
+    "main": "main.cpp:166"
+  },
+  "buildSha256": "d3417d48e7999c9f3340de55fa34e9db280c420cc0a4c58f475808ab272131a9",
+  "description": "A gull crosses a lighthouse beam and throws its shadow across the lit sails of a pitching cutter.",
+  "visual": {
+    "hue": 201.92,
+    "colour": "Blue",
+    "brightness": 32.4,
+    "saturation": 11.9,
+    "palette": [
+      "#2a3a44",
+      "#516c7b",
+      "#514b47",
+      "#8f8e82",
+      "#dbca9c"
+    ],
+    "motion": 2.697,
+    "place": [
+      0.68,
+      0.72
+    ],
+    "path": 433,
+    "near": [
+      "142c",
+      "153c",
+      "126c",
+      "144a",
+      "146c",
+      "143d",
+      "63d",
+      "148b",
+      "94b",
+      "146b"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "light shafts",
+    "volumetric lighting",
+    "lighthouse",
+    "sailing boat",
+    "gull"
+  ]
+}

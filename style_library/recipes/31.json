@@ -1,0 +1,84 @@
+{
+  "id": "02b",
+  "number": 31,
+  "style": "Marbled crema",
+  "title": "A Fern Before Breakfast",
+  "action": "A silver pitcher rocks over espresso, then draws one fine white stem through the rising fronds.",
+  "mechanism": "Advect the existing crema outwards under the falling jet at four substeps per frame. Pull the coloured fluid back through the middle on the return pass and shade the dent, raised meniscus and pinhead bubbles separately.",
+  "risk": "Watch the tip of the pour on the fastest reversals and the fine central stroke as the pitcher lifts.",
+  "poster": 120,
+  "control": "STUDY_CONTROL=1 leaves the milk along the pour path and disables radial displacement and the final pull.",
+  "transfer": "Drip coloured slips onto a spinning porcelain bowl and comb them with a single pin.",
+  "sha256": "2d80b7f6f203c295a90b769486ee479bb4d75314deda0fec57e89673ed7c749f",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Elegant",
+    "scale": "Intimate",
+    "camera": "Overhead",
+    "movement": "Flow",
+    "light": "Daylight",
+    "tags": [
+      "coffee",
+      "latte art",
+      "milk",
+      "advection",
+      "foam",
+      "ceramics",
+      "rosetta"
+    ],
+    "signature": "A moving source pushes earlier deposits into nested crescents.",
+    "form": "Drive a surface concentration grid from the same moving spout that defines the visible jet.",
+    "surface": "Advect previous milk values outwards and damp expansion near the rim so a dark crema ring survives.",
+    "optics": "Rise toward overhead as the pattern opens. Reflect the dark lip along one edge of the narrowing jet against pale foam.",
+    "timing": "Reduce flow by 93% from 69.5% to 76.2% of the shot as the return stroke begins.",
+    "frame": 120,
+    "check": "Check that earlier arcs converge along the return stroke. Increase local drag if a fresh white stripe simply covers them.",
+    "bypass": "Milk deposited without outward flow or return drag",
+    "source": "b.hpp Flow and Spout"
+  },
+  "description": "A silver jug pours milk into a leaf pattern in a cup of coffee on a blue saucer.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Keep kitchen.hpp for Set geometry and photograph, which reads camera focus and material IDs for blur while draw receives time normalised over 143 intervals.",
+    "start": "b.hpp:9",
+    "keep": "Keep Flow::advance sampling the previous grid around Spout so each new deposit pushes the earlier ones outwards.",
+    "change": "Redraw the stroke in Spout and keep streamEnd aligned with its inverted y coordinate in draw, resetting the static Flow before any rewind."
+  },
+  "visual": {
+    "hue": 29.01,
+    "colour": "Orange",
+    "brightness": 54.9,
+    "saturation": 14.6,
+    "palette": [
+      "#c5c4b9",
+      "#63615b",
+      "#94592d",
+      "#152e7c",
+      "#303a63"
+    ],
+    "motion": 4.873,
+    "place": [
+      0.5,
+      0.1364
+    ],
+    "path": 184,
+    "near": [
+      "62c",
+      "53a",
+      "56c",
+      "105d",
+      "09c",
+      "62b",
+      "11c",
+      "88c",
+      "152c",
+      "76a"
+    ]
+  },
+  "variant": {
+    "sha256": "174af5ef7db2a4a525b20e909471141433adf2678045a6618cb398d7fb4e3bf9",
+    "label": "Milk deposited without outward flow or return drag"
+  },
+  "simple": true
+}

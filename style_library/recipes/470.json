@@ -1,0 +1,99 @@
+{
+  "id": "79d",
+  "number": 470,
+  "style": "Risograph",
+  "title": "In One Ear",
+  "action": "A woman lowers a pink headphone and her earring catches the beat before her eyebrow rises.",
+  "mechanism": "Keep the hidden cobalt impression under the pink cup. Give the two drums different dry marks, roll pink slightly off register and print the pendant at full blue density.",
+  "risk": "Watch the pendant cross the cup rim to check that its tassels stay blue on the exposed paper.",
+  "poster": 106,
+  "control": "STUDY_CONTROL=1 knocks out the blue impression wherever the pink headphone lands.",
+  "transfer": "Look through the windows of a passing tram at a florist arranging irises.",
+  "sha256": "41e880488f522c339f9a9638cc7094d47f2ed0357d41a14ecb4bcb42d90742f1",
+  "collection": "Design",
+  "recipe": {
+    "family": "Print",
+    "mood": "Tender",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Gesture",
+    "light": "Studio",
+    "tags": [
+      "risograph",
+      "riso",
+      "fluorescent pink",
+      "two colour",
+      "overprint",
+      "ink",
+      "cobalt",
+      "headphones",
+      "jewellery",
+      "earring",
+      "profile"
+    ],
+    "signature": "Two spot inks make a violet pendant only where the pink drum covers the cobalt one.",
+    "form": "Keep separate depth buffers for the portrait and headset. Reserve a narrow unprinted outline around the moving jewellery on the first drum.",
+    "surface": "Shift the pink drum five supersamples across and two up at 2×. Thin the underlying blue to 39 percent except on the pendant.",
+    "optics": "Bring the camera from 93 mm to 202 mm in front of the ear plane. Keep fibre noise fixed on the paper.",
+    "timing": "Swing the pendant through a decaying 0.68 radian arc from frame 55 and let the brow follow fourteen frames later.",
+    "frame": 106,
+    "check": "Look for violet above the cup edge and blue below. If the upper crescent vanishes, check for an early depth knockout.",
+    "bypass": "Blue knocked out under pink",
+    "source": "d.hpp Pose, jewel and run"
+  },
+  "classic": {
+    "tradition": "Risograph",
+    "category": "Design",
+    "aliases": [
+      "Riso",
+      "Riso printing",
+      "Risograph printing",
+      "Riso illustration"
+    ],
+    "direction": "Assign each ink its own imperfect registration. Design a third colour that can exist only while the moving impressions overlap."
+  },
+  "description": "A woman with swept-back blue hair wears oversized pink headphones and a dangling circular earring.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Stage for the supersampled depth passes and include costumes.hpp directly for c or d, since both use actors through a.hpp.",
+    "start": "d.hpp:136",
+    "keep": "Keep the first Plate through resetGeometry and offset the second depth lookup so the two noisy ink layers overlap only where the front object allows.",
+    "change": "Stage replacements for portrait and headset on opposite sides of the reset, tagging details like jewel with METAL to reserve the pale outline."
+  },
+  "visual": {
+    "hue": 225.33,
+    "colour": "Blue",
+    "brightness": 70.5,
+    "saturation": 30.5,
+    "palette": [
+      "#faf5db",
+      "#3a5ed7",
+      "#c43585",
+      "#a0aeda",
+      "#af569e"
+    ],
+    "motion": 3.393,
+    "place": [
+      0.8182,
+      0.1364
+    ],
+    "path": 240,
+    "near": [
+      "128c",
+      "28b",
+      "21b",
+      "22c",
+      "26c",
+      "68a",
+      "155a",
+      "79a",
+      "33a",
+      "135c"
+    ]
+  },
+  "variant": {
+    "sha256": "d105fee9cd36da6fca7e87519bc1b0a7aa18f98ad37ae5780bb0aa36741134de",
+    "label": "Blue knocked out under pink"
+  },
+  "simple": true
+}

@@ -1,0 +1,97 @@
+{
+  "id": "43b",
+  "number": 286,
+  "style": "Mexican papel picado",
+  "title": "One Lime Short",
+  "action": "A lime rolls off a swaying crate of oranges and drops into a hammock of pink tissue.",
+  "mechanism": "Cut pears, leaves, flowers and scalloped hems in material coordinates. Apply the same holes to the light pass so the perforations travel over the rind and the street below.",
+  "risk": "Watch the purple paper pass over the fruit and check the small bridges at the bottom of the swinging web.",
+  "poster": 100,
+  "control": "STUDY_CONTROL=1 fills the holes in both the camera and light passes while keeping the sag and wind.",
+  "transfer": "Hang long lengths of pierced paper above a parade of bicycles.",
+  "sha256": "2f08e86c5105bf2d19168b62483d73cd682dd56b51e952402430937face8c046",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Paper",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Follow",
+    "movement": "Impact",
+    "light": "Daylight",
+    "tags": [
+      "papel picado",
+      "Mexican punched paper",
+      "tissue",
+      "perforation",
+      "cut paper",
+      "lime",
+      "market",
+      "fruit",
+      "cast shadow",
+      "bunting"
+    ],
+    "signature": "The lace travelling over the peel matches the punched silhouettes of the fluttering tissue.",
+    "form": "Lay out three repeating fruit motifs across a sheet. Reserve small bridges between the rosettes, diamonds and scalloped border so each panel hangs together.",
+    "surface": "Evaluate the punches once in a 1296 by 704 stencil. Use perspective-correct cloth coordinates to discard fragments from both camera and shadow maps.",
+    "optics": "Put a second sheet high on the sunward side. Move below it so its patterned shadow crosses a curved receiver in focus.",
+    "timing": "Drive the catch over frames 77 to 88. Delay the sag by 3.1 frames per unit across the short axis to keep the edges loose.",
+    "frame": 100,
+    "check": "Look for rings of light slipping over the rind. A solid stripe with visible holes above means the light pass still sees uncut tissue.",
+    "bypass": "Unpunched tissue and solid shadows",
+    "source": "fiesta.hpp chisel and Street::hammock, loom.hpp Stage::raster"
+  },
+  "classic": {
+    "tradition": "Mexican papel picado",
+    "category": "World traditions",
+    "aliases": [
+      "Papel picado",
+      "Mexican punched paper",
+      "Mexican cut paper"
+    ],
+    "direction": "Treat the holes as the drawing. Keep fine bridges of tissue intact and project their changing silhouettes onto a solid object."
+  },
+  "description": "A lime nestles in a sling of bright pink paper cut into intricate curls and diamonds.",
+  "entry": {
+    "main": "run.cpp:6",
+    "shared": "Keep loom.hpp and frame-based Stage::t, using Stage::layers after the opaque pass for any GAUZE surfaces that must transmit light.",
+    "start": "fiesta.hpp:203",
+    "keep": "Set Stage::cutout to punch and tag the paper HOLE so Stage::raster cuts the same pattern into both the sheet and its shadow.",
+    "change": "Redraw chisel and replace Street::fruit, adjusting the catch radius and clearance in Street and hammock if the load changes size."
+  },
+  "visual": {
+    "hue": 344.98,
+    "colour": "Red",
+    "brightness": 44.6,
+    "saturation": 44.4,
+    "palette": [
+      "#d72f56",
+      "#d19c68",
+      "#796562",
+      "#44917f",
+      "#6b8214"
+    ],
+    "motion": 15.151,
+    "place": [
+      0.1818,
+      0.3636
+    ],
+    "path": 303,
+    "near": [
+      "43a",
+      "48b",
+      "31b",
+      "53c",
+      "11c",
+      "43d",
+      "03c",
+      "64b",
+      "47a",
+      "57d"
+    ]
+  },
+  "variant": {
+    "sha256": "ff69449536d55d1bdc6b8f498ee389833bc790d7a83869b224a8011c8742f509",
+    "label": "Unpunched tissue and solid shadows"
+  },
+  "simple": false
+}

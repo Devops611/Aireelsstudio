@@ -1,0 +1,84 @@
+{
+  "id": "02a",
+  "number": 2,
+  "style": "Pulled amber",
+  "title": "One More Square",
+  "action": "A chocolate bar snaps, scattering gold and salt as its last web of caramel tears into falling drops.",
+  "mechanism": "Attach a sagging translucent sheet and individual threads to matching fracture faces. Gather thickness and reflections around each opening as it grows, then retract the torn edges and shed drops at the necks.",
+  "risk": "Check the disappearing edge of the thinnest film and the speed of its recoil in the final half second.",
+  "poster": 105,
+  "control": "STUDY_CONTROL=1 replaces the caramel’s wet reflections and transmitted light with diffuse shading.",
+  "transfer": "Pull two halves of a resin-filled violin mould apart in a repair shop.",
+  "sha256": "0500c851e443f4ea3d14eea4fd0b113c262449284cf4bea09164322d403ac7ea",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Kinetic",
+    "scale": "Macro",
+    "camera": "Track",
+    "movement": "Rupture",
+    "light": "Studio",
+    "tags": [
+      "caramel",
+      "chocolate",
+      "viscosity",
+      "stretch",
+      "sugar",
+      "fracture",
+      "gold leaf"
+    ],
+    "signature": "Glossy webs break down into fine threads between rough solids.",
+    "form": "Join matching rough fracture faces with a perforated membrane and retracting threads. Pool torn film in a bead along the receding edge.",
+    "surface": "Run bright reflections around the openings and leave granular crumbs on both banks to contrast with smooth toffee.",
+    "optics": "Use a dark warm field behind the strand highlights so even a single hairline survives.",
+    "timing": "Start thinning each neck 12% of the shot before its own failure and stagger the breaks.",
+    "frame": 90,
+    "check": "Look for dark windows inside the amber sheet. Enlarge the openings before reducing thread thickness if they merge.",
+    "bypass": "Caramel without wet reflections or transmission",
+    "source": "a.hpp Take::membrane and Take::strands"
+  },
+  "description": "Glossy strands of caramel stretch between the broken halves of a chocolate bar flecked with gold and salt.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Keep kitchen.hpp for Set geometry and photograph, which reads camera focus and material IDs for blur while draw receives time normalised over 143 intervals.",
+    "start": "a.hpp:370",
+    "keep": "Preserve anchor and piece so strands stay attached to the separating faces, and pass web to photograph for membrane depth.",
+    "change": "Replace halves and animate gap in draw, checking the time gates for strands and membrane if you move the first crack."
+  },
+  "visual": {
+    "hue": 21.05,
+    "colour": "Orange",
+    "brightness": 19.2,
+    "saturation": 24.6,
+    "palette": [
+      "#230a04",
+      "#461c0e",
+      "#844e32",
+      "#b65f1d",
+      "#d29149"
+    ],
+    "motion": 3.1,
+    "place": [
+      0.3636,
+      0.7727
+    ],
+    "path": 362,
+    "near": [
+      "78d",
+      "102d",
+      "105d",
+      "07a",
+      "56a",
+      "62c",
+      "62a",
+      "11b",
+      "17d",
+      "77b"
+    ]
+  },
+  "variant": {
+    "sha256": "cf7c36a3b5417b2e0bc011e591afbe6ac429c50fbb415051197d043e66b689af",
+    "label": "Caramel without wet reflections or transmission"
+  },
+  "simple": false
+}

@@ -1,0 +1,90 @@
+{
+  "id": "142d",
+  "number": 568,
+  "style": "Single practical lighting",
+  "title": "Single practical lighting",
+  "action": "A chick shakes off its shell and turns to greet a glowing filament.",
+  "mechanism": "A visible source motivates each shadow, reflection and change of exposure. The face comes to life when it turns into the light.",
+  "risk": "Cover the lamp and follow the edge of the cap shadow on the chick. It should still be possible to point to the exact light position.",
+  "poster": 66,
+  "transfer": "Replace the hatchling and egg with a new subject whose gesture changes the amount of visible light.",
+  "sha256": "ef2a1f159e2d57705fc378deec093d186e9b1a52cb9fd9d4afc7d1ca2ae05e32",
+  "collection": "Cinematography",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Tender",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Rupture",
+    "light": "Chiaroscuro",
+    "tags": [
+      "filament",
+      "practical lighting",
+      "incandescent lamp",
+      "chiaroscuro",
+      "shadow",
+      "hatching",
+      "down",
+      "light falloff",
+      "amber"
+    ],
+    "signature": "A visible source motivates each shadow, reflection and change of exposure. The face comes to life when it turns into the light.",
+    "form": "Fit both halves of the shell to a single jagged seam and hinge the bill and eyelids to the skull. Build the lamp with a turned base, fine wire supports and a coiled filament.",
+    "surface": "Separate the shell flecks, down fibres, polished eyes and thin glass by their responses to one source. Let a little light scatter through the shell and the down.",
+    "optics": "Project a shadow map from the filament. Use distance falloff and warm light returned from the table, then compress the coil highlights so the bulb stays legible.",
+    "timing": "Jiggle the egg before opening the seam. Let the cap wobble on the crown, tumble onto the wood and settle before the last chirp.",
+    "frame": 66,
+    "check": "Cover the lamp and follow the edge of the cap shadow on the chick. It should still be possible to point to the exact light position.",
+    "bypass": "Even fill erases the direction of the light",
+    "source": "nest.hpp Hatch::bird, Hatch::halves and tidelamp build the subjects. main.cpp tone and glass shade the scene inside draw."
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the source in shot and let the subject carry its own shadow across the face.",
+    "change": "Replace the hatchling and egg with a new subject whose gesture changes the amount of visible light.",
+    "shared": "The lamp position drives the perspective shadow map, falloff, catchlights and lens glow.",
+    "start": "nest.hpp:81",
+    "main": "main.cpp:84"
+  },
+  "buildSha256": "849fd3539c85442b1936d9875352dc0651a79ca7064b87fccdb49ff2be734e68",
+  "description": "A chick shakes off its shell and turns to greet a glowing filament.",
+  "visual": {
+    "hue": 25.0,
+    "colour": "Orange",
+    "brightness": 15.4,
+    "saturation": 17.4,
+    "palette": [
+      "#190e06",
+      "#3b210f",
+      "#562d14",
+      "#87562d",
+      "#cf8f49"
+    ],
+    "motion": 0.561,
+    "place": [
+      0.6,
+      0.88
+    ],
+    "path": 455,
+    "near": [
+      "58a",
+      "127c",
+      "146d",
+      "144a",
+      "30b",
+      "153c",
+      "146b",
+      "143c",
+      "137c",
+      "154a"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "practical light",
+    "tungsten lamp",
+    "hatchling",
+    "Edison bulb",
+    "low key"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "36b",
+  "number": 90,
+  "style": "Porcelain lithophane grotto",
+  "title": "The Answering Light",
+  "action": "A traveller raises a little lantern and a much larger light within the frozen arch reveals a woman cupping the bridge.",
+  "mechanism": "Rasterise a three-dimensional portrait into a depth and lighting map, then carve variable optical thickness into the back of a fluted biscuit shell. A moving light passes through it at different rates in red, green and blue.",
+  "risk": "Check the dark eyelash against the fluting and keep the raised lantern clear of the thumb.",
+  "poster": 105,
+  "control": "STUDY_CONTROL=1 gives the porcelain uniform optical thickness and preserves the changing internal light.",
+  "transfer": "A potter turns a cup over a candle and a family of extinct birds comes to light.",
+  "sha256": "863eb585c0c4bfc4d159c2ce5fc5635fd5528e963c20ed696227b7ca880bbb94",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Tender",
+    "scale": "Monumental",
+    "camera": "Push in",
+    "movement": "Reveal",
+    "light": "Transmitted",
+    "tags": [
+      "lithophane",
+      "porcelain",
+      "lantern",
+      "ice cave",
+      "grotto",
+      "carved porcelain",
+      "portrait",
+      "translucency",
+      "transmission",
+      "traveller"
+    ],
+    "signature": "A warm portrait appears inside an unbroken wall as light takes shorter paths through the ceramic.",
+    "form": "Sculpt the reverse image in full relief. Combine its depth, surface lighting and crevice shading in a 1536 by 1024 long-lens master.",
+    "surface": "Convert pale marks to thin biscuit with a negative logarithm. Keep the flutes on the front independent of the image on the back.",
+    "optics": "For optical depth d set red transmission to exp(−0.76d). Use 0.83 times its square for green and 0.74 times its fourth power for blue.",
+    "timing": "Let the moving lamp arrive first. Grow the inner source from frame 38 to 103 while the traveller lifts the lantern.",
+    "frame": 105,
+    "check": "Look for cool grooves continuing across warm eyelids. If they obscure the lashes, reduce the amplitude of the front fluting.",
+    "bypass": "Uniform porcelain thickness",
+    "source": "grotto.hpp Intaglio and Sanctuary::take"
+  },
+  "description": "A giant woman in a glowing crown cups her hands around a tiny traveller on an ice bridge.",
+  "entry": {
+    "main": "main.cpp:8",
+    "shared": "Construct Stage with the integer frame and two samples per axis, then apply finish after any extra light pass so glow and focus include its contribution.",
+    "start": "grotto.hpp:200",
+    "keep": "Keep the logarithmic map in Intaglio and the exponential transmission in Sanctuary::take so lighter marks correspond to thinner clay.",
+    "change": "Redraw the cached portrait in Intaglio and set flame explicitly if you remove pilgrim, since the hand supplies the light position."
+  },
+  "visual": {
+    "hue": 15.98,
+    "colour": "Orange",
+    "brightness": 33.0,
+    "saturation": 27.9,
+    "palette": [
+      "#243149",
+      "#6f3b3c",
+      "#cd6a44",
+      "#5b83af",
+      "#f5c570"
+    ],
+    "motion": 1.912,
+    "place": [
+      0.4091,
+      0.4545
+    ],
+    "path": 293,
+    "near": [
+      "90c",
+      "91c",
+      "19c",
+      "65a",
+      "131d",
+      "147a",
+      "108b",
+      "09a",
+      "77d",
+      "36c"
+    ]
+  },
+  "variant": {
+    "sha256": "80263a1ef1e7b3b6d61b01088017b65fcaf2345f42634028ee712d1ecff4f88c",
+    "label": "Uniform porcelain thickness"
+  },
+  "simple": false
+}

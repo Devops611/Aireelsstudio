@@ -1,0 +1,85 @@
+{
+  "id": "04a",
+  "number": 4,
+  "style": "Thumbprint clay",
+  "title": "Bless You",
+  "action": "A marsh toad sneezes the seeds off a dandelion and watches one drift back onto his nose.",
+  "mechanism": "Split a displaced clay head along the lip and roll glass eyes under separate swept lids. Bend a fingerprint field into the clay, holding each pose for two exposures until the sneeze.",
+  "risk": "The seed's fine ribs can shimmer as they cross the brow. Watch the near arm as the lower jaw drops.",
+  "poster": 26,
+  "control": "Set STUDY_CONTROL=1 to smooth the face and remove the pressed ridges from the clay.",
+  "transfer": "A potter tries to patch a leak in a sinking teapot.",
+  "sha256": "24e312a6429509d06b957d33f38d911d5c90699315976c1ff2af051c4056786e",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Puppetry",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Locked",
+    "movement": "Release",
+    "light": "Daylight",
+    "tags": [
+      "held puppet acting",
+      "frog",
+      "toad",
+      "clay",
+      "stop motion",
+      "dandelion",
+      "fingerprint",
+      "sneeze"
+    ],
+    "signature": "A soft pressed face holds still while tiny airborne spokes keep moving.",
+    "form": "Split the head mesh at the smile and sweep lids over separate glass eyes.",
+    "surface": "Displace local head points along their radius with noise at 3.3 and 7.4 times position under the print ridges.",
+    "optics": "Keep the pupil's catchlight above the drooping seed head and soften the vertical reeds behind the toad.",
+    "timing": "Hold poses for two frames then expose every frame from 76 through 96 for the explosive release.",
+    "frame": 90,
+    "check": "Magnify the closed eyelids. The impressed ridges should curl round the nostrils too. Restore local displacement if the jaw resembles moulded vinyl.",
+    "bypass": "Smooth clay without print ridges",
+    "source": "sneeze.hpp performance and pressed"
+  },
+  "description": "A green toad sits on a lily pad and looks sideways at a fluffy white dandelion.",
+  "entry": {
+    "main": "studio.cpp:15",
+    "shared": "Keep Stage::run and light.hpp for the two raster passes and material shading, including burnish.hpp and crumb.hpp even if you isolate a single scene.",
+    "start": "sneeze.hpp:153",
+    "keep": "Keep pressed and the CLAY branch of Stage::material together for irregular silhouettes and fingerprint ridges.",
+    "change": "Rewrite performance in frames and move the step window in sneeze to give the fastest action single exposures while the rest holds for two."
+  },
+  "visual": {
+    "hue": 69.35,
+    "colour": "Gold",
+    "brightness": 35.6,
+    "saturation": 19.9,
+    "palette": [
+      "#243e2e",
+      "#466334",
+      "#98a544",
+      "#826937",
+      "#b8b17e"
+    ],
+    "motion": 3.271,
+    "place": [
+      0.5455,
+      0.5
+    ],
+    "path": 212,
+    "near": [
+      "03d",
+      "04d",
+      "46c",
+      "04b",
+      "46d",
+      "39a",
+      "04c",
+      "46b",
+      "39c",
+      "91c"
+    ]
+  },
+  "variant": {
+    "sha256": "c8997fba3af589f9b8d554a8bb794021847c1d64c75d2946db6d76b016eee3f2",
+    "label": "Smooth clay without print ridges"
+  },
+  "simple": true
+}

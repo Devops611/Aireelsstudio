@@ -1,0 +1,103 @@
+{
+  "id": "112d",
+  "number": 136,
+  "style": "Cel shading",
+  "title": "Fourth Position",
+  "action": "A duellist retreats from a scarlet opponent, shedding three blue echoes that pass the parry back to her and wrench her foil free.",
+  "mechanism": "Track a curved visor through a window shadow. Cut the combined light into three values, ink depth edges and stagger the reflections across the four turning guards.",
+  "risk": "Keep the first shadow moving over both visor and shoulder. Fold the plumes clear of the blades as the parry travels.",
+  "poster": 54,
+  "control": "STUDY_CONTROL=1 restores smooth diffuse light, continuous glints and uninked silhouettes on the same geometry.",
+  "transfer": "Racing dinghies heel together when a gust crosses the lagoon.",
+  "sha256": "6918811d2ea600300468b230909a1e9473b0cd27884dc9dd3c961eef3424f024",
+  "collection": "Animation",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Kinetic",
+    "scale": "Room",
+    "camera": "Pull back",
+    "movement": "Collision",
+    "light": "Chiaroscuro",
+    "tags": [
+      "cel pose echoes",
+      "cel shading",
+      "stepped illumination",
+      "three-value window light",
+      "toon shading",
+      "cell shading",
+      "toon rendering",
+      "cel shaded 3D",
+      "anime",
+      "foil",
+      "fencing",
+      "animation",
+      "armour",
+      "duel",
+      "knights"
+    ],
+    "signature": "Moving window light cuts the rigid visor into three tones while a white glint travels along the wrist guard.",
+    "form": "Cut the slit and cheek vents in the visor’s own coordinates. Curve the crown and shoulder so a straight window shadow bends over both.",
+    "surface": "Multiply diffuse light by visibility before cutting at 0.184 and 0.689. Give polished highlights their own cutoff at 0.588.",
+    "optics": "Project window bars 1.49 units apart along the light. Open 1.867 units wide, ink the near side of depth edges and pull back for the line.",
+    "timing": "Cross the shadow before the first echo appears at frame 17. Stagger the parries at 67, 78, 89 and 100, solving each flash from both blades.",
+    "frame": 10,
+    "check": "The same shadow splits the helmet and shoulder. Compare frames 6 and 12. If the edge stays fixed on the metal, anchor the bars in world space.",
+    "bypass": "Continuous diffuse and specular light",
+    "source": "d.hpp dShade for the light cuts, dFinish for ink and echoes, salon::Marks and salon::collision for the parries"
+  },
+  "classic": {
+    "tradition": "Cel shading",
+    "category": "Animation",
+    "aliases": [
+      "toon shading",
+      "cel shaded 3D",
+      "toon rendering",
+      "cell shading"
+    ],
+    "direction": "Make form shadow and cast shadow meet in one graphic shape. Allow the light boundary to move sharply across the modelling as the form turns."
+  },
+  "description": "A swordsman in blue armour leaves three translucent copies between himself and his red opponent.",
+  "entry": {
+    "main": "main.cpp:20",
+    "shared": "Keep the Stage scene, shading and finish calls together when trimming main.cpp and light.hpp because resolve runs before the study’s final image treatment.",
+    "start": "d.hpp:403",
+    "keep": "Keep the world-space window bars and stepped light in dShade, saving unbroken before the tagged echoes so dFinish can blend them over the solid figures.",
+    "change": "Retune the parries in Marks and collision together, matching the flash test to the length and timing of the new blades."
+  },
+  "visual": {
+    "hue": 16.4,
+    "colour": "Orange",
+    "brightness": 34.1,
+    "saturation": 25.7,
+    "palette": [
+      "#322b5b",
+      "#5b567a",
+      "#e69268",
+      "#8f5d5d",
+      "#942441"
+    ],
+    "motion": 11.135,
+    "place": [
+      0.0,
+      0.6364
+    ],
+    "path": 335,
+    "near": [
+      "133a",
+      "151b",
+      "79c",
+      "55d",
+      "116d",
+      "79b",
+      "10c",
+      "48a",
+      "101a",
+      "66d"
+    ]
+  },
+  "variant": {
+    "sha256": "a6ee71b5dd6714844a17797faa7b88c477a7d2b30ae115e71bb9b168bb38af09",
+    "label": "Continuous diffuse and specular light"
+  },
+  "simple": false
+}

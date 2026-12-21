@@ -1,0 +1,89 @@
+{
+  "id": "158a",
+  "number": 629,
+  "style": "Wayfinding pictograms",
+  "title": "Wayfinding pictograms",
+  "action": "A white traveller runs for the lift. The suitcase rolls inside, the doors slide shut and the yellow arrow turns upward.",
+  "mechanism": "Use a sign’s limited vocabulary to tell the whole story. Keep the figure, luggage and doorway white against blue, then spend one accent colour on the change of direction.",
+  "risk": "At thumbnail size, trace the wheel across the jamb. It must remain attached to the suitcase and be fully inside before the doors conceal it.",
+  "poster": 83,
+  "transfer": "Replace the destination and the traveller’s prop, then time the arrow to the moment of arrival.",
+  "sha256": "af37d87069dea19db623fd90646d15f316d75516e4b1fbe2a2ecf1a1a34dfcfe",
+  "collection": "Graphics",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Kinetic",
+    "scale": "Room",
+    "camera": "Locked",
+    "movement": "Gesture",
+    "light": "Studio",
+    "tags": [
+      "wayfinding",
+      "airport signage",
+      "pictogram",
+      "direction arrow",
+      "travel",
+      "luggage",
+      "lift",
+      "icon animation",
+      "public information"
+    ],
+    "signature": "Use a sign’s limited vocabulary to tell the whole story. Keep the figure, luggage and doorway white against blue, then spend one accent colour on the change of direction.",
+    "form": "Join round-ended bars at the elbow and knee. Leave the head separated, hang the case from the trailing arm and put both doors in front of the figure.",
+    "surface": "Round each enamel edge just enough for a narrow highlight. Give the white traveller a thin blue backing to keep the limbs clear against the jamb.",
+    "optics": "Set the long lens square to the sign. Use a little cast shadow to separate the raised pictograms from the dark lift well.",
+    "timing": "Plant alternate feet while the doors open. Tip the case upright inside the car, allow one beat to read the complete sign and flip the arrow as the doors meet.",
+    "frame": 83,
+    "check": "At thumbnail size, trace the wheel across the jamb. It must remain attached to the suitcase and be fully inside before the doors conceal it.",
+    "bypass": "A sliding stick figure without joint motion",
+    "source": "main.cpp Sign::slab gives the bars their shared profile, Sign::travel poses the traveller and Sign::direction turns the arrow."
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the head separate, limb widths consistent and the sign face square to the camera.",
+    "change": "Replace the destination and the traveller’s prop, then time the arrow to the moment of arrival.",
+    "shared": "The same rounded extrusion forms the sign, door leaves, limbs and arrow while depth sets their order.",
+    "start": "main.cpp:4",
+    "main": "main.cpp:144"
+  },
+  "buildSha256": "3fc8c8f4c1496211d46d00bb4ec6bb857324e472aa01a8921a11643ce13ad0a4",
+  "description": "A white traveller runs for the lift. The suitcase rolls inside, the doors slide shut and the yellow arrow turns upward.",
+  "visual": {
+    "hue": 216.16,
+    "colour": "Blue",
+    "brightness": 46.6,
+    "saturation": 47.9,
+    "palette": [
+      "#1556c7",
+      "#acc6da",
+      "#6191be",
+      "#0f285a",
+      "#e8d22e"
+    ],
+    "motion": 1.66,
+    "place": [
+      0.92,
+      0.12
+    ],
+    "path": 148,
+    "near": [
+      "148c",
+      "140d",
+      "135a",
+      "139d",
+      "155a",
+      "131a",
+      "135d",
+      "155c",
+      "154d",
+      "156d"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "transport signage",
+    "airport icons",
+    "wayfinding animation",
+    "pictogram motion design"
+  ]
+}

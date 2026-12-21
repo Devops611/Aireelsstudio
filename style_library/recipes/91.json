@@ -1,0 +1,87 @@
+{
+  "id": "96b",
+  "number": 91,
+  "style": "Light in flight",
+  "title": "The Late Rider",
+  "action": "A flash ricochets through three mirrors and under a shutter, lighting a rocking horse from nose to tail.",
+  "mechanism": "Add the distance travelled through the relay to the last leg back to the camera. Open a narrow exposure around each pulse and retain some light in the paint.",
+  "risk": "If the final lamp spills too far, the head and saddle will light up together.",
+  "poster": 100,
+  "control": "STUDY_CONTROL=1 holds the full optical route open as the horse rocks.",
+  "transfer": "Send a flash down a cathedral nave, revealing each rib of its vault in turn.",
+  "sha256": "061ff4ea13c36c8bd71e4d0b24770b7f59b92f12f8eeae84e646ec97e3669767",
+  "collection": "Science",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Dreamlike",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Emissive",
+    "tags": [
+      "light in flight",
+      "time of flight",
+      "pulse",
+      "laser",
+      "mirrors",
+      "shutter",
+      "rocking horse",
+      "toy",
+      "phosphorescence",
+      "optical bench"
+    ],
+    "signature": "A bright point races down a folded light path and peels the dark from a curved subject in luminous slivers.",
+    "form": "Aim each mirror along the bisector of its incoming and outgoing sightlines. Spread the final beam beyond a mechanical aperture.",
+    "surface": "Record fluorescence in carved ridges, reins and tassels by comparing the full optical distance at each shaded surface to the pulse clock.",
+    "optics": "Find the closest approach of each lens ray to each beam segment. Stop against opaque depth and widen the dust profile after the shutter.",
+    "timing": "Separate the replicas by 1.54 and 3.29 distance units. Start the rocker at frame 86 as the first pulse touches the muzzle.",
+    "frame": 100,
+    "check": "The head should be amber while the haunch is still blue. Narrow the 0.265 surface gate if both brighten together.",
+    "bypass": "Full optical path exposed",
+    "source": "strobe.hpp Route::signal, Route::trails and take"
+  },
+  "description": "A beam from a round mirror lights the front half of a rocking horse with red reins.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use bench.hpp and pass the frame first to take, restarting Tank or Pulse for backward jumps because their static simulations only advance.",
+    "start": "strobe.hpp:229",
+    "keep": "Keep Route::signal shared by the surface shader and trails, including the return distance to the camera when computing the arrival time.",
+    "change": "Replace pony and adjust Route::path, matching the rocking cue at frame 86 to the new pulse arrival and tagging responsive surfaces at or above SKIN."
+  },
+  "visual": {
+    "hue": 223.29,
+    "colour": "Blue",
+    "brightness": 17.3,
+    "saturation": 10.0,
+    "palette": [
+      "#14141a",
+      "#232c48",
+      "#663f39",
+      "#dac299",
+      "#5c89a6"
+    ],
+    "motion": 3.639,
+    "place": [
+      0.9091,
+      0.8182
+    ],
+    "path": 492,
+    "near": [
+      "110a",
+      "19c",
+      "55c",
+      "125d",
+      "01c",
+      "72c",
+      "109d",
+      "73d",
+      "80b",
+      "94b"
+    ]
+  },
+  "variant": {
+    "sha256": "16a08f40aa2a28e59678f15f0ecffdf204624c982abb72c7151281af50aa7812",
+    "label": "Full optical path exposed"
+  },
+  "simple": false
+}

@@ -1,0 +1,117 @@
+{
+  "id": "46a",
+  "number": 363,
+  "style": "Play-Doh stop motion",
+  "title": "The Getaway Roll",
+  "action": "A roller flattens three sausages that curl into a grinning snail and drag the roller away on a sticky tail.",
+  "mechanism": "Wind separately dented ropes along a spiral, increasing each width as its height falls beneath the roller. Hold both the lens and the thumb ridges for two exposures.",
+  "risk": "A gap in the innermost turn or an eye that floats off its stalk will spoil the transformation.",
+  "poster": 94,
+  "control": "STUDY_CONTROL=1 replaces the stack with a single polished moulding carrying painted bands and smooths the pinched dough.",
+  "transfer": "Press a striped field of garden peas into a wriggling crocodile.",
+  "sha256": "938123df775fc45a1256fdddb8c02c109a28094839db3e20645fa6bf0ea8c356",
+  "collection": "Animation",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Playful",
+    "scale": "Macro",
+    "camera": "Track",
+    "movement": "Transformation",
+    "light": "Daylight",
+    "tags": [
+      "laminated dough forming",
+      "play dough",
+      "playdough animation",
+      "modelling dough",
+      "doughmation",
+      "stop motion",
+      "thumbprints",
+      "rolling pin",
+      "snail",
+      "rainbow"
+    ],
+    "signature": "A shallow dent survives a squash, turns the corner and becomes a little pocket of shadow in the new shape.",
+    "form": "Sweep three overlapping soft ropes along one centreline. Compress their stack from 1.46 to 0.785 units while multiplying the width by the inverse ratio.",
+    "surface": "Press each free lip independently. Put fingerprint whorls and dents in the original rope coordinates so the marks wind into the shell.",
+    "optics": "Use a broad high key to catch the rims of each groove. Keep the front overlaps sharp while distant tubs fall out of focus.",
+    "timing": "Wind on twos from frames 38 to 82. Turn the free end another 0.53 radians into a raised socket, widening the compressed underside by up to 8.4 percent.",
+    "frame": 94,
+    "check": "Look for three rounded highlights and a wide contact shadow. If the coil balances on a point, roll the tip farther under the next curve.",
+    "bypass": "Smooth mould with painted stripes",
+    "source": "knead.hpp windDough and feet, lights.hpp Stage::material"
+  },
+  "classic": {
+    "tradition": "Play-Doh stop motion",
+    "category": "Animation",
+    "aliases": [
+      "play dough",
+      "playdough animation",
+      "modelling dough",
+      "doughmation",
+      "Play-Doh",
+      "playdough",
+      "plasticine snail"
+    ],
+    "direction": "Build in soft laminated coils and thumb-pressed masses. Keep the order of the stripes and a fingertip dent legible through the bend. Expose each pose twice."
+  },
+  "description": "A smiling green snail has a shell made of red, turquoise and orange coils of modelling clay.",
+  "entry": {
+    "main": "studio.cpp:20",
+    "shared": "Keep the frame cache in Stage::run to hold poses for two exposures, including its exception for take c in control mode.",
+    "start": "knead.hpp:272",
+    "keep": "Keep the tangent integration in windDough and pass the original length along each layer to DOUGHSKIN so the fingerprint ridges travel round the coil.",
+    "change": "Set the rolling and winding cues in Act, matching the pin clearance in windDough and the tail attachment in feet to the new motion."
+  },
+  "visual": {
+    "hue": 55.29,
+    "colour": "Gold",
+    "brightness": 69.1,
+    "saturation": 38.8,
+    "palette": [
+      "#f6f7df",
+      "#d1c933",
+      "#3a889d",
+      "#a27530",
+      "#cd2f48"
+    ],
+    "motion": 4.717,
+    "place": [
+      0.3182,
+      0.1364
+    ],
+    "path": 34,
+    "near": [
+      "149c",
+      "69c",
+      "48d",
+      "145b",
+      "15d",
+      "38a",
+      "112a",
+      "148d",
+      "48b",
+      "136d"
+    ]
+  },
+  "variant": {
+    "sha256": "dd9b652b459f2488201a372ce770c6a4f03c7c3ae7e31e892f630351e120a073",
+    "label": "Smooth mould with painted stripes"
+  },
+  "other": {
+    "title": "A circus walrus",
+    "note": "Look for the squash of the grapefruit and the dent it leaves in the walrus’s nose.",
+    "file": "examples/46a.mp4",
+    "sha256": "68528ecb06711d1ddbcf873d1052d260f66eac416e48eccf158833b8b4f2fb5d",
+    "frames": 132,
+    "terms": [
+      "walrus",
+      "grapefruit",
+      "circus walrus"
+    ],
+    "tile": "examples/46a-72.webp",
+    "poster": 72,
+    "code": "examples/46a.zip",
+    "sourceSha256": "9d032c0d23e17350016575c6c5c829c0dd533e0277759feec7850d8a5a55c960"
+  },
+  "simple": true
+}

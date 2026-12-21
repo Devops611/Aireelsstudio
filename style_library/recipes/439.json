@@ -1,0 +1,98 @@
+{
+  "id": "63d",
+  "number": 439,
+  "style": "German Expressionist cinema",
+  "title": "The Long Way Home",
+  "action": "A watchman recoils from a creature high on a warehouse door until his lantern finds the cat stretching on a crate.",
+  "mechanism": "Taper deep loading bays toward conflicting vanishing points. Project the arching cat from the swinging lantern, folding the silhouette over oblique ribs and a white wedge of wall before closing in on the two faces.",
+  "risk": "The oversize silhouette can vanish into a jamb when the lantern swings farthest from the crate.",
+  "poster": 37,
+  "control": "STUDY_CONTROL=1 straightens the bays and surrounding ironwork under the same lantern arc and lens.",
+  "transfer": "A night porter drags a birdcage up a steep hotel stair as the bars race over a guest.",
+  "sha256": "3918bbfd870ad066c981a975dab4df38112b4f79d73a6cdd92f4ac797ac94395",
+  "collection": "Cinema",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Eerie",
+    "scale": "Street",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Night",
+    "tags": [
+      "German Expressionism",
+      "silent expressionism",
+      "expressionist horror",
+      "chiaroscuro",
+      "cat",
+      "watchman",
+      "lantern",
+      "warehouse",
+      "distorted perspective",
+      "silent cinema"
+    ],
+    "signature": "A black silhouette breaks into impossible limbs across a forest of leaning doors.",
+    "form": "Build each bay with separate jambs, ribs and a recessed wall. Shear alternate bays by 0.23 times their height, tapering the sides inward.",
+    "surface": "Scratch rough plaster and score the timber. Keep one light wedge behind the largest shadow so a profile and one paw read together.",
+    "optics": "Cast just the animal into a 1536-pixel perspective depth map from a swinging lantern. Cut off oblique illumination sharply on the wall.",
+    "timing": "Recoil on frames 23–36 as the spine rises. Ease the lantern out along the viewing axis and truck in low to meet the smaller culprit.",
+    "frame": 37,
+    "check": "One long foreleg should descend across a wedge of white. If the silhouette dissolves into the jamb, shift the lantern laterally.",
+    "bypass": "Vertical loading bays",
+    "source": "rib.hpp Alley::warehouse and Alley::expose"
+  },
+  "classic": {
+    "tradition": "German Expressionist cinema",
+    "category": "Cinematography",
+    "aliases": [
+      "silent expressionism",
+      "expressionist horror",
+      "German Expressionist film",
+      "German Expressionism on film"
+    ],
+    "direction": "Lean the architecture into a character’s fear. Let an elongated cast shadow travel independently across the false perspectives."
+  },
+  "description": "A watchman's lantern casts an enormous shadow of a cat arching its back on a wooden crate.",
+  "entry": {
+    "main": "main.cpp:8",
+    "shared": "Include cast.hpp for the geometry and lighting helpers and pass Stage::t in frames because the factor of 143 in main cancels the earlier division.",
+    "start": "rib.hpp:226",
+    "keep": "Retain the alternating lean in warehouse and the isolated shadow raster in Alley::expose so a single silhouette crosses several differently angled walls.",
+    "change": "Replace cat in run between the two triangle counts and keep watchman outside that range to control which object casts the enlarged shadow."
+  },
+  "visual": {
+    "hue": 365.85,
+    "colour": "Neutral",
+    "brightness": 24.4,
+    "saturation": 1.8,
+    "palette": [
+      "#131312",
+      "#34342f",
+      "#5c5c55",
+      "#8c8c83",
+      "#cdcdc2"
+    ],
+    "motion": 6.366,
+    "place": [
+      0.7273,
+      0.6818
+    ],
+    "path": 395,
+    "near": [
+      "142b",
+      "126c",
+      "143a",
+      "143c",
+      "60a",
+      "55b",
+      "144b",
+      "146c",
+      "57a",
+      "65b"
+    ]
+  },
+  "variant": {
+    "sha256": "6deacec506541690b9d1c2b39391d0d9bda03bcf44196f9ef987cfc73277c4bf",
+    "label": "Vertical loading bays"
+  },
+  "simple": false
+}

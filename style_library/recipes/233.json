@@ -1,0 +1,86 @@
+{
+  "id": "86b",
+  "number": 233,
+  "style": "Piano of shadows",
+  "title": "The Runway Claps",
+  "action": "A grasshopper lands on a mimosa and looks up as a row of striped shadows closes over its wings and face.",
+  "mechanism": "Curve paired leaflets about the flexing midrib with a delay set by distance to the landing. Cast their shadows across the insect and onto the next leaf below.",
+  "risk": "The near rank can hide the insect before the shadow reaches it. Leave room by reducing the fold near the feet.",
+  "poster": 71,
+  "control": "STUDY_CONTROL=1 removes leaflet shadow casters and preserves the folds, the jumps and the insect’s own shadow.",
+  "transfer": "Let a passing tram close the blinds office by office, sweeping their stripes over a row of desks.",
+  "sha256": "c2c969b2eef0806f16bce2740d9a0458c5f29ddfb43040df3b0de58503a1c065",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Playful",
+    "scale": "Macro",
+    "camera": "Follow",
+    "movement": "Flight",
+    "light": "Daylight",
+    "tags": [
+      "grasshopper",
+      "mimosa",
+      "sensitive plant",
+      "leaflets",
+      "shadow map",
+      "insect",
+      "striped light",
+      "blinds",
+      "time lapse"
+    ],
+    "signature": "Paired blades fold towards a tiny figure until their dark stripes meet across its face.",
+    "form": "Bend each blade progressively over its first 29 percent. Allow less rotation in the occupied section of the row.",
+    "surface": "Attach vein lines to local width and length. Give the wing cover a fine lattice and the eye two separate reflected highlights.",
+    "optics": "Aim the light almost along the leaves with a rise of 0.258 per 1.24 depth units. Keep shadow softness near 0.013.",
+    "timing": "Delay the response by 10.3 frames per unit from contact. Fold over 22 frames and start the near rank 15 frames later.",
+    "frame": 71,
+    "check": "Look for an alternating pattern across the cheek and shoulder. If the near edge covers it, reduce that rank’s local bend by a third.",
+    "bypass": "Folds without leaflet shadows",
+    "source": "sceneB.hpp Mimosa::landing and Mimosa::hopper"
+  },
+  "description": "Narrow leaves cast striped shadows across a yellow and green grasshopper with bright blue wings.",
+  "entry": {
+    "main": "studio.cpp:15",
+    "shared": "Build geometry with Stage in frame units and keep light.hpp for resolve, setting the scene’s paint and env callbacks before rendering.",
+    "start": "sceneB.hpp:106",
+    "keep": "Use stem in both landing and hopper so the folding row and the planted feet follow the same damped bend in bow.",
+    "change": "Change the jump in hopper and recentre the distance delay in landing, moving the reduced closure zone on tier zero to the new contact point."
+  },
+  "visual": {
+    "hue": 96.21,
+    "colour": "Green",
+    "brightness": 51.3,
+    "saturation": 33.6,
+    "palette": [
+      "#55857b",
+      "#51a03a",
+      "#408044",
+      "#80d037",
+      "#aa5a63"
+    ],
+    "motion": 10.431,
+    "place": [
+      0.6364,
+      0.4091
+    ],
+    "path": 203,
+    "near": [
+      "82b",
+      "86c",
+      "92d",
+      "86d",
+      "84a",
+      "13b",
+      "91b",
+      "82c",
+      "95c",
+      "40d"
+    ]
+  },
+  "variant": {
+    "sha256": "87d76bd347d3f003e3d2d3d0b0401009aa81410fa96188e07dfa895809ca1859",
+    "label": "Folds without leaflet shadows"
+  },
+  "simple": false
+}

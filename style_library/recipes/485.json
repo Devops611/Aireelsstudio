@@ -1,0 +1,87 @@
+{
+  "id": "95b",
+  "number": 485,
+  "style": "Tide marks above the desert",
+  "title": "Two Islands at Dawn",
+  "action": "A green lake sinks down red steps until the islands stand revealed as the shoulders of a single arch.",
+  "mechanism": "Clip a vaulted sandstone mesh at a descending plane and render its exposed faces again in reflection. Keep the last wet time and accumulated mineral deposit for each height on the rock.",
+  "risk": "The first collar must stay put during later falls while the dark fringe dries irregularly beneath it.",
+  "poster": 127,
+  "control": "STUDY_CONTROL=1 returns newly exposed stone to its dry material and erases all earlier water marks.",
+  "transfer": "Open a kiln and follow a history of repeated glaze dips across a giant ceramic figure.",
+  "sha256": "5edfcc13ea675df6fdc69f178387d82959b2ea9e24671a3c515931a26109ce81",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Awe",
+    "scale": "Monumental",
+    "camera": "Orbit",
+    "movement": "Reveal",
+    "light": "Daylight",
+    "tags": [
+      "desert",
+      "sandstone",
+      "arch",
+      "mineral deposits",
+      "time lapse",
+      "drought",
+      "lake",
+      "reflection",
+      "geology",
+      "waterline"
+    ],
+    "signature": "The lake leaves horizontal white lines that count its pauses across both ends of an emerging arch.",
+    "form": "Build a single vault with a dipping top and a separate underside. Start the water at 5.738 units above a channel cut through the terraces.",
+    "surface": "Accumulate salts at 0.002 unit height intervals. Offset the lookup by small surface grooves and prolong dampness in the recesses.",
+    "optics": "Sink the lens from 11.42 to 2.50 units while circling the rock. Clip submerged triangles before taking the reflection.",
+    "timing": "Drop in four bursts with pauses between. Keep freshly exposed stone dark for up to 28% of the move and let the salt dry bright.",
+    "frame": 110,
+    "check": "Find three pale bands stacked above the retreating lake. If they drift, index their history by rock height and sample the live plane separately.",
+    "bypass": "Stone dries clean on emergence",
+    "source": "b.hpp Stillstand and Drawdown::rock"
+  },
+  "description": "Pale horizontal bands run across a red rock arch spanning a narrow stretch of turquoise water.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include lens.hpp and pass i/143.f and frame i (0–143) to shoot so Autumn::location switches from flight to the cached path on the right frame.",
+    "start": "b.hpp:207",
+    "keep": "Index Stillstand::history by rock height so the salt bands stay put while Drawdown::above clips the reflection at the moving waterline.",
+    "change": "Replace Formation::arch and retime stage, raising the 5.969f cutoff in Drawdown::rock if the new lake starts above it."
+  },
+  "visual": {
+    "hue": 19.27,
+    "colour": "Orange",
+    "brightness": 50.0,
+    "saturation": 25.2,
+    "palette": [
+      "#6b453a",
+      "#c8815d",
+      "#6b96ab",
+      "#d0c0b0",
+      "#567d6f"
+    ],
+    "motion": 4.162,
+    "place": [
+      0.6364,
+      0.3636
+    ],
+    "path": 261,
+    "near": [
+      "13b",
+      "84d",
+      "151a",
+      "86d",
+      "92c",
+      "95c",
+      "89d",
+      "82c",
+      "130b",
+      "93a"
+    ]
+  },
+  "variant": {
+    "sha256": "0b98a8a7098733ca03c1fceff6f96a32542d663532460566ad2470d007bf8dac",
+    "label": "Stone dries clean on emergence"
+  },
+  "simple": false
+}

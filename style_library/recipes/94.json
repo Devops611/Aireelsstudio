@@ -1,0 +1,87 @@
+{
+  "id": "111b",
+  "number": 94,
+  "style": "Load-bearing sunbeams",
+  "title": "When the bar swings past",
+  "action": "A trapezist misses her bar, lands on a shaft of light and runs up a staircase that bends beneath her feet.",
+  "mechanism": "Turn the parallel shafts crossing a circus gallery into hinged translucent volumes. The sole and the bright top of each tread share a damped spring on impact.",
+  "risk": "Watch the trailing heel between steps and the near foot as the first beam rebounds.",
+  "poster": 103,
+  "control": "STUDY_CONTROL=1 keeps the aerialist and gallery moving but passes diffuse, straight sunlight through them.",
+  "transfer": "A climber makes handholds in the glow of a lighthouse.",
+  "sha256": "1f361be0be9467da9cd5588b02ea237053ff151ecfc6258637b1a67cf72d1ed3",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Kinetic",
+    "scale": "Room",
+    "camera": "Follow",
+    "movement": "Impact",
+    "light": "Backlit",
+    "tags": [
+      "sunbeam",
+      "volumetric light",
+      "trapeze",
+      "circus",
+      "acrobat",
+      "stairs",
+      "dancer",
+      "glass",
+      "spring",
+      "gold"
+    ],
+    "signature": "A beam hardens into a tread just before contact, then its illuminated ribs flex under the landing.",
+    "form": "Mesh each shaft from top to foot and flatten its middle 206 units into a platform. Keep the lower length parallel to the upper.",
+    "surface": "Carry seven lines of higher radiance across each bend. Run a second set across the exposed side walls.",
+    "optics": "Depth test the light against the performer before adding its radiance. Defocus the dark gallery separately so the ribs stay sharp.",
+    "timing": "Form the first bend over 15 frames. Drop the plate centre and planted foot together by 53 units over the next seven.",
+    "frame": 103,
+    "check": "The rear toe should leave a luminous spring behind it. If the planes merge, narrow the beam to 129 on centres of 146.",
+    "bypass": "Straight diffuse shafts",
+    "source": "b.hpp Sun::beamPoint, Sun::dip and Sun::ankle"
+  },
+  "description": "An acrobat dressed in red climbs steps formed by bending shafts of golden light.",
+  "entry": {
+    "main": "main.cpp:11",
+    "shared": "Use a sample scale of two in Stage because Film and the additional passes read a block of four hits for every output pixel.",
+    "start": "b.hpp:272",
+    "keep": "Link beamPoint and ankle through land and dip so each beam flexes beneath its planted foot.",
+    "change": "Rework aerialist and the path in root together, respecting the stride and rise of the six footholds indexed by ankle."
+  },
+  "visual": {
+    "hue": 29.97,
+    "colour": "Orange",
+    "brightness": 35.4,
+    "saturation": 28.4,
+    "palette": [
+      "#241927",
+      "#cb854a",
+      "#945f3a",
+      "#5a362d",
+      "#f6d772"
+    ],
+    "motion": 9.96,
+    "place": [
+      0.2273,
+      0.5
+    ],
+    "path": 288,
+    "near": [
+      "117a",
+      "49d",
+      "119b",
+      "09a",
+      "64a",
+      "54c",
+      "81a",
+      "147a",
+      "103b",
+      "57d"
+    ]
+  },
+  "variant": {
+    "sha256": "ffb729342fde26dbd73e8561697c9276d0d42baa31c032ebc8f731106de1025b",
+    "label": "Straight diffuse shafts"
+  },
+  "simple": false
+}

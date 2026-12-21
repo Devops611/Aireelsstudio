@@ -1,0 +1,86 @@
+{
+  "id": "99c",
+  "number": 182,
+  "style": "Heat retained in stone",
+  "title": "The Last of the Steam",
+  "action": "An iron lifts from glowing stone and a weighted cloth cuts a cool path between the hot edges.",
+  "mechanism": "Spread heat through a grid fixed to the granite. Sample the lower cloth folds under a brass shoe to cool wet cells while preserving mineral grain beneath the water.",
+  "risk": "The vent holes should soften gradually without losing the pointed outline before the cloth arrives.",
+  "poster": 106,
+  "control": "STUDY_CONTROL=1 suppresses stored heat while keeping the same moisture, cloth and lighting.",
+  "transfer": "Follow the prints of a fox crossing a frost-covered roof.",
+  "sha256": "0fa3de7cfaf11b173aa424bf7efba544f2d984446c5c5efb3f8a8662b23a570c",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Awe",
+    "scale": "Intimate",
+    "camera": "Overhead",
+    "movement": "Reveal",
+    "light": "False colour",
+    "tags": [
+      "thermography",
+      "thermal imaging",
+      "heat diffusion",
+      "infrared",
+      "iron",
+      "wet cloth",
+      "granite",
+      "temperature",
+      "moisture"
+    ],
+    "signature": "A wet cloth opens a cool channel through the hot print, leaving glowing edges on either side.",
+    "form": "Build the iron and its pressure mask from one outline function. Subtract vent circles from the mask so the plate stays recognisable after lift.",
+    "surface": "Diffuse heat across 360 by 208 cells with a four-neighbour coefficient of 0.041. Deposit moisture from the lowest cloth folds.",
+    "optics": "Lift the camera towards a plan view as contact breaks. Map stored heat from violet to amber, retaining fine stone grain inside the glow.",
+    "timing": "Apply heat on frames 11–48. Let the brass shoe slow near frame 105, gathering the leading fold as pressure peaks.",
+    "frame": 106,
+    "check": "The wipe should reveal cool blue granite beneath the towel. Preserve the grain in wet areas and remove heat only under contacting folds.",
+    "bypass": "No stored heat in the slab",
+    "source": "memory.hpp Thermal::clothPoint, Thermal::simulate and Thermal::surface"
+  },
+  "description": "A round metal weight presses a striped blue cloth against a glowing orange patch shaped like an iron.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Reuse Lab::shoot and construct a fresh scene at normalised time, clearing Thermal::history if a new run changes the pressure mask or cloth path.",
+    "start": "memory.hpp:13",
+    "keep": "Keep outline shared by iron and pressure and sample clothPoint in simulate so cooling follows the underside of the moving cloth.",
+    "change": "Rekey path and clothPose together in frames, matching the width of the contact grid in simulate to the new sweep so its cooling trail stays in bounds."
+  },
+  "visual": {
+    "hue": 220.34,
+    "colour": "Blue",
+    "brightness": 29.7,
+    "saturation": 32.8,
+    "palette": [
+      "#212f58",
+      "#7cb7d7",
+      "#f0bf33",
+      "#e66d28",
+      "#c12542"
+    ],
+    "motion": 6.018,
+    "place": [
+      0.7273,
+      0.9091
+    ],
+    "path": 444,
+    "near": [
+      "110d",
+      "12c",
+      "128d",
+      "97c",
+      "07d",
+      "110b",
+      "105a",
+      "141b",
+      "98d",
+      "98b"
+    ]
+  },
+  "variant": {
+    "sha256": "dc20990e3347bdbf527d116f8280649850ab5f461e312c65d4cc0adc88171080",
+    "label": "No stored heat in the slab"
+  },
+  "simple": false
+}

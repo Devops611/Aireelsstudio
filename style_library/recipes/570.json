@@ -1,0 +1,91 @@
+{
+  "id": "143b",
+  "number": 570,
+  "style": "Long-lens aerial perspective",
+  "title": "Long-lens aerial perspective",
+  "action": "Two hot-air balloons drift past one another at dawn, briefly merging above a skein of geese.",
+  "mechanism": "A long lens brings far-apart subjects into the same patch of sky. Contrast falls away with distance until a succession of ridges dissolves into the light.",
+  "risk": "Inspect the crossing one frame at a time. The distant basket must disappear along with the balloon, and the two sets of stripes must retain different black levels.",
+  "poster": 115,
+  "transfer": "Replace the balloons with other subjects of similar apparent size and redesign the receding landmarks.",
+  "sha256": "a8f5d41c50c8420ccbf3c6a9de0b652fd0c7e12ddb65e3ac8bf7240bab10d764",
+  "collection": "Cinematography",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Quiet",
+    "scale": "Landscape",
+    "camera": "Pan",
+    "movement": "Flight",
+    "light": "Backlit",
+    "tags": [
+      "telephoto",
+      "distance haze",
+      "layers",
+      "balloons",
+      "mountains",
+      "dawn",
+      "occlusion",
+      "compression",
+      "flight",
+      "geese"
+    ],
+    "signature": "A long lens brings far-apart subjects into the same patch of sky. Contrast falls away with distance until a succession of ridges dissolves into the light.",
+    "form": "Swell the envelopes between seams and hang the burners and baskets on separate lines. Size the farther craft to approach the apparent width of the nearer one.",
+    "surface": "Let the rising sun show through the striped fabric and a short burst of flame brighten it from within. Keep the nearest dark stitching sharp.",
+    "optics": "Pan slowly from a distant vantage. Attenuate each surface by its range and lay a warmer, denser haze in the valleys.",
+    "timing": "Aim the crossing paths so the nearer envelope hides the entire far craft for a few frames. Time the burner to glow as it passes and send geese along a third plane.",
+    "frame": 115,
+    "check": "Inspect the crossing one frame at a time. The distant basket must disappear along with the balloon, and the two sets of stripes must retain different black levels.",
+    "bypass": "Distant seams and ridges regain their blacks",
+    "source": "main.cpp Dawn::light, mountains and migration set the depth layers. balloon.hpp Balloon::raise and fabric build and shade both craft."
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep a narrow field of view and make two subjects at different depths overlap completely.",
+    "change": "Replace the balloons with other subjects of similar apparent size and redesign the receding landmarks.",
+    "shared": "All the silhouettes pass through the same perspective projection before range controls contrast and colour.",
+    "start": "balloon.hpp:7",
+    "main": "main.cpp:116"
+  },
+  "buildSha256": "2decb0b33c8bddd39d6f39b20066f85620d80513173e0110a499ea4a639cfbe9",
+  "description": "Two hot-air balloons drift past one another at dawn, briefly merging above a skein of geese.",
+  "visual": {
+    "hue": 33.12,
+    "colour": "Orange",
+    "brightness": 55.8,
+    "saturation": 29.4,
+    "palette": [
+      "#ecc886",
+      "#5f3d48",
+      "#ce9872",
+      "#816052",
+      "#b5421e"
+    ],
+    "motion": 1.893,
+    "place": [
+      0.36,
+      0.16
+    ],
+    "path": 301,
+    "near": [
+      "90a",
+      "148a",
+      "154b",
+      "58b",
+      "156a",
+      "147d",
+      "126a",
+      "90d",
+      "51b",
+      "144a"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "telephoto",
+    "compressed perspective",
+    "hot air balloons",
+    "layered hills",
+    "atmospheric perspective"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "102a",
+  "number": 252,
+  "style": "Crush-cell section",
+  "title": "Crash Test Cappuccino",
+  "action": "A crash sled concertinas at the wall and a dollop of coffee drops straight back into its cup.",
+  "mechanism": "Drive twelve half-cell widths from the stroke of the impact plate. Fold each copper web at a secondary crease and cap the exposed edge with a polished strip.",
+  "risk": "Watch for a gap at the plate or for a folded web protruding through the cabin.",
+  "poster": 67,
+  "control": "STUDY_CONTROL=1 shortens a solid copper-coloured pad through the same stroke.",
+  "transfer": "Cut through a climbing boot sole as a climber catches a ledge.",
+  "sha256": "6065ae7aa8ed3f4a6add354e97c702f61da51595b0a8883941d252dff454df02",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Track",
+    "movement": "Collision",
+    "light": "Studio",
+    "tags": [
+      "honeycomb",
+      "crash test",
+      "cutaway",
+      "folding",
+      "mechanics",
+      "cup",
+      "coffee",
+      "copper",
+      "impact",
+      "slow motion"
+    ],
+    "signature": "A polished edge on every fold makes a moving front of crushed cells legible beside an almost still passenger.",
+    "form": "Stagger vertical webs on alternate rows. Connect them with two leaves apiece and place a hinge at their midpoint.",
+    "surface": "Extrude each foil 1.82 units deep with a 0.045 unit edge. Give the edge its own warm reflective trim.",
+    "optics": "Aim slightly into the cavities, ease across the normal and pull focus to the payload as the stroke ends.",
+    "timing": "From frames 50 to 95 shorten twelve half-pitches by up to 78.6%. Solve a travelling collapse front to match total displacement.",
+    "frame": 67,
+    "check": "Open cells should meet a bank of narrow pleats without crossing the barrier. Clamp the crease between its moving neighbours.",
+    "bypass": "Uniform compressible pad",
+    "source": "crush.hpp honey, cargo and crush"
+  },
+  "description": "Coffee droplets hang above a tilted cup on a blue crash sled pressed against a striped barrier.",
+  "entry": {
+    "main": "film.cpp:30",
+    "shared": "Use Rig to place parts on Stage and call pane before adding a transparent front, since it resolves the background and sets later for the final raster pass.",
+    "start": "crush.hpp:223",
+    "keep": "Retain the search over stroke in honey so the folded pitches add up to the imposed shortening.",
+    "change": "Replace cargo and cab on sled in crush, matching length to the width and compression ratio used inside honey."
+  },
+  "visual": {
+    "hue": 197.44,
+    "colour": "Blue",
+    "brightness": 40.3,
+    "saturation": 23.1,
+    "palette": [
+      "#213f4c",
+      "#7ca7b7",
+      "#7a7669",
+      "#a35426",
+      "#d7b55d"
+    ],
+    "motion": 9.599,
+    "place": [
+      0.7273,
+      0.7727
+    ],
+    "path": 434,
+    "near": [
+      "105b",
+      "107c",
+      "105a",
+      "07d",
+      "109b",
+      "99c",
+      "106a",
+      "17b",
+      "96d",
+      "104c"
+    ]
+  },
+  "variant": {
+    "sha256": "b335791672524f096b810436730bcde9b1ee5e9ec067b3c654582aa9bbfbc13e",
+    "label": "Uniform compressible pad"
+  },
+  "simple": false
+}

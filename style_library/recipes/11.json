@@ -1,0 +1,84 @@
+{
+  "id": "11a",
+  "number": 11,
+  "style": "Slipstream basalt",
+  "title": "The Notch",
+  "action": "A wingsuit pilot drops into a river gorge, rolls through a hole in the rock and bursts out over a sunlit lake.",
+  "mechanism": "Inflated fabric cells stretch between the pilot’s wrists and ankles. Reproject the gorge through the moving lens for a depth-dependent shutter streak, then build long bands of blue haze between the receding ridges.",
+  "risk": "The boots can hide the tail as the camera drops towards the pilot’s wake just beyond the arch.",
+  "poster": 83,
+  "control": "STUDY_CONTROL=1 removes the range haze and the shutter streak from the stationary terrain.",
+  "transfer": "Follow a mail train between sandstone cuttings into its first open salt flat.",
+  "sha256": "76165887716f5e6747f58d1c701b93a3e7a3129adb59e4c1da5225d5f6f1e753",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Tense",
+    "scale": "Landscape",
+    "camera": "Follow",
+    "movement": "Flight",
+    "light": "Backlit",
+    "tags": [
+      "wingsuit",
+      "chase",
+      "shutter blur",
+      "flight",
+      "gorge",
+      "fabric",
+      "arch"
+    ],
+    "signature": "Ribbed orange cloth stays sharp while the canyon streaks past.",
+    "form": "Span the limbs with inflated cells and vary camber along the unsupported trailing edge.",
+    "surface": "Preserve the contrasting seam bands on the wing mesh and exclude the suit from terrain reprojection.",
+    "optics": "Reproject the rock by depth, ease the chase camera across the pilot at the arch and layer warped ridges behind the water.",
+    "timing": "Roll the camera by 39% of the bank sampled 11 path units behind the pilot to delay the turn.",
+    "frame": 84,
+    "check": "Compare the sharp orange ribs with the blurred wall. If both smear, mask the pilot before shutter accumulation.",
+    "bypass": "Terrain without haze or shutter blur",
+    "source": "notch.hpp bank and notch.hpp shutter"
+  },
+  "description": "A pilot in an orange and black wingsuit banks through a rocky arch above pale blue water.",
+  "entry": {
+    "main": "render.cpp:7",
+    "shared": "Keep Lens and Film from lens.hpp for tagged geometry and output, plus aperture.hpp when isolating gild or ringer for their depth blur.",
+    "start": "notch.hpp:17",
+    "keep": "Keep shutter reprojecting terrain through the previous Flight and tag the moving subject with material 2 to exempt it from the smear.",
+    "change": "Rekey course and bank and replace Pilot::draw, checking the shadow intervals in Canyon::draw because they are fixed to route distance."
+  },
+  "visual": {
+    "hue": 204.65,
+    "colour": "Blue",
+    "brightness": 37.8,
+    "saturation": 18.0,
+    "palette": [
+      "#39566f",
+      "#253948",
+      "#8aacaf",
+      "#6c7e87",
+      "#c15416"
+    ],
+    "motion": 17.94,
+    "place": [
+      0.7727,
+      0.6364
+    ],
+    "path": 400,
+    "near": [
+      "154c",
+      "19b",
+      "142c",
+      "15b",
+      "143a",
+      "112b",
+      "97b",
+      "60b",
+      "146c",
+      "55d"
+    ]
+  },
+  "variant": {
+    "sha256": "1a352f1e9b4c69c8592683d1b1752fee3482fe1179b7e26e5a001bf195cab3dc",
+    "label": "Terrain without haze or shutter blur"
+  },
+  "simple": false
+}

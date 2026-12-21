@@ -1,0 +1,101 @@
+{
+  "id": "116c",
+  "number": 241,
+  "style": "Miniature diorama animation",
+  "title": "Out on a Limb",
+  "action": "A circus bear tiptoes between model turrets and shakes one foot to free a wire pine it has pulled clean out of its socket.",
+  "mechanism": "Stack individual foam courses and plant flocked branches in exposed sockets. Follow the spotlight with a narrow pupil focus pull from the nearest tower to the eyes and finally the roots.",
+  "risk": "The branch needs to stay hooked behind the toe while the loose trunk swings and the socket falls out of focus.",
+  "poster": 112,
+  "control": "STUDY_CONTROL=1 holds every plane in focus during the same lateral move.",
+  "transfer": "A tiny rescue launch lifts the plug from a flooded toy harbour.",
+  "sha256": "6dce0dfcf418474130623b0498d0f052417ec4bf0ce3f60278b6811446ed6e4d",
+  "collection": "Animation",
+  "recipe": {
+    "family": "Puppetry",
+    "mood": "Mischievous",
+    "scale": "Macro",
+    "camera": "Change focus",
+    "movement": "Release",
+    "light": "Night",
+    "tags": [
+      "flocked puppet stage",
+      "miniature sets",
+      "model animation",
+      "miniature effects",
+      "scale models",
+      "diorama",
+      "bear",
+      "fortress",
+      "tilt shift",
+      "searchlight",
+      "pine tree",
+      "wire",
+      "flocking"
+    ],
+    "signature": "Focus runs from a chipped battlement to the sewn bear and stops at an exposed wire root.",
+    "form": "Stagger two towers along the sightline. Bind irregular foliage to bent wire branches and let the lowest twig snag on a moving foot.",
+    "surface": "Scatter narrow tufts from a dyed underfelt. Perturb masonry at two scales and recess the planting hole inside a visible cork collar.",
+    "optics": "Hold a 0.182-unit sharp interval around the subject. Gather through a 16 or 32 sample pupil outside it, excluding sharper foreground surfaces.",
+    "timing": "Rack from the first tower over frames 13 to 41. Transfer focus to the roots over frames 83 to 103 as the foot rises.",
+    "frame": 112,
+    "check": "Look for a stitched edge and the wire root lifting out of its socket. When focus goes deep in the control, masonry courses appear in the soft patches of window light.",
+    "bypass": "Deep focus across the model",
+    "source": "c.hpp cScene and timber::terrain, light.hpp Stage::resolve for the pupil gather"
+  },
+  "classic": {
+    "tradition": "Miniature diorama animation",
+    "category": "Animation",
+    "aliases": [
+      "miniature sets",
+      "model animation",
+      "miniature effects",
+      "scale models"
+    ],
+    "direction": "Establish a physical scale through visible workmanship. Pull focus from a tiny construction detail to the action it helps stage."
+  },
+  "description": "A brown bear in a top hat lifts a tiny uprooted pine with one foot between blue turrets.",
+  "entry": {
+    "main": "main.cpp:20",
+    "shared": "Retain the chosen Stage::material and background branches in light.hpp and call the matching finish routine after resolve, which handles the lens blur.",
+    "start": "c.hpp:278",
+    "keep": "Keep flock attached to each moving part and aim focus first at skull and then at tree so the tufts and exposed root sharpen in sequence.",
+    "change": "Repose animal through Act and retarget snag in terrain, since the first paw drives both the branch tip and the uprooted tree."
+  },
+  "visual": {
+    "hue": 219.73,
+    "colour": "Blue",
+    "brightness": 28.5,
+    "saturation": 21.6,
+    "palette": [
+      "#203257",
+      "#465856",
+      "#cc6a30",
+      "#875136",
+      "#eac467"
+    ],
+    "motion": 4.344,
+    "place": [
+      0.9091,
+      0.6364
+    ],
+    "path": 472,
+    "near": [
+      "39d",
+      "122d",
+      "39c",
+      "51d",
+      "04d",
+      "143a",
+      "17c",
+      "69a",
+      "04b",
+      "46c"
+    ]
+  },
+  "variant": {
+    "sha256": "4920c8fd7a755ddb797c212a12cfaea8e37ceb2dbb5b263d4da6c76e2b143a81",
+    "label": "Deep focus across the model"
+  },
+  "simple": false
+}

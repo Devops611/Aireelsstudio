@@ -1,0 +1,84 @@
+{
+  "id": "06a",
+  "number": 6,
+  "style": "Orbital backlight",
+  "title": "The Hole in the Ring",
+  "action": "A moon punches through a belt of ice and leaves a widening hole behind it.",
+  "mechanism": "Trace the sightline through a sheet of grit onto the storm bands of the giant beyond. Cast one moving shadow across the sheet, the tumbling ice and the fine ejecta that rise from the point of impact.",
+  "risk": "Look for the dust hiding the instant the moon clears the ring at four seconds.",
+  "poster": 92,
+  "control": "STUDY_CONTROL=1 removes the moon’s shadow from the sheet and the spray.",
+  "transfer": "Follow a whale breaking through pack ice in low winter sun.",
+  "sha256": "84aaac9b0e2d1f74cb933871e3dea7e10614daa12a8f3b70f6f0bc3a51fafc68",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Awe",
+    "scale": "Cosmic",
+    "camera": "Follow",
+    "movement": "Impact",
+    "light": "Daylight",
+    "tags": [
+      "planet",
+      "rings",
+      "ice",
+      "moon",
+      "space",
+      "craters",
+      "shadow"
+    ],
+    "signature": "A single shadow knits a rising moon to a sheet of tumbling ice.",
+    "form": "Intersect the view with a thin radial sheet, then populate the near orbits with spinning irregular solids.",
+    "surface": "Mix radial noise at 0.95 and 12 times radius, filter by pixel footprint and darken dust and grit in a band at radius 66.54 behind the breach.",
+    "optics": "Test light visibility against the moon for each sheet sample, rock and plume particle using the same sun.",
+    "timing": "Move the centre vertically from −1.16 to 2.32 so it crosses the plane one third through the shot.",
+    "frame": 94,
+    "check": "Look for daylight between the moon and its dark shadow. Verify that the shadow crosses the ice and the falling ejecta together.",
+    "bypass": "No moon shadow on rings or spray",
+    "source": "rings.hpp occult and rings.hpp plume"
+  },
+  "description": "A cratered moon hangs among chunks of ice in the pale rings of a striped planet.",
+  "entry": {
+    "main": "movie.cpp:6",
+    "shared": "Keep common.hpp for Camera, Image and print, passing an integer frame to each run so its own exposure and time conversion remain intact.",
+    "start": "rings.hpp:139",
+    "keep": "Retain Tracks::at for footprint filtering and occult for the common shadow across the sheet, loose rocks and spray.",
+    "change": "Rekey moon in Field and update plume, which repeats the horizontal path at each particle’s birth time."
+  },
+  "visual": {
+    "hue": 211.48,
+    "colour": "Blue",
+    "brightness": 35.4,
+    "saturation": 9.1,
+    "palette": [
+      "#0c1115",
+      "#959ba1",
+      "#4d5b6d",
+      "#aa8660",
+      "#70635b"
+    ],
+    "motion": 5.029,
+    "place": [
+      0.7273,
+      0.4091
+    ],
+    "path": 251,
+    "near": [
+      "87d",
+      "88a",
+      "91b",
+      "05a",
+      "18a",
+      "95c",
+      "87c",
+      "85a",
+      "94c",
+      "85c"
+    ]
+  },
+  "variant": {
+    "sha256": "679bc02d3b93fc2b4e3b30a87a94463137a571817cfa83e9899e89d235724a5c",
+    "label": "No moon shadow on rings or spray"
+  },
+  "simple": false
+}

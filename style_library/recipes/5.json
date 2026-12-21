@@ -1,0 +1,84 @@
+{
+  "id": "05a",
+  "number": 5,
+  "style": "Soot in the sun",
+  "title": "The Seam",
+  "action": "A peregrine punches a hole through a murmuration and banks past the lens as the two halves close behind it.",
+  "mechanism": "Give 17,700 articulated birds permanent places in a twisting volume and separate their flight paths ahead of the hunter. Focus shifts from the amount of sunset visible between wings to the bars on individual feathers.",
+  "risk": "Watch for flicker in the thinnest part of the flock and double edges on the peregrine’s last bank.",
+  "poster": 105,
+  "control": "STUDY_CONTROL=1 removes the escape manoeuvre while keeping the falcon, the light and the turning flock.",
+  "transfer": "A snowplough scatters a deep drift into two curtains of backlit ice.",
+  "sha256": "836040f34551e52c85c01fa89b166cb3e5773c384d001de355e084abb9700cdc",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Awe",
+    "scale": "Landscape",
+    "camera": "Pan",
+    "movement": "Flight",
+    "light": "Sunset",
+    "tags": [
+      "starlings",
+      "murmuration",
+      "falcon",
+      "flock",
+      "swarm",
+      "sunset",
+      "river"
+    ],
+    "signature": "A flock draws a moving window around the hunter.",
+    "form": "Distribute 17,700 birds through a twisted tube and retain each radial coordinate through the split.",
+    "surface": "Bank individual silhouettes around their flight axes and offset each wingbeat with a persistent random phase.",
+    "optics": "Place the densest strand across the sun and carry its warm light down into broken water reflections.",
+    "timing": "Ramp the split from 16% to 44.8% of the shot. Delay the outer primaries behind the wrist through the bank and break the regularity of the underwing bars in local coordinates.",
+    "frame": 72,
+    "check": "Look for two distinct streams around the hunter. If birds jump across the gap, compute branch membership in resting coordinates.",
+    "bypass": "Flock without evasive turn",
+    "source": "a.hpp Star::pos and swarm, falcon.hpp Peregrine::wing"
+  },
+  "description": "A peregrine falcon banks over the water as a dense flock curves across the pink sky behind it.",
+  "entry": {
+    "main": "main.cpp:12",
+    "shared": "Reuse field.hpp for Cam, Raster and Frame, keeping any nested includes in place because bcatch.hpp supplies methods inside Work and chitin.hpp sits inside agate.",
+    "start": "a.hpp:144",
+    "keep": "Keep the seeded Star per index and the two samples of pos in swarm so headings follow the stream while wingbeats retain their phase.",
+    "change": "Key the new pursuit in hunting and retime gap separately because the opening in the flock follows its own path at z equal to minus one."
+  },
+  "visual": {
+    "hue": 25.68,
+    "colour": "Orange",
+    "brightness": 43.3,
+    "saturation": 11.6,
+    "palette": [
+      "#40424c",
+      "#71625f",
+      "#9e998a",
+      "#a57a64",
+      "#debd94"
+    ],
+    "motion": 4.977,
+    "place": [
+      0.6818,
+      0.3636
+    ],
+    "path": 252,
+    "near": [
+      "92c",
+      "95c",
+      "125c",
+      "06a",
+      "82c",
+      "130d",
+      "130b",
+      "120c",
+      "40d",
+      "91b"
+    ]
+  },
+  "variant": {
+    "sha256": "9c3f51b34067a8c056b9be0b155b1a0adcf07e3e17511b9eeb02352f6da5ba26",
+    "label": "Flock without evasive turn"
+  },
+  "simple": false
+}

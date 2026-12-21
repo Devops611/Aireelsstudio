@@ -1,0 +1,87 @@
+{
+  "id": "53c",
+  "number": 152,
+  "style": "Breakaway paper",
+  "title": "The Red Star",
+  "action": "A circus unicyclist bursts through a paper drum and rides away wearing its printed star.",
+  "mechanism": "Stretch a polar grid over the approaching fists and handlebar. Split the grid by local strain and curl each radial tear away from a central patch that follows the rider.",
+  "risk": "Check the contact shadow under the gloves before the break and the upper edge of the bib as the camera turns.",
+  "poster": 99,
+  "control": "STUDY_CONTROL=1 hangs loose vertical paper strips in place of the connected skin.",
+  "transfer": "An unexpected tree pushes through the paper ceiling of a miniature library.",
+  "sha256": "8d20d36d06eeb62480b55dc523e47a7461427f22ac6fe8102b07b7832b49b2f8",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Paper",
+    "mood": "Playful",
+    "scale": "Room",
+    "camera": "Orbit",
+    "movement": "Rupture",
+    "light": "Backlit",
+    "tags": [
+      "paper tear",
+      "breakaway",
+      "circus",
+      "unicycle",
+      "ripping",
+      "force",
+      "fibre",
+      "silhouette",
+      "stunt",
+      "star"
+    ],
+    "signature": "A tightening shadow turns into two fists, then the printed centre goes away with the intruder.",
+    "form": "Use 16 polar sectors with shared jagged boundaries and a detachable plug. Stretch the mesh against rounded contact fields on the incoming solids.",
+    "surface": "Print the symbol in rest coordinates. Leave fibres on the torn boundaries and carry the detached patch on the body.",
+    "optics": "Cast the approach from behind the skin. Tighten the shadow from 24 centimetres of blur to 14 millimetres as contact closes.",
+    "timing": "Break radial springs at stretch ratios between 1.27 and 1.54. Delay separation towards the rim and curl the free tips towards the lens.",
+    "frame": 59,
+    "check": "The paper should peel into points still attached to the hoop. If it forms a solid wreath, narrow the tips as they move out.",
+    "bypass": "Independent hanging strips",
+    "source": "breakaway.hpp Pulp::leaf, Pulp::bib and Rider::draw"
+  },
+  "description": "A red star hangs across a unicyclist’s chest as birds scatter around the torn paper hoop.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use the local theatre.hpp via people.hpp because Stage::raster accumulates absorption at cloth crossings before it discards hidden fragments.",
+    "start": "breakaway.hpp:263",
+    "keep": "Preserve the rear shadow pass and the shared rag boundary between Pulp::leaf and Pulp::bib so the detached print fits the hole.",
+    "change": "Replace Rider::draw and update Pulp::stretched to match its contact points, since tip still derives from the forward reach."
+  },
+  "visual": {
+    "hue": 24.73,
+    "colour": "Orange",
+    "brightness": 26.1,
+    "saturation": 22.7,
+    "palette": [
+      "#926643",
+      "#431b16",
+      "#14191d",
+      "#71281f",
+      "#cf9a46"
+    ],
+    "motion": 7.144,
+    "place": [
+      0.1818,
+      0.7727
+    ],
+    "path": 349,
+    "near": [
+      "43d",
+      "48a",
+      "64b",
+      "111b",
+      "03b",
+      "62a",
+      "61d",
+      "117d",
+      "48b",
+      "55b"
+    ]
+  },
+  "variant": {
+    "sha256": "aa2012c83a5cb04a57d309581d1a6942a9b884480250ac729ca556b835d97c80",
+    "label": "Independent hanging strips"
+  },
+  "simple": false
+}

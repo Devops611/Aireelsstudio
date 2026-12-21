@@ -1,0 +1,93 @@
+{
+  "id": "129c",
+  "number": 515,
+  "style": "Colour Field soak-stain",
+  "title": "Colour Field soak-stain",
+  "action": "Blue runs along a fold in raw linen. The cloth tilts back and a warm yellow wash opens a green inlet in the blue.",
+  "mechanism": "A large interval of bare cloth divides two expanses of colour. Their overlap makes a third field with a soft, irregular edge.",
+  "risk": "Follow the blue fringe through the return tilt. If it travels back intact, increase absorption into the fibres so the first pass leaves a visible stain.",
+  "poster": 132,
+  "transfer": "Redraw the starting pools in reservoirs, then place the trough so that the two colours meet off centre.",
+  "sha256": "c57ade82395d6e1aae0b0541c6a78af5714d9c0483383d714c85f597d84d9298",
+  "collection": "Painting",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Elegant",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Flow",
+    "light": "Studio",
+    "tags": [
+      "colour field",
+      "color field",
+      "soak-stain",
+      "abstraction",
+      "raw canvas",
+      "linen",
+      "pigment",
+      "wash",
+      "bleed",
+      "green",
+      "vermillion"
+    ],
+    "signature": "A large interval of bare cloth divides two expanses of colour. Their overlap makes a third field with a soft, irregular edge.",
+    "form": "Stretch a cloth grid over a shallow trough and a travelling diagonal fold. Tilt it first one way and then back so that the washes follow different paths.",
+    "surface": "Track wet and absorbed colour separately on the weave. Transfer pigment between four neighbouring cells according to the changing slope, reducing the mobility of blue as yellow begins to run.",
+    "optics": "Illuminate the raised folds from the upper left. Keep a faint wet sheen over the moving wash, a darker wicking edge and a visible weave in the untouched gaps.",
+    "timing": "Let blue lead for the first two seconds, then turn the slope and draw yellow over the blue stain. Allow the overlap to broaden until the last frame.",
+    "frame": 132,
+    "check": "Follow the blue fringe through the return tilt. If it travels back intact, increase absorption into the fibres so the first pass leaves a visible stain.",
+    "bypass": "Move opaque paint without pigment retention",
+    "source": "main.cpp Stain::support, Stain::advance and Stain::tint"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Retain the slow change of slope, transparent overlap and a generous margin of unpainted cloth.",
+    "change": "Redraw the starting pools in reservoirs, then place the trough so that the two colours meet off centre.",
+    "shared": "The same changing height field drives the pigment transfers and the surface that catches the light.",
+    "start": "main.cpp:21",
+    "main": "main.cpp:125"
+  },
+  "buildSha256": "bdbf5e059236819e05ab36e0668a6117b5a0e2a2ddf3159b90343f0f3174d942",
+  "description": "Blue runs along a fold in raw linen. The cloth tilts back and a warm yellow wash opens a green inlet in the blue.",
+  "visual": {
+    "hue": 25.55,
+    "colour": "Orange",
+    "brightness": 59.5,
+    "saturation": 43.7,
+    "palette": [
+      "#346b99",
+      "#ece1c5",
+      "#ed6037",
+      "#f0b442",
+      "#2c9578"
+    ],
+    "motion": 1.347,
+    "place": [
+      0.28,
+      0.0
+    ],
+    "path": 170,
+    "near": [
+      "24a",
+      "145c",
+      "153b",
+      "152d",
+      "34c",
+      "23c",
+      "35c",
+      "05d",
+      "145a",
+      "130c"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "color field painting",
+    "soak stain painting",
+    "colour field painting",
+    "stained raw canvas",
+    "abstract colour",
+    "acrylic stain"
+  ]
+}

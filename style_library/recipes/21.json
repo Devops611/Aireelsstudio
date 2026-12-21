@@ -1,0 +1,84 @@
+{
+  "id": "15b",
+  "number": 21,
+  "style": "Solarised silver",
+  "title": "On Your Left",
+  "action": "A motorcyclist checks his shoulder as a woman with a basket full of flowers pedals past him.",
+  "mechanism": "Track two moving vehicles and reverse the brightest silver values in the chrome, leather and skin. Two radii of diffusion leave opposed light and dark lines on the riders while the track smears with distance.",
+  "risk": "Watch the fine spokes during the pullback and the space between the motorcyclist’s chin and the cyclist’s hat as the camera rises.",
+  "poster": 122,
+  "control": "STUDY_CONTROL=1 disables silver reversal, developer edge lines and the distant streaks.",
+  "transfer": "A busy kitchen reflected in a silver serving dome.",
+  "sha256": "9a388a238769d9e99935caffceaf103b2edbf18db98c48e84618491db2101bb9",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Mischievous",
+    "scale": "Street",
+    "camera": "Pull back",
+    "movement": "Pursuit",
+    "light": "Reflected",
+    "tags": [
+      "silver",
+      "solarisation",
+      "monochrome",
+      "bicycle",
+      "motorcycle",
+      "race",
+      "photography"
+    ],
+    "signature": "Reversed highlights draw a silver edge around a deadpan overtake.",
+    "form": "Stage two complete vehicles on parallel paths and solve the riders’ limbs to their moving controls.",
+    "surface": "Expose leather, chrome and cloth separately before reversing high values and recovering fine edges from two diffusion scales.",
+    "optics": "Use blur radii of 0.17% and 0.63% of image width and streak the distant track.",
+    "timing": "Pull back over frames 18–99. Let the basket enter first, then rise 2.63 m over 55–79 to keep the helmet above the passing hat.",
+    "frame": 48,
+    "check": "At frame 48 the goggle rim needs paired light and dark edges. At 82 check for a clear gap between his chin and the brim.",
+    "bypass": "Direct exposure without streaks",
+    "source": "silver.hpp Scene::expose and silver.hpp Scene::print"
+  },
+  "description": "A cyclist with a basket of flowers rides ahead of a motorcyclist against a blurred grey background.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Build Stage through player.hpp with t in frame units from 0 to 143, and retain the study’s own print pass for final colour and depth effects.",
+    "start": "silver.hpp:384",
+    "keep": "Keep expose ahead of Scene::develop, which reverses bright values and restores narrow rims from two differently blurred copies.",
+    "change": "Replace the overtake in print and rekey other in Scene, moving the frame 25 bicycle gate and the tyre shadows in expose to match."
+  },
+  "visual": {
+    "hue": 368.65,
+    "colour": "Neutral",
+    "brightness": 36.1,
+    "saturation": 7.1,
+    "palette": [
+      "#516365",
+      "#718583",
+      "#1d252c",
+      "#354147",
+      "#b8c4b6"
+    ],
+    "motion": 20.076,
+    "place": [
+      0.6818,
+      0.6364
+    ],
+    "path": 401,
+    "near": [
+      "19b",
+      "60c",
+      "144b",
+      "143d",
+      "65d",
+      "57a",
+      "55d",
+      "153d",
+      "63d",
+      "60a"
+    ]
+  },
+  "variant": {
+    "sha256": "7a5b4b79f9642bf09c6024da3904fe79059af401eb2ce3ad3e883fe256c551ed",
+    "label": "Direct exposure without streaks"
+  },
+  "simple": true
+}

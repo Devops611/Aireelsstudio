@@ -1,0 +1,87 @@
+{
+  "id": "109b",
+  "number": 455,
+  "style": "Hydraulic jump relief",
+  "title": "Over the Sill",
+  "action": "A jet spreads a thin disc across a copper tray until the rising ledge reaches a spillway and tips into a curtain.",
+  "mechanism": "Loft a steep corrugated jump between a shallow sheet and deeper water. Refract the tray through the moving surface and build the falling curtain from earlier samples of the head over the sill.",
+  "risk": "An oversized ripple can hide the jump, while a coarse wet boundary can leave teeth along the falling edge.",
+  "poster": 106,
+  "control": "STUDY_CONTROL=1 spreads the thickness change across the tray and rescales the mesh to preserve the integrated volume.",
+  "transfer": "Trace a sudden depth transition as meltwater races over a submerged stair.",
+  "sha256": "467c6dda5e90d609285b9ae2a275651d25edad40ed29c4b80c0579228f189295",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Kinetic",
+    "scale": "Macro",
+    "camera": "Tilt",
+    "movement": "Flow",
+    "light": "Reflected",
+    "tags": [
+      "hydraulic jump",
+      "spillway",
+      "waterfall",
+      "jet",
+      "copper",
+      "water",
+      "refraction",
+      "flow",
+      "tray",
+      "caustics"
+    ],
+    "signature": "A ring of white water separates a transparent disc from a deeper pool and reaches the lip just as the tray tips.",
+    "form": "Span the tray with 282 by 184 quads. Change depth over 0.123 units and perturb the front with three angular frequencies.",
+    "surface": "Refract the copper inlay through the local water normal. Tie small bubbles to the downstream side of the steepest slope.",
+    "optics": "Lower the lens as the tray tips. Use long reflected windows to follow vertical folds into the basin below.",
+    "timing": "Start the jump at frame 12 and tilt from frame 70. Sample up to 16.2 frames of previous overflow to shape the falling edge.",
+    "frame": 74,
+    "check": "The copper circles should break across one bright ledge. Compare a broad transition after weighting each vertex by its incident triangles to preserve volume.",
+    "bypass": "Smooth depth at equal volume",
+    "source": "b.hpp Flow::flux, Flow::topSurface and Flow::overflow, liquid.hpp refract"
+  },
+  "description": "Water ripples outwards from a narrow jet and spills in a clear sheet over a copper tray.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include liquid.hpp after optics.hpp when extracting b or d because both use Plate and normally receive its definition through a.hpp.",
+    "start": "b.hpp:222",
+    "keep": "Keep flux driving topSurface and the earlier lip samples in overflow so the falling sheet retains the history of the rising water.",
+    "change": "Reshape basin and its outlet together, matching the sampling edge in crest and the strip width in overflow to the new rim."
+  },
+  "visual": {
+    "hue": 197.19,
+    "colour": "Blue",
+    "brightness": 34.3,
+    "saturation": 22.1,
+    "palette": [
+      "#204352",
+      "#569eb9",
+      "#a99b78",
+      "#0c1010",
+      "#695f4c"
+    ],
+    "motion": 4.307,
+    "place": [
+      0.7727,
+      0.8182
+    ],
+    "path": 441,
+    "near": [
+      "105a",
+      "07d",
+      "97c",
+      "17b",
+      "108a",
+      "142a",
+      "98d",
+      "128d",
+      "141b",
+      "102a"
+    ]
+  },
+  "variant": {
+    "sha256": "fc83ac357df1227fdcfd73227a106f1337fda368895048d6d747b49976f6b17f",
+    "label": "Smooth depth at equal volume"
+  },
+  "simple": false
+}

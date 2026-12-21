@@ -1,0 +1,84 @@
+{
+  "id": "17d",
+  "number": 78,
+  "style": "Combustion microscopy",
+  "title": "One light",
+  "action": "A match scrapes across the grit, flares in a trail of sparks and loses its flame to a gust, leaving a cracked ember.",
+  "mechanism": "Run a burning front over the granular head and along faster and slower wood fibres. Trace a volume with a blue flame edge and a yellow core. As the flame lifts away, let smoke rise from the ember on its own path.",
+  "risk": "Look for white clipping as the flame first wraps the head and a gap between the last wisp of smoke and the ember.",
+  "poster": 47,
+  "control": "STUDY_CONTROL=1 replaces the layered flame with uniform amber emission and removes hot gas absorption while preserving the geometry and smoke.",
+  "transfer": "Look through the tiny side window of a glass kiln as a coloured lip fuses to the bowl.",
+  "sha256": "cb35300c7056fe39a2b8c4a523bd0e2f8c960e9a5c3d2a72f18d10f81f748ec4",
+  "collection": "Science",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Quiet",
+    "scale": "Macro",
+    "camera": "Follow",
+    "movement": "Transformation",
+    "light": "Firelight",
+    "tags": [
+      "match",
+      "ignition",
+      "combustion",
+      "ember",
+      "smoke",
+      "flame",
+      "ash"
+    ],
+    "signature": "A granular red head ignites and remains legible as glowing cracks beneath smoke.",
+    "form": "Move a rough head across a grit slab and lift it while contact sparks still trail behind.",
+    "surface": "Vary the char front with the grain of individual wood fibres and expose glowing fissures in the granular shell as ash builds.",
+    "optics": "Integrate emission and absorption through the flame so a blue edge survives beside the white core.",
+    "timing": "Begin the gust at 71.8% and ramp extinction from 77.7% to 86.4%. Start a slower, separate trail of smoke on the ember as the gust carries the flame away.",
+    "frame": 126,
+    "check": "Look for orange under the cooling blue trail. Separate gas emission from fog if both disappear together.",
+    "bypass": "Single colour gas emission",
+    "source": "strike.hpp Beat, d.hpp illuminate and vapour.hpp Fire"
+  },
+  "description": "A wooden match bursts into yellow flame, scattering sparks across the rough red strip on a matchbox.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep bench.hpp and its lens.hpp dependency for Shop geometry, Raster depth and Img optics, with each take’s additional headers for its optical effect.",
+    "start": "strike.hpp:8",
+    "keep": "Keep shellcrack in illuminate and the depth argument to Fire::apply so smoke and glow respect the opaque model.",
+    "change": "Rekey head and axes in Beat and reshape Prop::match, keeping the same Beat for the fire volume and camera focus in frame."
+  },
+  "visual": {
+    "hue": 25.62,
+    "colour": "Orange",
+    "brightness": 28.0,
+    "saturation": 20.9,
+    "palette": [
+      "#1a1e28",
+      "#74543b",
+      "#772c1d",
+      "#d7ba95",
+      "#ebbc53"
+    ],
+    "motion": 4.83,
+    "place": [
+      0.2273,
+      0.8182
+    ],
+    "path": 358,
+    "near": [
+      "02d",
+      "15a",
+      "07a",
+      "105d",
+      "02a",
+      "62c",
+      "78d",
+      "41a",
+      "118d",
+      "102d"
+    ]
+  },
+  "variant": {
+    "sha256": "654f24698c1a37981f8b749d9963644966c99ad16a3269e892698c01d3e14af1",
+    "label": "Single colour gas emission"
+  },
+  "simple": true
+}

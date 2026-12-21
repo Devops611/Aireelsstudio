@@ -1,0 +1,88 @@
+{
+  "id": "107d",
+  "number": 413,
+  "style": "Sightline auditorium",
+  "title": "Hats Off in the Front Row",
+  "action": "A penguin sweeps a top hat aside, revealing the canary onstage as the red seats turn pearl.",
+  "mechanism": "Trace 25 rays from each eye position to the singer’s face. Turn four-sided upholstered backs through a quarter revolution times the clear fraction, then hold the view from a blocked seat through the reveal.",
+  "risk": "Keep the front rows in frame throughout the hat’s descent so the audience sees the seats turn as their view clears.",
+  "poster": 105,
+  "control": "STUDY_CONTROL=1 omits the brim and crown from the seating calculation. The camera, both puppets and the hat move as before.",
+  "transfer": "A stand of sunflowers turns its seed heads towards the patches of sky left between passing airships.",
+  "sha256": "7314b3e254ea7dd0db363c6edfad5958cc4ad57b57ea31df18316883be22822d",
+  "collection": "Science",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Locked",
+    "movement": "Reveal",
+    "light": "Studio",
+    "tags": [
+      "theatre",
+      "penguin",
+      "canary",
+      "top hat",
+      "velvet",
+      "sightlines",
+      "occlusion",
+      "seating plan",
+      "puppets",
+      "data visualisation",
+      "point of view"
+    ],
+    "signature": "From the back row, watch red velvet give way to pearl seat by seat as a lowering brim uncovers the singer.",
+    "form": "Test a 5 × 5 fan of rays against the curved brim, tapered crown, head and jointed wings. Aim at the moving face.",
+    "surface": "Wrap each backrest around a horizontal axle. Give opposite faces matching upholstery so both camera angles see red for blocked and pearl for clear.",
+    "optics": "Pull back in front, then cut to the blocked spectator in row 13. Lock the camera there over frames 66–127. Keep three rows below the action so each newly clear view registers in pearl.",
+    "timing": "Average eight samples with a delay of 0.61 frames per row. Rotate each back by 90 degrees times the clear fraction, preserving intermediate angles.",
+    "frame": 79,
+    "check": "Set SIGHT=1. Row 13 should report zero clear rays here and 25 in the bypass. By frame 104 the fifth row has turned about 50 degrees.",
+    "bypass": "Seat calculations ignore the hat",
+    "source": "d.hpp Show::visible, spectator and theatre, plumage.hpp eye and quill, stage.hpp stage"
+  },
+  "description": "A yellow canary stands at a silver microphone behind a black top hat, facing red and cream theatre seats.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Pass with photometry.hpp and keep plumage.hpp and stage.hpp in their original order inside namespace d, where both depend on Show.",
+    "start": "d.hpp:438",
+    "keep": "Keep theatre averaging Show::visible from each spectator so the sightlines through the curtains and past the hat drive the seat angles.",
+    "change": "Replace the singer in stage and move target with its face in Show, applying the same singerScale as the Soloist geometry."
+  },
+  "visual": {
+    "hue": 358.22,
+    "colour": "Red",
+    "brightness": 26.3,
+    "saturation": 23.3,
+    "palette": [
+      "#212c43",
+      "#821f25",
+      "#4f312b",
+      "#cfc1a2",
+      "#dbae49"
+    ],
+    "motion": 5.561,
+    "place": [
+      0.0909,
+      0.6818
+    ],
+    "path": 314,
+    "near": [
+      "124a",
+      "80c",
+      "69b",
+      "10c",
+      "133d",
+      "45d",
+      "123b",
+      "28a",
+      "149d",
+      "49c"
+    ]
+  },
+  "variant": {
+    "sha256": "4bf5d1240bbf16cf7ae8a1d4718d55228a6b83d59e7f62eecf45df9db333f2a8",
+    "label": "Seat calculations ignore the hat"
+  },
+  "simple": false
+}

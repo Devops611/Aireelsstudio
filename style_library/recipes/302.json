@@ -1,0 +1,88 @@
+{
+  "id": "73d",
+  "number": 302,
+  "style": "Edge-lit acrylic annunciators",
+  "title": "One Floor Too Far",
+  "action": "An elevator climbs past nine, returns and splits its glowing reflection to reveal a supper trolley.",
+  "mechanism": "Refract the eye ray through spaced clear sheets and sample a V groove cut for each numeral. Energise one lower edge and trace the indicated floor again from each moving door leaf.",
+  "risk": "Keep enough warm return in the unlit edges to locate each sheet without making the numerals run together.",
+  "poster": 56,
+  "control": "STUDY_CONTROL=1 places all the digits on one opaque diffuse face.",
+  "transfer": "Stack engraved star maps in a planetarium and light a new constellation on every turn.",
+  "sha256": "6161a517216a295f77fa70b6f2dfa83e901e24018b12bee29c161bf802e7bfc3",
+  "collection": "Design",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Elegant",
+    "scale": "Room",
+    "camera": "Pull back",
+    "movement": "Reveal",
+    "light": "Emissive",
+    "tags": [
+      "edge lighting",
+      "acrylic",
+      "Perspex",
+      "annunciator",
+      "elevator",
+      "lift",
+      "engraving",
+      "hotel",
+      "reflection",
+      "number",
+      "parallax"
+    ],
+    "signature": "A different edge catches amber on every floor and the selected stroke cuts through a forest of cold reflections.",
+    "form": "Stand six clear plates on 0.069 unit centres. Keep 0.035 units of solid depth for the polished return and cut one numeral per layer.",
+    "surface": "Turn each stroke distance into a V groove. Modulate its two facets by the local slope and feed light from the bottom.",
+    "optics": "Start oblique to separate the six edges. Trace the display again from each brass leaf with a short horizontal smear for the brushed reflection.",
+    "timing": "Light ten from frame 64, return to nine at 82 and let the seam ease open from 94. Hold the split before accelerating the doors.",
+    "frame": 101,
+    "check": "The halves of the reflected nine should still flank the opening while the real stroke stays whole. Keep both doors on one reflection plane.",
+    "bypass": "One diffuse face",
+    "source": "d.hpp Incision::score and Lantern::acrylic"
+  },
+  "description": "A golden nine glows on a blue glass lift indicator and reflects in the dark red wall.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include optics.hpp before the shot headers, passing normalised time to shot and preserving triangle order wherever patchUV reconstructs grid coordinates.",
+    "start": "d.hpp:33",
+    "keep": "Use Incision::score to store the nearest groove distance and slope and let Lantern::acrylic trace both the direct and reflected views.",
+    "change": "Redraw glyph and edit marks and take in Lantern, keeping their plate indices aligned with the six entries built by NumberRack."
+  },
+  "visual": {
+    "hue": 9.57,
+    "colour": "Red",
+    "brightness": 22.9,
+    "saturation": 16.0,
+    "palette": [
+      "#36181c",
+      "#38425e",
+      "#72462e",
+      "#d1cbb7",
+      "#d1ae67"
+    ],
+    "motion": 6.942,
+    "place": [
+      0.4091,
+      0.5909
+    ],
+    "path": 282,
+    "near": [
+      "77d",
+      "131d",
+      "127a",
+      "96b",
+      "80b",
+      "01c",
+      "125d",
+      "108d",
+      "72c",
+      "19c"
+    ]
+  },
+  "variant": {
+    "sha256": "31cd8e401353166104b9be8f8cbd34c29c7fdc5d3b147a2016b1751b9ed6755f",
+    "label": "One diffuse face"
+  },
+  "simple": true
+}

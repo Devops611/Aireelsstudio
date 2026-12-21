@@ -1,0 +1,88 @@
+{
+  "id": "123a",
+  "number": 423,
+  "style": "Wrinkle transfer",
+  "title": "No Waves Before Coffee",
+  "action": "A hand smooths a check tablecloth and strands a surfer in midair above a suddenly calm bay.",
+  "mechanism": "Sample the same pressure front on two displaced grids. Scale the second ridge up, give it a curling lip and let old spray keep travelling after contact ends.",
+  "risk": "A premature fall hides the impossible pause above the water.",
+  "poster": 52,
+  "control": "STUDY_CONTROL=1 leaves the offshore ridge standing under the surfer throughout the stroke.",
+  "transfer": "Smooth a crumpled train ticket and watch a twisting viaduct straighten.",
+  "sha256": "84e88499faf0f6a5fcd5caed4287b3fcdb6bca3c19dee5b63d332f43e9032188",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Surrealism",
+    "mood": "Playful",
+    "scale": "Landscape",
+    "camera": "Tilt",
+    "movement": "Release",
+    "light": "Daylight",
+    "tags": [
+      "wrinkles",
+      "fabric",
+      "matching surfaces",
+      "gingham",
+      "water",
+      "sea",
+      "hand",
+      "surfing",
+      "wave",
+      "whitecaps",
+      "coast"
+    ],
+    "signature": "The wrinkle and the breaker share a travelling edge while the cloth checks and the foam move quite differently.",
+    "form": "Match the ridge in rest coordinates on both grids. Map 0.293 units of cloth height to 2.49 offshore and curl the crest towards the lens.",
+    "surface": "Run checks along the original weave. Use moving noise to break the water normals and cast spray from earlier crest positions.",
+    "optics": "Keep both layers legible with a small aperture. Tilt down only as the rider starts to fall.",
+    "timing": "Send the pressure to sea three frames late. Break the rider’s height constraint at frame 54 and delay the fall until frame 86.",
+    "frame": 67,
+    "check": "A narrow peak should still line up with the last wrinkle, clear of the board. Check the pressure offset if the gap never opens.",
+    "bypass": "Offshore pressure disconnected",
+    "source": "a.hpp FilmA::fold, crests and rider"
+  },
+  "description": "Beyond a hand on a blue checked tablecloth, a surfer balances on a steep wave between seaside towns.",
+  "entry": {
+    "main": "studio.cpp:11",
+    "shared": "Keep the chosen Stage subclass intact because direct builds the frame and light.hpp routes material IDs starting at SPECIAL to its custom shader.",
+    "start": "a.hpp:208",
+    "keep": "Apply fold at matching rest coordinates in the table grid and crests, preserving the delayed sea branch of pressure.",
+    "change": "Replace surfer and its path in rider together, matching the takeoff sample to the point where the new subject stops following the wave."
+  },
+  "visual": {
+    "hue": 195.68,
+    "colour": "Blue",
+    "brightness": 64.4,
+    "saturation": 26.7,
+    "palette": [
+      "#e8e8d5",
+      "#4393a6",
+      "#9fc7c7",
+      "#145b86",
+      "#b17150"
+    ],
+    "motion": 4.134,
+    "place": [
+      1.0,
+      0.0909
+    ],
+    "path": 108,
+    "near": [
+      "14a",
+      "121d",
+      "113a",
+      "114b",
+      "144c",
+      "81d",
+      "15d",
+      "123d",
+      "149a",
+      "116b"
+    ]
+  },
+  "variant": {
+    "sha256": "0a738ed7a65d3476e62fb6b4465c0a1a0521d226da997832ea8e3bc06e9d934a",
+    "label": "Offshore pressure disconnected"
+  },
+  "simple": false
+}

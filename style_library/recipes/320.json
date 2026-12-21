@@ -1,0 +1,87 @@
+{
+  "id": "59c",
+  "number": 320,
+  "style": "Foam quarry",
+  "title": "Proof of Life",
+  "action": "A gymnast vanishes into dark foam, then parts the blocks with her elbows and squeezes one cube between chalked hands.",
+  "mechanism": "Apply a travelling load to a spring bed and resolve whole block paths around the elbows and wrists. Trace the fingers over the same surface they compress.",
+  "risk": "Check that the pile closes briefly, the cuffs clear both edges of the opening and the raised cube dents under each palm.",
+  "poster": 134,
+  "control": "STUDY_CONTROL=1 hardens contacts, stiffens the edges and keeps the raised block rigid.",
+  "transfer": "A sleeping dog burrows into a pile of sponges until just its nose reappears.",
+  "sha256": "5fce48b269407347a66249c947ece7d9169b331a4b9653a4c0d7903c6efd8152",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Playful",
+    "scale": "Room",
+    "camera": "Push in",
+    "movement": "Impact",
+    "light": "Studio",
+    "tags": [
+      "gymnastics",
+      "foam pit",
+      "spring bed",
+      "compression",
+      "bounce",
+      "chalk",
+      "tumbling",
+      "soft body",
+      "backflip",
+      "contact"
+    ],
+    "signature": "A deep hollow closes over a gymnast before one dark block rises and gives way between two white palms.",
+    "form": "Put rounded blocks on a 24 by 16 spring bed. Relax their paths around both arms and follow the compressed surface by finger arc length.",
+    "surface": "Round the outer 17.6 percent of each half width. Dimple the foam under individual pads and dust the contact patches with chalk.",
+    "optics": "Rake the pile with a cool backlight. Use a 94 mm contact radius to darken seams and let a warm side fill pick out the hands.",
+    "timing": "Simulate 315 steps per shot. Start one squeeze at frame 93 and the other eight frames later, then let the foam recover.",
+    "frame": 127,
+    "check": "The right indent rides higher. Trace both cuffs to the gap below and push each block past the moving arm by its full projected half width.",
+    "bypass": "Hard box contacts and rigid grip",
+    "source": "pit.hpp Pit::advance, schedule.hpp Passage, arms.hpp Contact::resolve and grip.hpp Grip::mould"
+  },
+  "description": "A smiling gymnast in turquoise grips a dark foam block above her face with chalky hands.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Feed Film normalised time and include pit.hpp intact for the foam study because it pulls grip.hpp, arms.hpp and schedule.hpp into namespace pit in dependency order.",
+    "start": "pit.hpp:78",
+    "keep": "Combine Pit::advance with Passage offsets and Contact::resolve so blocks rebound around the arms without jumping between frames.",
+    "change": "Replace diver and bodyAt together, shifting the nearby selection and special block indices in Passage if the landing moves."
+  },
+  "visual": {
+    "hue": 214.62,
+    "colour": "Blue",
+    "brightness": 20.6,
+    "saturation": 17.2,
+    "palette": [
+      "#242b41",
+      "#1a91ae",
+      "#b5888d",
+      "#7b1a32",
+      "#df4e58"
+    ],
+    "motion": 7.586,
+    "place": [
+      0.8636,
+      0.5
+    ],
+    "path": 133,
+    "near": [
+      "56c",
+      "59b",
+      "74c",
+      "125d",
+      "76a",
+      "64c",
+      "38b",
+      "13d",
+      "78a",
+      "97c"
+    ]
+  },
+  "variant": {
+    "sha256": "a85eb49169e3c3effb15c58922f790bdb280a3391bda39095dd340d40b45c2e2",
+    "label": "Hard box contacts and rigid grip"
+  },
+  "simple": false
+}

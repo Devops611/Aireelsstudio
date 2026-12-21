@@ -1,0 +1,89 @@
+{
+  "id": "113a",
+  "number": 143,
+  "style": "Vertical surf",
+  "title": "A trunkful of tide",
+  "action": "An elephant drinks from an upright sea, braces its feet and blows a glittering arc back into the breaker.",
+  "mechanism": "Rock the shoulders over planted feet and delay the curl along 48 trunk segments. Taper one spout into refracting droplets with distinct launch velocities and bend their paths sideways.",
+  "risk": "Keep the nozzle connected under recoil and preserve clear sky between the falling beads and the crest until impact.",
+  "poster": 90,
+  "control": "STUDY_CONTROL=1 levels the pool and sends the same spray through ordinary downward gravity.",
+  "transfer": "A rooftop fountain throws a stream into a river flowing up a tenement wall.",
+  "sha256": "b5e711ab95367e3373e1a81843640f106791d05888989d6a56fcc0b71dbcea5c",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Surrealism",
+    "mood": "Playful",
+    "scale": "Street",
+    "camera": "Pan",
+    "movement": "Flow",
+    "light": "Daylight",
+    "tags": [
+      "articulated water jets",
+      "elephant",
+      "wave",
+      "sea",
+      "sideways gravity",
+      "water",
+      "spray",
+      "droplets",
+      "palace",
+      "refraction",
+      "trunk",
+      "recoil"
+    ],
+    "signature": "A jet stays attached to the rising trunk, pinches into beads and falls into the vertical sea as gravity turns.",
+    "form": "Curl the upper 19 percent of a vertical water mesh. Rock the chest over planted feet, delaying the recoil along a 48-segment trunk.",
+    "surface": "Taper the spout to zero over 13.4 frames. Stretch drops along their trajectories and shed three smaller beads from each large drop.",
+    "optics": "Refract a submerged colonnade in the wave. Sample the rendered background through each bead’s curved surface, keeping warm sky visible between drops.",
+    "timing": "Pulse the shoulders at frames 61, 86 and 105. After three frames of flight, subtract 0.624 times the squared time since that turn from horizontal position.",
+    "frame": 90,
+    "check": "The spout should touch the nozzle and separate into beads before the apex. If a gap opens, launch from the interpolated tip position at birth.",
+    "bypass": "Level pool and downward gravity",
+    "source": "a.hpp Surf::exertion, Surf::spout, Surf::shower and Surf::path"
+  },
+  "description": "An elephant in a red patterned blanket sprays an arc of water towards a towering turquoise wave.",
+  "entry": {
+    "main": "main.cpp:11",
+    "shared": "Reuse Film::expose with a twofold Stage scale because it reads four hits per output pixel, then call soft and finish before emit.",
+    "start": "a.hpp:469",
+    "keep": "Use the same launch and path in spout and shower so each bead inherits the nozzle motion at birth as it separates from the jet.",
+    "change": "Replace elephant and the emitter in nozzle, updating segment as well because launch uses its final direction for the jet."
+  },
+  "visual": {
+    "hue": 12.1,
+    "colour": "Red",
+    "brightness": 51.6,
+    "saturation": 48.4,
+    "palette": [
+      "#47c9c7",
+      "#b95845",
+      "#e09355",
+      "#e34735",
+      "#65606b"
+    ],
+    "motion": 4.89,
+    "place": [
+      0.2727,
+      0.3636
+    ],
+    "path": 270,
+    "near": [
+      "114b",
+      "113c",
+      "120d",
+      "121b",
+      "111d",
+      "119c",
+      "123a",
+      "115a",
+      "117c",
+      "113b"
+    ]
+  },
+  "variant": {
+    "sha256": "9b874639506c1eb463ed7754be43edbf3395330b6bfd78c05b417626f1aafde2",
+    "label": "Level pool and downward gravity"
+  },
+  "simple": false
+}

@@ -1,0 +1,97 @@
+{
+  "id": "31c",
+  "number": 375,
+  "style": "Surrealism",
+  "title": "A Knot in Its Sleep",
+  "action": "A knot in the jetty opens an amber eye and a crocodile slips into the lake, leaving its exact shape in the planks.",
+  "mechanism": "Rub graphite over the same grain relief on the deck and the resting animal. Keep those coordinates attached to every moving fibre and open a glass eye inside the growth rings.",
+  "risk": "Check that the rubbing follows the eyelids and the five toes clear their own holes as the body slides away.",
+  "poster": 40,
+  "control": "STUDY_CONTROL=1 gives the animal olive scales while the jetty retains its rubbed grain and the same cut opening.",
+  "transfer": "Let the brass grille of a lift unfold into a moth with ribbed wings.",
+  "sha256": "17279e1e43a189f256cfa4e3c1514a315ae1e6b4ae8e088d7f41f39621824e66",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Surrealism",
+    "mood": "Eerie",
+    "scale": "Macro",
+    "camera": "Pull back",
+    "movement": "Reveal",
+    "light": "Reflected",
+    "tags": [
+      "Surrealism",
+      "surrealist frottage",
+      "oneiric painting",
+      "wood grain",
+      "graphite rubbing",
+      "amber eye",
+      "crocodile",
+      "jetty",
+      "water",
+      "negative space"
+    ],
+    "signature": "An amber eye opens inside the rubbed growth rings and the wood carries those same rings away across the lake.",
+    "form": "Project the sleeping mesh from above into a 2432 by 1408 stencil. Extrude the whole outline down 185 mm, preserving the spaces between the toes.",
+    "surface": "Store each vertex’s resting deck coordinates. Press graphite onto raised fibres, curving 72 grain cycles per metre into rings around the eyelids.",
+    "optics": "Focus across the eye at first. Widen from about half a metre to 5.7 metres before the animal leaves the deck.",
+    "timing": "Open the two lids between 12% and 28% of the shot. Pass the first breath from head to tail before applying any forward thrust.",
+    "frame": 78,
+    "check": "The ridges must still carry the jetty’s timber. If the lines slide across the tail, sample the resting coordinates before bending the spine.",
+    "bypass": "Ordinary scales against rubbed timber",
+    "source": "c.hpp Grain, Saurian::glass, Berth and Rubbing::wood"
+  },
+  "classic": {
+    "tradition": "Surrealism",
+    "category": "Painting",
+    "aliases": [
+      "Surrealist painting",
+      "Surrealist frottage",
+      "oneiric painting"
+    ],
+    "direction": "Give the impossible event everyday physical weight. Keep one material detail continuous across the change so the eye accepts it before the mind does."
+  },
+  "description": "A crocodile’s amber eye and tiny pointed teeth emerge from the grain of wooden planks.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Each header pulls in figure.hpp and expects normalised Stage::t, so keep the selected namespace and its own final pass when trimming main.cpp.",
+    "start": "c.hpp:541",
+    "keep": "Pass the original plank coordinates as surface u and v to Rubbing::wood so Grain follows the form when it lifts off the deck.",
+    "change": "Redesign Saurian::run at frame zero first, since Berth flattens that pose to cut the matching hole before the action starts."
+  },
+  "visual": {
+    "hue": 35.77,
+    "colour": "Orange",
+    "brightness": 46.6,
+    "saturation": 15.6,
+    "palette": [
+      "#b19f83",
+      "#736858",
+      "#36332d",
+      "#d59943",
+      "#755223"
+    ],
+    "motion": 11.981,
+    "place": [
+      0.2273,
+      0.3636
+    ],
+    "path": 268,
+    "near": [
+      "25b",
+      "114b",
+      "113c",
+      "54b",
+      "119c",
+      "115a",
+      "31a",
+      "123d",
+      "70d",
+      "89d"
+    ]
+  },
+  "variant": {
+    "sha256": "02b82770920b458ed5485c55a3aedcc87ae065964e61f3a086ad00310235f587",
+    "label": "Ordinary scales against rubbed timber"
+  },
+  "simple": true
+}

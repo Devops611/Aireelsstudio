@@ -1,0 +1,98 @@
+{
+  "id": "27b",
+  "number": 256,
+  "style": "Pointillism",
+  "title": "Three Inches of Sun",
+  "action": "A woman edges her chair into the sun and tips her brim back just as the striped awning steals her patch of light.",
+  "mechanism": "Measure the arc lengths of each surface grid and place staggered touches of madder, blue and yellow across it. Let the cast shadow alter the fraction of warm dots around the nose.",
+  "risk": "Inspect the eyelids at the end of the push and look for a sliding grid on the curved hat.",
+  "poster": 113,
+  "control": "STUDY_CONTROL=1 shades the same figure with the underlying continuous local tones.",
+  "transfer": "A diver surfaces through a shifting field of caustics.",
+  "sha256": "5f5fb512edaebc487e6f042e785d6ccd870122c77a292433d81db07a54bb9e7a",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Gesture",
+    "light": "Daylight",
+    "tags": [
+      "Pointillism",
+      "Neo-Impressionism",
+      "divisionism",
+      "complementary colours",
+      "dots",
+      "sunbather",
+      "deckchair",
+      "straw hat",
+      "awning"
+    ],
+    "signature": "The afternoon sun leaves a face one orange touch at a time.",
+    "form": "Chart each patch by edge length before projection. Use a finer spacing at brows and lips so the expression survives the pull into shade.",
+    "surface": "Stagger rows by 0.47 cells and jitter centres by about 0.22. Threshold each mark against the fraction of warm pigment at its location.",
+    "optics": "Carry 6.3 mm spacing across the skin and 9.4 mm across the brim. Sample twice per axis to preserve the round edges.",
+    "timing": "Delay the encroaching shadow until the head has settled. Project the awning along the same sun vector used for the cast shadows.",
+    "frame": 113,
+    "check": "Look for orange islands on the lit cheek and violet ones above. Reduce spacing if individual specks erase the eyelid.",
+    "bypass": "Continuous tones",
+    "source": "b.hpp Touch::shade and stage.hpp Stage::grid"
+  },
+  "classic": {
+    "tradition": "Pointillism",
+    "category": "Painting",
+    "aliases": [
+      "Pointillist painting",
+      "Neo-Impressionist pointillism",
+      "Neo-Impressionism",
+      "pointillist",
+      "pointillist art"
+    ],
+    "direction": "Mix the colours in the viewer’s eye. Plant individual dots of pigment on each surface and check that they hold still as the camera moves."
+  },
+  "description": "A woman in a wide hat reclines by the water, her face dappled with tiny dots of colour.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Keep the Stage sampling choice in main.cpp when isolating a take, since waltz::run paints at output size while the other three use double resolution on each axis.",
+    "start": "b.hpp:157",
+    "keep": "Preserve the staggered surface dots in Touch::shade and their individual sunlight thresholds so the shadow changes one dab at a time.",
+    "change": "Repose the sitter in Noon and move the projection plane in Touch::light if you change the height of the awning."
+  },
+  "visual": {
+    "hue": 200.14,
+    "colour": "Blue",
+    "brightness": 50.5,
+    "saturation": 22.2,
+    "palette": [
+      "#5f4d67",
+      "#789589",
+      "#749ab3",
+      "#bc725c",
+      "#eab671"
+    ],
+    "motion": 5.771,
+    "place": [
+      0.7273,
+      0.2273
+    ],
+    "path": 120,
+    "near": [
+      "27a",
+      "24a",
+      "30c",
+      "149a",
+      "34d",
+      "27c",
+      "15d",
+      "35b",
+      "31d",
+      "50a"
+    ]
+  },
+  "variant": {
+    "sha256": "61ee452a978761ff13c291cdda3caaf0e614c105fa8ce9797d0c5c556109470c",
+    "label": "Continuous tones"
+  },
+  "simple": false
+}

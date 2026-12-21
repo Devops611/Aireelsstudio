@@ -1,0 +1,90 @@
+{
+  "id": "140b",
+  "number": 558,
+  "style": "Split-screen match cut",
+  "title": "Split-screen match cut",
+  "action": "A ping-pong ball bounces off a bat, springs off a boxing glove and lands sunny-side up.",
+  "mechanism": "Three sets share the same horizon. A single yellow ball crosses both joins and changes its meaning when it lands.",
+  "risk": "Step through both joins and the glove compression. The moving circle must stay whole and sit against the glove at the lowest point.",
+  "poster": 62,
+  "transfer": "Swap the three props and choose a new visual rhyme for the landing.",
+  "sha256": "b38fd8cb154de080d0fa8348fa017eeb0c2580471d94ada768cd446280b06d67",
+  "collection": "Graphics",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Locked",
+    "movement": "Impact",
+    "light": "Studio",
+    "tags": [
+      "split screen",
+      "triptych",
+      "match on action",
+      "visual pun",
+      "colour blocking",
+      "table tennis",
+      "boxing glove",
+      "fried egg",
+      "comedy"
+    ],
+    "signature": "Three sets share the same horizon. A single yellow ball crosses both joins and changes its meaning when it lands.",
+    "form": "Give each vertical strip one prop with a clear silhouette and room overhead for the pass. Place the striker, spring and receiver along one continuous trajectory.",
+    "surface": "Contrast stippled rubber, glossy leather and a dark pan against three pastel walls. Keep yellow for the travelling prop and its final double.",
+    "optics": "Match the three long lenses and keep the light at camera left. Render both halves of the passing ball from one clock.",
+    "timing": "Start with two practice bounces. The glove winds down under load before returning the ball, then the pan tips up to show the egg.",
+    "frame": 62,
+    "check": "Step through both joins and the glove compression. The moving circle must stay whole and sit against the glove at the lowest point.",
+    "bypass": "Three separate tabletop demonstrations",
+    "source": "main.cpp uses Beat for the shared flight, Prop::build for each stage and reel for the three-camera print."
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the shared height, continuous flight and one colour reserved for the passing object.",
+    "change": "Swap the three props and choose a new visual rhyme for the landing.",
+    "shared": "The three cameras use the same mesh renderer in studio.hpp and meet on one supersampled strip.",
+    "start": "main.cpp:6",
+    "main": "main.cpp:228"
+  },
+  "buildSha256": "74b6ea5998269781addc0d97ca1757bd3551d5aa730b79d8be8076e796a59a9d",
+  "description": "A ping-pong ball bounces off a bat, springs off a boxing glove and lands sunny-side up.",
+  "visual": {
+    "hue": 5.33,
+    "colour": "Red",
+    "brightness": 62.2,
+    "saturation": 41.9,
+    "palette": [
+      "#a798e6",
+      "#5dd9ca",
+      "#f58c7b",
+      "#30374c",
+      "#fc2429"
+    ],
+    "motion": 1.057,
+    "place": [
+      0.52,
+      0.04
+    ],
+    "path": 165,
+    "near": [
+      "135d",
+      "150b",
+      "131b",
+      "149b",
+      "158b",
+      "157a",
+      "134c",
+      "154d",
+      "130a",
+      "135c"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "split screen",
+    "three panel",
+    "motion match cut",
+    "visual gag",
+    "comedy triptych"
+  ]
+}

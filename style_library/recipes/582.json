@@ -1,0 +1,95 @@
+{
+  "id": "146b",
+  "number": 582,
+  "style": "Anamorphic focus pull",
+  "title": "Anamorphic focus pull",
+  "action": "A brass key swings across a ring of amber ovals. The ovals sharpen into the lights of a turning Ferris wheel.",
+  "mechanism": "A short slide and a single change of focus trade a ring of upright ovals for the spokes and cabins of a ride. One hard lamp leaves a fine horizontal blue streak.",
+  "risk": "Pause halfway through the pull. Both depths should be soft, with vertical ovals on the ride, the chain still translucent at its edges and the flare level with its lamp.",
+  "poster": 28,
+  "transfer": "Replace Key::cast or Pier::ride and update the measured focus distances and flare source in Lens::shoot.",
+  "sha256": "fbb3c5c8789cccca8143d513d1d58a739aee086086b7704fe6ff928112cadc35",
+  "collection": "Cinematography",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Dreamlike",
+    "scale": "Intimate",
+    "camera": "Change focus",
+    "movement": "Reveal",
+    "light": "Night",
+    "tags": [
+      "anamorphic",
+      "focus pull",
+      "bokeh",
+      "lens flare",
+      "oval highlights",
+      "brass",
+      "night",
+      "Ferris wheel",
+      "key",
+      "fairground",
+      "pendulum"
+    ],
+    "signature": "A short slide and a single change of focus trade a ring of upright ovals for the spokes and cabins of a ride. One hard lamp leaves a fine horizontal blue streak.",
+    "form": "Repeat a large, legible circle at two depths. Leave open spaces in the near object so the far lights can shine through.",
+    "surface": "Turn warm highlights across chased brass and pick out the distant wheel with point sources brighter than the surrounding paint.",
+    "optics": "Integrate the colour and coverage of each depth plane through an aperture almost twice as high as it is wide. Drive both blur radii from the same focus distance and let the lens breathe slightly.",
+    "timing": "Give the near subject two seconds to settle. Pull through the middle distance in one smooth motion, then hold while the distant subject turns.",
+    "frame": 28,
+    "check": "Pause halfway through the pull. Both depths should be soft, with vertical ovals on the ride, the chain still translucent at its edges and the flare level with its lamp.",
+    "bypass": "Deep focus through a spherical lens",
+    "source": "main.cpp Lens::ellipse, Lens::stop and Lens::shoot, key.hpp Key::cast and midway.hpp Pier::ride"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the near and far objects separated in depth and give the far object a pattern of small exposed lights.",
+    "change": "Replace Key::cast or Pier::ride and update the measured focus distances and flare source in Lens::shoot.",
+    "shared": "film.hpp provides the shared camera projection, geometry, linear colour buffers and final film response.",
+    "start": "main.cpp:63",
+    "main": "main.cpp:91"
+  },
+  "buildSha256": "1a964d2b00cfded1669a50c725c5b840464553ac818ac003d445e558026fd365",
+  "description": "A brass key swings across a ring of amber ovals. The ovals sharpen into the lights of a turning Ferris wheel.",
+  "visual": {
+    "hue": 23.69,
+    "colour": "Orange",
+    "brightness": 26.7,
+    "saturation": 23.8,
+    "palette": [
+      "#17213b",
+      "#553736",
+      "#ce813f",
+      "#a05e45",
+      "#86a7c1"
+    ],
+    "motion": 2.47,
+    "place": [
+      0.56,
+      0.84
+    ],
+    "path": 554,
+    "near": [
+      "142b",
+      "146d",
+      "144a",
+      "126c",
+      "142d",
+      "143a",
+      "137c",
+      "146a",
+      "58a",
+      "60d"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "rack focus",
+    "anamorphic bokeh",
+    "oval bokeh",
+    "horizontal lens flare",
+    "fairground",
+    "Ferris wheel",
+    "brass key",
+    "focus shift"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "104a",
+  "number": 308,
+  "style": "Projection workshop",
+  "title": "Two Keys in One",
+  "action": "A red peg trades its square and triangular shadows, slides through the triangular gate and drops into a square socket.",
+  "mechanism": "Intersect orthogonal square and triangular extrusions. Clip a parallel ray from each point on both glazed rulers against the five planes of the turning prism.",
+  "risk": "Watch the silhouette swap, then the clearance at the top of the gate when the red end reaches the far side.",
+  "poster": 45,
+  "control": "STUDY_CONTROL=1 switches off the two hard projections but retains the peg, gauges and transfer.",
+  "transfer": "Use perpendicular silhouettes to reveal how a folding anchor will pass through a narrow hatch.",
+  "sha256": "a09b1e393c2ff95f719362dde2babf33a21c7476a587319d67ee13750d57b774",
+  "collection": "Science",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Turn",
+    "light": "Studio",
+    "tags": [
+      "projection",
+      "orthogonal views",
+      "silhouette",
+      "geometry",
+      "shape sorter",
+      "triangular prism",
+      "square",
+      "shadow",
+      "peg",
+      "toy"
+    ],
+    "signature": "Two hard coloured shadows trade places as the same solid turns between a pair of perpendicular screens.",
+    "form": "Start with two drawn apertures. Intersect their extrusions, then use the same planes for the prop and for light clipping.",
+    "surface": "Inlay thin stripes across opposing faces. Track a medallion on a sloping surface to preserve orientation through the quarter turn.",
+    "optics": "Clip parallel rays along +Y and −X. Swing ahead of the prop so the camera faces the exit by frame 81.",
+    "timing": "Turn 90 degrees from frames 18 to 45. Hold the triangular end flush with the far gauge from frames 86 to 89.",
+    "frame": 45,
+    "check": "A triangle appears above the opening and a square on the floor. At frame 87 the red profile should nearly fill the gold rim.",
+    "bypass": "Unprojected screens",
+    "source": "workshop.hpp sorter::Solid::overlap, screen and workshop"
+  },
+  "description": "A red peg casts a square shadow on the blue floor and a triangular one on a yellow panel.",
+  "entry": {
+    "main": "film.cpp:30",
+    "shared": "Preserve the study’s method assignment on Stage and guard the call to shutter after resolve if you remove the tower header.",
+    "start": "workshop.hpp:220",
+    "keep": "Retain the half-space test in Solid::overlap and the two receiver directions in screen to project both silhouettes.",
+    "change": "Rebuild prism and gauge together, then update the five planes in Solid::pose to match the new solid in workshop."
+  },
+  "visual": {
+    "hue": 194.97,
+    "colour": "Teal",
+    "brightness": 45.8,
+    "saturation": 37.9,
+    "palette": [
+      "#273758",
+      "#66b1bb",
+      "#d9b55a",
+      "#e74736",
+      "#26479b"
+    ],
+    "motion": 7.571,
+    "place": [
+      0.9091,
+      0.2273
+    ],
+    "path": 244,
+    "near": [
+      "96c",
+      "96a",
+      "20d",
+      "105b",
+      "102a",
+      "151d",
+      "110a",
+      "74d",
+      "138c",
+      "103a"
+    ]
+  },
+  "variant": {
+    "sha256": "172822e28511a6ae7b601fc58cf50b6d600dfb1f26b1537dec14a78d9008de00",
+    "label": "Unprojected screens"
+  },
+  "simple": false
+}

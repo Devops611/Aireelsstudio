@@ -1,0 +1,42 @@
+{
+  "schema": "ai-reels-studio.scene-manifest.v2.3",
+  "integration_status": "Internal interchange; native HyperFrames execution pending",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "max_duration_seconds": 240,
+  "target_seconds": 17,
+  "pacing_mode": "exact",
+  "style": "cinematic",
+  "transition": "fade",
+  "scenes": [
+    {
+      "duration": 8.9,
+      "transition": "fade",
+      "visual": "orbit",
+      "text": "Connection ready. Turn one clear idea into a video.",
+      "start_frame": 0,
+      "end_frame": 267,
+      "frames": 267,
+      "narration_seconds": 3.479625,
+      "added_hold_seconds": 5.420375
+    },
+    {
+      "duration": 8.1,
+      "transition": "slide",
+      "visual": "grid",
+      "text": "Choose your own model and keep the complete narration.",
+      "start_frame": 267,
+      "end_frame": 510,
+      "frames": 243,
+      "narration_seconds": 3.1719375,
+      "added_hold_seconds": 4.9280625
+    }
+  ],
+  "actual_frames": 510,
+  "duration": 17.0,
+  "timing_mode": "target",
+  "narration_seconds": 6.651562,
+  "added_hold_seconds": 10.348437,
+  "unused_target_seconds": 0.0
+}

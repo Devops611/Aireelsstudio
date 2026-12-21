@@ -1,0 +1,1 @@
+Publishing UI state checks passed: explicit choices, fresh review, race rejection, role gates, idempotent retries/new intent, draft revision, schedule conversion, safe links, and discovery refresh. No rendered-browser claim.

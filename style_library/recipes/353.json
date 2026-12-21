@@ -1,0 +1,87 @@
+{
+  "id": "120c",
+  "number": 353,
+  "style": "Knotted terrain",
+  "title": "The High Pass",
+  "action": "As a snowplough works its way uphill, the view widens to reveal a knotted mountain pass swaying around a granite needle.",
+  "mechanism": "Transport a local frame along an open trefoil and distribute the remaining bank around its tangent. Sweep snow, rock, road and trees on that frame while measuring wheel travel in the bent valley.",
+  "risk": "Watch the two high crossings for clipping or a sudden reversal of the road shoulders.",
+  "poster": 93,
+  "control": "STUDY_CONTROL=1 straightens the path and leaves the peak at rest under the same sky.",
+  "transfer": "A fleet of rowing boats follows a tidal river as it ties itself around a harbour light.",
+  "sha256": "2ffd1ab981cd0c1f909585060421e1ebce25ec6f130d60f7acedf48d16cf703e",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Awe",
+    "scale": "Landscape",
+    "camera": "Pull back",
+    "movement": "Transformation",
+    "light": "Sunset",
+    "tags": [
+      "trefoil",
+      "knot",
+      "snowplough",
+      "snow",
+      "alpine",
+      "impossible road",
+      "mountain",
+      "parallel transport",
+      "valley",
+      "ice"
+    ],
+    "signature": "A pullback from the snowplough reveals a valley already tied in a knot. The road, rock and firs rise together.",
+    "form": "Build 488 segments and transport the surface frame by the smallest rotation between tangents. Spread the remaining twist along the path.",
+    "surface": "Bind strata, tracks, snow banks and fir trees to the section. Model the underside so exposed cuts read as rock through the crossings.",
+    "optics": "Begin beside the blade. Pull back to reveal the existing crossings and place the distant sun low to separate the overlapping roadways.",
+    "timing": "Start with the trefoil pitched down 1.393 radians. Lift it towards upright over 65% of the shot and draw the bends closer.",
+    "frame": 93,
+    "check": "Check all three crossings. With a 5.2 metre section, sampled nonlocal centreline separation stayed above 7.2 metres across the shot.",
+    "bypass": "Straight pass and fixed peak",
+    "source": "ridgeway.hpp Cord::trefoil, Cord::road and drifts"
+  },
+  "description": "A snowy mountain road loops into a giant knot above a tiny orange snowplough.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Give Salon the output width and height with a sample scale of two for expose, preserving each study’s material tags when moving geometry between Local frames.",
+    "start": "ridgeway.hpp:242",
+    "keep": "Keep Cord transporting the up vector between tangents and use station before road to convert travel in metres to the path parameter.",
+    "change": "Change the route in point and trefoil, revisiting the beta twist schedule so the approach and exit roads remain level."
+  },
+  "visual": {
+    "hue": 24.87,
+    "colour": "Orange",
+    "brightness": 60.4,
+    "saturation": 12.9,
+    "palette": [
+      "#a3979d",
+      "#737c95",
+      "#4d5367",
+      "#d9b7a5",
+      "#fbf3d2"
+    ],
+    "motion": 8.926,
+    "place": [
+      0.6818,
+      0.3182
+    ],
+    "path": 258,
+    "near": [
+      "92c",
+      "40d",
+      "12a",
+      "13b",
+      "05a",
+      "84d",
+      "85a",
+      "130b",
+      "95b",
+      "88b"
+    ]
+  },
+  "variant": {
+    "sha256": "a7ae40a3b12ba1e2f8cba8537fb538fef02b6a1885f4288acc8431b81f8ec853",
+    "label": "Straight pass and fixed peak"
+  },
+  "simple": false
+}

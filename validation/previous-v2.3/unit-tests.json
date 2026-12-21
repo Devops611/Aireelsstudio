@@ -1,0 +1,14 @@
+{
+  "release": "2.3.0",
+  "tests_run": 414,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "expected_failures": 0,
+  "unexpected_successes": 0,
+  "elapsed_seconds": 77.323,
+  "source_unchanged_during_run": true,
+  "source_files": 121,
+  "source_snapshot_sha256": "6a4f4c7f8d28a9779226fe0cf559d093610bb737057be0cb95e6874a4724f5ca",
+  "result": "passed"
+}

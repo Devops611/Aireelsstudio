@@ -1,0 +1,87 @@
+{
+  "id": "120d",
+  "number": 360,
+  "style": "Pinched horizon",
+  "title": "A Bed for the Sun",
+  "action": "A drying quilt pulls the dunes into a hollow and the setting sun rolls into its embroidered flower.",
+  "mechanism": "Pin the washing line at two roof poles and carry its sag into the dunes and sky at their own depths. Pass a luminous sphere behind the cloth and let its heat gather in the woven centre.",
+  "risk": "Check that the sun disappears behind the rolled edge and the fringe follows the moving hem.",
+  "poster": 84,
+  "control": "STUDY_CONTROL=1 sags the washing line alone, leaving the sun above an ordinary horizon.",
+  "transfer": "A tired stagehand pulls a theatre curtain down and brings a snowy mountain range with it.",
+  "sha256": "7caabea2c25598bf1c52c9b564814f6cde132ddd7e1e46fbf3866acf3be7cc5f",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Surrealism",
+    "mood": "Dreamlike",
+    "scale": "Landscape",
+    "camera": "Push in",
+    "movement": "Balance",
+    "light": "Sunset",
+    "tags": [
+      "sunset",
+      "quilt",
+      "washing line",
+      "dunes",
+      "desert",
+      "kilim",
+      "fabric",
+      "pinched horizon",
+      "gravity",
+      "embroidery"
+    ],
+    "signature": "The weight of a quilt changes the sky and a sunset comes to rest inside its stitched flower.",
+    "form": "Normalise lateral position by perspective scale before evaluating a pinned V. Multiply its displacement back by depth across all 12 dune crests.",
+    "surface": "Fit folded fabric over the line and start the fringe directly on its hem. Work stepped borders and a flower into the textile coordinates.",
+    "optics": "Bend the sky with the same angular displacement. Keep the light sphere behind the textile and concentrate transmission around its central motif.",
+    "timing": "Let the hem follow the pinned edge by 4.7% of the shot. Begin the roll at 27.1% and the eclipse at 67.8%.",
+    "frame": 99,
+    "check": "The clouds should bend into the same hollow as the cord. A flat skyline means the depth compensation is missing.",
+    "bypass": "Only the washing line sags",
+    "source": "goldensun.hpp Sundown::drop, Sundown::cloth and kilim"
+  },
+  "description": "A red quilt embroidered with a flower hangs between two lantern posts against an orange sunset.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Give Salon the output width and height with a sample scale of two for expose, preserving each study’s material tags when moving geometry between Local frames.",
+    "start": "goldensun.hpp:206",
+    "keep": "Retain the perspective correction in drop and use the same shape and load for the hanging line and the dune crests.",
+    "change": "Redesign kilim and the destination of star together, since Sundown aims at the midpoint of the central cloth."
+  },
+  "visual": {
+    "hue": 19.51,
+    "colour": "Orange",
+    "brightness": 40.7,
+    "saturation": 38.8,
+    "palette": [
+      "#934534",
+      "#462525",
+      "#df9351",
+      "#dd572f",
+      "#f0e788"
+    ],
+    "motion": 2.815,
+    "place": [
+      0.3636,
+      0.3182
+    ],
+    "path": 271,
+    "near": [
+      "119c",
+      "113b",
+      "111d",
+      "113a",
+      "125a",
+      "123d",
+      "123c",
+      "115c",
+      "115a",
+      "124c"
+    ]
+  },
+  "variant": {
+    "sha256": "a3788298e3f193e7d75ae9e4df2ddc6a9d08be0dbb62f40d659bad5ddc6070ec",
+    "label": "Only the washing line sags"
+  },
+  "simple": false
+}

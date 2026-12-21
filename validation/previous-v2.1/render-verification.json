@@ -1,0 +1,35 @@
+{
+  "version": "2.1.0",
+  "database": "sqlite",
+  "rendered_projects": 2,
+  "parallel_render_observed": true,
+  "account_isolation": true,
+  "range_downloads": true,
+  "idempotent_submission": true,
+  "used_credits": 5,
+  "reserved_after_success": 0,
+  "campaign_approval_flow": true,
+  "publishing_draft_only": true,
+  "media": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "30/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "7.942993"
+    }
+  },
+  "seconds": 11.95
+}

@@ -1,0 +1,86 @@
+{
+  "id": "38b",
+  "number": 146,
+  "style": "Clay cane portraiture",
+  "title": "The Other Cheek",
+  "action": "A wire frees a slice of coral clay that folds forward to reveal a snarling tiger on both cut faces.",
+  "mechanism": "Pack warped hexagonal rods inside broad eye, muzzle and stripe canes. Integrate the released slice along its material centreline so the reverse image stays registered while it curls.",
+  "risk": "Look for a swimming pattern on the loose slab and a hard crossing between the wire and the fold.",
+  "poster": 118,
+  "control": "STUDY_CONTROL=1 ends the coloured bundle at the standing block and leaves the freed face plain.",
+  "transfer": "Slice a harbour at night from a rope of blue clay, with lit windows packed through every boat.",
+  "sha256": "ad0884d5a5af2d7801e08e1da3e61f3cc92af6e9a510741a13a2dfeffb27c256",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Tilt",
+    "movement": "Release",
+    "light": "Studio",
+    "tags": [
+      "polymer clay",
+      "millefiori",
+      "canes",
+      "slicing",
+      "wire",
+      "tiger",
+      "portrait",
+      "clay",
+      "craft bench"
+    ],
+    "signature": "A seemingly plain block breaks into two matching portraits as the cut opens.",
+    "form": "Build each feature from smaller nested cross-sections. Pull them along the stock, and send the same section coordinates to both cut faces.",
+    "surface": "Press a wavy hexagonal bundle into each colour. Use the difference between the two nearest core distances to dimple each seam.",
+    "optics": "Catch relief with a high left key. Raise the camera through the curl so the standing and fallen portraits stay legible together.",
+    "timing": "Integrate 164 centreline intervals through the bend. The wire clears at frame 68 and the 46 unit slice reaches the table by 106.",
+    "frame": 118,
+    "check": "Both sets of pupils should mirror across the cut. Check that every seam travels with the clay as the loose face bounces.",
+    "bypass": "Cores stop at the standing block",
+    "source": "canes.hpp Bundle::design and Slice::deform"
+  },
+  "description": "A snarling tiger’s face appears on both a block of red clay and the slice lying beside it.",
+  "entry": {
+    "main": "main.cpp:8",
+    "shared": "Include studio.hpp before the selected take header and pass a frame number to Stage, keeping any cached impression separate from per-frame geometry.",
+    "start": "canes.hpp:245",
+    "keep": "Keep the shared Bundle::sample colour and normal maps in Slice::take and carry their original coordinates through Slice::deform.",
+    "change": "Change the cross-section in Bundle::design and the wire timing in Slice, keeping the two sheet calls for the fixed block and moving flap."
+  },
+  "visual": {
+    "hue": 175.74,
+    "colour": "Teal",
+    "brightness": 31.0,
+    "saturation": 20.7,
+    "palette": [
+      "#265451",
+      "#412726",
+      "#9b4634",
+      "#a48a65",
+      "#6cb49a"
+    ],
+    "motion": 3.297,
+    "place": [
+      0.8636,
+      0.4545
+    ],
+    "path": 128,
+    "near": [
+      "78a",
+      "78d",
+      "99d",
+      "45b",
+      "36c",
+      "59c",
+      "41a",
+      "74c",
+      "77b",
+      "56c"
+    ]
+  },
+  "variant": {
+    "sha256": "073fec819ae37dc1a91502737963648ccb06022f492206d6c68da69a94ba39a8",
+    "label": "Cores stop at the standing block"
+  },
+  "simple": false
+}

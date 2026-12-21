@@ -1,0 +1,84 @@
+{
+  "id": "04d",
+  "number": 37,
+  "style": "Sheared mohair marionettes",
+  "title": "Just a Little Off the Top",
+  "action": "A dog loses his fringe to a mechanical barber and rolls his eyes up to inspect the damage.",
+  "mechanism": "Sweep curly locks and individual filaments from a rounded scalp. Shorten each lock at the travelling comb, release curled clippings under gravity and expose the stubble beneath.",
+  "risk": "The clippers can hide the whole cut. Check the short roots beside the housing and the cable above the right eye as the dog looks up.",
+  "poster": 81,
+  "control": "Set STUDY_CONTROL=1 to replace the layered locks with smooth bundles and hide the stubble.",
+  "transfer": "A shaggy yak comes home through a blizzard and shakes the ice from its coat.",
+  "sha256": "6ad0d764a46c8c2125641fba6dd6425944e5f25b73915a5e8fff85fa3667c850",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Puppetry",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Reveal",
+    "light": "Studio",
+    "tags": [
+      "dog",
+      "mohair",
+      "fur",
+      "barber",
+      "clippers",
+      "haircut",
+      "puppet"
+    ],
+    "signature": "A moving comb exchanges long curling fibre bundles for prickly dots.",
+    "form": "Sweep locks along sampled centrelines and trim the central group as the blade passes.",
+    "surface": "Bind filaments to each curved bundle. Test 605 root positions and retain stubble inside the blade path.",
+    "optics": "Frame symmetrically with soft circular mirror lights behind sharp backlit flyaways.",
+    "timing": "Move the comb over frames 40–67. Let the cable swing towards the arm as the housing lifts clear of the eyes.",
+    "frame": 84,
+    "check": "Inspect the fresh roots beside the comb, the cord over the right brow and the contrast between the bald stripe and uncut locks.",
+    "bypass": "Smooth locks and bare scalp",
+    "source": "barber.hpp lock, coat and clippers"
+  },
+  "description": "A dog in a striped barber’s cape looks up at the shaved patch between its long brown ears.",
+  "entry": {
+    "main": "studio.cpp:15",
+    "shared": "Keep Stage::run and light.hpp for the two raster passes and material shading, including burnish.hpp and crumb.hpp even if you isolate a single scene.",
+    "start": "barber.hpp:95",
+    "keep": "Keep lock for swept bundles and the HAIR material for filaments, with scalp placing the short roots left after the cut.",
+    "change": "Redesign the trimmed strip in coat and the tool in clippers together because both use bladeY from Act to locate the cut."
+  },
+  "visual": {
+    "hue": 26.45,
+    "colour": "Orange",
+    "brightness": 36.9,
+    "saturation": 20.8,
+    "palette": [
+      "#22383f",
+      "#ba8355",
+      "#625949",
+      "#6d3424",
+      "#d5d1b3"
+    ],
+    "motion": 5.109,
+    "place": [
+      0.1364,
+      0.9545
+    ],
+    "path": 318,
+    "near": [
+      "39a",
+      "46c",
+      "04b",
+      "46b",
+      "04a",
+      "133d",
+      "39c",
+      "41a",
+      "03d",
+      "36a"
+    ]
+  },
+  "variant": {
+    "sha256": "f34f362be93db1c435f4219bf29767fbebf3b65d66463cc711d068261b33eb55",
+    "label": "Smooth locks and bare scalp"
+  },
+  "simple": false
+}

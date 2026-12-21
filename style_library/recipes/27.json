@@ -1,0 +1,84 @@
+{
+  "id": "16b",
+  "number": 27,
+  "style": "Moonlit brocade",
+  "title": "The Night the Roof Flew",
+  "action": "A gust parts the canopy above a procession and a stream of fire lanterns rises through the gap.",
+  "mechanism": "Integrate a travelling bend across each width of silk and pin its inner seam until the gust reaches it. Stitch the flowers in fabric coordinates and vary dye, sheen and transmitted moonlight with each fold.",
+  "risk": "The first flying lantern passes close to the left hem. Check its clearance as the moon comes into view.",
+  "poster": 122,
+  "control": "STUDY_CONTROL=1 removes the transmitted moonlight, sheen and pools of lamp light from the moving fabric.",
+  "transfer": "An emergency rescue chute catches the light from a helicopter as it inflates.",
+  "sha256": "b5ed28b24d91134a154d9adf4e51690ca85d84bad8539c5b51a7c14a5600e35a",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Textile",
+    "mood": "Dreamlike",
+    "scale": "Street",
+    "camera": "Tilt",
+    "movement": "Reveal",
+    "light": "Transmitted",
+    "tags": [
+      "silk",
+      "embroidery",
+      "moon",
+      "lanterns",
+      "festival",
+      "canopy",
+      "cloth"
+    ],
+    "signature": "Moonlight catches billowing embroidered hems before floating lanterns fill the gap.",
+    "form": "Integrate folds on two 89 by 579 grids, each 47 units long. Stagger the inner hems in depth as the gust passes.",
+    "surface": "Pin floral motifs and border diamonds in cloth coordinates so their projected spacing changes with each fold.",
+    "optics": "Combine transmitted moonlight with warm local pools from lanterns and tilt from 10 to 55.4 degrees.",
+    "timing": "Ease the opening from 38% to 72%, offsetting local time by 0.012 per length unit to propagate the gust.",
+    "frame": 72,
+    "check": "Trace a gold diamond beside the moon. If it slides over the crest, sample embroidery before bending the cloth.",
+    "bypass": "Silk without transmission or sheen",
+    "source": "festival.h silk and festival.h paint"
+  },
+  "description": "Orange lanterns float across a full moon between folds of red fabric patterned with flowers.",
+  "entry": {
+    "main": "cinema.cpp:6",
+    "shared": "Reuse Raster and Image from canvas.h, keeping ssq and the final rgb call together so supersampling and output dimensions agree.",
+    "start": "festival.h:182",
+    "keep": "Keep the u and z values stored in each cloth Cell before the seam correction so the embroidery follows the folds.",
+    "change": "Restage silk and the flying loop in paint together because the clearance calculation repeats the opening ramp at each lantern’s depth."
+  },
+  "visual": {
+    "hue": 357.02,
+    "colour": "Red",
+    "brightness": 26.3,
+    "saturation": 36.6,
+    "palette": [
+      "#a61f25",
+      "#601921",
+      "#3f4058",
+      "#d68639",
+      "#e5eae8"
+    ],
+    "motion": 8.492,
+    "place": [
+      0.0455,
+      0.7273
+    ],
+    "path": 333,
+    "near": [
+      "10b",
+      "37b",
+      "37d",
+      "53b",
+      "48a",
+      "115b",
+      "47a",
+      "42b",
+      "64d",
+      "47d"
+    ]
+  },
+  "variant": {
+    "sha256": "fae01c099ee270843b1fe06478acd3885a7163cab50da537cb5860b313399374",
+    "label": "Silk without transmission or sheen"
+  },
+  "simple": false
+}

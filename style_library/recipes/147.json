@@ -1,0 +1,86 @@
+{
+  "id": "98b",
+  "number": 147,
+  "style": "Confocal terraces",
+  "title": "The Rabbit’s Assistant",
+  "action": "A violet scan builds a miniature stage, a rabbit magician drops through it and a pair of ears pops out of the hat.",
+  "mechanism": "Clip triangles against a moving oblique focus plane, keeping earlier optical sections as lavender terraces. Sample the current pose for every depth so the performers leave no trails.",
+  "risk": "Coarse sections can blink across the eyes and late trapdoor leaves can clip the coat.",
+  "poster": 54,
+  "control": "STUDY_CONTROL=1 admits every depth continuously and clears the terraced dye response.",
+  "transfer": "Reveal a spindle and its escaping thread by scanning from the back of a mechanical loom.",
+  "sha256": "5997c55076a7cc94714a8e95d982d42ac9fde2a2aca3a11879032a12c087b068",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Reveal",
+    "light": "False colour",
+    "tags": [
+      "confocal microscopy",
+      "optical sections",
+      "fluorescence",
+      "depth scan",
+      "magician",
+      "theatre",
+      "rabbit",
+      "top hat",
+      "trapdoor"
+    ],
+    "signature": "A slanted luminous section finds the inside of objects first and leaves thin fluorescent contours over their moving surfaces.",
+    "form": "Clip the actual scenery and performer triangles against the current plane. Interpolate the normals at each new edge to keep the curved sections continuous.",
+    "surface": "Place narrow dye peaks every 0.073 units in depth and dim earlier sections gradually. Re-evaluate the deformed mesh before every exposure.",
+    "optics": "Use depth plus 0.184 times the lateral coordinate minus 0.17 times height to tilt the section through the folds of a curtain.",
+    "timing": "Advance the optical plane 0.049 units per frame, then 0.008 after frame 92. Open the trap at frame 90 as the sweep clears the stage.",
+    "frame": 54,
+    "check": "The front boards should glow at the cut and the face should retain curved rings. Check section spacing on the ears if the contours vanish.",
+    "bypass": "All depths continuously visible",
+    "source": "confocal.hpp Stack::admit, Stack::expose and hat"
+  },
+  "description": "A grey rabbit in a bow tie holds a top hat and wand between purple stage curtains.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use the Press mesh tools from bench.hpp and pass the frame first to take, preserving the separate Detector pass in baggage.hpp that sums all face crossings.",
+    "start": "confocal.hpp:210",
+    "keep": "Keep Stack::admit clipping positions and normals against the same axial coordinate that expose uses for luminous contours.",
+    "change": "Replace magician and hat before clipping, updating the grip sampled from a frozen pose at frame 92 if the handoff moves."
+  },
+  "visual": {
+    "hue": 265.71,
+    "colour": "Violet",
+    "brightness": 18.5,
+    "saturation": 15.1,
+    "palette": [
+      "#110a19",
+      "#331d41",
+      "#50397b",
+      "#775b5a",
+      "#a380c9"
+    ],
+    "motion": 5.919,
+    "place": [
+      0.6818,
+      0.9545
+    ],
+    "path": 443,
+    "near": [
+      "110d",
+      "128d",
+      "110b",
+      "98d",
+      "18c",
+      "06b",
+      "110c",
+      "108c",
+      "99c",
+      "98a"
+    ]
+  },
+  "variant": {
+    "sha256": "909193b9ae784ea0b8bb3e23c37da611af7fc9d253f4e8a7a7f5f231e74e8d81",
+    "label": "All depths continuously visible"
+  },
+  "simple": false
+}

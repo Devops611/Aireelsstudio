@@ -1,0 +1,86 @@
+{
+  "id": "113c",
+  "number": 157,
+  "style": "Gravity around corners",
+  "title": "Delivery to the upper floor",
+  "action": "The porters lose their grip and a grand piano rounds the bend from a steep street onto the library wall.",
+  "mechanism": "Find a fixed chord along a circular transition and use both endpoints as wheel contacts. The keyboard, hanging tassels and lid respond in this moving frame while the camera stays level.",
+  "risk": "Watch both wheelsets through the tightest bend and check the lid clears the arch in perspective.",
+  "poster": 87,
+  "control": "STUDY_CONTROL=1 keeps the piano upright as its centre takes the bend, exposing the loss of wheel contact.",
+  "transfer": "Carry a tea trolley from a station concourse to a vertical departure platform.",
+  "sha256": "62db98f893030d974b327a58e7e84105d99b8f1b532e08559afdd19fb7abbe60",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Surrealism",
+    "mood": "Kinetic",
+    "scale": "Street",
+    "camera": "Track",
+    "movement": "Turn",
+    "light": "Daylight",
+    "tags": [
+      "piano",
+      "gravity",
+      "curved street",
+      "architecture",
+      "rope",
+      "casters",
+      "grand piano",
+      "city",
+      "porters"
+    ],
+    "signature": "A runaway piano stays planted on both wheelsets as the entire pavement curves skyward.",
+    "form": "Join a slope of −0.309 radians to a vertical wall with a radius of 276. Bisect arc distance until the wheel chord measures 208.",
+    "surface": "Set the façade upright, turn the pavers with the arc and rotate the keyboard, lid prop and tassels with the wheel frame.",
+    "optics": "Track past the inside of the bend with a level horizon. Keep the paving visible through the legs for a continuous contact reference.",
+    "timing": "Break the rope at frame 18, accelerate for 50 frames and coast for 30 before braking. Swing the tassels ahead on arrival.",
+    "frame": 87,
+    "check": "Both wheels should touch the curved paving. A floating axle means the chassis follows a tangent or the chord is too short.",
+    "bypass": "Upright cargo through the turn",
+    "source": "c.hpp Cove::road, Cove::frame and Cove::distance"
+  },
+  "description": "A black grand piano tilts steeply where a tiled street curves up into a wall.",
+  "entry": {
+    "main": "main.cpp:11",
+    "shared": "Reuse Film::expose with a twofold Stage scale because it reads four hits per output pixel, then call soft and finish before emit.",
+    "start": "c.hpp:298",
+    "keep": "Keep frame bisecting distances along road to find the two support points and use course for the pavement.",
+    "change": "Replace piano inside the vehicle transform, matching the axle spacing to the 208-unit chord and adjusting the search bounds in frame if needed."
+  },
+  "visual": {
+    "hue": 28.38,
+    "colour": "Orange",
+    "brightness": 40.1,
+    "saturation": 21.5,
+    "palette": [
+      "#2a2726",
+      "#795339",
+      "#d3945d",
+      "#c1ae8d",
+      "#635d4f"
+    ],
+    "motion": 12.48,
+    "place": [
+      0.1818,
+      0.4545
+    ],
+    "path": 341,
+    "near": [
+      "121b",
+      "113a",
+      "115a",
+      "114d",
+      "119c",
+      "31c",
+      "113b",
+      "118c",
+      "111d",
+      "117a"
+    ]
+  },
+  "variant": {
+    "sha256": "a3cd4789fe12aaec8f4970004e5f18f61f14be6356af0999d29d0c7de63c0609",
+    "label": "Upright cargo through the turn"
+  },
+  "simple": false
+}

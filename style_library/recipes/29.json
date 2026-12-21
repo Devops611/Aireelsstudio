@@ -1,0 +1,84 @@
+{
+  "id": "04c",
+  "number": 29,
+  "style": "Sourdough puppetry",
+  "title": "The Second Rise",
+  "action": "A bread mouse waits for a smaller roll to sprout cinnamon ears before they touch noses.",
+  "mechanism": "Inflate a scored dough surface, pulling the lips of each cut apart as the crust browns. Break the flour into irregular islands and spring the spiral pastry ears open a few frames apart.",
+  "risk": "The flour can read as stone if the fissures get too dark. Watch the little mouse land and the raisin noses meet.",
+  "poster": 120,
+  "control": "Set STUDY_CONTROL=1 to remove the cracked flour, pores and rough surface displacement.",
+  "transfer": "A hot-air balloon inflates inside a baker’s proofing basket.",
+  "sha256": "5dcb2d50ee3e8f258b7ce486f15fc1ca9017601c2a94ca40e989dcdd2065f0ea",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Puppetry",
+    "mood": "Tender",
+    "scale": "Intimate",
+    "camera": "Pull back",
+    "movement": "Growth",
+    "light": "Firelight",
+    "tags": [
+      "bread",
+      "sourdough",
+      "mouse",
+      "cinnamon",
+      "flour",
+      "baking",
+      "pastry"
+    ],
+    "signature": "Flour islands break apart as a bread animal rises.",
+    "form": "Inflate a tapered scored body and attach coiled ears with independent spring recovery.",
+    "surface": "Layer displacement at 4, 12 and 33 times the base coordinates. Carry flour across the shallow side seams and keep the scored crown dark.",
+    "optics": "Set a low amber rim against soft oven flames and keep the contact plane in focus.",
+    "timing": "Start the two ears 14 frames apart. Begin the larger mouse’s first ear at 33 and the smaller one’s at 89. Save frames 115–131 for their shared lean.",
+    "frame": 120,
+    "check": "Check for pale islands separated by toasted seams. Restore fine pores if the surface looks like varnished clay.",
+    "bypass": "Smooth dough without flour or pores",
+    "source": "proof.hpp Rise and ear, crumb.hpp crust"
+  },
+  "description": "Two mice made of crusty bread face each other, each with spiral ears and a shiny brown nose.",
+  "entry": {
+    "main": "studio.cpp:15",
+    "shared": "Keep Stage::run and light.hpp for the two raster passes and material shading, including burnish.hpp and crumb.hpp even if you isolate a single scene.",
+    "start": "proof.hpp:159",
+    "keep": "Pass toasted, flour and cut through the colour field of each DOUGH Vertex so crust receives its three material controls.",
+    "change": "Reshape Rise::point and restage mouse, checking the small.snuggle call in proof because it places the second figure against the first."
+  },
+  "visual": {
+    "hue": 24.39,
+    "colour": "Orange",
+    "brightness": 31.7,
+    "saturation": 39.8,
+    "palette": [
+      "#3d1709",
+      "#965526",
+      "#cc8140",
+      "#622f12",
+      "#c36222"
+    ],
+    "motion": 3.095,
+    "place": [
+      0.0909,
+      0.9545
+    ],
+    "path": 320,
+    "near": [
+      "39a",
+      "36a",
+      "46c",
+      "133d",
+      "46b",
+      "04b",
+      "125a",
+      "04d",
+      "02d",
+      "04a"
+    ]
+  },
+  "variant": {
+    "sha256": "7eb395c0d589ca0a9e8595ba285212cc2a7384babb56db375b604effdad0161f",
+    "label": "Smooth dough without flour or pores"
+  },
+  "simple": false
+}

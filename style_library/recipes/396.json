@@ -1,0 +1,97 @@
+{
+  "id": "32b",
+  "number": 396,
+  "style": "Dutch Golden Age still life",
+  "title": "A Small Extravagance",
+  "action": "A curl of peel tips a spoon against a silver cup and one red drop jumps clear of the rim onto linen.",
+  "mechanism": "Balance the spoon on a salver and clear a dark wedge behind its raised handle. Glaze the reflections in amber and sweep a broken stroke of white from the chasing to the point of impact.",
+  "risk": "Check that the handle touches the cup and the drop clears the rim before it falls.",
+  "poster": 63,
+  "control": "STUDY_CONTROL=1 evaluates the reflected room continuously without the amber bands or loaded white accents.",
+  "transfer": "A watch chain slips across a pewter dish and nudges a candle snuffer.",
+  "sha256": "e2df7bb3bb2d32f37cc34463c476de774685936a6bfbe005cbc431dc7166e112",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Elegant",
+    "scale": "Intimate",
+    "camera": "Locked",
+    "movement": "Balance",
+    "light": "Reflected",
+    "tags": [
+      "Dutch breakfast piece",
+      "ontbijtje",
+      "Dutch still life",
+      "chased silver",
+      "lemon peel",
+      "wine",
+      "impasto",
+      "linen",
+      "spoon",
+      "goblet"
+    ],
+    "signature": "Broad reflected shapes hold still while a little stroke of white passes from one moving surface to another.",
+    "form": "Balance the handle on a raised rim and let the bowl overhang the table. Keep dark fruit clear of the rising diagonal.",
+    "surface": "Glaze warm darks with amber and pale silver. Sweep broken white along the shaft towards the ferrule, catching its reflection on the cup.",
+    "optics": "Look slightly down the table from 173 units high. Return the same divided side window in every curved surface.",
+    "timing": "Meet the raised band at frames 62–63. Rock the cup on alternate edges, damping the 0.48 radian per frame oscillation by 7.4% per frame after 65.",
+    "frame": 63,
+    "check": "The white accents meet at the gold band. Watch the window reflection travel over the falling wine. If it reads as fruit, let the rim transmit a little light before the drop spreads on linen.",
+    "bypass": "Continuous reflections",
+    "source": "rind.hpp Spill::silverware, Spill::coat and Spill::splash"
+  },
+  "classic": {
+    "tradition": "Dutch Golden Age still life",
+    "category": "Painting",
+    "aliases": [
+      "Dutch still life",
+      "Dutch breakfast piece",
+      "ontbijtje"
+    ],
+    "direction": "Arrange perishable and polished things under one window. Let a minute disturbance pass through the reflections while the composition holds still."
+  },
+  "description": "A ribbon of lemon peel curls around a silver spoon beside grapes and a goblet trimmed with gold.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Pass frame numbers to Stage and link the selected lettered .cpp with main.cpp after removing the other switch cases.",
+    "start": "rind.hpp:202",
+    "keep": "Reuse Spill::silverLight inside Spill::coat so window and linen highlights travel across a moving object as its normal turns.",
+    "change": "Change the action in Spill and the props in Spill::build, moving the fixed citrus reflection in silverLight if you move the lemon."
+  },
+  "visual": {
+    "hue": 40.31,
+    "colour": "Gold",
+    "brightness": 23.9,
+    "saturation": 13.3,
+    "palette": [
+      "#1f1a10",
+      "#554c38",
+      "#af9c7c",
+      "#6d5928",
+      "#b18d29"
+    ],
+    "motion": 0.767,
+    "place": [
+      0.4091,
+      0.8636
+    ],
+    "path": 423,
+    "near": [
+      "30b",
+      "25a",
+      "23d",
+      "32d",
+      "20a",
+      "32c",
+      "136c",
+      "34a",
+      "138b",
+      "136b"
+    ]
+  },
+  "variant": {
+    "sha256": "59b49c8994c83d4fbc363d816af97ddf606228212c93f9020727e9ea9ef08bd5",
+    "label": "Continuous reflections"
+  },
+  "simple": false
+}

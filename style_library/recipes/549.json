@@ -1,0 +1,92 @@
+{
+  "id": "138a",
+  "number": 549,
+  "style": "Mechanical pantomime",
+  "title": "Mechanical pantomime",
+  "action": "A dock crane lowers its hook below a duckling, carries it to the edge of the quay and answers its bow.",
+  "mechanism": "A rigid machine notices something by lifting its working end. The elbow leans in and the last small swing at the hook reveals how carefully it has stopped.",
+  "risk": "Check the underside of the passenger through the lift. Follow its arc towards the lens as it clears the hook, then verify the weight reaches the deck.",
+  "poster": 85,
+  "transfer": "Replace the passenger and harbour with another delicate transfer, sizing the support to its new load.",
+  "sha256": "6a2de3c910f000f9df1129c0976b2f2f9eb2aaed432feaa0ae943d726fcc8322",
+  "collection": "Cinematography",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Tender",
+    "scale": "Street",
+    "camera": "Push in",
+    "movement": "Gesture",
+    "light": "Daylight",
+    "tags": [
+      "mechanical pantomime",
+      "crane",
+      "rescue",
+      "duckling",
+      "harbour",
+      "hook",
+      "weight",
+      "swing",
+      "articulated arm",
+      "silent comedy"
+    ],
+    "signature": "A rigid machine notices something by lifting its working end. The elbow leans in and the last small swing at the hook reveals how carefully it has stopped.",
+    "form": "Solve a two-link boom to a moving pulley, rotate the pistons between their pins and give the suspended hook its own small swing. Share one support point with the passenger.",
+    "surface": "Contrast the enamel housing and machined drums with a short downy coat. Keep a bright sky stripe visible on the inside curve of the swinging hook.",
+    "optics": "Use a shallow three-quarter view across the dock to keep the top cable, feet and dark hook readable over bright water.",
+    "timing": "Raise the pulley to acknowledge the swimmer, submerge the hook and let the passenger settle. Traverse only after the lift, then allow time for the hop and answering dip.",
+    "frame": 85,
+    "check": "Check the underside of the passenger through the lift. Follow its arc towards the lens as it clears the hook, then verify the weight reaches the deck.",
+    "bypass": "Constant-speed lift with a rigidly attached load",
+    "source": "main.cpp Lift::machinery, Lift::chick, Lift::wharf and Stage::run"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Preserve the pauses before taking a load, the fixed link lengths and the follow-through on the suspended end.",
+    "change": "Replace the passenger and harbour with another delicate transfer, sizing the support to its new load.",
+    "shared": "studio.hpp projects the moving machinery into both the shadow and camera buffers before lens.hpp resolves the water and skyline.",
+    "start": "main.cpp:6",
+    "main": "main.cpp:204"
+  },
+  "buildSha256": "82b5f89bf90b4fd680eedcd720cee1a9e4c233618770a6f72fcce6a5d8d362c6",
+  "description": "A dock crane lowers its hook below a duckling, carries it to the edge of the quay and answers its bow.",
+  "visual": {
+    "hue": 175.52,
+    "colour": "Teal",
+    "brightness": 66.2,
+    "saturation": 25.5,
+    "palette": [
+      "#82bfb7",
+      "#cfb891",
+      "#334241",
+      "#ca5c2c",
+      "#e8cf4f"
+    ],
+    "motion": 2.355,
+    "place": [
+      0.92,
+      0.16
+    ],
+    "path": 138,
+    "near": [
+      "153d",
+      "126a",
+      "144c",
+      "156a",
+      "148a",
+      "55a",
+      "112b",
+      "63c",
+      "106d",
+      "27b"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "animated machine",
+    "expressive objects",
+    "silent machine acting",
+    "crane animation",
+    "mechanical comedy",
+    "animal rescue"
+  ]
+}

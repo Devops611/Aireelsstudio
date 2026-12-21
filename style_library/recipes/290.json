@@ -1,0 +1,87 @@
+{
+  "id": "118b",
+  "number": 290,
+  "style": "Local slow motion",
+  "title": "What a Stride Contains",
+  "action": "One greyhound completes a lap in the time it takes its rival to clear the sand.",
+  "mechanism": "Integrate a cubic velocity ramp for one lane. Evaluate the spine, limbs, silk streamers and dust on each runner’s own clock while the camera circles the slower animal.",
+  "risk": "The two forepaws need daylight beneath the jaw at the height of the leap.",
+  "poster": 99,
+  "control": "STUDY_CONTROL=1 gives both runners the same ground speed and the stadium shares the slower clock.",
+  "transfer": "A rescue helicopter hovers in a storm while a flock of geese completes an entire migration.",
+  "sha256": "d9631c04441b57ad11a73ff10d9c9f47c3a22b84cf2331867cb6dc4dfa0c0dc5",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Kinetic",
+    "scale": "Street",
+    "camera": "Follow",
+    "movement": "Pursuit",
+    "light": "Sunset",
+    "tags": [
+      "greyhound",
+      "dogs",
+      "running",
+      "race",
+      "lap",
+      "time dilation",
+      "slow motion",
+      "gallop",
+      "arena",
+      "streamers"
+    ],
+    "signature": "A short airborne gesture stays alive while another body completes a much longer journey beneath it.",
+    "form": "Build a spine between moving hips and shoulders. Solve each elbow or stifle from a planted foot and taper the muscle into the joint.",
+    "surface": "Keep the extremities readable with dark and pale coats, opposed collar colours and paired silk streamers driven by local stride phase.",
+    "optics": "Circle with the slower animal. Set the warm colonnade well beyond focus so a runner crossing the far bend becomes a silhouette.",
+    "timing": "Integrate a cubic ramp down to 4.6% speed. Derive both stride and leap from local distance while the inner lap takes 56.6% of the shot.",
+    "frame": 54,
+    "check": "Look beyond the white forepaws. If the dark hound stays beside its rival, release the inner lane from the outer clock.",
+    "bypass": "One speed across both lanes",
+    "source": "stadium.hpp clockAt, Hound::foot and exposeStadium"
+  },
+  "description": "A white greyhound leaps above a black one on a circular track, coloured ribbons trailing from their collars.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Pass Salon a normalised clock and a scale of two for expose, and retain any shutter samples around the scene before the single call to emit.",
+    "start": "stadium.hpp:175",
+    "keep": "Feed clockAt into both the camera track and the lead dog while the second lane keeps running on ordinary time.",
+    "change": "Replace Hound::race in the local track frame, matching the stride in foot to the distance divisor in dog to avoid sliding."
+  },
+  "visual": {
+    "hue": 19.92,
+    "colour": "Orange",
+    "brightness": 38.3,
+    "saturation": 43.1,
+    "palette": [
+      "#b4572e",
+      "#8c5136",
+      "#502c26",
+      "#e47635",
+      "#fbc85a"
+    ],
+    "motion": 13.405,
+    "place": [
+      0.0909,
+      0.5
+    ],
+    "path": 305,
+    "near": [
+      "60c",
+      "19d",
+      "50b",
+      "07c",
+      "43a",
+      "117b",
+      "55a",
+      "51b",
+      "41b",
+      "51c"
+    ]
+  },
+  "variant": {
+    "sha256": "ad635ac2f91d22b04ea388e74ab61aa6a5b48e13dfb4128b78ef625d28f6c4f7",
+    "label": "One speed across both lanes"
+  },
+  "simple": false
+}

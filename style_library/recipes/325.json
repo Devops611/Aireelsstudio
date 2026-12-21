@@ -1,0 +1,87 @@
+{
+  "id": "119c",
+  "number": 325,
+  "style": "Tilting silver rooms",
+  "title": "A Penny for the Best Seat",
+  "action": "A tossed coin tips the room behind a mirror and an armchair sails out onto the rug.",
+  "mechanism": "Pivot a second furnished room about the sill. Split each crossing triangle at the glass to shade both halves under their own lights.",
+  "risk": "Watch the armrests at the crossing for a doubled edge and the feet at the first bounce for sliding.",
+  "poster": 98,
+  "control": "STUDY_CONTROL=1 keeps the room behind the mirror level throughout the coin toss and the flight.",
+  "transfer": "An aquarium tips forward and a tiny submarine rolls onto a workbench.",
+  "sha256": "7efaa957a753321e47753bb1c286df743875fbfd1aa3e613262b8b55684fa95b",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Surrealism",
+    "mood": "Playful",
+    "scale": "Room",
+    "camera": "Pull back",
+    "movement": "Release",
+    "light": "Reflected",
+    "tags": [
+      "mirror",
+      "portal",
+      "armchair",
+      "coin",
+      "upholstery",
+      "velvet",
+      "gravity",
+      "drawing room",
+      "tilting floor",
+      "brass"
+    ],
+    "signature": "A cool reflected room tips up like a ramp and sends its furniture into warm lamplight.",
+    "form": "Pivot a complete room on its sill. Split triangles at z = 0.006 and share the cut vertices between the two lighting passes.",
+    "surface": "Pull velvet into diamond pleats by modulating mesh depth with two crossing cosine waves. Sew a brass stud into each low point.",
+    "optics": "Keep the same 60 to 65 degree lens in both rooms. Run a widening refractive ring from each point of impact.",
+    "timing": "Pitch the far room to 0.736 radians by frame 58. Accelerate the payload down the slope and release it as the floor levels.",
+    "frame": 60,
+    "check": "The blue rug should fill the mirror beneath the chair. If the sill lifts, place the hinge along its bottom edge.",
+    "bypass": "Level floor behind the glass",
+    "source": "parlor.h angle, action and partition"
+  },
+  "description": "A golden armchair floats at an angle in front of a gilt mirror above a patterned rug.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include mirror.h before the selected study to supply Shape and Print, then send the Frame returned by its namespaced render to output.",
+    "start": "parlor.h:341",
+    "keep": "Use partition on a single moving mesh so the two Gloom passes share cut positions and interpolated normals at the glass.",
+    "change": "Swap chair in render and revise the four footprint corners in action so the replacement sits on slope before it crosses the sill."
+  },
+  "visual": {
+    "hue": 20.77,
+    "colour": "Orange",
+    "brightness": 31.2,
+    "saturation": 37.8,
+    "palette": [
+      "#892f22",
+      "#552421",
+      "#c56b28",
+      "#3f4b58",
+      "#f0c049"
+    ],
+    "motion": 8.278,
+    "place": [
+      0.1818,
+      0.5909
+    ],
+    "path": 346,
+    "near": [
+      "117c",
+      "113b",
+      "111d",
+      "118c",
+      "49d",
+      "120d",
+      "115a",
+      "119b",
+      "113c",
+      "113a"
+    ]
+  },
+  "variant": {
+    "sha256": "c73d73136996604fb5f9bd173ac49e81e00125607db916cdb8e56d552057710b",
+    "label": "Level floor behind the glass"
+  },
+  "simple": false
+}

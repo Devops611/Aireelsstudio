@@ -1,0 +1,88 @@
+{
+  "id": "122c",
+  "number": 409,
+  "style": "Recursive floodwater",
+  "title": "How Deep Is a Puddle?",
+  "action": "A yellow boot stamps through a flooded square, two smaller boots answer below it and a returning crest kicks the first boot up.",
+  "mechanism": "Nest circular arcades under three displaced water meshes. Drive each crown from a local sole impact and resolve refraction from the deepest pool upwards.",
+  "risk": "Watch the descending camera for a displaced toe sampling its own dry silhouette.",
+  "poster": 47,
+  "control": "STUDY_CONTROL=1 keeps the first stamp over a shallow tiled bottom and removes both deeper courts and their returning surge.",
+  "transfer": "A diving gannet strikes a wave that reveals successively smaller reefs under its wings.",
+  "sha256": "d57ef1ad7e786e8e445465614d4244caf077c4e8f0a41e0372818559f0a9e890",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Playful",
+    "scale": "Street",
+    "camera": "Overhead",
+    "movement": "Impact",
+    "light": "Underwater",
+    "tags": [
+      "water refraction",
+      "puddle",
+      "recursive architecture",
+      "wellies",
+      "rain boots",
+      "splash",
+      "ripples",
+      "courtyard",
+      "umbrella",
+      "caustics",
+      "arcade"
+    ],
+    "signature": "Each splash clears to show the same boot striking the next square through a sheet of moving water.",
+    "form": "Scale each terrace by 0.613, rotate it 2.702 radians and lower it 2.747 local units. Give each pool its own meniscus.",
+    "surface": "Send elliptical waves from the sole, raise a fluted crown with a round rim and release droplets along short ballistic arcs.",
+    "optics": "Crane over the near toe. Refract deepest first and cap ordinary surface shifts at 0.9% of frame width so the next court stays clear.",
+    "timing": "Start each stamp 24 frames after its parent. Send the upward crests back 12 frames apart, lifting each boot as its crest arrives.",
+    "frame": 47,
+    "check": "Look for three yellow toes at three sizes. Reduce the horizontal displacement if bright tiles run across a submerged toe.",
+    "bypass": "One stamp over shallow tiles",
+    "source": "wellies.hpp monsoon::basin, Foot, Liquid::crown and Liquid::refract"
+  },
+  "description": "A yellow boot splashes above two smaller boots in a circular courtyard with blue and white tiles.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Keep the local stage.hpp with Salon because raster uses gates and openings to control visibility inside nested scenes.",
+    "start": "wellies.hpp:365",
+    "keep": "Use basin for both the solid and water geometry and run Liquid::refract deepest first so each layer bends the finished view below.",
+    "change": "Replace the figure in clothes and update Foot::splash with the new contact point, sharing stamp and recoil with the water."
+  },
+  "visual": {
+    "hue": 190.14,
+    "colour": "Teal",
+    "brightness": 51.7,
+    "saturation": 28.5,
+    "palette": [
+      "#428796",
+      "#475658",
+      "#a4d5d3",
+      "#987a2e",
+      "#f6e039"
+    ],
+    "motion": 19.687,
+    "place": [
+      1.0,
+      0.3636
+    ],
+    "path": 227,
+    "near": [
+      "96c",
+      "93b",
+      "81d",
+      "20d",
+      "125b",
+      "58d",
+      "117a",
+      "70c",
+      "81c",
+      "96a"
+    ]
+  },
+  "variant": {
+    "sha256": "e77fd6bd788a8103791e942ddc7b1b2475823dfa7e6284dd986f924c81b48e05",
+    "label": "One stamp over shallow tiles"
+  },
+  "simple": false
+}

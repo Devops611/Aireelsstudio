@@ -1,0 +1,88 @@
+{
+  "id": "76c",
+  "number": 379,
+  "style": "Segmented armour tailoring",
+  "title": "Off the Ice",
+  "action": "A glove scoops up a spinning puck as a green seam vanishes between the knuckles and reappears around the disc.",
+  "mechanism": "Place three tapered foam pads on each finger over a continuous knitted gusset. Solve the reach at each chord of the puck and draw the welt into the compressed joint from fingertip to wrist.",
+  "risk": "Watch for a floating fingertip at the rim, especially as the palm rolls the puck towards the camera.",
+  "poster": 72,
+  "control": "STUDY_CONTROL=1 pulls a single smooth leather cover along each articulated finger.",
+  "transfer": "Tailor a deep sea suit with ribbed armour around a diver’s knees as they brace against a current.",
+  "sha256": "fb3a340dff9f0ac87d2f5335c0432eb7e79dbb44c798cfc92e2e9cabb3ee1d9f",
+  "collection": "Design",
+  "recipe": {
+    "family": "Textile",
+    "mood": "Kinetic",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Gesture",
+    "light": "Reflected",
+    "tags": [
+      "hockey",
+      "ice rink",
+      "glove",
+      "knuckles",
+      "articulation",
+      "foam",
+      "leather",
+      "padding",
+      "puck",
+      "sportswear",
+      "stitching"
+    ],
+    "signature": "Bone white blocks fan apart to expose dark folds, swallowing a lime welt as the glove closes.",
+    "form": "Find the rim beneath each digit from its offset across a disc of radius 0.49. Hinge three crowned trapezoids above each flexible sleeve.",
+    "surface": "Curve a bright cord along the knitted gusset, then recess it by up to 0.106 units as the finger curls. Stitch each pad independently.",
+    "optics": "Mirror the full mesh beneath the ice. Increase diffusion with distance below the surface and restore fine skate cuts above the blurred reflection.",
+    "timing": "Start each finger two frames after its neighbour. Hide the welt progressively from the tip and uncover it during the wrist roll.",
+    "frame": 73,
+    "check": "The near finger should show three distinct white pads with the green cord hidden. If the covers merge, narrow the bevel at each joint.",
+    "bypass": "Unbroken leather finger covers",
+    "source": "c.hpp FilmC::fingers and FilmC::digit"
+  },
+  "description": "A padded navy and white hockey glove covers a black puck with a lime green stripe on the ice.",
+  "entry": {
+    "main": "film.cpp:25",
+    "shared": "Stage rasterises the mesh built in setup, but take d also needs releaseShutter in film.cpp to sample fractional poses during the turn.",
+    "start": "c.hpp:91",
+    "keep": "Keep digit wrapping core with separate pads so grip can tuck the welt under a block independently of the finger angles.",
+    "change": "Repose the four joint points in fingers and replace rubber, checking that the radius r plus 0.012 exceeds each lateral finger offset."
+  },
+  "visual": {
+    "hue": 208.31,
+    "colour": "Blue",
+    "brightness": 52.8,
+    "saturation": 15.7,
+    "palette": [
+      "#bfd0d3",
+      "#192237",
+      "#7c8694",
+      "#ba2f31",
+      "#712d41"
+    ],
+    "motion": 6.217,
+    "place": [
+      0.8636,
+      0.0909
+    ],
+    "path": 237,
+    "near": [
+      "82d",
+      "10d",
+      "42c",
+      "42a",
+      "10a",
+      "70b",
+      "37a",
+      "75b",
+      "59b",
+      "27b"
+    ]
+  },
+  "variant": {
+    "sha256": "16e59110f5297bb878bc28050d14cafba9b43613506239d562d962ea1142ab0e",
+    "label": "Unbroken leather finger covers"
+  },
+  "simple": false
+}

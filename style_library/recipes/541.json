@@ -1,0 +1,91 @@
+{
+  "id": "136a",
+  "number": 541,
+  "style": "Botanical cyanotype",
+  "title": "Botanical cyanotype",
+  "action": "A fern tip lifts in the light. The fronds blow away and a ripple of rinse water brings a white fern and its pale blue echo out of the paper.",
+  "mechanism": "Bare paper holds the pale branching forms of the specimen inside a brushy field of Prussian blue. A lifted tip leaves two different exposures.",
+  "risk": "At the tips look for pale doubling, then follow the stem to its base. The sharp white base should appear only once.",
+  "poster": 140,
+  "transfer": "Replace the fronds in fern with another branching specimen and move the tip that lifts during exposure.",
+  "sha256": "59e27461702f23e4a7c2125a0f7dc684f100a144cc927e774994ae09ce998e2c",
+  "collection": "Print",
+  "recipe": {
+    "family": "Print",
+    "mood": "Quiet",
+    "scale": "Intimate",
+    "camera": "Overhead",
+    "movement": "Reveal",
+    "light": "Daylight",
+    "tags": [
+      "cyanotype",
+      "photogram",
+      "sun print",
+      "Prussian blue",
+      "fern",
+      "leaves",
+      "contact print",
+      "blueprint",
+      "wash",
+      "botany"
+    ],
+    "signature": "Bare paper holds the pale branching forms of the specimen inside a brushy field of Prussian blue. A lifted tip leaves two different exposures.",
+    "form": "Sweep branches from a bending central stalk. Place cupped pairs of leaves along every rib and lift the tips before the stems leave the sheet.",
+    "surface": "Project two poses into a paper exposure map. Soften the elevated tips, keep the stems sharp and retain a narrow deckle outside the brushed sensitiser.",
+    "optics": "Pass a shallow ridge of water across the paper. Let the local slope shift the view of fine leaves as the light areas clear and the ground deepens.",
+    "timing": "Expose both positions in the first third. Lift the specimen clear by halfway and allow the rinse to reach the last corner just before the end.",
+    "frame": 140,
+    "check": "At the tips look for pale doubling, then follow the stem to its base. The sharp white base should appear only once.",
+    "bypass": "Leave a plain sheet after lifting the specimen",
+    "source": "main.cpp Specimen::fern, LightRecord::exposure and Blue::mount"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Use a real raised specimen, a stationary sheet and a moving rinse that reveals traces of the exposure.",
+    "change": "Replace the fronds in fern with another branching specimen and move the tip that lifts during exposure.",
+    "shared": "The same cupped leaf surfaces supply the physical plant, the moving shadows and both contact exposures.",
+    "start": "main.cpp:5",
+    "main": "main.cpp:166"
+  },
+  "buildSha256": "61d5ed7cd75dded44755a43895a2a8a45d718b1af11686d0b716d45376baa50b",
+  "description": "A fern tip lifts in the light. The fronds blow away and a ripple of rinse water brings a white fern and its pale blue echo out of the paper.",
+  "visual": {
+    "hue": 211.8,
+    "colour": "Blue",
+    "brightness": 37.5,
+    "saturation": 34.3,
+    "palette": [
+      "#074086",
+      "#88a6b9",
+      "#3b474b",
+      "#4371a1",
+      "#d9e1d7"
+    ],
+    "motion": 3.005,
+    "place": [
+      0.92,
+      0.52
+    ],
+    "path": 480,
+    "near": [
+      "132b",
+      "68c",
+      "144d",
+      "129d",
+      "66a",
+      "99c",
+      "74c",
+      "39c",
+      "156c",
+      "142c"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "cyanotype",
+    "blue sun print",
+    "botanical photogram",
+    "blueprint photography",
+    "contact photogram"
+  ]
+}

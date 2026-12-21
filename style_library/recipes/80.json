@@ -1,0 +1,85 @@
+{
+  "id": "19d",
+  "number": 80,
+  "style": "Amber stunt print",
+  "title": "The Short Cut",
+  "action": "A yellow cab ploughs through stacked fruit crates, takes off and lands in a shower of oranges.",
+  "mechanism": "Pan at axle height, holding focus on the cab as the slats and fruit cross it on separate trajectories. Spread the street along the pan, soften debris by its distance from the focal plane and scatter amber sunlight through dust released at impact.",
+  "risk": "The densest burst of timber could hide the instant both axles leave the street.",
+  "poster": 112,
+  "control": "STUDY_CONTROL=1 removes the depth blur, panning smear, airborne dust and light spread from the same collision.",
+  "transfer": "Follow a motorcyclist bursting out of the haze at an open-air concert.",
+  "sha256": "3950ff7c253befd8dd5ffa2e10ca46901374dca345d90fb305fbd9107a6d775d",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Kinetic",
+    "scale": "Street",
+    "camera": "Pan",
+    "movement": "Impact",
+    "light": "Sunset",
+    "tags": [
+      "taxi",
+      "cab",
+      "oranges",
+      "fruit stall",
+      "crates",
+      "stunt",
+      "dust",
+      "slow motion"
+    ],
+    "signature": "A sharp checker stripe cuts through warm dust and tumbling foreground fruit.",
+    "form": "Build the obstacle from loose slats and individual fruit, then resolve their paths against the moving coachwork.",
+    "surface": "Carry a checker band along the yellow body and break up asphalt reflections with patches of wet aggregate.",
+    "optics": "Pan at axle height and shorten the focal parameter from 1.116 to 0.822 as debris approaches the lens.",
+    "timing": "Raise the dust pulse from 36.3–59.6% of the shot and let it disperse while the vehicle clears the wreckage.",
+    "frame": 96,
+    "check": "Compare the soft foreground oranges with the crisp door stripe. Restore depth blur around the vehicle focus plane if both look equally sharp.",
+    "bypass": "No depth blur, pan smear, dust or glow",
+    "source": "cab.hpp Market::solve and draw"
+  },
+  "description": "Oranges and broken wooden slats fly around a yellow taxi with a black and white chequered stripe.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep film.hpp for Frame depth and Buffer filtering, passing integer frame numbers to draw so each scene can derive its own time scale.",
+    "start": "cab.hpp:400",
+    "keep": "Retain Market::solve and render the same particle state into the main Frame and sunMap so airborne objects cast matching shadows.",
+    "change": "Rearrange the stacks in Market and update birth if you change carX because the release calculation repeats the origin and speed constants."
+  },
+  "visual": {
+    "hue": 34.41,
+    "colour": "Orange",
+    "brightness": 32.9,
+    "saturation": 19.6,
+    "palette": [
+      "#393934",
+      "#5d4e3d",
+      "#8c714b",
+      "#965822",
+      "#cd8d1e"
+    ],
+    "motion": 8.318,
+    "place": [
+      0.5909,
+      0.5909
+    ],
+    "path": 209,
+    "near": [
+      "118b",
+      "51b",
+      "50b",
+      "07c",
+      "60c",
+      "19b",
+      "143c",
+      "51c",
+      "56a",
+      "07a"
+    ]
+  },
+  "variant": {
+    "sha256": "a0051715fd92ee5837031b1056932f66560299d9c9c40194fb35b77db8bfe64f",
+    "label": "No depth blur, pan smear, dust or glow"
+  },
+  "simple": false
+}

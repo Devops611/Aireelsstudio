@@ -1,0 +1,87 @@
+{
+  "id": "44d",
+  "number": 328,
+  "style": "Terrazzo fault line",
+  "title": "Delivery Downstairs",
+  "action": "A grocer’s trolley breaks the pavement at a brass divider and all twelve tins tumble down the slabs into the cellar hatch.",
+  "mechanism": "Intersect small convex stones with the top and cut edges of each slab. Resolve rolling and slipping at the trolley gate, the two moving inclines and the cellar floor.",
+  "risk": "Repeated shapes along the edge betray a surface print. The trolley gate must land on the first slab before the tins leave it.",
+  "poster": 96,
+  "control": "STUDY_CONTROL=1 retains the polished terrazzo tops and leaves the exposed edges as plain cement.",
+  "transfer": "Heavy luggage cracks a terrazzo station stair and sends a wave of falling steps down the concourse.",
+  "sha256": "a12ac9f13e893b5da58018eda63249098b2228a1b1e7fd2853e57920ac0b37ad",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Kinetic",
+    "scale": "Street",
+    "camera": "Follow",
+    "movement": "Rupture",
+    "light": "Daylight",
+    "tags": [
+      "terrazzo",
+      "marble chips",
+      "aggregate",
+      "cement",
+      "brass divider",
+      "trolley",
+      "grocery",
+      "tins",
+      "rolling",
+      "cellar"
+    ],
+    "signature": "A bright chip at the edge of a polished slab turns the corner and shows a second cut through the same stone.",
+    "form": "Intersect each casting plane with eleven half spaces per irregular stone. Repeat at spacings of 0.319, 0.164 and 0.084 units.",
+    "surface": "Generate each chip once in slab coordinates. Carry its colour and mineral grain across every section before rotating the entire slab about its brass edge.",
+    "optics": "Frame the wheels and the first seam together. Climb above the chute to follow the cargo while narrow reflections travel along the brass.",
+    "timing": "Pitch the slabs by 0.253 and 0.367 radians. Solve the rolling contacts six times per frame using each moving surface’s velocity.",
+    "frame": 96,
+    "check": "Look under the leading tins for chips continuing onto the vertical edge. If the cut becomes plain pink, intersect the same solids with the front plane.",
+    "bypass": "Plain cement on the broken edges",
+    "source": "terrazzo.hpp Flake::section, stone, Fault and tumble"
+  },
+  "description": "Tins with colourful labels roll from a red trolley down a sloping pavement towards an open cellar.",
+  "entry": {
+    "main": "studio.cpp:17",
+    "shared": "Include lights.hpp before the scene header because it defines Stage::material and the four pawShadow positions that the terrier writes during construction.",
+    "start": "terrazzo.hpp:388",
+    "keep": "Keep the same seeded Flake for each intersected slab face in stone so Flake::section exposes matching cuts around a corner.",
+    "change": "Rebuild the moving edges in Fault and the releases in tumble, preserving subframe sampling because Tin::contact needs both previous and current positions."
+  },
+  "visual": {
+    "hue": 20.89,
+    "colour": "Orange",
+    "brightness": 38.4,
+    "saturation": 26.5,
+    "palette": [
+      "#4f2a1c",
+      "#b29a84",
+      "#a15234",
+      "#154038",
+      "#bda95c"
+    ],
+    "motion": 17.195,
+    "place": [
+      0.2727,
+      0.6364
+    ],
+    "path": 368,
+    "near": [
+      "11c",
+      "56a",
+      "76a",
+      "11b",
+      "62d",
+      "05c",
+      "01a",
+      "56b",
+      "73c",
+      "59a"
+    ]
+  },
+  "variant": {
+    "sha256": "55d0aa426487c59f101deeacaab75138347f06ba8dcc653c669a1d32127334de",
+    "label": "Plain cement on the broken edges"
+  },
+  "simple": false
+}

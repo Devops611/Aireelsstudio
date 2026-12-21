@@ -1,0 +1,87 @@
+{
+  "id": "78b",
+  "number": 428,
+  "style": "Radial breakfast layout",
+  "title": "Six O’Cluck",
+  "action": "A waiter wedges a short table leg and sends the bacon sliding into the one empty hour.",
+  "mechanism": "Register eleven iron plates at equal angles around a red tabletop. Give their yolks a delayed wobble and integrate the sliding rasher against friction as the wedge levels the table.",
+  "risk": "Watch the glossy yolks at the top of the camera move. Excess sway takes them outside the whites.",
+  "poster": 89,
+  "control": "STUDY_CONTROL=1 staggers the plate radii and angles under the same impulse.",
+  "transfer": "Arrange a florist’s buckets around a fountain and let one flower drift into the open place.",
+  "sha256": "a1dc6d4c11288fac6b78caa06a34fd1cd34a2f34726d9368e9d31410fbfcd754",
+  "collection": "Design",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Playful",
+    "scale": "Room",
+    "camera": "Overhead",
+    "movement": "Balance",
+    "light": "Studio",
+    "tags": [
+      "breakfast",
+      "fried egg",
+      "bacon",
+      "clock",
+      "radial layout",
+      "food styling",
+      "symmetry",
+      "diner",
+      "overhead",
+      "table"
+    ],
+    "signature": "At table height, the repeated shapes hide a circle. As the camera settles directly above them, one moving piece slips into its only gap.",
+    "form": "Space 134 mm plates at thirty-degree intervals on a 274 mm radius. Keep one empty interval aligned with the short leg.",
+    "surface": "Ruffle each egg white with five angular frequencies. Expose the browned rim beneath the bubbles and reflect a long softbox across the yolk.",
+    "optics": "Start beside the chock and crane overhead between frames 21 and 68. Let the red table isolate the black plates.",
+    "timing": "Delay each yolk by 0.475 frames around the ring. Integrate the sliding strip five times per frame and arrest it at 274 mm.",
+    "frame": 89,
+    "check": "The bacon should fit the sixth hour without covering a plate. Compare the staggered control to check how strongly the missing interval reads.",
+    "bypass": "Staggered plate radii and angles",
+    "source": "b.hpp Clock, plate and bacon"
+  },
+  "description": "A knife and fork form clock hands encircled by eleven fried eggs and a rasher of bacon.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Stage with frame numbers from 0 to 143 and include kitchen.hpp explicitly when isolating b, c or d, since a.hpp currently supplies kitchen::Set for all four.",
+    "start": "b.hpp:109",
+    "keep": "Preserve the Local transform in table and the delay by index in Clock::wobble so plates tilt together while their contents lag in sequence.",
+    "change": "Replace plate and bacon in table, leaving index zero free on the short leg axis for the item sliding along positive Z."
+  },
+  "visual": {
+    "hue": 13.04,
+    "colour": "Red",
+    "brightness": 35.4,
+    "saturation": 32.6,
+    "palette": [
+      "#256168",
+      "#d74b2a",
+      "#253336",
+      "#ebcd96",
+      "#85432f"
+    ],
+    "motion": 3.601,
+    "place": [
+      0.1364,
+      0.8182
+    ],
+    "path": 406,
+    "near": [
+      "70a",
+      "109c",
+      "68d",
+      "78a",
+      "74b",
+      "41a",
+      "79c",
+      "66d",
+      "67a",
+      "151b"
+    ]
+  },
+  "variant": {
+    "sha256": "4d794743f250f6112b1e6dac265e69b544c25ba813a40a07340da2de23bcd830",
+    "label": "Staggered plate radii and angles"
+  },
+  "simple": true
+}

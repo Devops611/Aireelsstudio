@@ -1,0 +1,88 @@
+{
+  "id": "38d",
+  "number": 160,
+  "style": "Elastic mould over plaster",
+  "title": "A Second Opinion",
+  "action": "Two blue gloves peel a yellow mould from a startled comedian and hold up its equally startled inverse.",
+  "mechanism": "Build plaster relief and its rubber jacket from the same height field. Roll the free lip around a moving semicircle, invert the relief and pull apart the two corner grips.",
+  "risk": "Watch for the nose breaking through the rolling edge and for fingers leaving the stretched corners.",
+  "poster": 132,
+  "control": "STUDY_CONTROL=1 smooths the imprint only on the turned inner surface.",
+  "transfer": "Peel a giant rubber mould off a Gothic rose window to reveal its inverted tracery.",
+  "sha256": "40daa2b7070c3f362bbafedab0e2f0508cb653c9c7be4562daa43188bad032ce",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Pull back",
+    "movement": "Reveal",
+    "light": "Studio",
+    "tags": [
+      "elastic mould inversion",
+      "latex",
+      "plaster",
+      "mould",
+      "negative",
+      "peeling",
+      "gloves",
+      "comedian",
+      "rubber",
+      "face",
+      "casting"
+    ],
+    "signature": "A soft jacket turns inside out and carries away the expression of its rigid original.",
+    "form": "Use the cast height field twice. Keep the attached skin 1.2 units above the cast and recess the released face by 70% of the relief.",
+    "surface": "Keep the warm rubber grain in sheet coordinates. Darken recessed details selectively so brow, pupil and mouth impressions read through the fold.",
+    "optics": "Light the rolling edge from above left. Pull back as the two faces separate and hold focus between the surfaces.",
+    "timing": "Map free length around a semicircle of radius 21. Move down the reverse side after half a turn and derive each pinch from the same corner.",
+    "frame": 132,
+    "check": "Compare the upside-down moustache and eyes with the plaster. If the nose punctures the roll, constrain its front depth against the current cast height.",
+    "bypass": "Smooth rubber inside the peeled sheet",
+    "source": "rubber.hpp Negative::membrane and Negative::hand, clown.hpp Comic::model"
+  },
+  "description": "Blue gloves hold a yellow face mould beside a wide-eyed man with a curled moustache and red nose.",
+  "entry": {
+    "main": "main.cpp:8",
+    "shared": "Include studio.hpp before the selected take header and pass a frame number to Stage, keeping any cached impression separate from per-frame geometry.",
+    "start": "rubber.hpp:145",
+    "keep": "Reuse Negative::membrane to wrap free length round the fold and sample it in Negative::hand so the fingers stay attached.",
+    "change": "Redraw Comic::model for both the sculpture and its reversed impression, keeping the relief in the first component for membrane."
+  },
+  "visual": {
+    "hue": 33.73,
+    "colour": "Orange",
+    "brightness": 24.9,
+    "saturation": 25.9,
+    "palette": [
+      "#421a37",
+      "#743234",
+      "#b87a23",
+      "#666f6a",
+      "#104c8e"
+    ],
+    "motion": 4.502,
+    "place": [
+      0.1364,
+      0.8636
+    ],
+    "path": 410,
+    "near": [
+      "38c",
+      "47b",
+      "74b",
+      "49b",
+      "116a",
+      "16c",
+      "08b",
+      "04d",
+      "14c",
+      "20b"
+    ]
+  },
+  "variant": {
+    "sha256": "53a36095e24a8ed834d266fe69128ce97b1990d7716180e932d22552e122f1ac",
+    "label": "Smooth rubber inside the peeled sheet"
+  },
+  "simple": false
+}

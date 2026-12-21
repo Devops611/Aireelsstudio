@@ -1,0 +1,236 @@
+{
+  "version": "2.2.0",
+  "release_date_dhaka": "2026-12-14",
+  "release_kind": "Custom Duration Video Studio — runnable private pilot",
+  "base_release": {
+    "version": "2.1.0",
+    "archive_sha256": "3dd3941534b1bc2e2a2ba61075c41dc96a8f4d8fa3cfda8e534b4a02e5097b32"
+  },
+  "policy": {
+    "minimum_explicit_seconds": 1,
+    "maximum_seconds": 240,
+    "fps": 30,
+    "maximum_frames": 7200,
+    "script_characters": 12000,
+    "scene_characters": 300,
+    "scene_count": 40,
+    "legacy_auto_timing_capped": true,
+    "speech_trimmed_to_fit": false
+  },
+  "automated_tests": {
+    "tests": 370,
+    "passed": true,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "seconds": 72.992
+  },
+  "real_media_acceptance": {
+    "release": "2.2.0",
+    "result": "passed",
+    "database": "sqlite",
+    "pipeline": "real HTTP → durable queue → offline speech → FFmpeg → authenticated download",
+    "external_provider_calls": 0,
+    "live_charges": 0,
+    "real_social_posts": 0,
+    "maximum_supported_video_seconds": 240,
+    "outputs": [
+      {
+        "requested_seconds": 17,
+        "scene_count": 1,
+        "credit_cost": 1,
+        "complete_script_and_captions": true,
+        "timing": {
+          "duration": 17.0,
+          "actual_frames": 510,
+          "fps": 30,
+          "narration_seconds": 7.72525,
+          "timing_mode": "target",
+          "container_duration": 17.0
+        },
+        "media": {
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "width": 1080,
+          "height": 1920,
+          "fps": "30/1",
+          "video_frames": 510,
+          "video_packets": 510,
+          "video_duration": 17.0,
+          "container_duration": 17.0,
+          "audio_duration": 17.0,
+          "audio_channels": 2,
+          "audio_sample_rate": 48000,
+          "keyframe_count": 9,
+          "max_keyframe_gap_seconds": 2.0,
+          "bytes": 2740272,
+          "sha256": "57c7b1762244e14fc2e6e67dca80b7b21ccf5f6236d4cf29789a49eb944f52ce"
+        }
+      },
+      {
+        "requested_seconds": 240,
+        "scene_count": 10,
+        "credit_cost": 10,
+        "complete_script_and_captions": true,
+        "timing": {
+          "duration": 240.0,
+          "actual_frames": 7200,
+          "fps": 30,
+          "narration_seconds": 146.40025,
+          "timing_mode": "target",
+          "container_duration": 240.0
+        },
+        "media": {
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "width": 1080,
+          "height": 1920,
+          "fps": "30/1",
+          "video_frames": 7200,
+          "video_packets": 7200,
+          "video_duration": 240.0,
+          "container_duration": 240.0,
+          "audio_duration": 240.0,
+          "audio_channels": 2,
+          "audio_sample_rate": 48000,
+          "keyframe_count": 124,
+          "max_keyframe_gap_seconds": 2.0,
+          "bytes": 45270788,
+          "sha256": "802367b3e76ad0227b69065b326a7d37309e6fff1b790ff555948dd7102a6d16"
+        }
+      }
+    ],
+    "unfit_narration": {
+      "status": "failed",
+      "message": "The complete narration and scene minimums need at least 8 seconds, but the selected duration is 1 seconds. Choose at least 8 seconds (maximum 240), or shorten the script or reduce scene minimums. No narration was cut. Reserved credits released.",
+      "output_video_created": false,
+      "credits_captured": 0
+    },
+    "credits": {
+      "captured": 11,
+      "reserved_after_completion": 0
+    },
+    "elapsed_seconds": 183.12
+  },
+  "interface": {
+    "production_javascript_executed_in_node_dom_double": true,
+    "contract_groups": 8,
+    "real_http_routes_and_workspace_permissions": true,
+    "custom_creator_alias_checked": true,
+    "rendered_browser_test": false
+  },
+  "long_scene_layout": {
+    "scope": "Real FFmpeg glyph pixels in deployed fonts; no audio or duration changes",
+    "passed": true,
+    "checks": [
+      {
+        "case": "long_scene",
+        "zoom": false,
+        "font_size": 46,
+        "bounds": [
+          216,
+          497,
+          858,
+          1182
+        ]
+      },
+      {
+        "case": "long_scene",
+        "zoom": true,
+        "font_size": 46,
+        "bounds": [
+          179,
+          443,
+          899,
+          1210
+        ]
+      },
+      {
+        "case": "wide_token",
+        "zoom": false,
+        "font_size": 36,
+        "bounds": [
+          149,
+          502,
+          929,
+          1177
+        ]
+      },
+      {
+        "case": "wide_token",
+        "zoom": true,
+        "font_size": 36,
+        "bounds": [
+          104,
+          448,
+          978,
+          1204
+        ]
+      },
+      {
+        "case": "wide_symbols",
+        "zoom": false,
+        "font_size": 36,
+        "bounds": [
+          180,
+          498,
+          898,
+          1181
+        ]
+      },
+      {
+        "case": "wide_symbols",
+        "zoom": true,
+        "font_size": 36,
+        "bounds": [
+          139,
+          444,
+          944,
+          1208
+        ]
+      },
+      {
+        "case": "bengali",
+        "zoom": false,
+        "font_size": 40,
+        "bounds": [
+          316,
+          479,
+          762,
+          1198
+        ]
+      },
+      {
+        "case": "bengali",
+        "zoom": true,
+        "font_size": 40,
+        "bounds": [
+          292,
+          422,
+          791,
+          1228
+        ]
+      }
+    ]
+  },
+  "schema_changes": false,
+  "historical_evidence": {
+    "v2.1": "validation/previous-v2.1/",
+    "v2.0": "validation/previous-v2.0/",
+    "postgresql_migration_rerun_for_v2.2": false
+  },
+  "limits": {
+    "cloud_deployed": false,
+    "live_social_accounts_tested": false,
+    "native_hyperframes_execution": false,
+    "online_ai_or_tts_live_tested": false,
+    "bengali_voice_live_tested": false
+  },
+  "notes": [
+    "The real acceptance demos use offline English narration and procedural visuals.",
+    "All original narration words were compared with the exported SRT.",
+    "Chosen durations can include visual holds after complete speech; the 240-second demo contains 146.40025 seconds of measured narration.",
+    "Facebook Page Reels retains its provider-specific 3–90-second check; no provider limit was raised to match studio capacity.",
+    "All media, refunds and measurements reported here come from the final renderer with the corrected scene text layout."
+  ]
+}

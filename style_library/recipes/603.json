@@ -1,0 +1,96 @@
+{
+  "id": "151c",
+  "number": 603,
+  "style": "Grey clay render",
+  "title": "Grey clay render",
+  "action": "A chameleon swivels its eyes, reels in a fly and takes a careful step along its twig.",
+  "mechanism": "One matte grey material covers every part of the sculpture. Soft light rakes across the relief and drops into the openings between the toes, eyelids and individual scales.",
+  "risk": "Step from frame 49 to 68. The tongue must emerge from inside the open jaws and stay connected on the return. Watch for scales slipping over the shoulder as the foreleg lifts.",
+  "poster": 56,
+  "transfer": "Replace the anatomy in Lizard::model and use its joint positions to drive the skin, contact points and action together.",
+  "sha256": "9e4abe2a419e727067adda8428f710ee294fa31f3297521cd560c1fbbd5c1ec8",
+  "collection": "Sculpture",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Quiet",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Gesture",
+    "light": "Studio",
+    "tags": [
+      "clay render",
+      "grey clay",
+      "sculpting",
+      "material override",
+      "ambient occlusion",
+      "digital sculpture",
+      "chameleon",
+      "reptile",
+      "turntable",
+      "untextured model"
+    ],
+    "signature": "One matte grey material covers every part of the sculpture. Soft light rakes across the relief and drops into the openings between the toes, eyelids and individual scales.",
+    "form": "Loft sections through the torso and jaws, displace the skin into pebbled scales and turn the lid folds around each eye. Sweep opposing groups of toes over the branch.",
+    "surface": "Recompute normals from the displaced mesh. Use nearby geometry to darken creases and leave a broad highlight on convex forms so the relief carries the detail.",
+    "optics": "Set a large key above the shoulder and widen its penumbra with distance from the blocker. Orbit from profile towards the face after the catch, keeping the tail coil open.",
+    "timing": "Let both eyes find the fly before the jaw opens. Extend the tongue in seven frames, draw it back more slowly and follow the swallow with a single step.",
+    "frame": 56,
+    "check": "Step from frame 49 to 68. The tongue must emerge from inside the open jaws and stay connected on the return. Watch for scales slipping over the shoulder as the foreleg lifts.",
+    "bypass": "Smooth coloured primitives with painted details",
+    "source": "main.cpp Lizard::model, Lizard::prey and Lizard::grip, carve.hpp Carve::hide and studio.hpp Studio::develop"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep all surfaces on the same matte shader and build the identifying marks as physical relief.",
+    "change": "Replace the anatomy in Lizard::model and use its joint positions to drive the skin, contact points and action together.",
+    "shared": "carve.hpp lofts the skin and sweeps tapered muscles while studio.hpp combines light-space shadows and local ambient occlusion.",
+    "start": "main.cpp:224",
+    "main": "main.cpp:229"
+  },
+  "buildSha256": "cd21ca8e1557becec2b2e08a212cc440e2f7bbc947e0a7afa643402c1ed4b11d",
+  "description": "A chameleon swivels its eyes, reels in a fly and takes a careful step along its twig.",
+  "visual": {
+    "hue": 366.14,
+    "colour": "Neutral",
+    "brightness": 25.6,
+    "saturation": 3.0,
+    "palette": [
+      "#202529",
+      "#31363a",
+      "#5a5c5c",
+      "#868784",
+      "#b8b9b4"
+    ],
+    "motion": 0.996,
+    "place": [
+      0.64,
+      0.92
+    ],
+    "path": 465,
+    "near": [
+      "05b",
+      "129a",
+      "129b",
+      "14c",
+      "126b",
+      "150d",
+      "153c",
+      "08b",
+      "153a",
+      "154a"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "clay render",
+    "clay pass",
+    "clay shader",
+    "monochrome CGI",
+    "gray clay render",
+    "matte grey",
+    "sculptor's clay",
+    "3D sculpt",
+    "ambient occlusion render",
+    "untextured clay"
+  ]
+}

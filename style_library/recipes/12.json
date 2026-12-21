@@ -1,0 +1,84 @@
+{
+  "id": "12a",
+  "number": 12,
+  "style": "Glacial backlight",
+  "title": "Through the Col",
+  "action": "We skim an ice ridge, fly into a gust of spindrift and clear the summit just as the sun breaks past its shoulder.",
+  "mechanism": "Sweep sunlight along a scoured height field in metres, letting slope and exposure decide which ledges hold snow. Integrate light through three moving cloud layers right up to each visible rock, then spread its image along its projected path during the shutter interval.",
+  "risk": "The near ridge could lose its surface as it slips below the lens around frame 58.",
+  "poster": 96,
+  "control": "STUDY_CONTROL=1 replaces the moving volumes with uniform haze and removes direct glare.",
+  "transfer": "Follow a whistle through the steam above a shunting yard at dawn.",
+  "sha256": "a87a6ca058120f04ce87fd13aa7a105b6890bb2adf394f3aedbfd29ed2b51792",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Atmosphere",
+    "mood": "Awe",
+    "scale": "Landscape",
+    "camera": "Fly through",
+    "movement": "Reveal",
+    "light": "Backlit",
+    "tags": [
+      "mountains",
+      "spindrift",
+      "snow",
+      "clouds",
+      "alpine",
+      "sunrise",
+      "parallax"
+    ],
+    "signature": "A passing veil of snow clears to expose a backlit saddle.",
+    "form": "Fly across a height field with a near ridge crossing the distant peak at a much higher angular speed.",
+    "surface": "Hold snow on ledges selected by slope. Advect a ragged low-density layer with the spindrift to glimpse the summit through it, then integrate the air up to each visible rock.",
+    "optics": "Set focal length to 0.928 image widths and gate the solar halo by terrain visibility.",
+    "timing": "Ramp the near plume from 1.9% to 13.5% and add 24 units of climb between 36% and 82%.",
+    "frame": 24,
+    "check": "Look for a faint summit above the passing foreground. Reduce plume density if the whole ridge disappears.",
+    "bypass": "Uniform haze without solar glare",
+    "source": "divide.hpp Divide::wind and Divide::solar"
+  },
+  "description": "The low sun shines through a gap between jagged mountain peaks streaked with snow.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Call initNoise before constructing the Study and reuse it across draw calls, including solid.hpp for the three scenes that use Solid.",
+    "start": "divide.hpp:111",
+    "keep": "Keep wind and solar reading the same height map so fog columns and the visible fraction of the sun respond to the new skyline.",
+    "change": "Reframe the crossing in camera or rebuild range, keeping the flight inside zs because draw searches forward for the first row beyond the eye."
+  },
+  "visual": {
+    "hue": 23.65,
+    "colour": "Orange",
+    "brightness": 48.7,
+    "saturation": 11.6,
+    "palette": [
+      "#606d85",
+      "#baa298",
+      "#3e424e",
+      "#807273",
+      "#e0d0bb"
+    ],
+    "motion": 5.109,
+    "place": [
+      0.6364,
+      0.2273
+    ],
+    "path": 91,
+    "near": [
+      "83a",
+      "30d",
+      "19a",
+      "115c",
+      "83b",
+      "120c",
+      "83d",
+      "92c",
+      "151a",
+      "96d"
+    ]
+  },
+  "variant": {
+    "sha256": "555ebeb7ce103e0c2c7e6915caae215624408de08e514bcbbd6505c66a2ee5b2",
+    "label": "Uniform haze without solar glare"
+  },
+  "simple": true
+}

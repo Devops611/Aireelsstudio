@@ -1,0 +1,86 @@
+{
+  "id": "94d",
+  "number": 471,
+  "style": "A fire crosses a grass sea",
+  "title": "The Eye of the Moor",
+  "action": "Wind drives flame downhill until the two arms meet and leave a ring around a silver pool.",
+  "mechanism": "Spread ignition across a fuel grid around the wet bank and integrate the turbulent heat from both the lens and reflected rays. Cool each charred blade on a separate clock.",
+  "risk": "Watch for the far bank going dark before both arms meet or fire appearing on wet ground.",
+  "poster": 106,
+  "control": "STUDY_CONTROL=1 drops the cooling term behind each flame and leaves cold char.",
+  "transfer": "Shut off a furnace to trace where molten glass has passed along a complicated mould.",
+  "sha256": "dfb15e278f4dfd253a6af41bf5a40160bc5ca9eb1c3a0f4d75f7091ac02c572d",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Tense",
+    "scale": "Landscape",
+    "camera": "Orbit",
+    "movement": "Flow",
+    "light": "Firelight",
+    "tags": [
+      "wildfire",
+      "grassland",
+      "embers",
+      "fuel",
+      "volumetric fire",
+      "night",
+      "reflection",
+      "heat",
+      "grass fire"
+    ],
+    "signature": "An obstacle holds a thin outline of flame after a much wider front has swept through glowing grass.",
+    "form": "Route arrival through eight neighbours on a 0.046 unit grid. Make cost depend on wind and fuel, and exclude the obstacle.",
+    "surface": "Shorten each blade as the flame passes. Leave the hottest flecks on the stubble and soften the surrounding smoke as the coals cool.",
+    "optics": "March up to 34 steps through rising turbulence. March again from the water along a perturbed reflection ray so opposite tongues break into ladders.",
+    "timing": "Give open ground 0.074 to 0.15 of the shot to burn. Add roughly half the shot on the rim so the first bank survives contact.",
+    "frame": 110,
+    "check": "Look for a full ring and red flecks between it and the foreground. If the gap goes black, extend the independent cooling term.",
+    "bypass": "Instantly cold ash",
+    "source": "d.hpp Field::ignite and Wildfire::volume"
+  },
+  "description": "A ring of orange flames surrounds a rippling silver pool on blackened ground.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include lens.hpp and call the selected shoot with both normalised time and frame number, rebuilding the static Lake in take a if output dimensions change.",
+    "start": "d.hpp:25",
+    "keep": "Keep Field::ignite feeding Wildfire::volume for both direct and reflected rays so flame height and cooling agree across the shoreline.",
+    "change": "Reshape rim and move the ignition seeds in Field, rebuilding the static field in D::shoot because the constructor caches arrival times."
+  },
+  "visual": {
+    "hue": 10.1,
+    "colour": "Red",
+    "brightness": 21.7,
+    "saturation": 20.9,
+    "palette": [
+      "#150e15",
+      "#6e2729",
+      "#e75a32",
+      "#4d586c",
+      "#fbd66b"
+    ],
+    "motion": 3.103,
+    "place": [
+      0.6364,
+      0.5455
+    ],
+    "path": 214,
+    "near": [
+      "85d",
+      "92a",
+      "94c",
+      "17d",
+      "84c",
+      "86a",
+      "95c",
+      "16c",
+      "05a",
+      "125c"
+    ]
+  },
+  "variant": {
+    "sha256": "da2243d6c701dc4669d1d0e90bd029357fd10df1b179d59479a84e0295647d1a",
+    "label": "Instantly cold ash"
+  },
+  "simple": false
+}

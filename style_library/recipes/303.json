@@ -1,0 +1,86 @@
+{
+  "id": "88d",
+  "number": 303,
+  "style": "The icicle beneath the ice",
+  "title": "A Finger of Winter",
+  "action": "A tube of ice descends to a tilted stone and frost flows over the arm of a sea star.",
+  "mechanism": "Accumulate front and rear intersections for two irregular tube walls and subtract the core before integrating scattering. Spread a second mesh along the local height field on contact.",
+  "risk": "Check the open mouth against the ice ceiling and the leading edge where the star curls its arm.",
+  "poster": 122,
+  "control": "STUDY_CONTROL=1 counts the clear core as additional wall thickness.",
+  "transfer": "See through a hollow glass trunk into a forest fire.",
+  "sha256": "ee28d82dd79dc9e12bad2249246c471fd2e65602aa6ffa7015808cbb8e9a42a8",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Eerie",
+    "scale": "Intimate",
+    "camera": "Tilt",
+    "movement": "Growth",
+    "light": "Underwater",
+    "tags": [
+      "brinicle",
+      "sea ice",
+      "starfish",
+      "sea star",
+      "transmission",
+      "hollow shell",
+      "ice tube",
+      "underwater",
+      "polar"
+    ],
+    "signature": "The pale lip stays bright while the seafloor shows through an almost transparent shaft.",
+    "form": "Sweep two correlated noisy surfaces with 84 points around each ring. Thin the walls from 0.038 to 0.017 units near the growing tip.",
+    "surface": "Keep a shared radial disturbance on both walls. Vary the inner offset independently and roughen the open edge along the growth axis.",
+    "optics": "Subtract the inner chord from the outer chord before applying exponential attenuation with coefficient 5.17. Clamp both distances to the visible foreground.",
+    "timing": "End the downward sweep near frame 85. Start the radial growth there and sample the same bed height for the crust and its spreading branches.",
+    "frame": 59,
+    "check": "Look for the blue central channel between two white rails. A solid shaft usually means the inner intersections were lost.",
+    "bypass": "Ice filling the core",
+    "source": "brine.hpp finger and brine.hpp lace"
+  },
+  "description": "Feathery frost spreads from a tube of ice across a rock beside an orange starfish.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include lens.hpp for Stage and its scene.hpp dependencies, call initNoise once and pass an integer frame to the chosen namespace’s take.",
+    "start": "brine.hpp:192",
+    "keep": "Keep both wall passes in finger and composite their measured thickness over the resolved image so the background remains visible through the shaft.",
+    "change": "Redraw core and retime lace, keeping the endpoint at the bed where the branches sample the higher of slate and sea."
+  },
+  "visual": {
+    "hue": 199.1,
+    "colour": "Blue",
+    "brightness": 28.7,
+    "saturation": 14.2,
+    "palette": [
+      "#1d323f",
+      "#455050",
+      "#6891a2",
+      "#84bcce",
+      "#d69143"
+    ],
+    "motion": 3.016,
+    "place": [
+      1.0,
+      0.8182
+    ],
+    "path": 488,
+    "near": [
+      "74d",
+      "81a",
+      "94b",
+      "110a",
+      "19c",
+      "17c",
+      "109d",
+      "90b",
+      "96b",
+      "108b"
+    ]
+  },
+  "variant": {
+    "sha256": "a476841ceb05edfb6ece9b797150ad9486d055300a31cbf840a38f1f252456aa",
+    "label": "Ice filling the core"
+  },
+  "simple": false
+}

@@ -1,0 +1,97 @@
+{
+  "id": "30c",
+  "number": 347,
+  "style": "Rococo",
+  "title": "A High Note",
+  "action": "A violinist hooks a runaway score on the tip of her bow, then steals a glance to the side.",
+  "mechanism": "Let a shell scroll recur in the sweep of an arm and a folding sheet. Break the pearl highlights on silk into forked strokes and carry them up into the powdered trees.",
+  "risk": "Check the last turn of the page against the bow tip and the pale hair against the canopy.",
+  "poster": 123,
+  "control": "STUDY_CONTROL=1 gives the folds and foliage ordinary diffuse and satin shading.",
+  "transfer": "A porcelain maker tries to balance three teacups on a garden swing.",
+  "sha256": "d37c4503a7f238d048eb0117b70715850c2058d052ff1c74a7264a3c4f126543",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Follow",
+    "movement": "Flight",
+    "light": "Daylight",
+    "tags": [
+      "French Rococo",
+      "rocaille",
+      "fête galante",
+      "silk",
+      "shell scroll",
+      "violin",
+      "sheet music",
+      "garden",
+      "pearl",
+      "powdered wig"
+    ],
+    "signature": "A shell opens into an S curve that passes through a floating sheet, the raised bow and a silk cuff.",
+    "form": "Chase one curling rail with gold. Return its curve in a fluted shell of eleven ribs and the asymmetric sweep of the skirt.",
+    "surface": "Lay a thin veil of rose over the diffuse colours. Split the white satin glint with two frequencies of bristle marks along the folds.",
+    "optics": "Crane above the foreground rail while turning toward the player. Fade the far colonnade into a mix of ivory and sky.",
+    "timing": "Time one full rotation to the ascent. Pin the page centre by frame 89 and let the sides sag another 53 units.",
+    "frame": 123,
+    "check": "Look for separate pearl streaks across the sleeve and cheek. If they join in a plastic band, increase breakup at the specular threshold.",
+    "bypass": "Smooth diffuse and satin",
+    "source": "minuet.hpp Day::grotto, Day::page and Day::render"
+  },
+  "classic": {
+    "tradition": "Rococo",
+    "category": "Painting",
+    "aliases": [
+      "Rococo painting",
+      "French Rococo",
+      "Late Baroque painting"
+    ],
+    "direction": "Pass a curling line from ornament to drapery to gesture. Let a brief mischief interrupt the airy, asymmetrical balance."
+  },
+  "description": "A violinist in a pink and blue dress balances a rippling page of music on her bow.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Link the chosen lettered .cpp with a trimmed main.cpp, passing frame numbers to Stage and keeping two samples per axis for the depth effects.",
+    "start": "minuet.hpp:275",
+    "keep": "Keep Day::render for the separate silk and metal highlights and Day::brush for the depth-dependent pull of colour across adjacent pixels.",
+    "change": "Rewrite Day::player and Day::page around the same tip in Day::build so the floating object meets the moving hand or prop."
+  },
+  "visual": {
+    "hue": 24.31,
+    "colour": "Orange",
+    "brightness": 56.4,
+    "saturation": 15.1,
+    "palette": [
+      "#626154",
+      "#919682",
+      "#e7dbc5",
+      "#a9816e",
+      "#e38067"
+    ],
+    "motion": 5.344,
+    "place": [
+      0.0455,
+      0.0
+    ],
+    "path": 2,
+    "near": [
+      "130c",
+      "30a",
+      "08a",
+      "27c",
+      "27a",
+      "24a",
+      "35b",
+      "35c",
+      "112a",
+      "31a"
+    ]
+  },
+  "variant": {
+    "sha256": "1dd6be5f8f865ef27e1133e11a90653eeba44b505153f2aca60f18f5c5f0ce3b",
+    "label": "Smooth diffuse and satin"
+  },
+  "simple": false
+}

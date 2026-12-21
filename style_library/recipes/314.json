@@ -1,0 +1,88 @@
+{
+  "id": "44b",
+  "number": 314,
+  "style": "Ribbed vault centring",
+  "title": "The Last Tap",
+  "action": "The mason taps home a keystone, loses the timber centring and rides the settling arch as his hammer tumbles into the court.",
+  "mechanism": "Build a fan of individual tapered blocks with recessed beds and moulded ribs. Rotate the two timber frames off their springings and stagger the drop of each course towards the key.",
+  "risk": "If the settlement travels too far, the joints cross and the boots sink into the stone.",
+  "poster": 55,
+  "control": "STUDY_CONTROL=1 closes the radial rebates, removes their relief and gives the arch a continuous limestone face.",
+  "transfer": "A row of interlocking carved steps settles under an advancing elephant.",
+  "sha256": "700d5d8910edee9f436de729cd7fc01b424c9326b11ead5359f53b1e1f2c152f",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Tense",
+    "scale": "Monumental",
+    "camera": "Orbit",
+    "movement": "Balance",
+    "light": "Daylight",
+    "tags": [
+      "arch",
+      "masonry",
+      "centring",
+      "voussoirs",
+      "keystone",
+      "vault",
+      "scaffolding",
+      "timber",
+      "miniature city",
+      "stone carving",
+      "mason"
+    ],
+    "signature": "The fan stays up where the timber has gone, with a dark rebate marking each block taking the load.",
+    "form": "Cut 19 radial wedges over a semicircle. Narrow the face by 0.013 radians per side, leaving broad shoulders behind the bevel.",
+    "surface": "Stop reeds, chisel cuts and rosettes at each joint. Give adjacent wedges their own tool surfaces and alternate the warmth of the stone.",
+    "optics": "Orbit over the crown to expose the fall. Reduce defocus at the high point until the courtyard tiles resolve well below the ribs.",
+    "timing": "Release the centring from opposing pins, offset by six frames. Seat the blocks from the springings inward, dropping the key 0.217 units last.",
+    "frame": 55,
+    "check": "The open gap should reveal separate rib ends and dark radial seams. If the arch reads as one cast sweep, deepen the rebates.",
+    "bypass": "Continuous face without rebates",
+    "source": "nave.hpp voussoir, scaffold and weight"
+  },
+  "description": "A bearded mason raises a hammer atop a carved stone arch high above red rooftops.",
+  "entry": {
+    "main": "studio.cpp:17",
+    "shared": "Include lights.hpp before the scene header because it defines Stage::material and the four pawShadow positions that the terrier writes during construction.",
+    "start": "nave.hpp:373",
+    "keep": "Retain the angular gaps and stepped seating in voussoir, with weight giving the central key its own delayed drop.",
+    "change": "Adjust the release pins in scaffold alongside the delays in weight, which assumes nine blocks on each side of index zero."
+  },
+  "visual": {
+    "hue": 20.79,
+    "colour": "Orange",
+    "brightness": 50.9,
+    "saturation": 36.8,
+    "palette": [
+      "#aa4b31",
+      "#b88b68",
+      "#e2bc84",
+      "#6c442d",
+      "#95beae"
+    ],
+    "motion": 9.746,
+    "place": [
+      0.1364,
+      0.3182
+    ],
+    "path": 70,
+    "near": [
+      "44a",
+      "117b",
+      "49c",
+      "122a",
+      "45a",
+      "124b",
+      "30a",
+      "80d",
+      "41c",
+      "80c"
+    ]
+  },
+  "variant": {
+    "sha256": "7a7f6c3ddb0651d94fef90fb1107f1063ef0245525dd63845d55e188f7008f0f",
+    "label": "Continuous face without rebates"
+  },
+  "simple": false
+}

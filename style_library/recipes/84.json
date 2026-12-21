@@ -1,0 +1,86 @@
+{
+  "id": "96a",
+  "number": 84,
+  "style": "Knife-edge schlieren",
+  "title": "Check by Air",
+  "action": "A rubber diaphragm blows a warm vortex past the pawns and bowls over a red king.",
+  "mechanism": "Roll a temperature gradient around the core of a torus and integrate its axial derivative along the lens rays. Clip opposite signs to ivory and ink on a backlit plate.",
+  "risk": "Overwound shear layers alias across the plate and can mask the first tilt of the cross.",
+  "poster": 45,
+  "control": "STUDY_CONTROL=1 withdraws the knife edge while the diaphragm, tracking shot and falling king keep their timing.",
+  "transfer": "Catch the first puff through a concertina bellows as a sleeping dog stirs.",
+  "sha256": "f7c8a9d18a53fe52409a4cadf8c590e3d3a5c55510abe1a975e1449babe7d07a",
+  "collection": "Science",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Follow",
+    "movement": "Impact",
+    "light": "Transmitted",
+    "tags": [
+      "schlieren",
+      "vortex ring",
+      "warm air",
+      "density gradient",
+      "fluid optics",
+      "chess",
+      "king",
+      "diaphragm",
+      "knife edge"
+    ],
+    "signature": "An invisible puff draws its own bright and dark edges as it crosses a luminous plate.",
+    "form": "Roll the shear layer of a cylindrical warm jet in a meridian plane. Cache its axial derivative in a 672 by 244 grid.",
+    "surface": "Sample the revolving field by radius and axial position. Vary the radius along depth so the near and far curls part in projection.",
+    "optics": "Integrate up to 103 samples per ray, stopping at opaque depth. Map positive and negative deflections to opposite sides of the blade.",
+    "timing": "Kick the diaphragm over eight frames, let the front travel 0.069 units per frame, then accelerate the fall around the bevel.",
+    "frame": 45,
+    "check": "The ring should have a bright left rim and dark right rim. If the interior breaks into dots, reduce the wind of the spiral.",
+    "bypass": "Blade withdrawn",
+    "source": "schlieren.hpp Vortex::expose and piece"
+  },
+  "description": "A shimmering ring hangs between a metal cylinder and a red chess king surrounded by black pawns.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use bench.hpp and pass the frame first to take, restarting Tank or Pulse for backward jumps because their static simulations only advance.",
+    "start": "schlieren.hpp:128",
+    "keep": "Retain the signed derivative samples accumulated through Vortex::expose and its cutoff at mouth to keep the paired light and dark edges outside the nozzle.",
+    "change": "Replace piece and position the target in air::take, retiming its fall to the moving vortex since the impact angle follows fixed frame cues."
+  },
+  "visual": {
+    "hue": 190.89,
+    "colour": "Teal",
+    "brightness": 47.3,
+    "saturation": 12.7,
+    "palette": [
+      "#cec9ae",
+      "#45575b",
+      "#152125",
+      "#81b0ab",
+      "#4e3323"
+    ],
+    "motion": 6.015,
+    "place": [
+      1.0,
+      0.2273
+    ],
+    "path": 230,
+    "near": [
+      "20d",
+      "81d",
+      "96c",
+      "74d",
+      "65a",
+      "12b",
+      "06d",
+      "104a",
+      "61c",
+      "36d"
+    ]
+  },
+  "variant": {
+    "sha256": "d101df768290d8fe8caf7f43e2ab8322c0925469b26eb8c62b3a4d17f0f9dc95",
+    "label": "Blade withdrawn"
+  },
+  "simple": false
+}

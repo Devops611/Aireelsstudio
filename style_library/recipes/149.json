@@ -1,0 +1,87 @@
+{
+  "id": "83b",
+  "number": 149,
+  "style": "Brocken spectre",
+  "title": "The Double Jump",
+  "action": "A goat bounds across a cleft and its shadow leaps into rings of coloured light before the cloud breaks apart.",
+  "mechanism": "Project the goat’s silhouette along the sunlight onto five depths of a moving cloud bank. Add three bands of droplet backscatter about the antisolar direction and soften the shadow for the finite sun.",
+  "risk": "The horns can merge with the shadow on the way down. Watch the last rear hoof clear the rock.",
+  "poster": 71,
+  "control": "STUDY_CONTROL=1 leaves the glory and the weather intact while admitting direct light to the shadowed mist.",
+  "transfer": "Show a glider crossing a bank of fog above an empty runway.",
+  "sha256": "788ed19fcb984163c1a767624f836dadfb4859efcff18126bf820fa3df3878ad",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Atmosphere",
+    "mood": "Awe",
+    "scale": "Landscape",
+    "camera": "Track",
+    "movement": "Flight",
+    "light": "Backlit",
+    "tags": [
+      "glory",
+      "Brocken spectre",
+      "mountain goat",
+      "fog",
+      "shadow",
+      "cloud",
+      "leap",
+      "rainbow",
+      "alpine",
+      "gorge"
+    ],
+    "signature": "A second animal moves through a coloured glory cast on the cloud beyond the cliff.",
+    "form": "Articulate the hooves in world space and close the knee chains before building the fleece. Project this same mesh along the sun direction.",
+    "surface": "Start shaggy tufts on the deformed coat. Incline a bank of turbulent cloud through five sample planes spaced 0.064 units along each ray.",
+    "optics": "Blur the solar silhouette twice over a two-pixel radius. Centre droplet bands at angular chord lengths of 0.096, 0.127 and 0.161.",
+    "timing": "Lift the body on a parabolic arc between frames 54 and 87. Thin the cloud only once the rear hooves approach the landing.",
+    "check": "Look for daylight between the horns and the projected legs at the apex. Move the cloud farther back if the silhouettes touch.",
+    "bypass": "Unshadowed fog with the same glory",
+    "source": "spectre.hpp Spectre::silhouette and Spectre::mist",
+    "frame": 71
+  },
+  "description": "A white goat leaps across a rocky gap, its dark shadow touching rainbow rings in the mist.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Run initNoise once before constructing the chosen Study and keep relief.hpp for the Relief terrain shared by the saddle and canyon.",
+    "start": "spectre.hpp:332",
+    "keep": "Project the same mesh through silhouette and the camera, preserving the shared beam direction when mist samples the blurred shadow.",
+    "change": "Replace goat and the jump in Action, passing the same body X to silhouette and mist so the projected figure tracks the new subject."
+  },
+  "visual": {
+    "hue": 208.02,
+    "colour": "Blue",
+    "brightness": 47.9,
+    "saturation": 13.0,
+    "palette": [
+      "#8f9ca0",
+      "#c7bdb2",
+      "#2b435f",
+      "#5f7381",
+      "#514025"
+    ],
+    "motion": 1.698,
+    "place": [
+      0.5909,
+      0.2273
+    ],
+    "path": 89,
+    "near": [
+      "83a",
+      "83d",
+      "83c",
+      "147c",
+      "12a",
+      "19a",
+      "115c",
+      "137d",
+      "89c",
+      "16d"
+    ]
+  },
+  "variant": {
+    "sha256": "d23eaa9e56e91ae0c5aa2e29bccea0c674b6639193a954831257306b3b81c143",
+    "label": "Unshadowed fog with the same glory"
+  },
+  "simple": false
+}

@@ -1,0 +1,58 @@
+{
+  "release": "2.1.0",
+  "focused_tests": {
+    "command": "python -m unittest -v test_backup_restore test_proxy_context",
+    "tests": 17,
+    "backup_restore_tests": 13,
+    "proxy_tests": 4,
+    "passed": true,
+    "run_seconds": 0.522
+  },
+  "deployment_configuration": {
+    "yaml_syntax_parsed": true,
+    "service_names_verified": true,
+    "api_has_no_host_published_port": true,
+    "static_proxy_ipv4_matches_exact_trusted_cidr": true,
+    "caddy_overwrites_x_real_ip": true,
+    "postgres_ca_secret_declared": true,
+    "publishing_worker_defaults_off": true,
+    "read_only_app_containers": true,
+    "app_capabilities_dropped": true,
+    "compose_runtime_validated": false,
+    "caddy_runtime_validated": false,
+    "hosted_tls_observed": false,
+    "deployed": false,
+    "provider_credential_pass_through_all_profiles": true,
+    "optional_meta_login_configuration_ids_pass_through": true,
+    "explicit_linkedin_version_template": true,
+    "live_publishing_gate_configurable_default_off": true,
+    "local_profiles_do_not_trust_proxy_headers": true,
+    "publishing_concurrency_and_lease_configurable": true
+  },
+  "available_binaries": {
+    "docker": false,
+    "caddy": false
+  },
+  "configuration_sha256": {
+    ".env.example": "8eb4185a3c5835e6193aaa7a4622efa6033cf2345297147a84c35e296b93cab1",
+    "compose.yaml": "bcb8ad56108270f034072dea98f4059166df9611e1298834795e450ff588033b",
+    "compose.cloud.yaml": "532238178b47e96bc308cd03dbf9a1181667d0a90f76758c4f7d8454a1f98b20",
+    "deploy/compose.pilot.yaml": "3402eaff1f2f54493d046f694de9968d74a72c57ab520cf0738dc8e0fd640436",
+    "deploy/Caddyfile": "ed18e12bc0dc2ecf7ba5791933daa2205c903028a55991a71798fffeaa4e1bb1",
+    "deploy/pilot.env.example": "fcc7a33ae948327dec2cf2907fb4464991a8bd2dc94d1fa2c108f8186ebf7608"
+  },
+  "scope": "Python/YAML configuration assertions and focused automated tests only; no Docker/Caddy processes, real domain, provider publish, SMTP delivery or hosted deployment executed.",
+  "production_configuration_policy": {
+    "live_gate_0": {
+      "production_policy_passed": true,
+      "warning_codes": []
+    },
+    "live_gate_1": {
+      "production_policy_passed": true,
+      "warning_codes": [
+        "publishing_unverified"
+      ]
+    }
+  },
+  "production_configuration_scope": "Offline validation with synthetic credentials and a generated temporary key. No TLS handshake, credential verification, database connection or provider action. Placeholder templates require operator configuration."
+}

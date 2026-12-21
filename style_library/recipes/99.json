@@ -1,0 +1,87 @@
+{
+  "id": "66c",
+  "number": 99,
+  "style": "Cylindrical mirror caricature",
+  "title": "A Straw for Two",
+  "action": "A silver pail lands on a sprawling red print, gathers it into a moustached kiss and takes a straw between its lips.",
+  "mechanism": "Solve the reflected ray constraint on a cylinder to lay each ink mark on a flat tray. Trace the moving wall back to that same sheet and test the outgoing ray against the drinking straw.",
+  "risk": "The tray must extend past the eyelash paths or the golden border will cut the face in half.",
+  "poster": 116,
+  "control": "STUDY_CONTROL=1 prints an ordinary undistorted face directly on the tray.",
+  "transfer": "A lighthouse lantern collects scattered islands into the shape of a whale on its polished spindle.",
+  "sha256": "52b42371b297135b2c72b87be7750f62ce2b3530210d5c3c22555f9a0509d04a",
+  "collection": "Design",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Reveal",
+    "light": "Reflected",
+    "tags": [
+      "cylindrical mirror",
+      "anamorphosis",
+      "chrome",
+      "reflection",
+      "lips",
+      "moustache",
+      "optical illusion",
+      "ice bucket",
+      "striped straw",
+      "room service"
+    ],
+    "signature": "A seemingly careless splash of lipstick on a flat tray draws a precise kiss on a silver cylinder.",
+    "form": "Turn a vertical wall at radius 1.073. Roll the rims separately so a bevel cannot warp the central drawing.",
+    "surface": "Solve the horizontal reflection angle with three Newton iterations per tray sample, then use the vertical ray distance to locate each feature.",
+    "optics": "Design from an eye 5.15 units up and 7.34 back. Reflect each live viewing ray through the moving wall onto the finished artwork.",
+    "timing": "Let the container rebound at frame 48. Bring the camera into register by 78 and slide a real prop into the reflection over 35 frames.",
+    "frame": 116,
+    "check": "The straw and its reflection should meet inside the lips. Expand the tray beyond radius 4.5 if the rim slices through the lashes.",
+    "bypass": "Undistorted tray print",
+    "source": "supper.hpp inverse, lithograph, path and surface"
+  },
+  "description": "A silver ice bucket with a curled moustache holds a striped straw between its red lips.",
+  "entry": {
+    "main": "main.cpp:23",
+    "shared": "Include kit.hpp and pair set in Stage::run with surface in Stage::material under the same id in main.cpp.",
+    "start": "supper.hpp:20",
+    "keep": "Keep inverse solving the circular wall for hero and use lithograph for both PAPER and the reflected ray landing on the tray.",
+    "change": "Change the drawing in lithograph using the recovered x and y and settle the pail in path at the origin before the camera arrives at hero."
+  },
+  "visual": {
+    "hue": 40.45,
+    "colour": "Gold",
+    "brightness": 63.5,
+    "saturation": 16.7,
+    "palette": [
+      "#ebe4cd",
+      "#302a2b",
+      "#a38f7a",
+      "#e8c97a",
+      "#b92c3a"
+    ],
+    "motion": 4.807,
+    "place": [
+      0.4091,
+      0.4091
+    ],
+    "path": 296,
+    "near": [
+      "49a",
+      "64a",
+      "151d",
+      "54b",
+      "65c",
+      "77d",
+      "52c",
+      "81b",
+      "103b",
+      "65a"
+    ]
+  },
+  "variant": {
+    "sha256": "5e59f7be915483ee5f747cf619e783554d8e331d51bcaf4440cc02ce983fa010",
+    "label": "Undistorted tray print"
+  },
+  "simple": false
+}

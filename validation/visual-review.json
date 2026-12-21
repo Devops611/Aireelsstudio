@@ -1,0 +1,47 @@
+{
+  "release": "2.7.0",
+  "method": "Video Tool video_view, eight sparse frames at 480px short side; no local frame extraction",
+  "file": "AI-Reels-Studio-v2.7-Imported-Media-Demo.mp4",
+  "sha256": "ed884647ffafd106d0d3486b0814b25376589bdfb4ab7324525dbdd85444a7ed",
+  "frame_times_seconds": [
+    0,
+    1.666666667,
+    3.333333333,
+    5,
+    6.666666667,
+    8.333333333,
+    10,
+    11.666666667
+  ],
+  "observations": [
+    {
+      "interval_seconds": [
+        0,
+        4.233333
+      ],
+      "observed": "Reference dashboard image appears entirely in the central contain region. Your studio. Your workflow. remains in a separate headline area. Caption phrases are legible in the bottom region."
+    },
+    {
+      "interval_seconds": [
+        4.233333,
+        8.566667
+      ],
+      "observed": "Imported workflow clip appears centrally, with distinct headline and narration captions. The late sample retains its last workflow frame after source duration ends."
+    },
+    {
+      "interval_seconds": [
+        8.566667,
+        13.033333
+      ],
+      "observed": "Built-in publishing illustration is visible beneath Review. Then export. Caption phrases correspond to the final narration scene."
+    }
+  ],
+  "limitations": [
+    "Sparse frame inspection does not establish every-frame visual correctness or transition smoothness.",
+    "The reference screenshot is an input image in a composition demonstration, not a screenshot or recording of the newly implemented workbench.",
+    "Audio track and signal were measured separately; no perceptual listening or pronunciation review was performed.",
+    "No arbitrary semantic matching, cinematic generation quality or live editor preview was certified."
+  ],
+  "audio_listened": false,
+  "actual_dashboard_visual_review": false
+}

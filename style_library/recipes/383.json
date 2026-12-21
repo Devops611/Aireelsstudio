@@ -1,0 +1,88 @@
+{
+  "id": "61d",
+  "number": 383,
+  "style": "Extraction dusk",
+  "title": "One Last Shaving",
+  "action": "Six shutters slide open and a carpenter’s eye follows one bright curl through a clearing in the sawdust.",
+  "mechanism": "Deform a grid of suspended fines toward six curved inlets. Trace light through the grid and carry coiled strips into the same slots as the pressure front reaches the far glass.",
+  "risk": "Check the eye stays hidden until the pressure front has crossed the chamber. A dark outline through dense dust means the contact shadows bypassed the air.",
+  "poster": 107,
+  "control": "STUDY_CONTROL=1 keeps the gates opening and cuts suction to both the dust and the wood curls.",
+  "transfer": "Wind enters a ruined cathedral through broken tracery and clears a rosette through the incense.",
+  "sha256": "1ea959c864087b389e55ab08da92a813c18a35cad69e73e979244a0dcd87662e",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Atmosphere",
+    "mood": "Mischievous",
+    "scale": "Macro",
+    "camera": "Push in",
+    "movement": "Reveal",
+    "light": "Backlit",
+    "tags": [
+      "sawdust",
+      "carpenter",
+      "eye",
+      "wood shavings",
+      "volumetric light",
+      "dust extraction",
+      "turbulence",
+      "shutters",
+      "workshop",
+      "star",
+      "suction"
+    ],
+    "signature": "Amber dust heaps up in six glowing ridges around a clear tunnel, framing a single turquoise eye.",
+    "form": "Space six intake slots on a 63 mm radius. Curve the solid ribbons into them and trace the finer suspended material upstream on a 3.22 mm grid.",
+    "surface": "Taper each ribbon around a widening helix and shed fines near its centre. Compress the fines into a moving lip around each channel.",
+    "optics": "Sweep the grid towards the lens to accumulate self-shadow. Integrate scatter to each solid and attenuate its contact shadows by the same transmission.",
+    "timing": "Open the gates from frames 53 to 79. Delay the far edge of the clearing by 18 frames and let one curl lead the gaze.",
+    "frame": 107,
+    "check": "The shutters should open in both views. If the control also reveals the eye, check the optical depth and attenuate contact shadows through the dust.",
+    "bypass": "Gates open without suction",
+    "source": "shavings.hpp Chip, Fines::fill and Fines::illuminate, eyepiece.hpp artisan and act"
+  },
+  "description": "A carpenter’s bright blue eye peers through a round brass frame and a gap in swirling golden sawdust.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include air.hpp for Film and Mist and keep the camera fixed through each volume pass because sampled scatter is indexed by screen position and depth.",
+    "start": "eyepiece.hpp:64",
+    "keep": "Call Fines::shed for each visible Chip before fill and illuminate, using the resulting transmission for contact shadows as well as scatter.",
+    "change": "Replace artisan and joinery in act and return the new point of interest from artisan because the final focus uses iris.z."
+  },
+  "visual": {
+    "hue": 26.51,
+    "colour": "Orange",
+    "brightness": 32.8,
+    "saturation": 29.3,
+    "palette": [
+      "#162625",
+      "#9c592a",
+      "#d2762d",
+      "#685336",
+      "#a49e76"
+    ],
+    "motion": 5.894,
+    "place": [
+      0.1364,
+      0.6818
+    ],
+    "path": 311,
+    "near": [
+      "61a",
+      "61b",
+      "52c",
+      "80c",
+      "04d",
+      "111b",
+      "62a",
+      "115c",
+      "83d",
+      "53c"
+    ]
+  },
+  "variant": {
+    "sha256": "a34ee9ae0542cff8878ba7a6d0c7fbd125993ed2d0f56cabe77e07146e387b47",
+    "label": "Gates open without suction"
+  },
+  "simple": false
+}

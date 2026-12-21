@@ -1,0 +1,115 @@
+{
+  "id": "57a",
+  "number": 250,
+  "style": "Film noir",
+  "title": "Two on the Landing",
+  "action": "A fugitive slips under a waiting umbrella and kisses his accomplice as a constable walks past.",
+  "mechanism": "Bank a long lens into the diagonal of a wet staircase. Break a moving hard key into bars across rippled black silk, sculpted cheekbones and white stone, then let a tipped canopy cut the beam.",
+  "risk": "Keep the shaft clear of the two profiles and save enough return light beneath the canopy to read the kiss.",
+  "poster": 96,
+  "control": "STUDY_CONTROL=1 replaces the barred headlamp with broad frontal fill.",
+  "transfer": "A pawnbroker recognises a ring as the shutters come down.",
+  "sha256": "6eccced36ac33da518ef716fcdf07f4f2702a831f3a8b0f35c36eb013e4514d9",
+  "collection": "Cinema",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Tense",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Pursuit",
+    "light": "Chiaroscuro",
+    "tags": [
+      "film noir",
+      "black and white",
+      "crime",
+      "umbrella",
+      "rain",
+      "station",
+      "kiss",
+      "Dutch angle",
+      "hard light",
+      "silhouette"
+    ],
+    "signature": "Bars of white rake the stairs and the lovers disappear from the beam a moment before a uniform passes.",
+    "form": "Pitch ten scalloped umbrella panels around a grip. Solve two heads towards the same lip position and move the shaft outside both profiles.",
+    "surface": "Vary silk roughness in panel coordinates. Carry thin highlights down the metal ribs and let polished tread edges catch a broader reflection.",
+    "optics": "Break the headlamp into 351 mm bands, sample the canopy shadow at four offsets and roll cheek highlights off above 139.",
+    "timing": "Bring the profiles together over frames 68–91. Hold them until frame 128, with the passing cap crossing the kiss near frame 126.",
+    "frame": 92,
+    "check": "The white sleeve crosses a dark band while both lips and the near cheek stay legible. If the brow clips, lower the direct face key first.",
+    "bypass": "Diffuse station light",
+    "source": "rain.hpp lovers, canopy and print"
+  },
+  "classic": {
+    "tradition": "Film noir",
+    "category": "Cinematography",
+    "aliases": [
+      "classic noir",
+      "black and white crime cinema",
+      "1940s noir"
+    ],
+    "direction": "Stage a secret across separated pools of hard light. Let a moving shadow tell the viewer who is coming before the character knows."
+  },
+  "description": "A couple kiss under a black umbrella, with a large clock and glass windows behind them.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Set up Film from theatre.hpp with millimetre coordinates and time divided by 143, keeping expose ahead of the contact and lens passes that read depth.",
+    "start": "rain.hpp:240",
+    "keep": "Keep the moving light in shadows and multiply bars by the pcf result in print so the canopy can block the beam.",
+    "change": "Restage lovers around the shared lips position and retime the final passer call in act so the foreground crossing follows the new contact."
+  },
+  "visual": {
+    "hue": 365.73,
+    "colour": "Neutral",
+    "brightness": 23.9,
+    "saturation": 0.9,
+    "palette": [
+      "#0c0c0c",
+      "#56595a",
+      "#353637",
+      "#828688",
+      "#c5c9cd"
+    ],
+    "motion": 11.98,
+    "place": [
+      0.6364,
+      0.6818
+    ],
+    "path": 403,
+    "near": [
+      "143c",
+      "19b",
+      "144b",
+      "63d",
+      "15b",
+      "65d",
+      "65b",
+      "60d",
+      "143d",
+      "55d"
+    ]
+  },
+  "variant": {
+    "sha256": "7e57b1a9697f926f461174fb80e04d9f319ac59adaa1e197960563ae02bfa851",
+    "label": "Diffuse station light"
+  },
+  "other": {
+    "title": "The empty suitcase",
+    "note": "Watch the searchlight catch the inside of a case beneath an umbrella.",
+    "file": "examples/57a.mp4",
+    "sha256": "7981e71fb72f387d538cfb5f3e4e22601662abd63bf191f7bf2841766546d314",
+    "frames": 144,
+    "terms": [
+      "empty suitcase",
+      "briefcase",
+      "suitcase",
+      "searchlight",
+      "umbrella"
+    ],
+    "tile": "examples/57a-86.webp",
+    "poster": 86,
+    "code": "examples/57a.zip",
+    "sourceSha256": "6c8bfd1149aa7830a17b584d10bde030f5eaf84641f6789c782db850a8e14489"
+  },
+  "simple": true
+}

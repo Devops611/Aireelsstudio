@@ -1,0 +1,97 @@
+{
+  "id": "138d",
+  "number": 552,
+  "style": "Synthwave",
+  "title": "Synthwave",
+  "action": "A violet coupé banks across a broken causeway, cuts across a striped sunset and lands in a spray of hot pink sparks.",
+  "mechanism": "A giant striped sun holds the horizon as violet triangles stream past, their colours flashing on the bevels of a low wedge.",
+  "risk": "Step through takeoff and landing. The far edge needs enough height to hide the road below it, while the camera must keep both groups of tail lamps in view.",
+  "poster": 4,
+  "transfer": "Replace the vehicle in Coupe::draw and use Drive::trackHeight at the new front and rear supports to recover its pitch.",
+  "sha256": "cacfe410d5f427fcf53cfc52b7eb195c468ddfdb5f5df3a33b636bfe2a1a85d5",
+  "collection": "Graphics",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Kinetic",
+    "scale": "Landscape",
+    "camera": "Follow",
+    "movement": "Flight",
+    "light": "Sunset",
+    "tags": [
+      "synthwave",
+      "retrowave",
+      "neon grid",
+      "sunset",
+      "1980s",
+      "sports car",
+      "wireframe mountains",
+      "neon pink",
+      "car jump",
+      "outrun"
+    ],
+    "signature": "A giant striped sun holds the horizon as violet triangles stream past, their colours flashing on the bevels of a low wedge.",
+    "form": "Give the vehicle a rising belt line and a separate rear wing. Loft a gridded mountain range either side of a road with two short parabolic ramps.",
+    "surface": "Keep most panels a deep plum. Put cyan on tyre rims and the sill, hot pink inside the tail lamps and thin reflections across the deck.",
+    "optics": "Use a low chase lens. Cut horizontal gaps into the lower half of the distant sun and fade the far triangles towards the same rose haze.",
+    "timing": "Match each ramp slope to the ballistic arc, roll slightly over the gap and let the camera crest the far lip just after the suspension compresses.",
+    "frame": 4,
+    "check": "Step through takeoff and landing. The far edge needs enough height to hide the road below it, while the camera must keep both groups of tail lamps in view.",
+    "bypass": "A plain road at dusk without neon or grids",
+    "source": "main.cpp Causeway::draw, Causeway::sky and Causeway::tarmac with Coupe::skin and Drive::trackHeight in speed.hpp"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the low chase perspective, the slatted sunset and the fading grid projected onto real terrain.",
+    "change": "Replace the vehicle in Coupe::draw and use Drive::trackHeight at the new front and rear supports to recover its pitch.",
+    "shared": "film.hpp resolves occlusion and glow while speed.hpp keeps the road profile and the vehicle on one clock.",
+    "start": "speed.hpp:196",
+    "main": "main.cpp:174"
+  },
+  "buildSha256": "9190330d557ccfb97dc9644df8ae0c3fed010a0456932d70cd3cee4c34a64478",
+  "description": "A violet coupé banks across a broken causeway, cuts across a striped sunset and lands in a spray of hot pink sparks.",
+  "visual": {
+    "hue": 325.58,
+    "colour": "Pink",
+    "brightness": 11.7,
+    "saturation": 23.2,
+    "palette": [
+      "#3d0c42",
+      "#10061e",
+      "#be1f51",
+      "#fcf15f",
+      "#f59159"
+    ],
+    "motion": 5.753,
+    "place": [
+      0.96,
+      0.68
+    ],
+    "path": 524,
+    "near": [
+      "14d",
+      "133a",
+      "134d",
+      "76b",
+      "134a",
+      "140d",
+      "141d",
+      "20c",
+      "134b",
+      "128b"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "outrun",
+    "retro wave",
+    "retrowave",
+    "synth wave",
+    "retro synthwave",
+    "sunset grid",
+    "neon highway",
+    "outrun aesthetic",
+    "retro futurism",
+    "80s neon",
+    "striped sun"
+  ]
+}

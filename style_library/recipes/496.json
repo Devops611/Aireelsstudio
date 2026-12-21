@@ -1,0 +1,98 @@
+{
+  "id": "50d",
+  "number": 496,
+  "style": "Comic book animation",
+  "title": "Mind the Polish",
+  "action": "An apprentice dips a brush, a giant copying arm plunges a mop into red paint and the master lifts one spotless shoe clear of the wave.",
+  "mechanism": "Set solid black shadow shapes against coarse halftones wrapped around moving surfaces. Curve hatch strokes into the shadows and crowd the speed lines together as both brushes hit.",
+  "risk": "Inspect the hooks at the barrel rim and the dots under the white shoe as the heel lifts past the splash.",
+  "poster": 73,
+  "control": "STUDY_CONTROL=1 replaces the printed shadows with continuous shading under the same key and omits the action strokes.",
+  "transfer": "Print the footwork of a goalkeeper diving through a muddy goalmouth as the ball clips the post.",
+  "sha256": "da7506d933b6638294f35f95d930276505ee6ccd0e5b8533ef1f4bf352f09d06",
+  "collection": "Animation",
+  "recipe": {
+    "family": "Print",
+    "mood": "Kinetic",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Impact",
+    "light": "Chiaroscuro",
+    "tags": [
+      "comic art",
+      "graphic novel animation",
+      "comic book inking",
+      "halftone comics",
+      "speed lines",
+      "cross hatching",
+      "paint splash",
+      "machinery",
+      "shoes",
+      "brush"
+    ],
+    "signature": "Ink gathers at the barrel lip on impact, then a field of cyan dots turns beneath a lifted white shoe.",
+    "form": "Drive the small brush and mop from one stroke with a vertical travel ratio of 1 to 1.682. Carry the splash over two joined cubic curves.",
+    "surface": "Rotate the halftone lattice through local surface coordinates. Set its frequency to 19.471 cycles per unit on the shoe and vary dot radius with illumination.",
+    "optics": "Cut the darkest values to solid ink. Roll the camera towards the crest, then close on the toe so the screened shadow crosses the curved leather.",
+    "timing": "Accelerate the plunge from frames 29 to 46 with a power of 2.427. Shorten the long strokes and hook their ends between 43 and 47.",
+    "frame": 111,
+    "check": "Dots should thin out towards the white vamp while the sole stays black. Compare with frame 46 for the bunched strokes at the rim.",
+    "bypass": "Continuous shading without speed lines",
+    "source": "painter.hpp paint, inkMarks and wave"
+  },
+  "classic": {
+    "tradition": "Comic book animation",
+    "category": "Animation",
+    "aliases": [
+      "comic art",
+      "graphic novel animation",
+      "comic book inking",
+      "halftone comics"
+    ],
+    "direction": "Compose the instant of impact as a strong ink silhouette. Let spot colour and angled dot screens turn over solid forms."
+  },
+  "description": "A mechanical arm dips a mop into a bucket as red paint splashes towards a man in white shoes.",
+  "entry": {
+    "main": "studio.cpp:17",
+    "shared": "Keep all four scene headers before light.hpp or trim both Stage::background and Stage::material, since they reference the balcony horizon and all four paint functions.",
+    "start": "painter.hpp:566",
+    "keep": "Keep the local three-component coordinates in painter::paint so the halftone dots turn with each form, using the depth-scaled footprint to soften distant marks.",
+    "change": "Restage the plunge in Beat and retime wave and inkMarks with it, since both use explicit frame offsets around the barrel impact."
+  },
+  "visual": {
+    "hue": 36.23,
+    "colour": "Orange",
+    "brightness": 42.7,
+    "saturation": 30.5,
+    "palette": [
+      "#2e3b4a",
+      "#d79e44",
+      "#776044",
+      "#d5caa1",
+      "#a42839"
+    ],
+    "motion": 19.962,
+    "place": [
+      0.0909,
+      0.5455
+    ],
+    "path": 307,
+    "near": [
+      "29d",
+      "28c",
+      "24b",
+      "29a",
+      "26b",
+      "26a",
+      "99b",
+      "67c",
+      "50b",
+      "48d"
+    ]
+  },
+  "variant": {
+    "sha256": "fd2a9ca99c6f5ad789c46ffd5bc19c3d27c3b827f2e64d6001064841344c827b",
+    "label": "Continuous shading without speed lines"
+  },
+  "simple": false
+}

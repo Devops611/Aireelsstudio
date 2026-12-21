@@ -1,0 +1,116 @@
+{
+  "id": "29a",
+  "number": 305,
+  "style": "Ukiyo-e woodblock printing",
+  "title": "An Unexpected Catch",
+  "action": "A boatman catches an overturned umbrella as his ferry clears a bridge and empties its rain into the river.",
+  "mechanism": "Build a rigid paper canopy between bamboo ribs and grade its red through indigo at both edges. Cut tapered keylines at turns in depth and offset separate impressions by a fraction of a brush width.",
+  "risk": "Check that the close ribs stay separate at inversion and that rain cuts stay finer than the gunwale.",
+  "poster": 130,
+  "control": "STUDY_CONTROL=1 shades all surfaces continuously without bokashi, registration or the key block.",
+  "transfer": "An evening market where a fishmonger unfurls a banner among hanging lanterns.",
+  "sha256": "3c240c0649dc9233ac177abfd31142a3667ed811170ad0addbd7789d2d245875",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Print",
+    "mood": "Playful",
+    "scale": "Landscape",
+    "camera": "Track",
+    "movement": "Turn",
+    "light": "Sunset",
+    "tags": [
+      "Ukiyo-e",
+      "nishiki-e",
+      "Japanese woodblock",
+      "bokashi",
+      "rain",
+      "umbrella",
+      "wagasa",
+      "ferry",
+      "boatman",
+      "river"
+    ],
+    "signature": "Diagonal rain cuts through graded indigo water as the red canopy turns to show the black fan of ribs inside.",
+    "form": "Bind 36 bent ribs to the same pivot as the handle. Parameterise the spaces between them by radius and angle for unbroken colour bands.",
+    "surface": "Grade vermilion into indigo in the last 13% of the radius. Transfer separate red and blue impressions just inside a variable-width black keyline.",
+    "optics": "Thin the distant cuts to 69% of the foreground width. Lower the lens after a cropped pier clears so the sky opens behind the catch.",
+    "timing": "Reach before the shaft passes horizontal. Solve the two hands separately and emit rivulets from the lowest part of the moving rim.",
+    "frame": 130,
+    "check": "The underside should read as a red fan within a dark rim. If the centre clogs, exempt individual ribs from the second outline.",
+    "bypass": "Continuous colour without key block",
+    "source": "a.hpp Block::bokashi and wagasa"
+  },
+  "classic": {
+    "tradition": "Ukiyo-e woodblock printing",
+    "category": "World traditions",
+    "aliases": [
+      "Ukiyo-e",
+      "Nishiki-e",
+      "Japanese colour woodcut",
+      "Bokashi"
+    ],
+    "direction": "Compose for an abrupt crop. Cut a decisive dark contour through broad colour blocks and let a printed gradient carry the weather."
+  },
+  "description": "A boatman in blue tips rainwater from a wide red umbrella over the side of his wooden ferry.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Use figure.hpp with the local Stage at normalised time and preserve each namespace’s material IDs, since their values control the print or carving pass.",
+    "start": "a.hpp:401",
+    "keep": "Keep Block::bokashi for the colour gradients and Block::print for the offset colour channels and the ink edges around nearby forms.",
+    "change": "Replace wagasa and Porter inside the same moving frame and set the two grip distances in Porter::reach using Gust::hub."
+  },
+  "visual": {
+    "hue": 26.26,
+    "colour": "Orange",
+    "brightness": 42.4,
+    "saturation": 21.8,
+    "palette": [
+      "#6f9294",
+      "#2f4c62",
+      "#5a4139",
+      "#ba9565",
+      "#b35537"
+    ],
+    "motion": 10.616,
+    "place": [
+      0.2727,
+      0.0909
+    ],
+    "path": 8,
+    "near": [
+      "24b",
+      "08c",
+      "129d",
+      "22c",
+      "26b",
+      "26a",
+      "50d",
+      "144d",
+      "99b",
+      "28c"
+    ]
+  },
+  "variant": {
+    "sha256": "353ee27466b9f27e5f9d05b5f146ab88ec792123d5671cee01bf12c3e8d5d49a",
+    "label": "Continuous colour without key block"
+  },
+  "other": {
+    "title": "A fox on the bridge",
+    "note": "The fox leaps clear of a breaking wave. Watch the white foam curl into fingers of ink.",
+    "file": "examples/29a.mp4",
+    "sha256": "d7619741f2b62abfb07fe8a876998e54d4c2f13f2e0e670e0499b55b3c440502",
+    "frames": 144,
+    "terms": [
+      "fox",
+      "red fox",
+      "breaking wave",
+      "storm bridge",
+      "fox on the bridge"
+    ],
+    "tile": "examples/29a-82.webp",
+    "poster": 82,
+    "code": "examples/29a.zip",
+    "sourceSha256": "30a0998a0da8567e5b9e46ea4053e024779717c21bf79a3c81d6f7c81bda0d4e"
+  },
+  "simple": false
+}

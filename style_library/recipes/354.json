@@ -1,0 +1,97 @@
+{
+  "id": "30d",
+  "number": 354,
+  "style": "Romanticism",
+  "title": "The Snow Below Us",
+  "action": "A climber tightens his grip as an avalanche pours under the rope bridge and a blast lifts both cloaks.",
+  "mechanism": "Pull from the fist to a gulf framed by dark rock. Roll masses of broken white impasto through cold veils of airborne snow and let a breach of sunlight travel against them.",
+  "risk": "The airborne snow can merge with the far ridge and the second climber needs to remain legible against the mist.",
+  "poster": 119,
+  "control": "STUDY_CONTROL=1 replaces the broken paint and turbulent veils with smoothly shaded masses.",
+  "transfer": "A fishing boat slips under a luminous breaker as the coast vanishes.",
+  "sha256": "12a3f2ac684d73b85e1039399653215bebb871da5ab2349c229aab8ff2917e21",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Awe",
+    "scale": "Landscape",
+    "camera": "Pull back",
+    "movement": "Flow",
+    "light": "Backlit",
+    "tags": [
+      "Romantic sublime",
+      "Romantic landscape painting",
+      "Alps",
+      "avalanche",
+      "snow",
+      "mountains",
+      "rope bridge",
+      "impasto",
+      "clouds",
+      "aerial perspective"
+    ],
+    "signature": "A glove becomes a fleck of red against successive depths of luminous snow and blue stone.",
+    "form": "Bridge two dark rock spurs across four receding ridges. Give the foreground figures strong warm accents that survive at one twentieth of frame height.",
+    "surface": "Break snow highlights along the local coordinates of each rolling bank. Drag two sizes of dry stroke over a cold glaze.",
+    "optics": "Increase camera distance from 1190 to 27,550 units. Integrate the powder inside ellipsoids only as far as the first solid surface.",
+    "timing": "Let the front of the fall accelerate quadratically. Lead the second figure’s recoil by eleven frames and lift the trailing cloth between frames 48 and 81.",
+    "frame": 119,
+    "check": "The red cape should separate from the plume and white strokes should break inside it. Thin the intervening haze if the whole gorge turns grey.",
+    "bypass": "Smooth snow and continuous mist",
+    "source": "torn.hpp Gorge::plume, Gorge::drift and Gorge::light"
+  },
+  "classic": {
+    "tradition": "Romanticism",
+    "category": "Painting",
+    "aliases": [
+      "Romantic landscape painting",
+      "Romantic sublime",
+      "Romantic painting"
+    ],
+    "direction": "Put a small, specific human action against a vast weather system. Build distance in luminous layers so the scale registers before the detail."
+  },
+  "description": "Two climbers in red and yellow cloaks cross a rope bridge above a cloud of tumbling snow.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Link the chosen lettered .cpp with a trimmed main.cpp, passing frame numbers to Stage and keeping two samples per axis for the depth effects.",
+    "start": "torn.hpp:168",
+    "keep": "Keep Gorge::light and run Gorge::drift after Stage::proof so the foreground depth cuts off the pockets of spray.",
+    "change": "Redraw Gorge::path for both plume and drift, and retarget Gorge::build if the new shot starts away from the bridge rail."
+  },
+  "visual": {
+    "hue": 34.13,
+    "colour": "Orange",
+    "brightness": 45.7,
+    "saturation": 10.2,
+    "palette": [
+      "#222527",
+      "#b4b5ae",
+      "#63696b",
+      "#c29468",
+      "#f5d99e"
+    ],
+    "motion": 7.081,
+    "place": [
+      0.6818,
+      0.1818
+    ],
+    "path": 92,
+    "near": [
+      "25d",
+      "30a",
+      "18d",
+      "12a",
+      "136c",
+      "136b",
+      "34a",
+      "22d",
+      "27a",
+      "130c"
+    ]
+  },
+  "variant": {
+    "sha256": "904767e71f51903b06a6533eccde804cd3a689311b8802599e33a6d4ba8d8ae1",
+    "label": "Smooth snow and continuous mist"
+  },
+  "simple": false
+}

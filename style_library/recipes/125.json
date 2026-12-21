@@ -1,0 +1,86 @@
+{
+  "id": "37c",
+  "number": 125,
+  "style": "Stuffed trapunto theatre",
+  "title": "The Wall Takes Exception",
+  "action": "A little boxer jabs a quilted wall and the next pocket swells into a glove that knocks him back onto his stool.",
+  "mechanism": "Pinch a triangulated cover around concentric stitch lines and button wells. Shift the pressure front around the pocket, then extend the next one as a padded glove.",
+  "risk": "Watch the instant the glove hits the guard and the boxer folds onto the stool.",
+  "poster": 84,
+  "control": "STUDY_CONTROL=1 removes the seam valleys and their stitches while retaining the travelling deformation and the punch.",
+  "transfer": "Raised flowers trade stuffing on a changing wedding quilt.",
+  "sha256": "190db61f544ecf2e23a083030900c22102555b3d1e451b009f7ab3ecc1dc1651",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Textile",
+    "mood": "Playful",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Impact",
+    "light": "Studio",
+    "tags": [
+      "quilt",
+      "trapunto",
+      "stuffed fabric",
+      "padded relief",
+      "needlework",
+      "boxing",
+      "dog",
+      "glove",
+      "stitching"
+    ],
+    "signature": "Puffs share a single cover, so a dent in one can erupt as the next pocket.",
+    "form": "Cut an oval seam inside each rectangular bay. Pull the cover inward by 0.154 units at the seam and 0.15 around each button.",
+    "surface": "Place each dash on the displaced mesh. Modulate the warp with the weft, and darken the fabric down each trough.",
+    "optics": "A key high on the left casts the stuffed shape onto its backing. Hold the near stitches in focus through the whole punch.",
+    "timing": "Let the pressure turn through 1.84π radians over frames 39–73. Hold the return shape small until the last eight frames before impact.",
+    "frame": 84,
+    "check": "Compare the glove and the adjacent panel. The narrow seam shadows and scalloped knuckles should disappear together in the smooth control.",
+    "bypass": "Smooth filling without stitches",
+    "source": "c.hpp Panel::cushion and Panel::glove, pigment.hpp QUILT"
+  },
+  "description": "A toy dog in boxing shorts faces a huge red glove sticking out of a quilted turquoise wall.",
+  "entry": {
+    "main": "studio.cpp:12",
+    "shared": "Keep theatre.hpp before lens.hpp and let Stage::material include pigment.hpp inside its body, since the fabric shaders use its local lighting variables.",
+    "start": "c.hpp:186",
+    "keep": "Use Panel::distance for both the pinched geometry in cushion and the seam darkness passed to QUILT by wall.",
+    "change": "Restage boxer and Panel::glove using punch for the first dent and reply for the returning bulge shared with the wall."
+  },
+  "visual": {
+    "hue": 3.82,
+    "colour": "Red",
+    "brightness": 39.5,
+    "saturation": 32.3,
+    "palette": [
+      "#22534e",
+      "#439487",
+      "#d4ac75",
+      "#c7282c",
+      "#56262c"
+    ],
+    "motion": 5.583,
+    "place": [
+      0.0909,
+      0.8182
+    ],
+    "path": 327,
+    "near": [
+      "115b",
+      "47c",
+      "37d",
+      "42b",
+      "48a",
+      "47d",
+      "47a",
+      "37b",
+      "64d",
+      "115d"
+    ]
+  },
+  "variant": {
+    "sha256": "2be46c81e931ac3f4bfce346d12f902d300f962112ff709dc59c5177b6b2ec4b",
+    "label": "Smooth filling without stitches"
+  },
+  "simple": false
+}

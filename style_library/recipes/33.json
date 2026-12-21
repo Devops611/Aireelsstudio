@@ -1,0 +1,84 @@
+{
+  "id": "15c",
+  "number": 33,
+  "style": "Echo contours",
+  "title": "What Comes Away",
+  "action": "Two travellers press their palms to opposite sides of a train window and she keeps his colour on her fingers.",
+  "mechanism": "Run dotted contours through the changing depth of the faces and hands. Send a pulse from the point of contact across the pane and both bodies, then let one set of fingertips retain the other colour.",
+  "risk": "The window post briefly hides the departing face, and the pulse can wash out a glance.",
+  "poster": 81,
+  "control": "STUDY_CONTROL=1 disables the contours, contact pulse and colour transfer. STUDY_CONTACT=1 shows the pads edge on and reports clearances to the glass.",
+  "transfer": "A bat maps the empty seats of an opera house.",
+  "sha256": "002dbc73398cc760eb7d0200b95c457cc736e05174d627232989dfb2f7f8632e",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Tender",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Gesture",
+    "light": "Emissive",
+    "tags": [
+      "contours",
+      "scan lines",
+      "train",
+      "window",
+      "hands",
+      "colour transfer",
+      "light pulse"
+    ],
+    "signature": "A pulse disturbs the contour spacing of two figures and leaves a coloured trace.",
+    "form": "Articulate separate finger chains on opposite sides of a moving pane. Align the palms and stagger the finger lengths to expose both colours.",
+    "surface": "Slice world positions with a tilted periodic field including 0.36 times depth so rows bend visibly across cheeks.",
+    "optics": "Keep a low rim on each face, turn closer to an edge view at contact and preserve both fingertip hues through the first pulse.",
+    "timing": "Raise one hand over frames 35–64 and its partner over 46–73. Launch the wave at frame 72 at 10.9 units per frame.",
+    "frame": 84,
+    "check": "Check the rows near the wrist against those on the shoulder. If both flare together, delay the pulse by distance from contact.",
+    "bypass": "Plain figures without transfer",
+    "source": "echo.hpp Scene::hands and echo.hpp Scene::excite"
+  },
+  "description": "Two figures drawn in turquoise and peach lines press their palms to opposite sides of a train window.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Build Stage through player.hpp with t in frame units from 0 to 143, and retain the study’s own print pass for final colour and depth effects.",
+    "start": "echo.hpp:155",
+    "keep": "Preserve excite using world positions for the contour field and distance from mark for the outgoing pulse.",
+    "change": "Restage both signs of hands and move mark to the contact point, adjusting the frame 72 pulse in excite alongside the contact window."
+  },
+  "visual": {
+    "hue": 190.1,
+    "colour": "Teal",
+    "brightness": 30.5,
+    "saturation": 17.4,
+    "palette": [
+      "#15243a",
+      "#7f625f",
+      "#285b5c",
+      "#254459",
+      "#5e918e"
+    ],
+    "motion": 4.979,
+    "place": [
+      0.9545,
+      0.5909
+    ],
+    "path": 142,
+    "near": [
+      "134a",
+      "76b",
+      "133c",
+      "141d",
+      "107b",
+      "14d",
+      "134d",
+      "122d",
+      "100b",
+      "134b"
+    ]
+  },
+  "variant": {
+    "sha256": "d2b2a58bd4def506cc86a1a1f2d266798f959ce973f8f429e00158f0c72c439e",
+    "label": "Plain figures without transfer"
+  },
+  "simple": false
+}

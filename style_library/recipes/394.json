@@ -1,0 +1,86 @@
+{
+  "id": "92a",
+  "number": 394,
+  "style": "Cold fire in the bow wave",
+  "title": "After the Turn",
+  "action": "A dolphin banks across a moonless bay and leaves a blue hook curling behind it after the tail disappears.",
+  "mechanism": "Release excited water along a curved spine at the bow, fins and flukes. Rotate the packets around paired trailing vortices and decay their light with age before applying surface refraction.",
+  "risk": "Inspect the outer fin at the bank and the old wake after the dolphin slips out at the upper left.",
+  "poster": 99,
+  "control": "STUDY_CONTROL=1 shows only the immediate shear at each moving source.",
+  "transfer": "Track skaters on a frozen canal by the light trapped in their cuts.",
+  "sha256": "09055906c023cbb317ad4d13bf778a067ef5928ac97e3e44349ea42bd4b82518",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Awe",
+    "scale": "Landscape",
+    "camera": "Overhead",
+    "movement": "Turn",
+    "light": "Emissive",
+    "tags": [
+      "dolphin",
+      "wake",
+      "bioluminescence",
+      "plankton",
+      "vortex",
+      "night sea",
+      "blue light",
+      "afterglow",
+      "bank"
+    ],
+    "signature": "A few bright arcs at the fins linger and curl into a second image of the animal’s path.",
+    "form": "Sample the moving spine at three longitudinal stations. Release matched packets to either side using the local bank angle and tail beat.",
+    "surface": "Keep the birth coordinates fixed. Widen each pair with age and rotate the inner parcels faster than the outer ones.",
+    "optics": "Scatter a broad halo from a quarter resolution copy. Attenuate the direct wake over the animal so the silhouette stays readable.",
+    "timing": "Use 1080 release times across six seconds. Decay brightness exponentially at 3.18 per shot and retain the trail after the animal leaves.",
+    "frame": 99,
+    "check": "The old blue track should survive under the fresh cyan loop. If it blinks at crossings, check each parcel’s birth seed and age.",
+    "bypass": "Instantaneous shear alone",
+    "source": "coldfire.hpp Foam::develop and coldfire.hpp Line::body"
+  },
+  "description": "Viewed from above, a dolphin leaves a bright blue wake curling through nearly black water.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Pass frame numbers to take and preserve the rewind check in quilt::take, which replaces its static Pool when the requested frame precedes the simulated one.",
+    "start": "coldfire.hpp:157",
+    "keep": "Keep Foam::develop sampling Line::body and frame at each packet’s birth so old wakes remain on the original path after the swimmer turns.",
+    "change": "Replace dolphin and move the three emission stations in develop, updating the 2.93 length used to compute the local frame in both functions."
+  },
+  "visual": {
+    "hue": 211.54,
+    "colour": "Blue",
+    "brightness": 14.1,
+    "saturation": 20.2,
+    "palette": [
+      "#091420",
+      "#0e2244",
+      "#183d7f",
+      "#184665",
+      "#3299d4"
+    ],
+    "motion": 1.877,
+    "place": [
+      0.7273,
+      0.5
+    ],
+    "path": 215,
+    "near": [
+      "94c",
+      "94d",
+      "18a",
+      "141d",
+      "55c",
+      "87d",
+      "85c",
+      "06a",
+      "141b",
+      "95c"
+    ]
+  },
+  "variant": {
+    "sha256": "adab851abb26d922475f3356d7d94724bb7a2d01cb3234a6a2e7052d58120bb8",
+    "label": "Instantaneous shear alone"
+  },
+  "simple": false
+}

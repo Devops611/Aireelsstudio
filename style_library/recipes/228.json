@@ -1,0 +1,87 @@
+{
+  "id": "26b",
+  "number": 228,
+  "style": "Drypoint burr",
+  "title": "A Blade of Wheat",
+  "action": "A hare pricks its ears and springs above the sweep of a scythe, leaving a swathe of flattened wheat.",
+  "mechanism": "Curve short scratches along the coat and stems. Gather an uneven bank of ink on one side of every cut, thickening the burr in the shadow of a fold.",
+  "risk": "A front stalk across the eye would hide the alert turn. Keep a gap in the first row and lay stems down as the edge passes.",
+  "poster": 68,
+  "control": "STUDY_CONTROL=1 retains the needle scratches, sun, moving blade and the hare’s two bounds while removing the gathered ink.",
+  "transfer": "Scratch the curls of a breaking wave into a plate and build the heaviest burr under its crest.",
+  "sha256": "7c7f68c146e7869c192af13dd49770a4e2ceab66f9c96a79370195ddea7ff7b5",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Print",
+    "mood": "Tense",
+    "scale": "Intimate",
+    "camera": "Track",
+    "movement": "Flight",
+    "light": "Sunset",
+    "tags": [
+      "drypoint",
+      "burr",
+      "intaglio",
+      "engraving",
+      "ink",
+      "hare",
+      "rabbit",
+      "scythe",
+      "wheat",
+      "sun"
+    ],
+    "signature": "Soft black ink gathers on one side of a hairline scratch and gives the turning fur its velvet edge.",
+    "form": "Loft each muscle in its growth direction. Anchor fine tapered hairs along the spine and carry the hidden paws through the same gait.",
+    "surface": "Hook scratches over 8 to 12 units. Keep a narrow needle cut and spread a rough bank on its trailing side with pressure.",
+    "optics": "Backlight the fur against a pale sky and sun disc. Soften distant stalks by depth while the cutting edge stays sharp.",
+    "timing": "Start a 43 frame parabolic leap on frame 49. Sweep the blade to its furthest point on 72, then leave the grass flattened.",
+    "frame": 68,
+    "check": "Look along the flank above the blade. If the fur reads as evenly spaced hairlines, widen the dark bank independently of the needle cut.",
+    "bypass": "Clean scratches without burr",
+    "source": "burr.hpp scratch and burr.hpp Run::ankle"
+  },
+  "description": "A brown hare leaps over the curved silver blade of a scythe in a wheat field.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Reuse Stage from stage.hpp and the helpers in atelier.hpp, and pass frame numbers to each pose constructor by multiplying normalised time by 143.",
+    "start": "burr.hpp:274",
+    "keep": "Keep scratch and its pressure calculation in draw so ink catches on one side of each cut as the surface turns.",
+    "change": "Replace rabbit and scythe in draw, then retarget the camera and shadow map together since both track the position in Run."
+  },
+  "visual": {
+    "hue": 35.06,
+    "colour": "Orange",
+    "brightness": 66.6,
+    "saturation": 25.2,
+    "palette": [
+      "#f9e9c0",
+      "#cbae87",
+      "#987351",
+      "#694130",
+      "#f1c35a"
+    ],
+    "motion": 15.566,
+    "place": [
+      0.3636,
+      0.0455
+    ],
+    "path": 13,
+    "near": [
+      "24b",
+      "26c",
+      "26d",
+      "28d",
+      "29d",
+      "01d",
+      "52d",
+      "29a",
+      "21a",
+      "67c"
+    ]
+  },
+  "variant": {
+    "sha256": "1784025fad2a2ba33c124552a11b737ee7f65361f4f7bd4ed8df59486650bdb5",
+    "label": "Clean scratches without burr"
+  },
+  "simple": true
+}

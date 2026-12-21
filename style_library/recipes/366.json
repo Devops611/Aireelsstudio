@@ -1,0 +1,85 @@
+{
+  "id": "91a",
+  "number": 366,
+  "style": "A thousand little eclipses",
+  "title": "The Day the Leaves Bit Back",
+  "action": "A muntjac brushes a sapling and golden crescents slip from its coat onto the path.",
+  "mechanism": "Treat the canopy as a field of moving pinholes in light space. Project the overlapping solar and lunar discs onto each receiver at its own depth and mask the result with actual caster shadows.",
+  "risk": "A highlight can briefly cover the eye. Follow the crescents across the shoulder and check the planted feet during the pause.",
+  "poster": 88,
+  "control": "STUDY_CONTROL=1 collapses the extended emitter into a point and concentrates its power in each aperture.",
+  "transfer": "Watch an annular eclipse travel over folded canvas and the deck of a riverboat.",
+  "sha256": "d55303c21129d23e640f0879b1f32bf455b5bd85219a824e601278d3dc8c70a6",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Awe",
+    "scale": "Intimate",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Daylight",
+    "tags": [
+      "solar eclipse",
+      "pinhole",
+      "crescent",
+      "dappled light",
+      "canopy",
+      "muntjac",
+      "deer",
+      "shadow projection"
+    ],
+    "signature": "One eclipse becomes hundreds of small suns, wider on the path than on the animal.",
+    "form": "Distribute the leaf gaps on a jittered light plane with 0.341 spacing and vary their depth around 5.75. Transform curved receivers into that basis.",
+    "surface": "Use the aperture radius to soften both disc edges and a separate depth map to stop light behind the moving foreleg.",
+    "optics": "Multiply the distance from hole to receiver by 0.0219 for the projected solar radius. Offset the occulting disc by 0.397 and 0.277 radii.",
+    "timing": "Keep support feet stationary while moving the aperture cluster with the branch. Release the bend around frame 82 and damp the recoil.",
+    "frame": 88,
+    "check": "Follow the two bright arcs across the barrel. If they move with the coat, project from a common light basis shared with the ground.",
+    "bypass": "Point sun at equal power",
+    "source": "grove.hpp eclipse, surface and hooves"
+  },
+  "description": "A brown muntjac deer with glowing gold crescents on its coat touches its nose to a sapling.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Start each Study after initNoise and keep Silver’s own projection and triangle routines when isolating b, since it bypasses the Stage rasteriser.",
+    "start": "grove.hpp:323",
+    "keep": "Keep eclipse in surface for both the path and the moving mesh so projected crescents widen with distance from the same apertures.",
+    "change": "Replace the walker in Grove::draw and retime brush around the new contact, matching the gap spacing in the constructor and the lookup in eclipse."
+  },
+  "visual": {
+    "hue": 35.86,
+    "colour": "Orange",
+    "brightness": 31.3,
+    "saturation": 18.9,
+    "palette": [
+      "#1e332a",
+      "#486243",
+      "#adaf4f",
+      "#5f4525",
+      "#ae6425"
+    ],
+    "motion": 6.839,
+    "place": [
+      0.5,
+      0.5
+    ],
+    "path": 211,
+    "near": [
+      "81a",
+      "87a",
+      "65c",
+      "63a",
+      "91c",
+      "108d",
+      "147a",
+      "65a",
+      "127a",
+      "09a"
+    ]
+  },
+  "variant": {
+    "sha256": "20b45ba82b46ddff88b30e275d5e62e12b810e83dcadb9cd8f50df90f2faebd7",
+    "label": "Point sun at equal power"
+  },
+  "simple": false
+}

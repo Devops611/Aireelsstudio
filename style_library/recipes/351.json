@@ -1,0 +1,98 @@
+{
+  "id": "75c",
+  "number": 351,
+  "style": "International Style glass architecture",
+  "title": "Three Yellow Coats",
+  "action": "A woman waves to a stranger in a matching coat, drops her hand and tries once more when only her reflection remains.",
+  "mechanism": "Separate the fine curtain wall from the inner steel frame. Render the plaza and the exterior walker from a mirrored camera and transmit the stair through the same panes.",
+  "risk": "Keep the waving hand and its return clear of mullions at full extension.",
+  "poster": 132,
+  "control": "STUDY_CONTROL=1 replaces the curtain wall with deeply recessed windows in masonry and weakens the reflection.",
+  "transfer": "Show the night cleaners of a mountain laboratory crossing a sunrise reflected in the glass.",
+  "sha256": "f6e1fb04e6fda0fdd4751de6cc5960013a519ec450169a9a52b719af6b4db7bd",
+  "collection": "Design",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Tender",
+    "scale": "Street",
+    "camera": "Track",
+    "movement": "Gesture",
+    "light": "Reflected",
+    "tags": [
+      "International Style",
+      "glass box modernism",
+      "curtain wall",
+      "mullions",
+      "lobby",
+      "modern architecture",
+      "reflection",
+      "raincoat",
+      "staircase",
+      "dusk"
+    ],
+    "signature": "A thin grid holds the reflected street and the lit interior in one uninterrupted plane.",
+    "form": "Stand the loadbearing columns behind a 1.76 unit mullion grid. Cantilever the slabs and hang individual open stair treads from thin ties.",
+    "surface": "Reflect the outside performance in a second camera and keep its mask. Increase the reflection weight along the whole moving silhouette, including dark gloves.",
+    "optics": "Track obliquely towards the corner with a higher colour temperature outdoors. Give the plaza floor its own reflected view.",
+    "timing": "Cross the two coats on an 11 frame step. Drop the greeting, then raise the glove again from frame 117 once the stranger has climbed past.",
+    "frame": 132,
+    "check": "The two raised gloves should return the same cautious gesture on either side of a mullion. Keep the climbing figure clear of both hands.",
+    "bypass": "Recessed masonry windows",
+    "source": "c.hpp Pavilion::slab and Dusk::surface"
+  },
+  "classic": {
+    "tradition": "International Style glass architecture",
+    "category": "Design",
+    "aliases": [
+      "International Style",
+      "Glass box modernism",
+      "International modernism",
+      "Curtain wall architecture"
+    ],
+    "direction": "Keep the frame thin and the bays regular. Make the reflected exterior and visible interior shift at different rates behind the same grid."
+  },
+  "description": "A woman in a yellow coat and red scarf waves at her reflection in a glass wall.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Pass normalised time to shot and retain optics.hpp for expose and finish, capturing any reflected views before adding the surfaces that receive them.",
+    "start": "c.hpp:291",
+    "keep": "Preserve the rear mask written by Dusk::surface and the separate floor exposure so dark moving silhouettes still register in the glass.",
+    "change": "Restage Pavilion::person with Dusk::in and Dusk::out and keep the temporary plaza box last before the rear pass because shot removes exactly 12 triangles."
+  },
+  "visual": {
+    "hue": 36.25,
+    "colour": "Orange",
+    "brightness": 38.0,
+    "saturation": 14.3,
+    "palette": [
+      "#5b4f44",
+      "#28323c",
+      "#bca47c",
+      "#d8d7cc",
+      "#d49220"
+    ],
+    "motion": 5.968,
+    "place": [
+      0.0909,
+      0.2273
+    ],
+    "path": 73,
+    "near": [
+      "124b",
+      "54d",
+      "124c",
+      "45d",
+      "69b",
+      "51b",
+      "104b",
+      "75d",
+      "117b",
+      "14b"
+    ]
+  },
+  "variant": {
+    "sha256": "e216183000ca9ab2931387ada3cb194e2aa97735110c878253f5bc898fdaeac1",
+    "label": "Recessed masonry windows"
+  },
+  "simple": false
+}

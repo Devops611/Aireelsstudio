@@ -1,0 +1,82 @@
+{
+  "id": "1ab1e14ecae94a26bb565bbec741325a",
+  "title": "v2.4 bridge model connection",
+  "style": "neon",
+  "scenes": [
+    "Connection ready. Turn one clear idea into a video.",
+    "Choose your own model and keep the complete narration."
+  ],
+  "storyboard": [
+    {
+      "duration": 0.0,
+      "transition": "fade",
+      "visual": "orbit"
+    },
+    {
+      "duration": 0.0,
+      "transition": "slide",
+      "visual": "grid"
+    }
+  ],
+  "target_seconds": 17,
+  "pacing_mode": "natural",
+  "language": "en",
+  "transition": "fade",
+  "voice_provider": "offline",
+  "voice_gender": "female",
+  "alignment": "native",
+  "caption_mode": "karaoke",
+  "speed": 0,
+  "music": true,
+  "sfx": true,
+  "voice_volume": 1.0,
+  "music_volume": 1.0,
+  "reference_style": null,
+  "publishing": {},
+  "model_source": {
+    "connection_id": "00213fa3998845f5b5d895a07c9a129d",
+    "connection_revision": 2,
+    "route_revision": 2,
+    "adapter": "ollama",
+    "transport": "bridge",
+    "model": "fixture-model"
+  },
+  "actual_durations": [
+    4.033333333333333,
+    3.7333333333333334
+  ],
+  "duration": 7.766666666666667,
+  "actual_frames": 233,
+  "fps": 30,
+  "narration_seconds": 6.651562,
+  "timing_mode": "natural",
+  "container_duration": 7.766667,
+  "added_hold_seconds": 1.115104,
+  "unused_target_seconds": 9.233333,
+  "scene_timing": [
+    {
+      "scene": 1,
+      "frames": 121,
+      "duration": 4.033333333333333,
+      "narration_seconds": 3.479625,
+      "added_hold_seconds": 0.5537083333333334
+    },
+    {
+      "scene": 2,
+      "frames": 112,
+      "duration": 3.7333333333333334,
+      "narration_seconds": 3.1719375,
+      "added_hold_seconds": 0.5613958333333333
+    }
+  ],
+  "output_resolution": "1080x1920",
+  "artifact_bytes": {
+    "video.mp4": 1953888,
+    "captions.srt": 709,
+    "scene-manifest.json": 1177
+  },
+  "status": "ready",
+  "progress": 100,
+  "credit_cost": 2,
+  "error": ""
+}

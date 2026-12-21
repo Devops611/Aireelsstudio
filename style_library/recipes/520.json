@@ -1,0 +1,98 @@
+{
+  "id": "130d",
+  "number": 520,
+  "style": "Layered plumage in feature animation",
+  "title": "Layered plumage in feature animation",
+  "action": "Two lake birds trade courtship bows. Their folded crests open in turn and they close their eyes as their bills meet.",
+  "mechanism": "The birds answer with their plumage. A travelling hinge motion opens a jeweled fan above each head, with smaller overlapping feathers following the bow down the neck.",
+  "risk": "Step through the last second. Both bills should stay on the same point as the necks settle, the spots should stay attached to the rotating fans and the highest tips should clear the top edge.",
+  "poster": 113,
+  "transfer": "Redraw the neck paths and the hinged crest in Pair::Bird for a new species, then derive the head poses from its beak length.",
+  "sha256": "8bc26608493f5dbf58f69fc5c4fbdf7c3afcf907567e01d0f1f48a24e99f92d3",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Tender",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Unfold",
+    "light": "Sunset",
+    "tags": [
+      "feather vanes",
+      "wing coverts",
+      "crested birds",
+      "courtship",
+      "character animation",
+      "duet",
+      "eyes",
+      "beaks",
+      "bloom",
+      "reflected light",
+      "lake",
+      "fan"
+    ],
+    "signature": "The birds answer with their plumage. A travelling hinge motion opens a jeweled fan above each head, with smaller overlapping feathers following the bow down the neck.",
+    "form": "Sweep the neck from the breast to the moving skull. Lay short coverts over the shoulder and build each flight feather from a bent shaft and a pair of pitched vanes.",
+    "surface": "Use the same coordinates for the eye spots, narrow ribs and broken fringe of each feather. Allow warm light through the edges and grade the covered roots into shadow.",
+    "optics": "Frame paired profiles against a low sun and its reflection, keeping the bills on a shared focal plane. Let the crest tips catch the sun against the violet sky.",
+    "timing": "Delay the second bow and the opening of its crest. Bring the bills to one moving point and stagger the closing lids so the second bird answers even in the hold.",
+    "frame": 113,
+    "check": "Step through the last second. Both bills should stay on the same point as the necks settle, the spots should stay attached to the rotating fans and the highest tips should clear the top edge.",
+    "bypass": "Folded crests without the fine feather fringe",
+    "source": "pair.hpp Pair::Bird::coat, Pair::Bird::fan and Quill::paint build the plumage. barb.hpp Pair::Bird::fibres and main.cpp pigment finish the edges."
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Retain separate rhythms for the two gestures and attach every feather to a moving patch of anatomy.",
+    "change": "Redraw the neck paths and the hinged crest in Pair::Bird for a new species, then derive the head poses from its beak length.",
+    "shared": "The lake, eyes and feather highlights share one viewing axis while both bills follow Pair::meeting.",
+    "start": "pair.hpp:58",
+    "main": "main.cpp:70"
+  },
+  "buildSha256": "baafe88daea984494a64d366e07394256c0fa788659258945984d2aba790ea11",
+  "description": "Two lake birds trade courtship bows. Their folded crests open in turn and they close their eyes as their bills meet.",
+  "visual": {
+    "hue": 19.42,
+    "colour": "Orange",
+    "brightness": 46.8,
+    "saturation": 28.1,
+    "palette": [
+      "#553f6b",
+      "#d98d6f",
+      "#35848d",
+      "#e5cca0",
+      "#995b66"
+    ],
+    "motion": 2.401,
+    "place": [
+      0.44,
+      0.36
+    ],
+    "path": 329,
+    "near": [
+      "84d",
+      "130b",
+      "151a",
+      "05a",
+      "82c",
+      "93a",
+      "95b",
+      "85b",
+      "90c",
+      "95d"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "animated animals",
+    "animated birds",
+    "Pixar birds",
+    "Pixar style",
+    "feathered character animation",
+    "bird courtship",
+    "layered feathers",
+    "animated plumage",
+    "feather grooming",
+    "fantasy birds"
+  ]
+}

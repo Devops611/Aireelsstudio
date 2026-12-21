@@ -1,0 +1,87 @@
+{
+  "id": "74c",
+  "number": 323,
+  "style": "Inlaid manicure",
+  "title": "Open Together",
+  "action": "A thumb presses a striped backing onto its partner, then the film rolls away and a blue butterfly flexes across both nails.",
+  "mechanism": "Fit each half of a raised wing to a convex lacquer shell. Project the rolling pad onto the receiver, move the transfer front with it and peel a refracting carrier over a cylindrical bend.",
+  "risk": "Poor registration can split the abdomen before the nails part. Check for a continuous silhouette across the join.",
+  "poster": 115,
+  "control": "STUDY_CONTROL=1 prints the same planar stripe repeat on each nail and removes the fitted inlay.",
+  "transfer": "Register a split crest across a pair of carved shell earrings.",
+  "sha256": "6e4fded2eff7e290ec033c7f7d1393629395f083810ecbf1ac6224edc6054376",
+  "collection": "Design",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Elegant",
+    "scale": "Macro",
+    "camera": "Push in",
+    "movement": "Reveal",
+    "light": "Studio",
+    "tags": [
+      "nail art",
+      "manicure",
+      "butterfly",
+      "inlay",
+      "transfer film",
+      "foil",
+      "blue lacquer",
+      "fingernails",
+      "iridescence",
+      "gold"
+    ],
+    "signature": "Two curved lacquer panels become a single iridescent insect when their foiled edges touch.",
+    "form": "Fit two scalloped lobes to each convex shell in physical coordinates. Raise their ribs and bring both roots back to the inner margin.",
+    "surface": "Fan eight cells across each lobe. Use the reflected direction for the blue to turquoise shift and gild the boundaries.",
+    "optics": "Peel the clear carrier over a radius of 0.152. Refract the finished shell through the carrier normals and light the moving edge separately.",
+    "timing": "Drive the transfer front with pad travel through frame 56. Register the roots before lifting the upper wings by 0.671 radians near frame 131.",
+    "frame": 115,
+    "check": "The paired gold beads should outline one abdomen and the eyespots should balance across the join. Adjust the physical root offsets first.",
+    "bypass": "Repeated flat stripes",
+    "source": "c.hpp FilmC::wing, FilmC::plate and FilmC::sheet"
+  },
+  "description": "A bright blue butterfly edged in gold spreads its wings across two glossy navy fingernails.",
+  "entry": {
+    "main": "film.cpp:7",
+    "shared": "Include studio.hpp first and reuse Stage::run to reset geometry before setup and call composite after resolve, with t equal to frame divided by 143.",
+    "start": "c.hpp:100",
+    "keep": "Keep wing fitted to plate and trace the peeling sheet in composite against the resolved depths so the acetate can refract the finished inlay.",
+    "change": "Redraw the two rims in specimen and adjust mark in setup, matching the root at x = −0.543 to the hinge calculation in wing."
+  },
+  "visual": {
+    "hue": 200.63,
+    "colour": "Blue",
+    "brightness": 39.7,
+    "saturation": 34.5,
+    "palette": [
+      "#2a5d73",
+      "#46a1d0",
+      "#c87b5d",
+      "#21346e",
+      "#857569"
+    ],
+    "motion": 4.408,
+    "place": [
+      0.9091,
+      0.4545
+    ],
+    "path": 130,
+    "near": [
+      "78a",
+      "152c",
+      "77c",
+      "59c",
+      "13d",
+      "38b",
+      "45b",
+      "77b",
+      "64c",
+      "99d"
+    ]
+  },
+  "variant": {
+    "sha256": "439f88c3b96b7d60c2b1861899de3c1b36545788be951ad6edefbcbfa8ca288a",
+    "label": "Repeated flat stripes"
+  },
+  "simple": false
+}

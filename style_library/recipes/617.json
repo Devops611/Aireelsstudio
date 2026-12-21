@@ -1,0 +1,91 @@
+{
+  "id": "155a",
+  "number": 617,
+  "style": "Industrial design marker sketch",
+  "title": "Industrial design marker sketch",
+  "action": "A cobalt cycling helmet turns towards profile. Its smoked visor lifts a fraction, sweeps down and clicks against its stops.",
+  "mechanism": "Black ellipses run past a cobalt shell while broad marker strokes break into white paper at its crown.",
+  "risk": "Follow the front intake through the orbit. Each patch of marker grain must stay on the shell while the visor reflects the room.",
+  "poster": 108,
+  "transfer": "Replace the helmet with a hinged product such as a pair of binoculars and centre the guides on the working joint.",
+  "sha256": "e19362f645b055107e2d38045679636d9c7035f12d9539919069330544e9951a",
+  "collection": "Graphics",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Kinetic",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Turn",
+    "light": "Studio",
+    "tags": [
+      "marker sketch",
+      "industrial design",
+      "product concept",
+      "helmet",
+      "sketchbook",
+      "cycling",
+      "blue marker",
+      "perspective drawing",
+      "visor",
+      "construction lines"
+    ],
+    "signature": "Black ellipses run past a cobalt shell while broad marker strokes break into white paper at its crown.",
+    "form": "Loft the shell towards a tapered tail. Draw tangents past the silhouette, keep the intake slits on the curved surface and build the visor about its working hinge.",
+    "surface": "Set a handful of marker values by the surface direction. Break the bands with overlapping strokes in local coordinates and drag a white nib along each intake lip.",
+    "optics": "Turn from the front quarter to a near profile, revealing the compass centre. Let two pale reflection streaks cross the shield as it lowers.",
+    "timing": "Lift the lens slightly at frame 63, lower it by frame 90 and allow a brief rebound at the stop.",
+    "frame": 108,
+    "check": "Follow the front intake through the orbit. Each patch of marker grain must stay on the shell while the visor reflects the room.",
+    "bypass": "Replace the marker bands with smooth blue plastic",
+    "source": "main.cpp Prototype::roof, Prototype::shield and Prototype::render"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the loose construction guides and a small set of overlapping marker values that follow the surfaces.",
+    "change": "Replace the helmet with a hinged product such as a pair of binoculars and centre the guides on the working joint.",
+    "shared": "The hinge, inset disc, visor edges and compass marks turn about one axle.",
+    "start": "main.cpp:17",
+    "main": "main.cpp:184"
+  },
+  "buildSha256": "547b83e3c3ff4780689174acab3706e924a294eecb47d48c8d7f2d5ad587b215",
+  "description": "A cobalt cycling helmet turns towards profile. Its smoked visor lifts a fraction, sweeps down and clicks against its stops.",
+  "visual": {
+    "hue": 212.01,
+    "colour": "Blue",
+    "brightness": 81.1,
+    "saturation": 13.7,
+    "palette": [
+      "#f9f9ef",
+      "#172e47",
+      "#1668d3",
+      "#82b8e7",
+      "#727b84"
+    ],
+    "motion": 1.822,
+    "place": [
+      0.96,
+      0.04
+    ],
+    "path": 159,
+    "near": [
+      "154d",
+      "132a",
+      "141c",
+      "135c",
+      "135a",
+      "131b",
+      "157d",
+      "132d",
+      "131c",
+      "101b"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "Design rendering",
+    "Marker drawing",
+    "Product sketch",
+    "Concept rendering",
+    "Marker illustration"
+  ]
+}

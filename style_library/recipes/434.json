@@ -1,0 +1,87 @@
+{
+  "id": "108c",
+  "number": 434,
+  "style": "Selective photobleaching",
+  "title": "The Two Lobes",
+  "action": "A violet pulse burns a rectangle into a glowing membrane and the returning tracer reveals two scalloped lobes.",
+  "mechanism": "Diffuse the bleached label over neighbouring vertices of a flexing triangulation. Block the flux across a folded partition and reconstruct concentration on each side of its moving edge.",
+  "risk": "Linear filtering between compartments can make the partition leak as the camera approaches.",
+  "poster": 82,
+  "control": "STUDY_CONTROL=1 restores only the blocked diffusion edges and keeps the same exposure.",
+  "transfer": "Wash colour through a cracked ceramic glaze to reveal the borders of sealed pockets.",
+  "sha256": "0a64922466935aa3031ff41599c6d99f6814d002013ac6a244af18a8142ad4a0",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Eerie",
+    "scale": "Microscopic",
+    "camera": "Push in",
+    "movement": "Reveal",
+    "light": "Emissive",
+    "tags": [
+      "photobleaching",
+      "fluorescence",
+      "diffusion",
+      "FRAP",
+      "membrane",
+      "molecular tracer",
+      "cell",
+      "laser",
+      "microscopy",
+      "recovery"
+    ],
+    "signature": "A rectangular patch heals everywhere except behind a folded barrier whose outline was previously invisible.",
+    "form": "Stretch a 204 by 138 grid across a scalloped frame. Store the compartment on each vertex and redirect every blocked neighbour to itself.",
+    "surface": "Attach the two fluorescent textures in material coordinates. Interpolate tracer mass and coverage separately on either side of a cut triangle.",
+    "optics": "Separate faint violet autofluorescence from green tracer emission. Use a narrow violet excitation stripe and keep the edge of the sample just outside focus.",
+    "timing": "Bleach across 12 frames, then continue 20 diffusion steps each frame. Assign 0.174 to each axial neighbour and 0.052 to each diagonal.",
+    "frame": 111,
+    "check": "Both lobes should stay dark as the tracer reaches their shared waist. Open the blocked edges and the patch should recover continuously.",
+    "bypass": "Free diffusion across the seam",
+    "source": "c.hpp Diffusion::advance, boundary and Colony::tracerLight"
+  },
+  "description": "Two dark purple shapes with scalloped edges meet inside a glowing green oval fringed with red filaments.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Construct a fresh Stage per frame and keep the study’s own expose, develop and write sequence because some shots merge several depth or colour passes.",
+    "start": "c.hpp:169",
+    "keep": "Keep the neighbour links in Diffusion aligned with the grid diagonals so advance returns blocked flux to its source.",
+    "change": "Draw the new boundary in the material coordinates returned by flat, since shoot_c caches the compartment map across frames."
+  },
+  "visual": {
+    "hue": 160.61,
+    "colour": "Teal",
+    "brightness": 32.5,
+    "saturation": 24.5,
+    "palette": [
+      "#38726b",
+      "#150d21",
+      "#4ba076",
+      "#6b3136",
+      "#b84a48"
+    ],
+    "motion": 3.643,
+    "place": [
+      0.7273,
+      0.8636
+    ],
+    "path": 442,
+    "near": [
+      "98b",
+      "110c",
+      "109b",
+      "110d",
+      "17b",
+      "128d",
+      "107c",
+      "105b",
+      "18c",
+      "98d"
+    ]
+  },
+  "variant": {
+    "sha256": "c4c3e2e5de578120731e95a5263933771a7e0c2696fcd75b008affce675f0361",
+    "label": "Free diffusion across the seam"
+  },
+  "simple": false
+}

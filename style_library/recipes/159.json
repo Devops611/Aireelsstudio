@@ -1,0 +1,86 @@
+{
+  "id": "53d",
+  "number": 159,
+  "style": "Awnings after rain",
+  "title": "Every Hat Holds Water",
+  "action": "A fruit seller lifts his flooded awning with a broom and tips the water into a milliner’s display.",
+  "mechanism": "Solve a free water level on the buckled canopy, then debit the flow over its wet lip. Follow each strip down to a hat brim that deforms under the arriving sheet.",
+  "risk": "Check that the stream stays joined to the dipping hem and that the puddle never shows below the cloth.",
+  "poster": 71,
+  "control": "STUDY_CONTROL=1 holds the canopy at the first sag and keeps the water in its basin.",
+  "transfer": "A hammock tips a pool of afternoon rain onto an unsuspecting dog.",
+  "sha256": "7fac37e2484a13433f6ab99f3a488f4e8806546eebe4b3a86cc5cf2d7ba29c13",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Playful",
+    "scale": "Street",
+    "camera": "Track",
+    "movement": "Flow",
+    "light": "Reflected",
+    "tags": [
+      "rain",
+      "spill",
+      "water",
+      "market",
+      "awning",
+      "canvas",
+      "hats",
+      "hydrostatics",
+      "fluid"
+    ],
+    "signature": "A patch of reflected sky slips across striped canvas, curls off the edge and crushes the brim of a straw hat.",
+    "form": "Sample the supporting surface in 58 by 46 cells. Find the free level by bisecting against the stored volume, starting here with 166 litres.",
+    "surface": "Intersect the rippled free surface with the moving cloth. Mix refracted colour with sky, windows and a rising grazing reflection.",
+    "optics": "Track sideways and lower the eye from 5.36 to 3.73 metres, trading a clear view of the basin for the waterfall profile.",
+    "timing": "Subtract the integrated lip flow every frame. Backtrack each strip by up to 0.478 seconds to recover its launch position and speed.",
+    "frame": 71,
+    "check": "Look for the shrinking basin, a connected jet and a buckled brim. Drive the impact from discharge about ten frames earlier.",
+    "bypass": "Canopy fixed at its initial sag",
+    "source": "market.hpp History, Spill::water and Spill::hats"
+  },
+  "description": "Water pours from a blue and white striped awning onto a yellow hat beside a fruit stall.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use the local theatre.hpp via people.hpp because Stage::raster accumulates absorption at cloth crossings before it discards hidden fragments.",
+    "start": "market.hpp:64",
+    "keep": "Keep History integrating the lip flow and have Spill::water sample past records at launch time to connect the falling sheet to the draining basin.",
+    "change": "Change Canvas::height and restage Spill::hats at catchpoint, adjusting the delayed impact lookup if the fall distance changes."
+  },
+  "visual": {
+    "hue": 23.33,
+    "colour": "Orange",
+    "brightness": 40.3,
+    "saturation": 16.8,
+    "palette": [
+      "#695749",
+      "#363936",
+      "#9a5a3c",
+      "#cecbb0",
+      "#528a94"
+    ],
+    "motion": 2.723,
+    "place": [
+      0.5455,
+      0.3182
+    ],
+    "path": 197,
+    "near": [
+      "51b",
+      "89d",
+      "95b",
+      "92c",
+      "75c",
+      "54a",
+      "124b",
+      "84d",
+      "92d",
+      "111d"
+    ]
+  },
+  "variant": {
+    "sha256": "986f5aa11058ce55b6195ffa27c6dc21ebf8a920931fbb71583536c9ec576208",
+    "label": "Canopy fixed at its initial sag"
+  },
+  "simple": false
+}

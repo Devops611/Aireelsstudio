@@ -1,0 +1,93 @@
+{
+  "id": "139b",
+  "number": 554,
+  "style": "Lorenz strange attractor",
+  "title": "Lorenz strange attractor",
+  "action": "A spark circles a copper spiral, swings wide across its waist and winds itself into a second spiral of blue light.",
+  "mechanism": "A single wandering orbit traces two luminous coils in space. The gaps between the turns tighten into fine bands, then open around a pair of dark eyes.",
+  "risk": "Step through the crossover at frames 75 to 88. The tip must follow an existing filament, and the receding loops must move against the near ones as the camera turns.",
+  "poster": 66,
+  "transfer": "Replace State::flow and the initial state in Orbit, then choose a stretch of arc length that shows the new system changing direction.",
+  "sha256": "6fc1afdf6c9702c31d2ea26909fa34f4fb8ca0297e79ecbfdf04fa81a05a6cdf",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Elegant",
+    "scale": "Cosmic",
+    "camera": "Orbit",
+    "movement": "Flow",
+    "light": "Emissive",
+    "tags": [
+      "strange attractor",
+      "Lorenz system",
+      "chaos theory",
+      "butterfly effect",
+      "phase space",
+      "mathematical visualisation",
+      "light trails",
+      "filaments",
+      "dynamical systems"
+    ],
+    "signature": "A single wandering orbit traces two luminous coils in space. The gaps between the turns tighten into fine bands, then open around a pair of dark eyes.",
+    "form": "Integrate the Lorenz equations at fixed intervals with a fourth-order Runge–Kutta step. Record arc length along the resulting space curve so a light can travel over it at a controlled pace.",
+    "surface": "Treat each short length as a translucent filament. Tint by lobe and tangent direction, brighten the fibres near the spark and taper its wake along the same curve.",
+    "optics": "Orbit through the broadside view where both eyes are open. Integrate the projected width and ends of every segment before compressing the bright intersections.",
+    "timing": "Start inside the first coil. Let the spark take one long outer turn before it crosses the waist and settles into tighter turns on the far side.",
+    "frame": 66,
+    "check": "Step through the crossover at frames 75 to 88. The tip must follow an existing filament, and the receding loops must move against the near ones as the camera turns.",
+    "bypass": "Two static loops with a dot jumping between them",
+    "source": "main.cpp State::next, Orbit::at, Strand::light, Butterfly::field and Butterfly::shuttle"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Use one integrated curve for both the accumulated filaments and the moving light.",
+    "change": "Replace State::flow and the initial state in Orbit, then choose a stretch of arc length that shows the new system changing direction.",
+    "shared": "film.hpp supplies the perspective lens and exposure buffers while Strand::light integrates fine glowing segments at subpixel widths.",
+    "start": "main.cpp:4",
+    "main": "main.cpp:141"
+  },
+  "buildSha256": "b293181762f21d43ad81578b22e18b89851f525286a63441fe9e34227002e7df",
+  "description": "A spark circles a copper spiral, swings wide across its waist and winds itself into a second spiral of blue light.",
+  "visual": {
+    "hue": 361.75,
+    "colour": "Neutral",
+    "brightness": 7.3,
+    "saturation": 6.0,
+    "palette": [
+      "#050509",
+      "#4a2c26",
+      "#252c4e",
+      "#26475c",
+      "#896160"
+    ],
+    "motion": 1.608,
+    "place": [
+      0.84,
+      0.92
+    ],
+    "path": 508,
+    "near": [
+      "142a",
+      "141a",
+      "110c",
+      "141b",
+      "06b",
+      "134d",
+      "103d",
+      "18c",
+      "141d",
+      "110b"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "chaotic attractor",
+    "Lorenz butterfly",
+    "butterfly attractor",
+    "strange attractors",
+    "chaos",
+    "phase portrait",
+    "generative maths",
+    "Lorentz attractor"
+  ]
+}

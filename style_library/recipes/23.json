@@ -1,0 +1,84 @@
+{
+  "id": "14b",
+  "number": 23,
+  "style": "Monumental letterpress",
+  "title": "The Missing Vowel",
+  "action": "A red O barges into a row of vowels, tips their pedestals and rolls away as the first column stands itself up.",
+  "mechanism": "Build a city out of bevelled metal sorts, down to the chase and worn brass rules. Solve the rolling counter and compound letter collisions at 240 Hz, then track the chain reaction through moving patches of sunlight.",
+  "risk": "The front of the U can close up in the oblique view as the first pedestal tips.",
+  "poster": 53,
+  "control": "STUDY_CONTROL=1 removes the type city behind and below the chase, keeping the impacts and shadows.",
+  "transfer": "Raise an iron drawbridge made of brackets to let a wedding procession sail between the cases.",
+  "sha256": "bf06fffb51795edce2ef0ae87354e3576fefb4ef302c5acc254ab7f5dbb39a18",
+  "collection": "Design",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Kinetic",
+    "scale": "Monumental",
+    "camera": "Track",
+    "movement": "Collision",
+    "light": "Backlit",
+    "tags": [
+      "letterpress",
+      "typography",
+      "dominoes",
+      "metal",
+      "type",
+      "rolling",
+      "city"
+    ],
+    "signature": "Printed letterforms become heavy moving architecture.",
+    "form": "Assemble glyphs from collision bars and stack raised sorts on tall plinths over a deep lattice.",
+    "surface": "Shade the lower stacks under a broad overhead shadow. Let fresh brass printing faces catch the reflected light and keep their oxidised sides darker as they topple.",
+    "optics": "Turn closer to face-on for the first impacts. Let shafts cross the calibrated runway and add 4.24 units to the camera distance from frames 99 to 143.",
+    "timing": "Resolve compound contacts at 240 Hz while tracking the cascade from frames 31–109.",
+    "frame": 96,
+    "check": "Look through the runway for receding letter shapes. Rebuild the lower city if the chase reads as a tabletop.",
+    "bypass": "Type city removed",
+    "source": "press_mechanics.hpp World and press.hpp city"
+  },
+  "description": "A large red letter O leans against a toppling black pedestal bearing a gold letter A.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep light.hpp for Canvas, reset it with start for each frame and preserve nested headers such as ladybird.hpp inside the pins namespace.",
+    "start": "press_mechanics.hpp:147",
+    "keep": "Retain World::advance and sample so collisions are solved at fixed steps before Print::type draws the bevelled glyphs.",
+    "change": "Replace the sequence of bodies in World, reserving index zero for the floor and index one for the moving object tracked by render."
+  },
+  "visual": {
+    "hue": 33.65,
+    "colour": "Orange",
+    "brightness": 41.3,
+    "saturation": 25.3,
+    "palette": [
+      "#604f3d",
+      "#af9069",
+      "#252221",
+      "#ecb86a",
+      "#911912"
+    ],
+    "motion": 10.57,
+    "place": [
+      0.0455,
+      0.2727
+    ],
+    "path": 63,
+    "near": [
+      "75d",
+      "80c",
+      "124b",
+      "67b",
+      "45d",
+      "75c",
+      "100c",
+      "104b",
+      "75a",
+      "80d"
+    ]
+  },
+  "variant": {
+    "sha256": "cff8b91f76bdce07449fa1694e9fbd32651d43b1c417e5095a59da35ff7f7e29",
+    "label": "Type city removed"
+  },
+  "simple": false
+}

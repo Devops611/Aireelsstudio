@@ -1,0 +1,88 @@
+{
+  "id": "114d",
+  "number": 192,
+  "style": "Threshold miniatures",
+  "title": "Room for One More",
+  "action": "A hillside slides under the front door, tickles a sleeping sheepdog’s nose and brings a tiny shepherd to scratch its chin.",
+  "mechanism": "Draw the moving pasture in the door’s frame and shrink each clump, tree and traveller on approach to the sill. Solve the crook backwards from a sliding point on the jaw.",
+  "risk": "Watch the hook clear the nose and rise into the fur. Maintain a tangent from the shaft through both hands as the head tilts.",
+  "poster": 100,
+  "control": "STUDY_CONTROL=1 holds the hillside outside the door while the dog wakes and the camera pushes in.",
+  "transfer": "A harbour slips under a piano lid and a tugboat ties up to the tuning pins.",
+  "sha256": "1b41cf7c4544a1fecd7d84b6d8ad094c9c9e3aebeea051ef6a91137808bc621a",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Surrealism",
+    "mood": "Tender",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Gesture",
+    "light": "Daylight",
+    "tags": [
+      "threshold",
+      "miniature landscape",
+      "forced perspective",
+      "scale change",
+      "door",
+      "sheepdog",
+      "fur",
+      "shepherd",
+      "crook",
+      "sheep",
+      "pasture"
+    ],
+    "signature": "An entire hillside slides beneath a door, small enough for a shepherd to use his crook as a chin scratcher.",
+    "form": "Move terrain through a gap 0.911 units high. Ease its scale from 3.34 outdoors to 1 at the sill, carrying every foot with it.",
+    "surface": "Give each lock a raised ridge and tapered tip. Seed 13,203 locks on the head and shorten those above the eyes.",
+    "optics": "Start at floor level with light spilling across the boards. Narrow the view from 6.694 to 2.984 units for the meeting.",
+    "timing": "Bend seed heads against the nose at frame 56. Swing the staff under the jaw and follow its changing pitch from frame 94.",
+    "frame": 100,
+    "check": "The hook should just touch the chin. If it floats, locate the hook on the moving jaw first, then solve the tangent through both hands.",
+    "bypass": "Pasture held outside the door",
+    "source": "d.hpp hearth::Story::pasture and hearth::Hill::P for scale, hearth::Story::chin and hearth::shepherd for contact"
+  },
+  "description": "A tiny shepherd holds a crook beneath the chin of a shaggy black and white sheepdog.",
+  "entry": {
+    "main": "main.cpp:20",
+    "shared": "Keep each scene paired with its sky, shade and finish functions, since light.hpp dispatches by id and Stage::run calls the selected finish after resolve.",
+    "start": "d.hpp:452",
+    "keep": "Place the small landscape through Hill::P so ground and the scale change in pasture affect plants and foot positions together.",
+    "change": "Rework the contact between hound and shepherd by moving chin with the new head surface, since the crook tip converges on it."
+  },
+  "visual": {
+    "hue": 16.37,
+    "colour": "Orange",
+    "brightness": 27.8,
+    "saturation": 18.1,
+    "palette": [
+      "#1f2935",
+      "#5d291d",
+      "#937f7f",
+      "#596a30",
+      "#bf6030"
+    ],
+    "motion": 4.574,
+    "place": [
+      0.3636,
+      0.9545
+    ],
+    "path": 417,
+    "near": [
+      "113b",
+      "125a",
+      "113c",
+      "111d",
+      "115a",
+      "119c",
+      "117c",
+      "10c",
+      "20c",
+      "13c"
+    ]
+  },
+  "variant": {
+    "sha256": "dbc223189079543a1835479c0c7dbbccbf199c43e7a5f067762b2ccde18a5c75",
+    "label": "Pasture held outside the door"
+  },
+  "simple": false
+}

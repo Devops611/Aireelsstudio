@@ -1,0 +1,86 @@
+{
+  "id": "54d",
+  "number": 187,
+  "style": "City on a sling",
+  "title": "The Last Corner",
+  "action": "Two roped glaziers coax a swaying window into position until its reflected skyline stands upright.",
+  "mechanism": "Trace the same model city through the normal of each pane. Bow the loose laminate between four independently seating corners and add a weaker displaced return.",
+  "risk": "The reflected skyline must join the surrounding buildings when the final corner engages.",
+  "poster": 47,
+  "control": "STUDY_CONTROL=1 keeps the loose pane’s reflection parallel to the installed façade.",
+  "transfer": "Show a courtyard straightening across a fractured pool of ice as the pieces settle.",
+  "sha256": "432994bfe38e8f0b5cd1d8e26be6ab84fd774fc9de31720e6c41c6180f3f52ec",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Tense",
+    "scale": "Monumental",
+    "camera": "Track",
+    "movement": "Assembly",
+    "light": "Sunset",
+    "tags": [
+      "skyscraper",
+      "glass",
+      "glaziers",
+      "harness",
+      "skyline",
+      "wind",
+      "reflection",
+      "laminated glass",
+      "construction"
+    ],
+    "signature": "The horizon twists between four moving points and straightens as the last corner seats.",
+    "form": "Interpolate a 53 by 33 mesh between independently settling corners. Attach the suction cups and sling eyes to points on the same mesh.",
+    "surface": "Trace the city from each normal. Add a second return at 17 percent strength with a small horizontal offset through the laminate.",
+    "optics": "Reflect the same towers in the neighbours. Place the low sun just beyond the tallest roof to illuminate the instant of alignment.",
+    "timing": "Seat the four corners on frames 76, 89, 104 and 117. Let the wind bow decay before the last fixing.",
+    "frame": 31,
+    "check": "The central tower should kink across the moving panel while its neighbours stay straight. Check the roofline rejoins the façade after frame 117.",
+    "bypass": "Reflection parallel to façade",
+    "source": "skyline.hpp Wind::pane and shoot, trace.hpp World"
+  },
+  "description": "Two workers in harnesses steady a suspended pane of glass that reflects skyscrapers in golden light.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Include atelier.hpp then player.hpp before the scenes and retain the local Stage::imagePoint hook for the projection in Cap.",
+    "start": "skyline.hpp:213",
+    "keep": "Drive the panel and cup positions from Wind::pane and keep the offset second trace confined to FILM.",
+    "change": "Change city in the distant scene or retime Wind::corner, preserving the crew prefix counted by nCrew so tower shading stays on buildings."
+  },
+  "visual": {
+    "hue": 24.88,
+    "colour": "Orange",
+    "brightness": 39.4,
+    "saturation": 13.2,
+    "palette": [
+      "#314257",
+      "#595c63",
+      "#837469",
+      "#c08a61",
+      "#ced5da"
+    ],
+    "motion": 9.188,
+    "place": [
+      0.4545,
+      0.7273
+    ],
+    "path": 476,
+    "near": [
+      "106c",
+      "104b",
+      "75c",
+      "75d",
+      "123b",
+      "75a",
+      "69b",
+      "45d",
+      "124c",
+      "117b"
+    ]
+  },
+  "variant": {
+    "sha256": "5be2c3cfc2de690d5323a1807c1458b89db657db470e97b9135329a617e63a2f",
+    "label": "Reflection parallel to façade"
+  },
+  "simple": false
+}

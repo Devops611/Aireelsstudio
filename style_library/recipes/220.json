@@ -1,0 +1,87 @@
+{
+  "id": "115d",
+  "number": 220,
+  "style": "Stolen depth",
+  "title": "A little off the shoulder",
+  "action": "A pickpocket pulls the corduroy off a sleeping giant, freezes when one eye opens and swells into a splendid coat.",
+  "mechanism": "Balance the vertical length of raised ribs on two fitted jackets against the measured braid passing through the thief’s hands. Seat buttons and fibres on the changing pile.",
+  "risk": "Check the first pinch, the bend through both gloves and whether the hem bulges before the braid reaches it.",
+  "poster": 69,
+  "control": "STUDY_CONTROL=1 keeps all the ribs on the giant and plays the same gestures with empty hands.",
+  "transfer": "A saddler pulls the fluting off a marble column to pad the seat of a tiny carousel horse.",
+  "sha256": "a3bf53a97f4d53c1d57711b8dca703df70f78e509769a1beba4d92ead1180791",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Textile",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Transformation",
+    "light": "Chiaroscuro",
+    "tags": [
+      "corduroy",
+      "pile",
+      "ribbed fabric",
+      "displacement",
+      "braid",
+      "tailoring",
+      "theft",
+      "giant",
+      "pickpocket",
+      "thread"
+    ],
+    "signature": "A loop of cord runs between two coats. Every ridge stripped from the broad chest pads the smaller waist.",
+    "form": "Match total vertical rib length across fitted shells. Here 24 ribs of 276 units trade for 36 of 184, less the braid in transit.",
+    "surface": "Use ten mesh cells across each rib. Radially displace the cloth, then attach fibres, trim and buttons to the displaced points.",
+    "optics": "Set a warm key high in front and a cool fill across the grooves. Soften the carriage windows beyond 1,456 units of camera depth.",
+    "timing": "Measure the braid in 120 segments before swelling the receiving jacket. Slow both hands around frame 69 for the exchanged glance.",
+    "frame": 69,
+    "check": "Both hems should carry pile with bare weave above. If the smaller coat swells early, subtract the loop length before displacing its surface.",
+    "bypass": "All ribs stay on the giant",
+    "source": "d.hpp Tailor::garment, Tailor::strand and Tailor::corduroy"
+  },
+  "description": "A giant in a red cap watches a small man pull an orange cord from his coat.",
+  "entry": {
+    "main": "main.cpp:11",
+    "shared": "Keep Film in tools.hpp for the frame clock and four-hit expose pass, adding player.hpp only where the scene uses the Player head rig.",
+    "start": "d.hpp:300",
+    "keep": "Let strand measure the braid in transit before computing fill from pay, then use the same arc lengths in corduroy to keep the twist attached.",
+    "change": "Change the two shells in garment and hand positions in Tailor, recalculating stock if the number or length of ribs changes."
+  },
+  "visual": {
+    "hue": 16.32,
+    "colour": "Orange",
+    "brightness": 29.0,
+    "saturation": 29.9,
+    "palette": [
+      "#305062",
+      "#662e2b",
+      "#331c23",
+      "#e48342",
+      "#a93529"
+    ],
+    "motion": 2.883,
+    "place": [
+      0.0909,
+      0.7727
+    ],
+    "path": 324,
+    "near": [
+      "115b",
+      "123c",
+      "113b",
+      "53b",
+      "64d",
+      "48a",
+      "118d",
+      "10b",
+      "37b",
+      "37c"
+    ]
+  },
+  "variant": {
+    "sha256": "a3ce61321664ecf37c56fa19a24f2211cd365180e9d70b33aae562f44f0f3155",
+    "label": "All ribs stay on the giant"
+  },
+  "simple": false
+}

@@ -1,0 +1,96 @@
+{
+  "id": "43a",
+  "number": 279,
+  "style": "Japanese origami",
+  "title": "Express over the Eaves",
+  "action": "A fox courier springs off a buckling paper roof and comes to rest on a sagging laundry line.",
+  "mechanism": "Alternate offset rows of six triangular waterbomb facets on one sheet. Project shared crease lengths under successive foot loads and give the red paper an ivory reverse.",
+  "risk": "Check the last heel against the rising point and the sleeves as the fox catches the line.",
+  "poster": 39,
+  "control": "STUDY_CONTROL=1 replaces the pleated grid with a continuous curved sheet through the same loaded centres.",
+  "transfer": "Fold a fishing boat hull that can contract around a catch.",
+  "sha256": "ebe15323ff61f5ad984bbc0f731833d288a314e64ea112d18a95957f03a740fa",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Paper",
+    "mood": "Kinetic",
+    "scale": "Street",
+    "camera": "Follow",
+    "movement": "Flight",
+    "light": "Sunset",
+    "tags": [
+      "Japanese origami",
+      "waterbomb tessellation",
+      "paper folding",
+      "mountain fold",
+      "valley fold",
+      "fox",
+      "courier",
+      "rooftops",
+      "laundry"
+    ],
+    "signature": "A field of triangular points changes its silhouette as one connected sheet buckles under a passing load.",
+    "form": "Stagger each row by half a bay. Connect each centre to four corners and two edge midpoints, giving six facets with shared boundaries.",
+    "surface": "Keep each facet normal flat. Catch the light on narrow turned edges, then show the ivory reverse from below the red eave.",
+    "optics": "Track across the pleats with a high side light. Drop the lens below the last point during launch to separate the folds against the sky.",
+    "timing": "Advance the load by two rows every 11 frames. Relax the shared edges towards lengths 1, √2 and 2 while carrying the previous pose forward.",
+    "frame": 39,
+    "check": "Look for valleys closing to points inside the running shadow. If the faces separate, share the corner indices before projecting lengths.",
+    "bypass": "Smooth sheet through loaded centres",
+    "source": "fold.hpp Sheet and Dash::feet"
+  },
+  "classic": {
+    "tradition": "Japanese origami",
+    "category": "World traditions",
+    "aliases": [
+      "Origami",
+      "Japanese paper folding",
+      "Waterbomb tessellation"
+    ],
+    "direction": "Start with a single connected sheet. Account for where the paper goes when it folds, and let one crease transmit force to another."
+  },
+  "description": "A folded paper fox with a satchel runs across a red roof, its long green scarf streaming behind.",
+  "entry": {
+    "main": "run.cpp:6",
+    "shared": "Keep loom.hpp and frame-based Stage::t, using Stage::layers after the opaque pass for any GAUZE surfaces that must transmit light.",
+    "start": "fold.hpp:383",
+    "keep": "Keep the indexed edges, previous pose and final length correction in Sheet so adjacent triangles stay joined through a moving fold.",
+    "change": "Replace Dash and use Sheet::peak for foot contacts, lifting the frame 94 cap in fold::run if the new load travels longer."
+  },
+  "visual": {
+    "hue": 6.14,
+    "colour": "Red",
+    "brightness": 43.6,
+    "saturation": 48.2,
+    "palette": [
+      "#de382a",
+      "#717f71",
+      "#c2905e",
+      "#303746",
+      "#dfdac7"
+    ],
+    "motion": 13.034,
+    "place": [
+      0.1364,
+      0.4091
+    ],
+    "path": 304,
+    "near": [
+      "43b",
+      "118b",
+      "44c",
+      "64b",
+      "48b",
+      "133a",
+      "42b",
+      "47a",
+      "117b",
+      "44d"
+    ]
+  },
+  "variant": {
+    "sha256": "5c4a760ba8e00993ae01e62ebe10f1f11b8ff6fc33a316b5d56384eb61156a5c",
+    "label": "Smooth sheet through loaded centres"
+  },
+  "simple": false
+}

@@ -1,0 +1,98 @@
+{
+  "id": "112c",
+  "number": 129,
+  "style": "Object animation",
+  "title": "All the Wrong Spoons",
+  "action": "A whisk-bodied heron tiptoes up to a bowl of icing, snatches the fattest spiral and flicks the crumbs from its spoon.",
+  "mechanism": "Use the hinge of crossed sugar nips as an eye, a whisk as the ribs and dished teaspoons as rocking feet. Hold pairs of frames against a continuous camera slide.",
+  "risk": "Watch the contact shadow stay on the planted spoon and the broken frosting stay in the bowl.",
+  "poster": 98,
+  "control": "STUDY_CONTROL=1 replaces the cutlery with a continuous jointed teal sculpture on the same puppet marks.",
+  "transfer": "A broken violin, two shoehorns and a key become a fox creeping past a sleeping piano.",
+  "sha256": "7c4f5500c83ddbbc4257c1411abd042610f66d354007663b224268474a7897bb",
+  "collection": "Animation",
+  "recipe": {
+    "family": "Puppetry",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Track",
+    "movement": "Gesture",
+    "light": "Studio",
+    "tags": [
+      "found object animation",
+      "kitchen",
+      "object stop motion",
+      "everyday object animation",
+      "cutlery",
+      "heron",
+      "tongs",
+      "spoons",
+      "silver",
+      "icing",
+      "whisk"
+    ],
+    "signature": "The silverware keeps its ordinary shapes as one pair of teaspoons learns to walk.",
+    "form": "Give each implement a job. Sweep a whisk around the rib cage and cross two pairs of flared jaws around the eye pin.",
+    "surface": "Model the inside and outside of the spoon. Modulate its normal with fine scratches elongated along the local metal surface.",
+    "optics": "Reflect three broad studio panels and a narrow strip. Reserve the darkest reflections for separating individual wires against the kitchen.",
+    "timing": "Hold every pose for two frames. Stagger the spoon starts by 17 frames, then close the jaws at frame 72 and attach the prize.",
+    "frame": 98,
+    "check": "The lifted foot shows a white reflection inside a hollow spoon. Check that the other bowl meets its shadow through the roll.",
+    "bypass": "Jointed sculpture without utensils",
+    "source": "c.hpp patisserie::feet and patisserie::nips, patisserie::silver for the reflection panels"
+  },
+  "classic": {
+    "tradition": "Object animation",
+    "category": "Animation",
+    "aliases": [
+      "object stop motion",
+      "found object animation",
+      "everyday object animation"
+    ],
+    "direction": "Keep the familiar objects rigid and recognisable. Find a gait or expression inside the natural pivots, leverage and contact points."
+  },
+  "description": "A heron made from scissors, a whisk and spoons lifts a pink icing swirl above a turquoise bowl.",
+  "entry": {
+    "main": "main.cpp:20",
+    "shared": "Keep the Stage scene, shading and finish calls together when trimming main.cpp and light.hpp because resolve runs before the study’s final image treatment.",
+    "start": "c.hpp:302",
+    "keep": "Keep the two-frame clock in Beat and the reflection panels in silver so the implements read as polished metal in every held pose.",
+    "change": "Swap feet and nips in cScene, synchronising the new jaws with tip and caught so the prize attaches on closure."
+  },
+  "visual": {
+    "hue": 184.07,
+    "colour": "Teal",
+    "brightness": 56.2,
+    "saturation": 25.7,
+    "palette": [
+      "#206b73",
+      "#f1eee0",
+      "#a26642",
+      "#b08184",
+      "#71b6a1"
+    ],
+    "motion": 3.792,
+    "place": [
+      0.8636,
+      0.2727
+    ],
+    "path": 125,
+    "near": [
+      "46d",
+      "46c",
+      "40b",
+      "39a",
+      "46b",
+      "116c",
+      "04d",
+      "137b",
+      "39d",
+      "48c"
+    ]
+  },
+  "variant": {
+    "sha256": "da60827f9bfa2075f2b52e7dbd5dd184692d61beb2274d0279bca1849de76659",
+    "label": "Jointed sculpture without utensils"
+  },
+  "simple": false
+}

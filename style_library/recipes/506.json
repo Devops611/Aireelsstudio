@@ -1,0 +1,98 @@
+{
+  "id": "127b",
+  "number": 506,
+  "style": "White seamless packshot",
+  "title": "White seamless packshot",
+  "action": "A pleated porcelain teapot pours a thread of amber tea, leaves one last bead in the air and settles beside the cup.",
+  "mechanism": "Broad reflections break into fine scallops over white glaze while soft shadows pin the feet to an almost white floor.",
+  "risk": "Watch the high shoulder and the top of the handle through the lift. If either disappears into the white set, lower the diffuse key before narrowing the highlight.",
+  "poster": 95,
+  "transfer": "Replace the surfaces in Service and set the moving contact heights in Pour and Light::background to match the new object.",
+  "sha256": "bd1d20ebae42a78c5173b76095a6db739e146bd08a16135ceeb0cb84d0c235d3",
+  "collection": "Cinematography",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Elegant",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Gesture",
+    "light": "Studio",
+    "tags": [
+      "white on white",
+      "packshot",
+      "product photography",
+      "high key",
+      "porcelain",
+      "fluted ceramic",
+      "tea service",
+      "seamless white background",
+      "softbox",
+      "liquid pour"
+    ],
+    "signature": "Broad reflections break into fine scallops over white glaze while soft shadows pin the feet to an almost white floor.",
+    "form": "Revolve a continuous section with narrow rounds at the foot and rim. Let the ribs die away before either joint and sweep the handles along a separate curved spine.",
+    "surface": "Repeat 52 fine lobes on the pot and 42 on the cup. Keep the glaze cool in shade and warm on the key side, reserving strong colour for the liquid and metal rims.",
+    "optics": "Reflect a broad left panel and a narrow strip at the right. Lower the diffuse value below that of the seamless set and deepen each contact using the height of the solid above the floor.",
+    "timing": "Raise the camera with the pot and tip it a little later. Carry earlier spout positions down the stream over seven frames and let the last bead disturb the surface at frame 112.",
+    "frame": 95,
+    "check": "Watch the high shoulder and the top of the handle through the lift. If either disappears into the white set, lower the diffuse key before narrowing the highlight.",
+    "bypass": "Even grey light without panels or contact shadows",
+    "source": "main.cpp uses Service::teapot and Light::shade with Stage::develop in studio.hpp."
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the offset between the white background and the diffuse glaze, and let the foot shadow loosen as the model lifts.",
+    "change": "Replace the surfaces in Service and set the moving contact heights in Pour and Light::background to match the new object.",
+    "shared": "Stage in studio.hpp samples curved patches, depth and smooth surface normals before the lighting pass.",
+    "start": "main.cpp:47",
+    "main": "main.cpp:216"
+  },
+  "buildSha256": "9233fb6e66201cf09e109ffcbe9900179d54e847c14a5b29563fb4faf1496472",
+  "description": "A pleated porcelain teapot pours a thread of amber tea, leaves one last bead in the air and settles beside the cup.",
+  "visual": {
+    "hue": 382.84,
+    "colour": "Neutral",
+    "brightness": 95.2,
+    "saturation": 0.9,
+    "palette": [
+      "#fdfdfd",
+      "#e0e0e1",
+      "#bec0c2",
+      "#a6a19c",
+      "#a45f31"
+    ],
+    "motion": 1.133,
+    "place": [
+      0.68,
+      0.0
+    ],
+    "path": 292,
+    "near": [
+      "126d",
+      "156b",
+      "132a",
+      "132d",
+      "147b",
+      "156a",
+      "128c",
+      "157b",
+      "141c",
+      "28b"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "ecommerce",
+    "studio product",
+    "white background",
+    "white background product",
+    "product photography",
+    "minimal packshot",
+    "clean product shot",
+    "bright white e-commerce product",
+    "luxury ceramic catalogue",
+    "white studio photography",
+    "white cyclorama",
+    "high key product shot"
+  ]
+}

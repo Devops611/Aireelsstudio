@@ -1,0 +1,99 @@
+{
+  "id": "31d",
+  "number": 382,
+  "style": "Futurism",
+  "title": "The Speed of Vermilion",
+  "action": "A rider in red stands on the pedals, passes the blue jersey on the bank and races straight over our heads.",
+  "mechanism": "Join earlier positions of the turning rims and bent limbs into tapered surfaces. Stretch the upper arcs into the stands and close the knee planes as each pedal reverses.",
+  "risk": "Check that the near shoe still describes a circle through the ochre sweep and both helmets separate after the pass.",
+  "poster": 48,
+  "control": "STUDY_CONTROL=1 suppresses all swept surfaces, leaving the same riders, paint, bank and camera.",
+  "transfer": "Try the rising bows and flying cuffs of a string quartet at a furious tempo.",
+  "sha256": "62e0d0b09284b36735de15b56ff71c25c255d47a4516f815ef9fa6fc1e0f45aa",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Kinetic",
+    "scale": "Street",
+    "camera": "Track",
+    "movement": "Pursuit",
+    "light": "Daylight",
+    "tags": [
+      "Futurism",
+      "Italian Futurism",
+      "Futurist painting",
+      "plastic dynamism",
+      "force lines",
+      "divisionism",
+      "cycling",
+      "velodrome",
+      "bicycles",
+      "racing",
+      "vermilion"
+    ],
+    "signature": "Rims cut gold crescents into the stands while the red rider’s knee opens and closes a fan of paint.",
+    "form": "Rotate a 339 mm wheel by distance divided by radius. Stitch 12 time intervals along the rolling rim to turn each cycloid into a blade.",
+    "surface": "Glaze the sweeps in depth order. Lay broken strokes along projected camera motion on the architecture and along changing contour tangents on the riders.",
+    "optics": "Follow the inside of a 35-degree bank, swing ahead after the pass and drop through a glass plate to let the wheel eclipse the sky.",
+    "timing": "Use up to 101 milliseconds of history at the knee. Scale the interval by vertical pedal speed so the fan folds at each reversal.",
+    "frame": 48,
+    "check": "Check the gold arc crossing the stands between the two helmets. If it ends at the axle, extend the radius in proportion to distance rolled.",
+    "bypass": "Riders without swept planes",
+    "source": "d.hpp Rider, Vortex::wheels, Vortex::limbs and Division::lay"
+  },
+  "classic": {
+    "tradition": "Futurism",
+    "category": "Painting",
+    "aliases": [
+      "Italian Futurism",
+      "Futurist painting",
+      "plastic dynamism",
+      "Futurist art"
+    ],
+    "direction": "Build speed into solid lines of force shared by mover and setting. Make their length and angle follow the effort of the action."
+  },
+  "description": "Red and blue streaks trail two racing cyclists on the sunlit wooden track of a velodrome.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Each header pulls in figure.hpp and expects normalised Stage::t, so keep the selected namespace and its own final pass when trimming main.cpp.",
+    "start": "d.hpp:748",
+    "keep": "Keep Vortex::limbs sampling earlier poses at intervals scaled by effort and run Division::paint after blending the two extra stages.",
+    "change": "Replace the motion in Rider and the forms in Peloton, retaining a pose callable at arbitrary times for the trails and a crank point for the shadow target."
+  },
+  "visual": {
+    "hue": 35.81,
+    "colour": "Orange",
+    "brightness": 56.6,
+    "saturation": 36.3,
+    "palette": [
+      "#e8c46e",
+      "#afb699",
+      "#72513a",
+      "#2b3e5c",
+      "#d6572c"
+    ],
+    "motion": 19.399,
+    "place": [
+      0.0,
+      0.0455
+    ],
+    "path": 58,
+    "near": [
+      "23b",
+      "27c",
+      "27d",
+      "30a",
+      "31a",
+      "08a",
+      "35d",
+      "24c",
+      "35b",
+      "12d"
+    ]
+  },
+  "variant": {
+    "sha256": "5e6bfcced4f20c87be394bc5b8d652412a62f9f317ef382263358b0b383d7e48",
+    "label": "Riders without swept planes"
+  },
+  "simple": false
+}

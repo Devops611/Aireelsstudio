@@ -1,0 +1,87 @@
+{
+  "id": "100c",
+  "number": 210,
+  "style": "Contours of sunlight",
+  "title": "An Hour for the Sundial",
+  "action": "A tower steals the winter sun from a brass sundial until its central bay slides down to admit one blade of light.",
+  "mechanism": "Combine fifteen shadow maps along a fixed sun arc with ray tests against the changing tower. Step the lit fraction into lapis and honey bands on the stone.",
+  "risk": "Watch the tracery of branches and the edges of the slit for aliasing during the move.",
+  "poster": 103,
+  "control": "STUDY_CONTROL=1 shows the instantaneous cast shadow on plain alabaster.",
+  "transfer": "Track the patches of a greenhouse floor that stay warm as a stand of trees grows.",
+  "sha256": "a0e29c0c57e35cee2a4bd2f07bd3faae4b0ed25bf51295ca72596c4034973d75",
+  "collection": "Science",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Elegant",
+    "scale": "Street",
+    "camera": "Push in",
+    "movement": "Reveal",
+    "light": "Daylight",
+    "tags": [
+      "solar study",
+      "sun exposure",
+      "shadow map",
+      "architecture",
+      "alabaster",
+      "winter",
+      "sundial",
+      "sunlight",
+      "contours",
+      "miniature"
+    ],
+    "signature": "Terraces of blue and amber on the stone show where a building will cost the square its winter light.",
+    "form": "Split the obstruction into three bays. Cache shadow maps for the permanent buildings and intersect fresh rays against the moving bays.",
+    "surface": "Count lit directions on each stone surface. Quantise the fraction in sixths, feather each transition and draw a thin darker seam beside it.",
+    "optics": "Use 15 positions on a fixed solar arc and a separate moving key light. Offset receiver points 0.026 units along the normal.",
+    "timing": "Raise the obstruction over 51 frames. Allow the shadow to settle before dropping the central bay 2.648 units between frames 78 and 113.",
+    "frame": 74,
+    "check": "Blue bands should fan beyond the instantaneous shadow on the stairs. If they move with the key light, keep the sampling arc fixed.",
+    "bypass": "Instantaneous shadow only",
+    "source": "sunlight.hpp Almanac::coverage, Mass::lit and Mass::shaft"
+  },
+  "description": "A strip of sunlight falls between two grey towers and across a brass sundial in a courtyard.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include bench.hpp and call take with frame, width and height in that order, rebuilding the static Domain or Almanac if the underlying site changes.",
+    "start": "sunlight.hpp:191",
+    "keep": "Keep Almanac::coverage combining cached shadows from forum with current ray tests in Mass::lit so only the changing bays need fresh intersections.",
+    "change": "Redesign the bays in Mass::build and retime high, matching their widths and spacing in lit and the central opening in shaft."
+  },
+  "visual": {
+    "hue": 41.72,
+    "colour": "Gold",
+    "brightness": 59.2,
+    "saturation": 22.0,
+    "palette": [
+      "#f4e1a0",
+      "#2f2f3c",
+      "#585e65",
+      "#c5a275",
+      "#7a6550"
+    ],
+    "motion": 6.541,
+    "place": [
+      0.0909,
+      0.2727
+    ],
+    "path": 66,
+    "near": [
+      "104d",
+      "107a",
+      "49c",
+      "122a",
+      "80d",
+      "44a",
+      "124c",
+      "06c",
+      "14b",
+      "75c"
+    ]
+  },
+  "variant": {
+    "sha256": "adec25e446d5e1511042e91d901bd499494c854e10e46e648b927a55ff6e2650",
+    "label": "Instantaneous shadow only"
+  },
+  "simple": false
+}

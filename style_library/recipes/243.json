@@ -1,0 +1,87 @@
+{
+  "id": "56d",
+  "number": 243,
+  "style": "Concrete tide",
+  "title": "Last Man Off the Slab",
+  "action": "A work boot peels free of a new slab. The screed fills its tread marks until only a few lines show in the dawn reflection.",
+  "mechanism": "Use one chevron profile for the sole and wet bed. Pull tapered columns up with the lugs, break them at different lengths and sweep the paste over the aggregate with a vibrating blade.",
+  "risk": "The upper beam can hide the final surface. Rise above the blade to see the faint tread fade in the reflection.",
+  "poster": 44,
+  "control": "STUDY_CONTROL=1 leaves the original wet bed undisturbed by the sole and blade.",
+  "transfer": "Lift an embossed seal out of soft wax and run a hot knife over the result.",
+  "sha256": "df51002f75ceb864b4bb1bcb81953b79dff7df70ffe5ee0ce0d865a0001eaa12",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Tense",
+    "scale": "Intimate",
+    "camera": "Tilt",
+    "movement": "Release",
+    "light": "Sunset",
+    "tags": [
+      "concrete",
+      "cement",
+      "work boot",
+      "footprint",
+      "construction",
+      "wet surface",
+      "suction",
+      "screed",
+      "tread",
+      "dawn"
+    ],
+    "signature": "Ropes of wet mortar draw out of the tread, then a shallow reflection preserves the last trace of the print.",
+    "form": "Use the same 2.75 cm chevron repeat for the raised lugs and their negative. Surface the bed finely near contact and coarsen it towards the edges.",
+    "surface": "Track loose stones separately. Fill the deep slots with smoother slurry, then let a raised wave seal the impression just before the blade arrives.",
+    "optics": "Begin level with the laces and rise over the machine. A reflected strip of roof glass reveals the last 1.2 mm of relief.",
+    "timing": "Rock the heel through 0.336 radians before lifting the toe. Thin each mortar column with the inverse square root of its extension.",
+    "frame": 44,
+    "check": "Look for broken strings near the heel and taut bridges at the toe. Check that each base stays fixed in the imprint.",
+    "bypass": "Undisturbed wet bed",
+    "source": "concrete.hpp soleFloor, Bed::surface, Bed::strands and shoot"
+  },
+  "description": "Thin strands of wet concrete stretch between a brown work boot and its deep tread marks.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include mill.hpp for Studio and foundry, and keep the main 2× sampling grid aligned with secondary layers that index four hits per output pixel.",
+    "start": "concrete.hpp:169",
+    "keep": "Use soleFloor for both the raised geometry and Bed::surface so the impression and the ends of the strands share each tread groove.",
+    "change": "Reshape tread and retime foot, changing the 1.6-unit z offset in both surface and strands if the original contact point moves."
+  },
+  "visual": {
+    "hue": 22.97,
+    "colour": "Orange",
+    "brightness": 31.6,
+    "saturation": 19.6,
+    "palette": [
+      "#565b60",
+      "#743918",
+      "#271a17",
+      "#c36828",
+      "#cfbb9d"
+    ],
+    "motion": 11.192,
+    "place": [
+      0.3636,
+      0.7273
+    ],
+    "path": 377,
+    "near": [
+      "56a",
+      "91d",
+      "52b",
+      "62a",
+      "44d",
+      "62c",
+      "64c",
+      "05c",
+      "11b",
+      "77b"
+    ]
+  },
+  "variant": {
+    "sha256": "485632f592ed614b8c14d6e88468cf2e225664d2b5ad0b5e56251d534cb09531",
+    "label": "Undisturbed wet bed"
+  },
+  "simple": false
+}

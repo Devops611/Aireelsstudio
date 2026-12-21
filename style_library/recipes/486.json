@@ -1,0 +1,88 @@
+{
+  "id": "125b",
+  "number": 486,
+  "style": "Invisible rain shelter",
+  "title": "A Salute in the Rain",
+  "action": "A watchman walking between waterfalls raises a gloved hand to salute the enormous hand sheltering him from a downpour.",
+  "mechanism": "Intercept rain with a hidden palm in an overhead depth pass. Refract the street through moving rivulets and let nine streams spill from each fingertip.",
+  "risk": "Keep the thumb clear of the salute and the four fingers separated as the camera rises.",
+  "poster": 97,
+  "control": "STUDY_CONTROL=1 lets the shower reach the cobbles without interception or runoff.",
+  "transfer": "Breaking surf drapes an invisible ship as it sails past a lighthouse.",
+  "sha256": "0fb4b956725311e522fcff8165d3ee10fcb4d1880c9967315879b95bdc085e2e",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Tender",
+    "scale": "Street",
+    "camera": "Tilt",
+    "movement": "Reveal",
+    "light": "Night",
+    "tags": [
+      "rain",
+      "shelter",
+      "waterfall",
+      "watchman",
+      "glass",
+      "refraction",
+      "invisible",
+      "hand",
+      "lantern",
+      "puddles",
+      "water"
+    ],
+    "signature": "A patch of dry cobbles travels between five waterfalls until a rising camera reveals the fingers they spill from.",
+    "form": "Pose four tapered fingers and an opposing thumb around a curved palm. Stop each falling drop at the highest point in a vertical depth map.",
+    "surface": "Advect noise along the receiving surface by 0.017 units per frame. Gather the sheet into nine uneven streams near each tip.",
+    "optics": "Refract a second view of the street using surface normals and ripple offsets. Keep warm reflections among the cold highlights to preserve transparency.",
+    "timing": "Lift the camera 4.72 units over frames 12 to 96. Begin draining the sheet at frame 115 as the rain slackens.",
+    "frame": 97,
+    "check": "All five fingertips should read around the watchman’s salute. If streams merge across his face, fan the thumb farther out before raising the camera.",
+    "bypass": "Rain falls uninterrupted",
+    "source": "b.hpp FilmB::hand, rainfall and mist"
+  },
+  "description": "Rain streams off the fingertips of a giant transparent hand sheltering a watchman in a yellow raincoat.",
+  "entry": {
+    "main": "studio.cpp:12",
+    "shared": "Keep the hidden mesh out of the geometry that direct leaves for Stage::run to draw, since resolve calls mist with the visible depths already in place.",
+    "start": "b.hpp:199",
+    "keep": "Keep the overhead rainMap for rainfall and copy the street into image before trace so refracted samples never read earlier ripples.",
+    "change": "Replace hand and retarget the runoff in mist, where each group of nine streams starts near the tip of a finger or thumb."
+  },
+  "visual": {
+    "hue": 200.71,
+    "colour": "Blue",
+    "brightness": 33.0,
+    "saturation": 19.6,
+    "palette": [
+      "#274253",
+      "#699caf",
+      "#515755",
+      "#a8784d",
+      "#f2d738"
+    ],
+    "motion": 14.514,
+    "place": [
+      0.9091,
+      0.7273
+    ],
+    "path": 466,
+    "near": [
+      "01c",
+      "125d",
+      "90b",
+      "72c",
+      "122c",
+      "74d",
+      "73b",
+      "94b",
+      "19c",
+      "88d"
+    ]
+  },
+  "variant": {
+    "sha256": "cf8e117e3f43bd7627f0a0977431a21e35e0304c8b98a995589fb609edbba62c",
+    "label": "Rain falls uninterrupted"
+  },
+  "simple": false
+}

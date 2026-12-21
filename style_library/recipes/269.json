@@ -1,0 +1,86 @@
+{
+  "id": "117c",
+  "number": 269,
+  "style": "Standing-wave parquet",
+  "title": "The Last Two Swans",
+  "action": "Two clockwork swans skate over a ballroom buckled by organ chords and touch beaks as the boards settle.",
+  "mechanism": "Add two fixed cavity modes to a single parquet mesh. Read the same function at each runner, ease the breast towards the local normal and close both neck curves against one moving target.",
+  "risk": "Check the crowns against the top edge on the last crest and the skates where the floor drops away.",
+  "poster": 42,
+  "control": "STUDY_CONTROL=1 holds the floor level while the organ plays and the swans complete the same dance.",
+  "transfer": "A pair of brass divers race across the undulating enamel tiles of a swimming pool.",
+  "sha256": "af555a5d46268ee51307dd826271f97f91f1836e5df89edf41bc979af18d38b2",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Surrealism",
+    "mood": "Tender",
+    "scale": "Room",
+    "camera": "Orbit",
+    "movement": "Flow",
+    "light": "Chiaroscuro",
+    "tags": [
+      "parquet",
+      "wood inlay",
+      "organ",
+      "standing waves",
+      "swans",
+      "ballroom",
+      "music box",
+      "waltz",
+      "skating"
+    ],
+    "signature": "A gilt border buckles into mountains and still reads as one continuous band of inlay.",
+    "form": "Raise a 156 by 133 grid with two standing modes. Sample its height under both runners and tilt the body 73 percent towards the normal.",
+    "surface": "Cut a diamond band into the undeformed board coordinates at radius 4.41. Cross the grain at each change of plank direction.",
+    "optics": "Let reflections of the organ move up the slopes. Shade the troughs with violet fill so the darkest veneers stay distinct.",
+    "timing": "Drive alternating pipes at 0.142 and 0.168 radians per frame. Settle both modes before bringing the dancers to one shared contact point.",
+    "frame": 42,
+    "check": "At frame 42 the band climbs the rear crest and turns under the nearer bird. Sliding diamonds suggest projected texture coordinates.",
+    "bypass": "Rigid parquet under the dancers",
+    "source": "ballroom.h height, Palace::wood and swan"
+  },
+  "description": "A blue swan and a white swan face each other across waves in a polished wooden ballroom floor.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Build geometry on Loom and keep the Print pass order in each render function, since the study returns a finished Frame for the caller to output.",
+    "start": "ballroom.h:274",
+    "keep": "Keep world and normal sampling one height field and the INLAY material reading Palace::wood across the floor.",
+    "change": "Replace swan and its path in glide, resizing the underside samples used by extra so the new body clears the crests."
+  },
+  "visual": {
+    "hue": 19.72,
+    "colour": "Orange",
+    "brightness": 29.7,
+    "saturation": 29.4,
+    "palette": [
+      "#603323",
+      "#9e5630",
+      "#372531",
+      "#ebc74f",
+      "#d0b6a7"
+    ],
+    "motion": 13.389,
+    "place": [
+      0.1818,
+      0.5455
+    ],
+    "path": 345,
+    "near": [
+      "118c",
+      "119c",
+      "113b",
+      "115a",
+      "111d",
+      "118a",
+      "113c",
+      "114d",
+      "120d",
+      "113a"
+    ]
+  },
+  "variant": {
+    "sha256": "3c51d97212c5ca3ef3fc02f11492153fe724a6f49673b35ecdadec42805b85da",
+    "label": "Rigid parquet under the dancers"
+  },
+  "simple": false
+}

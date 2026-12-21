@@ -1,0 +1,97 @@
+{
+  "id": "35b",
+  "number": 480,
+  "style": "Persian miniature painting",
+  "title": "The Baker’s Volley",
+  "action": "An orange escapes a tray, slips past a reaching hand and bounces from a baker’s peel into a bowl two floors up.",
+  "mechanism": "Fold six oblique room views around one open courtyard. Pin the plans to the front sill, carry a single fruit trajectory through the gap and rule the arches with lapis and gold.",
+  "risk": "A visible jump at a handoff spoils the illusion of a single courtyard. Keep grips and prop edges close to the common plane.",
+  "poster": 54,
+  "control": "STUDY_CONTROL=1 renders the same decorated building and moving figures through a single perspective camera.",
+  "transfer": "Open a clockmaker’s workshop to show apprentices sending one gear between the benches.",
+  "sha256": "947052c7596635a2c9cda5ce94572462d5134cd7882ec7120d9844a8d35e9e8b",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Playful",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Flight",
+    "light": "Daylight",
+    "tags": [
+      "Persian manuscript painting",
+      "Iranian miniature",
+      "oblique projection",
+      "illuminated manuscript",
+      "lapis",
+      "gilding",
+      "courtyard",
+      "bakery",
+      "orange",
+      "cat"
+    ],
+    "signature": "Contrary views of patterned tile floors stack around one dark opening where the falling fruit stays easy to follow.",
+    "form": "Build each room in 3D and mark its vertex range. Hinge all six projections on the same sill at depth 1.15.",
+    "surface": "Lock eightfold rosettes to the vaults, add a hairline at occluding edges and sweep a moving glint across the gold mouldings.",
+    "optics": "Retain camera depth for occlusions. Lift receding floors by 0.297, 0.412 and 0.336 units per unit of depth on successive tiers.",
+    "timing": "Roll the orange free at 15%, strike it at 48% and receive it at 89%. Solve both arcs against the moving contact points.",
+    "frame": 54,
+    "check": "The fruit should miss the hand by a sliver while paving remains visible on three levels. Compare the upper floor strips in ordinary perspective.",
+    "bypass": "One perspective for every room",
+    "source": "orange.hpp Page::install, Score::fruit and play"
+  },
+  "classic": {
+    "tradition": "Persian miniature painting",
+    "category": "World traditions",
+    "aliases": [
+      "Persian manuscript painting",
+      "Iranian miniature",
+      "Persian book painting"
+    ],
+    "direction": "Stack several tilted and patterned spaces in depth. Give the eye a particular shape or colour to follow through the changing viewpoints."
+  },
+  "description": "A figure in turquoise reaches for an orange between the tiled arches of a bakery.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep the local Stage::warp hook even when changing the camera, since the room and dock projections bend screen positions while retaining camera depth.",
+    "start": "orange.hpp:386",
+    "keep": "Call Page::stamp after adding each group of vertices and Page::install just before develop so each room gets the correct oblique view.",
+    "change": "Rewrite play around Score::fruit, sampling each moving target at its contact time so both arcs still meet the paddle."
+  },
+  "visual": {
+    "hue": 29.43,
+    "colour": "Orange",
+    "brightness": 43.3,
+    "saturation": 20.2,
+    "palette": [
+      "#6d5252",
+      "#c7a076",
+      "#3c6560",
+      "#232b59",
+      "#9bbdb1"
+    ],
+    "motion": 5.546,
+    "place": [
+      0.1818,
+      0.0455
+    ],
+    "path": 47,
+    "near": [
+      "30c",
+      "12d",
+      "08a",
+      "35d",
+      "130c",
+      "27c",
+      "32a",
+      "31a",
+      "24a",
+      "33d"
+    ]
+  },
+  "variant": {
+    "sha256": "3a49619b986c3cd2476a08bd2752cfe2680f8752995c7df1e8b89a9493dc5285",
+    "label": "One perspective for every room"
+  },
+  "simple": false
+}

@@ -1,0 +1,98 @@
+{
+  "id": "47a",
+  "number": 391,
+  "style": "Ghanaian kente weaving",
+  "title": "A Trunkful of Trouble",
+  "action": "A kente elephant heaves both axles of a fruit truck over a deep rut, reels in its trunk and sneezes a cloud of coloured threads.",
+  "mechanism": "Join seven narrow woven strips around a folding trunk. Draw its tip through a braided tow eye and let loose yarn catch there as the wheels climb out of stitched ruts.",
+  "risk": "Check the folded end inside the yellow tow eye, especially as its fringe pulls free of the loop.",
+  "poster": 60,
+  "control": "STUDY_CONTROL=1 prints the colours onto a smooth skin and stretches every length together.",
+  "transfer": "Put the same bands under load along the necks of a pair of dancing cranes.",
+  "sha256": "07457f1050f9e8004e39e84248cdc8fcc3990545d2cd7e6499b1cfb7ef2ef6c3",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Textile",
+    "mood": "Playful",
+    "scale": "Street",
+    "camera": "Pull back",
+    "movement": "Release",
+    "light": "Daylight",
+    "tags": [
+      "kente",
+      "Ghanaian strip weaving",
+      "Asante kente",
+      "narrow loom",
+      "warp stripes",
+      "supplementary weft",
+      "elephant",
+      "truck",
+      "sneeze",
+      "selvedge"
+    ],
+    "signature": "Striped warps run between stepped blocks of colour. Neighbouring diamonds slip past one another as the cloth pulls tight.",
+    "form": "Transport a cross section down a bent centreline. Build seven separate lengths around it and duplicate their joined edges so each can gather independently.",
+    "surface": "Offset alternate lengths by 0.435 of a block. Build the diamonds on an 8 by 10 grid and shade the crossing floats in cloth coordinates.",
+    "optics": "Start close enough to read the selvedges against the sunlit bend. Draw back to show the pull against the full load.",
+    "timing": "Pass tension down the strips over 23 frames. Thread the final 28 percent through the tow eye and draw it back through over 11 frames before recoil.",
+    "frame": 24,
+    "check": "Compare the striped warps to the stepped blocks curling through the yellow loop. If their patterns smear across the joins, split the selvedge vertices.",
+    "bypass": "One smooth printed skin",
+    "source": "kente.hpp pick, Rescue::stretch, Rescue::trunk and Rescue::lorry"
+  },
+  "classic": {
+    "tradition": "Ghanaian kente weaving",
+    "category": "World traditions",
+    "aliases": [
+      "Kente",
+      "Kente cloth",
+      "Asante kente",
+      "Ghanaian strip weaving"
+    ],
+    "direction": "Construct the image in narrow woven strips. Let changes of yarn direction and pattern make each band respond differently to tension."
+  },
+  "description": "An elephant covered in bright woven patterns reaches its curled trunk towards a fruit truck on a dirt road.",
+  "entry": {
+    "main": "run.cpp:6",
+    "shared": "Reuse loom.hpp and pass frame numbers to Stage, preserving the local coordinates stored by Point because the material patterns depend on them.",
+    "start": "kente.hpp:496",
+    "keep": "Keep pick on strip coordinates and Rescue::stretch keyed by the integer strip index so neighbouring woven bands slide independently under tension.",
+    "change": "Rebuild Rescue::lorry and Rescue::trunk around the shared hitch, retaining the return loop through the tow eye until release."
+  },
+  "visual": {
+    "hue": 21.24,
+    "colour": "Orange",
+    "brightness": 42.3,
+    "saturation": 33.7,
+    "palette": [
+      "#9c4826",
+      "#c9be8d",
+      "#412f25",
+      "#9d6d33",
+      "#59673a"
+    ],
+    "motion": 9.515,
+    "place": [
+      0.1818,
+      0.2727
+    ],
+    "path": 30,
+    "near": [
+      "42b",
+      "29b",
+      "47c",
+      "03d",
+      "43c",
+      "05c",
+      "47d",
+      "48a",
+      "38a",
+      "123c"
+    ]
+  },
+  "variant": {
+    "sha256": "9fcd712cf54e9a45e7f75efe0d97e348d47fcee3d71e1807789a29042030974f",
+    "label": "One smooth printed skin"
+  },
+  "simple": false
+}

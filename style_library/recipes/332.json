@@ -1,0 +1,87 @@
+{
+  "id": "119d",
+  "number": 332,
+  "style": "Sunken mirror extensions",
+  "title": "The Flat Below Midnight",
+  "action": "A clock tower grows extra storeys in its reflection until the last tenant draws her curtains on a pair of fish.",
+  "mechanism": "Build two towns across a water plane. Insert compressed rooms below the reflected clock, pushing the spire down while the camera dives after it.",
+  "risk": "Check the join under the clock, the surface crossing and the contact between hands and curtain edges.",
+  "poster": 72,
+  "control": "STUDY_CONTROL=1 stops the reflected tower at the real tower’s height and lets the camera keep diving.",
+  "transfer": "An orchard grows a second harvest beneath a polished marble counter.",
+  "sha256": "e22dbe6d56f62df0fd2adbbc3ceaf93e800bd8880d2d20ca2f9744849e35d402",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Dreamlike",
+    "scale": "Street",
+    "camera": "Push in",
+    "movement": "Growth",
+    "light": "Underwater",
+    "tags": [
+      "reflection",
+      "underwater",
+      "city",
+      "clock tower",
+      "fish",
+      "curtains",
+      "waterline",
+      "architecture",
+      "caustics",
+      "moonlight"
+    ],
+    "signature": "A moonlit reflection grows into a neighbourhood with its own bedtime.",
+    "form": "Duplicate the town across y = 0. Insert three 1.57-unit storeys and a taller inhabited room between the inverted clock and its roof.",
+    "surface": "Intersect each sightline with the water. Warp the far side with travelling wave bands and increase the reflected sky contribution at grazing angles.",
+    "optics": "Dive through the plane around frame 31. Replace distant sunset haze with blue shafts and sweep caustics across the masonry.",
+    "timing": "Start extending at frame 14. Unfold each storey over 21 frames with a 14-frame stagger, carrying the inverted roof along.",
+    "frame": 58,
+    "check": "Count three extra tiers below the clock. If the spire separates, move it by the sum of the current floor heights.",
+    "bypass": "Exact reflected height",
+    "source": "tower.h spire, surface and chamber"
+  },
+  "description": "A figure stands between red curtains in a submerged tower with tiny fish swimming past the lit windows.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include mirror.h before the selected study to supply Shape and Print, then send the Frame returned by its namespaced render to output.",
+    "start": "tower.h:436",
+    "keep": "Retain the vertical scaling and reciprocal normal correction in spire as each new storey pushes crown deeper.",
+    "change": "Replace chamber and tenant together, keeping the occupied room upright beneath the inverted floors and matching its height to the increment in spire."
+  },
+  "visual": {
+    "hue": 195.01,
+    "colour": "Blue",
+    "brightness": 36.5,
+    "saturation": 39.6,
+    "palette": [
+      "#124863",
+      "#1f6882",
+      "#2392ae",
+      "#aca681",
+      "#33deeb"
+    ],
+    "motion": 10.079,
+    "place": [
+      0.9545,
+      0.4091
+    ],
+    "path": 137,
+    "near": [
+      "13a",
+      "11d",
+      "01b",
+      "20d",
+      "106c",
+      "120a",
+      "120b",
+      "90b",
+      "75c",
+      "75b"
+    ]
+  },
+  "variant": {
+    "sha256": "a58777ed7b93bdabc53f8530f457977dd8d1e39e270f01f08e1ca5f650b5da0b",
+    "label": "Exact reflected height"
+  },
+  "simple": false
+}

@@ -1,0 +1,87 @@
+{
+  "id": "28c",
+  "number": 291,
+  "style": "Bridged stencil print",
+  "title": "One Note Too Long",
+  "action": "A pianist races up the keyboard and strikes a chord that leaves one ivory stripe hanging below its neighbours.",
+  "mechanism": "Reserve thin bridges of bare paper through two plates of vermilion and blue black. Wrap each opening around a working key or curling knuckle so the cuts meet as the whole chord lands.",
+  "risk": "The fingertips need to meet the lower rail together and the sticking lever must stay low after both hands have lifted.",
+  "poster": 96,
+  "control": "STUDY_CONTROL=1 closes the connecting tabs while keeping the isolated openings and key motion.",
+  "transfer": "Builders lift a series of striped girders and align their bare paper slots with the scaffolding.",
+  "sha256": "4d29f3e96cbfd1cee9cb60ca8a6be0aa800feb577e69a684e04b9446b5347c67",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Print",
+    "mood": "Kinetic",
+    "scale": "Intimate",
+    "camera": "Overhead",
+    "movement": "Gesture",
+    "light": "Studio",
+    "tags": [
+      "stencil",
+      "pochoir",
+      "piano",
+      "keyboard",
+      "red and black",
+      "ink",
+      "negative space",
+      "unprinted bridges",
+      "music",
+      "hands"
+    ],
+    "signature": "Unprinted cuts turn corners and link the fingertips to a ladder of ivory across the keyboard.",
+    "form": "Hinge the levers on one rear axis. For each fingertip, solve two knuckles back from a target fixed in the moving key frame.",
+    "surface": "Cut a 6.94 unit channel through each 24.27 unit key. Carry the mask around the lip and along the back of each finger.",
+    "optics": "Rise above the chord to align the openings. Drop to a grazing view after release to show the remaining step in the pattern.",
+    "timing": "Space the first notes 2.78 frames apart. Land the chord around frame 86 and let the centre key sink to 1.55 times normal travel.",
+    "frame": 96,
+    "check": "Follow the ivory paths from red keys into dark fingers. If they stagger at contact, adjust the fingertip targets before widening the cuts.",
+    "bypass": "Isolated openings without bridges",
+    "source": "strike.hpp Tune::ink, Tune::key and Tune::hand"
+  },
+  "description": "Seen from above, black hands with cream stripes play a bright red and white piano keyboard.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Compile the selected lettered .cpp with a trimmed main.cpp and pass Stage::t in frames from 0 to 143 for Stage::proof.",
+    "start": "strike.hpp:231",
+    "keep": "Carry over Tune::ink with its material-specific cuts and bridges, preserving the local coordinates used to carve the KEY pattern.",
+    "change": "Rewrite Tune::note and Tune::strike for the new phrase and keep the key slots centred on index 21 in depth so the fingers stay aligned."
+  },
+  "visual": {
+    "hue": 2.62,
+    "colour": "Red",
+    "brightness": 31.1,
+    "saturation": 26.5,
+    "palette": [
+      "#161422",
+      "#e5cdaa",
+      "#ca1d1a",
+      "#8d2b26",
+      "#786b60"
+    ],
+    "motion": 18.321,
+    "place": [
+      0.5455,
+      0.7273
+    ],
+    "path": 388,
+    "near": [
+      "26a",
+      "28a",
+      "99b",
+      "50d",
+      "34b",
+      "45c",
+      "65d",
+      "129d",
+      "26d",
+      "29a"
+    ]
+  },
+  "variant": {
+    "sha256": "9360ae34b4a67e8dcd20f5e716c7fe8725fc371121ae13e60d15e040531a4dbd",
+    "label": "Isolated openings without bridges"
+  },
+  "simple": false
+}

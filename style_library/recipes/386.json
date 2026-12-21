@@ -1,0 +1,87 @@
+{
+  "id": "76d",
+  "number": 386,
+  "style": "Banded pole graphics",
+  "title": "By a Heel",
+  "action": "A vaulter folds a striped pole almost double, turns on the upper grip and snaps her silver shoes clear of the bar.",
+  "mechanism": "Measure a tapered circular arc from the planted tip and attach both grips at fixed stations. Broaden the yellow rings near the deepest bend and sample the moving rod, limbs and camera through the release.",
+  "risk": "Check that the grips hold during the turn and that the trailing wrist clears the bar after the shoes.",
+  "poster": 60,
+  "control": "STUDY_CONTROL=1 runs fine yellow pinstripes down the shaft in place of the transverse bands.",
+  "transfer": "Stripe the flexible mast of a racing yacht to show how a gust loads the sail.",
+  "sha256": "8a45bff148322f695282626883eb0ae130bd160efbb9206aa7aca08e52ba2062",
+  "collection": "Design",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Tense",
+    "scale": "Street",
+    "camera": "Follow",
+    "movement": "Release",
+    "light": "Sunset",
+    "tags": [
+      "pole vault",
+      "athletics",
+      "track and field",
+      "stripes",
+      "sports graphics",
+      "fibreglass",
+      "flexion",
+      "arc length",
+      "inverse kinematics",
+      "motion blur"
+    ],
+    "signature": "Black and yellow rings sweep from a deep bow into a straight line as the vaulter turns upside down.",
+    "form": "Bend a 4.909 metre shaft at constant arc length. Anchor the hands at 4.221 and 4.79 metres and solve the elbows from those points.",
+    "surface": "Phase the rings by distance along the rod with a nominal pitch of 0.221 metres. Widen the yellow paint through the middle.",
+    "optics": "Follow the top grip into the sunset. Rebuild camera, joints and shadows up to nine times across a shutter lasting 0.289 frames.",
+    "timing": "Plant at frame 22 and reach 2.419 radians of bend at 68. Let the lower hand peel away before the shaft straightens at 106.",
+    "frame": 60,
+    "check": "Look for broad yellow bands around the loaded span. If a ring slides past a grip, index it by distance along the rod.",
+    "bypass": "Fine stripes along the shaft",
+    "source": "vault.hpp Vault::pole, d.hpp FilmD::rod and film.cpp releaseShutter"
+  },
+  "description": "A pole vaulter in silver shoes hangs from a curved black and yellow pole against the setting sun.",
+  "entry": {
+    "main": "film.cpp:25",
+    "shared": "Stage rasterises the mesh built in setup, but take d also needs releaseShutter in film.cpp to sample fractional poses during the turn.",
+    "start": "d.hpp:274",
+    "keep": "Keep Vault::pole and tanPole together so rod maps its rings by arc length and stick locates both grips on that same curve.",
+    "change": "Retime the bend in Vault::stick and the releases in arms together with the frame 106 switch to free flight in trunk and the camera keys in FilmD::setup."
+  },
+  "visual": {
+    "hue": 49.02,
+    "colour": "Gold",
+    "brightness": 53.4,
+    "saturation": 28.2,
+    "palette": [
+      "#602f3c",
+      "#f8e793",
+      "#a35a45",
+      "#faf9f2",
+      "#392763"
+    ],
+    "motion": 14.743,
+    "place": [
+      0.1818,
+      0.2273
+    ],
+    "path": 77,
+    "near": [
+      "70d",
+      "72b",
+      "117b",
+      "40d",
+      "44c",
+      "73a",
+      "70a",
+      "47a",
+      "21d",
+      "26b"
+    ]
+  },
+  "variant": {
+    "sha256": "ccb41eca8f62e68ad6fca93eb72bbf3ec6b2256dfed4e08fa7ad9881d0035c70",
+    "label": "Fine stripes along the shaft"
+  },
+  "simple": true
+}

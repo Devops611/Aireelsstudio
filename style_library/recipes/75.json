@@ -1,0 +1,84 @@
+{
+  "id": "20c",
+  "number": 75,
+  "style": "Corona discharge",
+  "title": "The First Spark",
+  "action": "Two fairgoers lean in for a kiss, spring apart with their hair on end and decide to try again.",
+  "mechanism": "Anchor charged filaments to two skulls and bend each free end away from its resting direction as the faces approach. Connect the nose tips with a branching arc and send a surge through the hair and curved channels in the skin.",
+  "risk": "Follow the individual locks during recoil and check that the spark leaves both profiles readable.",
+  "poster": 73,
+  "control": "STUDY_CONTROL=1 removes the arc, luminous fibres and skin channels. STUDY_CONTACT=1 reports the facial separation.",
+  "transfer": "A bolt strikes a field of barley and the charged awns rise in a widening circle.",
+  "sha256": "544f045e8ccf77e56e573f18439e8d575f0bd879a5396172dc29cc37c7aa002c",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Surrealism",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Collision",
+    "light": "Emissive",
+    "tags": [
+      "electricity",
+      "static",
+      "hair",
+      "spark",
+      "kiss",
+      "neon",
+      "filaments"
+    ],
+    "signature": "A tiny spark between noses lifts two entire heads of hair.",
+    "form": "Assign permanent scalp roots and varied rest directions, then steer free tips outward under charge.",
+    "surface": "Light selected strands along their length and carry the surge through curved channels across each face.",
+    "optics": "Taper the arc to 46% width at the narrowest gap. Widen both paths to 1.12 and 0.46 units on recoil and throw 35 sparks.",
+    "timing": "Build the arc over frames 58–63 and delay the alarmed expressions until 65–72 so the cause reads first.",
+    "frame": 70,
+    "check": "Trace the bolt to both retreating profiles. If one end detaches, recompute endpoints from the posed noses before branching.",
+    "bypass": "No luminous strands or discharge",
+    "source": "voltage.hpp Scene::locks and voltage.hpp Scene::discharge"
+  },
+  "description": "A violet spark jumps between two startled people whose purple and gold hair stands on end.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Include studio.hpp to bring in Actor and Stage, and pass time in frame units to the Scene constructor so its easing keys and contact checks agree.",
+    "start": "voltage.hpp:12",
+    "keep": "Preserve the local scalp frame in locks and the endpoint pair in discharge so the strands stay rooted while the arc follows both poses.",
+    "change": "Repose the pair in poseActor and update ends before computing centre, retiming the separate frame 64 spark burst if the contact changes."
+  },
+  "visual": {
+    "hue": 308.78,
+    "colour": "Pink",
+    "brightness": 18.1,
+    "saturation": 20.7,
+    "palette": [
+      "#451844",
+      "#230e2a",
+      "#572e2b",
+      "#7f2f6e",
+      "#a65f45"
+    ],
+    "motion": 6.309,
+    "place": [
+      0.8182,
+      0.6818
+    ],
+    "path": 155,
+    "near": [
+      "113d",
+      "113b",
+      "13c",
+      "125d",
+      "122b",
+      "114d",
+      "123b",
+      "111d",
+      "120d",
+      "14d"
+    ]
+  },
+  "variant": {
+    "sha256": "a326e59cd4445a55c8f3bfa869156dc59dd915b8adc16fbd15d57986956ebc60",
+    "label": "No luminous strands or discharge"
+  },
+  "simple": false
+}

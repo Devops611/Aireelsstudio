@@ -1,0 +1,93 @@
+{
+  "id": "154d",
+  "number": 616,
+  "style": "Negative-space logo reveal",
+  "title": "Negative-space logo reveal",
+  "action": "Two midnight-blue wings bank away from each other, swing back and leave a white lightning bolt between their tips.",
+  "mechanism": "The symbol appears in the last sliver of white ground between two blue castings.",
+  "risk": "Inspect the point at the bottom. It must taper almost to a hairline and stay open to the white wall behind it.",
+  "poster": 114,
+  "transfer": "Replace the bolt with the outline of a keyhole and shape both vanes around the new gap.",
+  "sha256": "2932aae4b3a3c4139b527a60dbf350a63ed9a3ca7bbf66b8359c1ae67ed3135b",
+  "collection": "Graphics",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Elegant",
+    "scale": "Intimate",
+    "camera": "Locked",
+    "movement": "Reveal",
+    "light": "Studio",
+    "tags": [
+      "logo",
+      "negative space",
+      "brand identity",
+      "motion design",
+      "symbol",
+      "wings",
+      "lightning bolt",
+      "bevel",
+      "emblem",
+      "logomark"
+    ],
+    "signature": "The symbol appears in the last sliver of white ground between two blue castings.",
+    "form": "Cut the inner edges to complementary zigzags. Triangulate the concave faces and sweep a quarter-round bevel along the whole outline, including the notches.",
+    "surface": "Set a dark blue enamel face against polished cobalt edges. Let one moving softbox travel over both halves once they share a plane.",
+    "optics": "Look straight into the gap with a long lens and leave enough width for both wingtips to swing outward.",
+    "timing": "Bank nearly edge-on at frame 42, delay the second vane by four frames and settle the gap by frame 109.",
+    "frame": 114,
+    "check": "Inspect the point at the bottom. It must taper almost to a hairline and stay open to the white wall behind it.",
+    "bypass": "Use straight inner edges with a uniform gap",
+    "source": "main.cpp Outline::vane, Outline::cast and Identity::flight"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep two solid castings, a common viewing axis and a shared final edge alignment.",
+    "change": "Replace the bolt with the outline of a keyhole and shape both vanes around the new gap.",
+    "shared": "The triangulated face and every bevel ring use the same outline vertices throughout the turn.",
+    "start": "main.cpp:13",
+    "main": "main.cpp:156"
+  },
+  "buildSha256": "387967eed72666aacb0f4e9688ab2b4c60170055283a43d07e5af11bf9332f8e",
+  "description": "Two midnight-blue wings bank away from each other, swing back and leave a white lightning bolt between their tips.",
+  "visual": {
+    "hue": 379.07,
+    "colour": "Neutral",
+    "brightness": 79.5,
+    "saturation": 8.5,
+    "palette": [
+      "#f7f9fa",
+      "#122e60",
+      "#214d96",
+      "#0a1a39",
+      "#89acce"
+    ],
+    "motion": 1.707,
+    "place": [
+      0.96,
+      0.0
+    ],
+    "path": 160,
+    "near": [
+      "131b",
+      "155a",
+      "132a",
+      "135c",
+      "135d",
+      "141c",
+      "157d",
+      "135a",
+      "156d",
+      "157b"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "logo animation",
+    "negative space",
+    "Brand mark",
+    "Winged emblem",
+    "Logo animation",
+    "Figure ground",
+    "Symbol reveal"
+  ]
+}

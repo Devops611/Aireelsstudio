@@ -1,0 +1,88 @@
+{
+  "id": "73b",
+  "number": 288,
+  "style": "Vacuum fluorescent dashboard",
+  "title": "No Parking",
+  "action": "A parking slip catches in the intake, crumples into each slot and stalls a glowing fan.",
+  "mechanism": "Sequence curved phosphor islands in three concentric banks under a wire grid. Recover the grille spacing in the folds of the slip and roll a strip of reflected light over the smoked glass.",
+  "risk": "Check that the barcode stays anchored across folds and the last blade slows before the warning comes on.",
+  "poster": 89,
+  "control": "STUDY_CONTROL=1 replaces the anodes and the optical stack with a solid rotating fan.",
+  "transfer": "Light the peak meters of a tape recorder as a spool jams.",
+  "sha256": "23724e08903ee6efafb9eca644558174fc644661f2b554a050bc9c7dbdb5a1c1",
+  "collection": "Design",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Tense",
+    "scale": "Macro",
+    "camera": "Pull back",
+    "movement": "Flow",
+    "light": "Emissive",
+    "tags": [
+      "vacuum fluorescent",
+      "VFD",
+      "phosphor",
+      "mint green",
+      "dashboard",
+      "afterglow",
+      "fan",
+      "vent",
+      "receipt",
+      "grid",
+      "smoked glass"
+    ],
+    "signature": "Fixed segments glow in sequence under a moving reflection while the paper outside catches the last gust.",
+    "form": "Divide a sweeping blade into three radial banks and 32 angular addresses. Put a separate wire grid between anodes and cover.",
+    "surface": "Sum six pulses with exponential decay of 0.659 per frame. Let a dim turquoise trace linger in each unpowered cell.",
+    "optics": "Intersect the eye ray with a spherical cover and a deeper wire plane. Pull back while the broad reflection crosses the emitters.",
+    "timing": "Catch the lower corner first. Sweep the folds up the sheet over 20.2 frames at the 0.132 unit slat pitch, then brake the rotor over 32 frames.",
+    "frame": 89,
+    "check": "The barcode should fold into the slots while the upper corner flaps. Check that the etched mesh stays still as the luminous cells chase each other.",
+    "bypass": "Solid rotating fan",
+    "source": "b.hpp intensity and Phosphor::surface"
+  },
+  "description": "A creased parking ticket covers narrow vents beside a fan glowing turquoise behind a grille.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include optics.hpp before the shot headers, passing normalised time to shot and preserving triangle order wherever patchUV reconstructs grid coordinates.",
+    "start": "b.hpp:14",
+    "keep": "Keep intensity sampling earlier wheel angles and retain the separate glass and wire intersections in Phosphor::surface over the fixed emitters.",
+    "change": "Reshape the sector grid in Dashboard::face and retime wheel, updating the 32 addresses and eight-step repeat in intensity if the layout changes."
+  },
+  "visual": {
+    "hue": 180.14,
+    "colour": "Teal",
+    "brightness": 32.0,
+    "saturation": 17.3,
+    "palette": [
+      "#241b32",
+      "#d6c2aa",
+      "#355b5f",
+      "#5e4a81",
+      "#4cd4ce"
+    ],
+    "motion": 11.411,
+    "place": [
+      0.9545,
+      0.6818
+    ],
+    "path": 498,
+    "near": [
+      "01c",
+      "125d",
+      "72c",
+      "90b",
+      "73d",
+      "52a",
+      "80b",
+      "125b",
+      "110a",
+      "36d"
+    ]
+  },
+  "variant": {
+    "sha256": "7967a6ad706fee091f231d93996258662ee6d99ddf9b6406a2e602b70e8b668e",
+    "label": "Solid rotating fan"
+  },
+  "simple": false
+}

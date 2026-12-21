@@ -1,0 +1,87 @@
+{
+  "id": "78a",
+  "number": 421,
+  "style": "Culinary colour sections",
+  "title": "Two Sunsets",
+  "action": "A knife opens a dark sandwich into paired bands of colour and a pickled onion slips across one row of yolks.",
+  "mechanism": "Compress the loaf locally under the cutting edge. Evaluate both sections of the folded cabbage, carrot, egg and avocado from shared coordinates before tipping them apart.",
+  "risk": "Check for seams along the egg whites as the bread springs back.",
+  "poster": 112,
+  "control": "STUDY_CONTROL=1 replaces the irregular ingredients with even slabs in the same order.",
+  "transfer": "Cut a dark geode to uncover matching mineral seams.",
+  "sha256": "dd133888eec7cb062b494997821e8eacd7c0ade2720e29e170738b6e259aa447",
+  "collection": "Design",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Playful",
+    "scale": "Macro",
+    "camera": "Tilt",
+    "movement": "Reveal",
+    "light": "Studio",
+    "tags": [
+      "food styling",
+      "cross section",
+      "sandwich",
+      "black bread",
+      "nori",
+      "pickled onion",
+      "egg",
+      "avocado",
+      "purple cabbage",
+      "carrot"
+    ],
+    "signature": "The dark crusts part to reveal almost mirrored colour bands, with a single pale bead breaking the symmetry.",
+    "form": "Use one set of cut coordinates for both halves. Let the moving blade indent the nearest 25 mm of bread by up to 17 percent.",
+    "surface": "Build the purple stripe from thirteen wrinkled laminae with pale edges. Extend the stain two millimetres into the porous crumb.",
+    "optics": "Tilt from 32 to 70 degrees above the board while widening to admit the two sections. Keep the main light raking from the left.",
+    "timing": "Offset the falls by four frames. Release the onion at frame 89 to carry the eye across the exposed bands.",
+    "frame": 112,
+    "check": "Check corresponding yolks and leaf folds across the gap. If the two sides differ, sample irregularities before separating the halves.",
+    "bypass": "Four even slabs",
+    "source": "a.hpp Sandwich::warp, ribbon and section"
+  },
+  "description": "Two dark sandwich halves show matching rows of egg yolks alongside wavy green and purple layers.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Stage with frame numbers from 0 to 143 and include kitchen.hpp explicitly when isolating b, c or d, since a.hpp currently supplies kitchen::Set for all four.",
+    "start": "a.hpp:156",
+    "keep": "Keep both halves in the same cut coordinates so Sandwich::warp applies compression and rotation to every ribbon and crust together.",
+    "change": "Rebuild the layer stack in section and retime the two falls in a::run, passing the same blade height to knife and each Sandwich."
+  },
+  "visual": {
+    "hue": 172.16,
+    "colour": "Teal",
+    "brightness": 36.8,
+    "saturation": 29.3,
+    "palette": [
+      "#1d6259",
+      "#563235",
+      "#e7871f",
+      "#edcaa0",
+      "#98ac50"
+    ],
+    "motion": 3.86,
+    "place": [
+      0.8182,
+      0.5
+    ],
+    "path": 129,
+    "near": [
+      "38b",
+      "74c",
+      "56c",
+      "109c",
+      "99d",
+      "78d",
+      "59c",
+      "78b",
+      "68a",
+      "152c"
+    ]
+  },
+  "variant": {
+    "sha256": "410ac84582dde2909b6afd727477dedeeff7d845e7413838ef4881f9065e222e",
+    "label": "Four even slabs"
+  },
+  "simple": true
+}

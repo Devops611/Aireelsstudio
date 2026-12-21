@@ -1,0 +1,92 @@
+{
+  "id": "153c",
+  "number": 611,
+  "style": "Automotive strip lighting",
+  "title": "Automotive strip lighting",
+  "action": "The lamps of a scarlet coupé come to life as studio reflections travel from the bonnet to the rear haunch.",
+  "mechanism": "Moving strips of white light trace the curves of a stationary car. Long unbroken reflections describe the bonnet and doors before the camera reaches a low side view.",
+  "risk": "Follow a bright line from the front wing to the tail. Check for breaks over smooth surfaces, especially where the doors turn into the rear quarter panels.",
+  "poster": 79,
+  "transfer": "Replace the body profiles, wheelbase and glazing with another vehicle and align the strips to its strongest contours.",
+  "sha256": "68e52830fc7a7287d94962c48001360be16f7b0d4ac775aec58955ab18c24536",
+  "collection": "Cinematography",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Elegant",
+    "scale": "Room",
+    "camera": "Orbit",
+    "movement": "Reveal",
+    "light": "Studio",
+    "tags": [
+      "studio lighting",
+      "automotive",
+      "strip lights",
+      "reflections",
+      "clear coat",
+      "supercar",
+      "lacquer",
+      "machined wheels",
+      "showroom"
+    ],
+    "signature": "Moving strips of white light trace the curves of a stationary car. Long unbroken reflections describe the bonnet and doors before the camera reaches a low side view.",
+    "form": "Loft transverse cubic splines into a low nose, two rising wheel arches and a tapered tail. Model the window openings, rolled intake lips, forked spokes and brake rotors separately.",
+    "surface": "Give deep red paint a clear top coat and control metallic grain underneath it. Treat tyre rubber, glass, bright wheel edges and brushed brake faces as separate finishes.",
+    "optics": "Intersect reflected rays with long moving softboxes. Use a second camera below the studio floor for a softened reflection and keep the horizon dark.",
+    "timing": "Approach from above the nose. Turn the lamps on as the first strip crosses the bonnet and descend as a vertical panel travels along the doors.",
+    "frame": 79,
+    "check": "Follow a bright line from the front wing to the tail. Check for breaks over smooth surfaces, especially where the doors turn into the rear quarter panels.",
+    "bypass": "The body loses its moving white reflections",
+    "source": "curve.hpp Car::skin and Car::wheel, coachwork.hpp Coupe::build and main.cpp Booth::studio construct the car and its reflected light sources."
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep long moving strip reflections, a restrained floor reflection and an immaculate dark studio.",
+    "change": "Replace the body profiles, wheelbase and glazing with another vehicle and align the strips to its strongest contours.",
+    "shared": "The main view and the reflected view use the same travelling panels and material response.",
+    "start": "curve.hpp:11",
+    "main": "main.cpp:138"
+  },
+  "buildSha256": "d4037accc38c7d06b10de59b8dccecd38b9097cc54a76cee8f30fea6d94fc6bd",
+  "description": "The lamps of a scarlet coupé come to life as studio reflections travel from the bonnet to the rear haunch.",
+  "visual": {
+    "hue": 359.31,
+    "colour": "Red",
+    "brightness": 21.7,
+    "saturation": 11.8,
+    "palette": [
+      "#303a45",
+      "#211a1d",
+      "#6d1d1e",
+      "#a22b2b",
+      "#9b7d80"
+    ],
+    "motion": 0.934,
+    "place": [
+      0.64,
+      0.8
+    ],
+    "path": 451,
+    "near": [
+      "148b",
+      "127c",
+      "143a",
+      "146d",
+      "144a",
+      "154a",
+      "131d",
+      "126c",
+      "142b",
+      "142d"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "supercar",
+    "car photography",
+    "car studio",
+    "automotive photography",
+    "automotive studio lighting",
+    "sports car",
+    "strip lights"
+  ]
+}

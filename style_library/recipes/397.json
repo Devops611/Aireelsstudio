@@ -1,0 +1,89 @@
+{
+  "id": "62b",
+  "number": 397,
+  "style": "Butter strata",
+  "title": "A Thousand Layers Too Many",
+  "action": "A knife shears a millefeuille and the glazed roof lands on a waiter’s cuff in a shower of pastry flakes.",
+  "mechanism": "Give each of three decks twelve separately buckling pastry sheets. Follow the blade through the exposed edges, then tip the top deck about its last support while the debris falls onto a curved sleeve.",
+  "risk": "Watch the first fracture against the cutting edge and the final landing. Dry crumbs should catch on the fabric beside the cufflink.",
+  "poster": 107,
+  "control": "STUDY_CONTROL=1 fuses the layers into a solid loaf with the same cut, focus and camera path.",
+  "transfer": "Pull a weathered book from a flooded archive and let its damp signatures separate.",
+  "sha256": "115b171d63a16f111f9872077c78602a702fc178838b80d12a3cf5eaee179db3",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Playful",
+    "scale": "Macro",
+    "camera": "Track",
+    "movement": "Rupture",
+    "light": "Studio",
+    "tags": [
+      "puff pastry",
+      "millefeuille",
+      "pastry",
+      "butter",
+      "lamination",
+      "food",
+      "macro",
+      "crumbs",
+      "knife",
+      "raspberry",
+      "cream",
+      "slow motion"
+    ],
+    "signature": "A travelling cut exposes pale rippled edges beneath the glaze and turns brittle layers into a shower of flakes.",
+    "form": "Loft 36 thin sheets in three decks. Vary their edge phase, then move paired fracture faces apart as the cutting edge passes.",
+    "surface": "Give broken edges a lighter porous grain and outer faces a deeper baked colour. Tether the flecks to the sheet until their release.",
+    "optics": "Begin at 65 mm and finish at 68 mm. Bring focus forward by another 26 mm as the upper deck skates toward the lens.",
+    "timing": "Slide the upper deck 35 mm over frames 58 to 104. Rotate it around its last contact and damp debris impacts against the cuff.",
+    "frame": 107,
+    "check": "At frame 107 the broken sheets should still read through falling flakes. If the cut sheds crumbs too soon, solve for blade height at release.",
+    "bypass": "Fused pastry with a smooth cut",
+    "source": "mille.hpp Cut::project, Pastry::laminate and Pastry::flecks"
+  },
+  "description": "The iced top of a millefeuille tilts sideways, scattering pastry flakes over a waiter’s white cuff.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep kitchen::Counter and its Lens in millimetres, using Counter::f for frame cues and setting the camera before constructing any pass that caches the view.",
+    "start": "mille.hpp:23",
+    "keep": "Pass each laminate through Cut::project and sample it at release in flecks so debris starts on the moving fracture face.",
+    "change": "Rework the deck profile in laminate and the blade motion in Cut, keeping the 12 sheets per deck in sync with layer selection in flecks."
+  },
+  "visual": {
+    "hue": 36.62,
+    "colour": "Orange",
+    "brightness": 69.3,
+    "saturation": 16.3,
+    "palette": [
+      "#e8ece6",
+      "#bb9f6e",
+      "#bfbeb4",
+      "#a07146",
+      "#787d79"
+    ],
+    "motion": 4.049,
+    "place": [
+      0.4091,
+      0.0455
+    ],
+    "path": 172,
+    "near": [
+      "41d",
+      "78c",
+      "74a",
+      "09c",
+      "53a",
+      "78d",
+      "132d",
+      "157c",
+      "02b",
+      "102c"
+    ]
+  },
+  "variant": {
+    "sha256": "52ad15295e070fc195737438109ed024ec119054caabd9884c507f38ad056f0d",
+    "label": "Fused pastry with a smooth cut"
+  },
+  "simple": false
+}

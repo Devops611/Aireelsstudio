@@ -1,0 +1,91 @@
+{
+  "id": "152b",
+  "number": 606,
+  "style": "Gond animal painting",
+  "title": "Gond animal painting",
+  "action": "A stag takes a step and lifts its head. Leaves in four colours open along its antlers, from the ears to the furthest twigs.",
+  "mechanism": "Trains of seeds and short strokes follow each form. The same marks change scale and direction as the animal turns into a tree in leaf.",
+  "risk": "Pause with one ear against a branch. The marks on each should follow its own direction all the way to the overlap.",
+  "poster": 134,
+  "transfer": "Refit the body curves in trunk and place new growth points on the moving figure.",
+  "sha256": "b01fa3fc0d67131f33de861c85fb12d8ebe867698d509d1f536fc77c5b67823c",
+  "collection": "Painting",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Dreamlike",
+    "scale": "Intimate",
+    "camera": "Track",
+    "movement": "Growth",
+    "light": "Daylight",
+    "tags": [
+      "Gond",
+      "India",
+      "Madhya Pradesh",
+      "stag",
+      "antlers",
+      "animal painting",
+      "tree",
+      "leaves",
+      "dashes",
+      "dots",
+      "pattern"
+    ],
+    "signature": "Trains of seeds and short strokes follow each form. The same marks change scale and direction as the animal turns into a tree in leaf.",
+    "form": "Sweep the torso, neck and jointed legs along separate curves. Grow both branches from the turning skull and open leaves towards the light in staggered groups.",
+    "surface": "Carry a rolling stripe of round ivory seeds across the flank. Turn the shorter marks around the limbs and divide each leaf with a central vein.",
+    "optics": "Hold the painted contours in a narrow range of values. Use the camera move to separate the paired legs, ears and branches against warm paper.",
+    "timing": "Set the leading hoof down as the head comes up. Let the first leaves open close to the ears and the last ones turn outwards beyond the tail.",
+    "frame": 134,
+    "check": "Pause with one ear against a branch. The marks on each should follow its own direction all the way to the overlap.",
+    "bypass": "Uniform dots across every surface",
+    "source": "main.cpp Grove::trunk, Grove::crown, Grove::shoot and Grove::seed"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Follow each volume with an original family of painted marks and let two living forms share one outline.",
+    "change": "Refit the body curves in trunk and place new growth points on the moving figure.",
+    "shared": "The frame of the skull moves the eyes and ears and anchors both antlers.",
+    "start": "main.cpp:28",
+    "main": "main.cpp:170"
+  },
+  "buildSha256": "b11f2ddb69c7f6f18433021bc951f8d070469996ca9a91849a6601fc8263834b",
+  "description": "A stag takes a step and lifts its head. Leaves in four colours open along its antlers, from the ears to the furthest twigs.",
+  "visual": {
+    "hue": 41.79,
+    "colour": "Gold",
+    "brightness": 84.0,
+    "saturation": 17.9,
+    "palette": [
+      "#f7eed4",
+      "#61958a",
+      "#4a687f",
+      "#aa623d",
+      "#daa74a"
+    ],
+    "motion": 1.046,
+    "place": [
+      0.68,
+      0.12
+    ],
+    "path": 617,
+    "near": [
+      "24a",
+      "34c",
+      "145c",
+      "35c",
+      "145a",
+      "134c",
+      "27a",
+      "152d",
+      "148a",
+      "132c"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "Gond painting",
+    "Gond art",
+    "Madhya Pradesh painting",
+    "Indian animal painting"
+  ]
+}

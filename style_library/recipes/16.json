@@ -1,0 +1,84 @@
+{
+  "id": "16a",
+  "number": 16,
+  "style": "Hammered sunlight",
+  "title": "A Sun for the Emperor",
+  "action": "The guard raise their shields in a wave and a sun with twelve long rays flashes across the ranks.",
+  "mechanism": "Trace spherical caps and raised bosses above the grips of 1,453 guards. Disturb the reflection with dents and chased grooves, then tip rows of polished bronze into the sun at different times.",
+  "risk": "Watch the grips as the camera rises past the helmets and the fine rims in the final wide shot.",
+  "poster": 7,
+  "control": "STUDY_CONTROL=1 keeps the relief and armour in place but replaces the sky and solar reflections with diffuse shading.",
+  "transfer": "A brass band turns the corner into afternoon light during a funeral march.",
+  "sha256": "5d487a69442b6f282ef93620f94722cb414cf35953da4a703588d5a49e7e1fbd",
+  "collection": "Design",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Awe",
+    "scale": "Monumental",
+    "camera": "Pull back",
+    "movement": "Assembly",
+    "light": "Reflected",
+    "tags": [
+      "army",
+      "shield",
+      "bronze",
+      "formation",
+      "sunburst",
+      "mosaic",
+      "armour"
+    ],
+    "signature": "Over a thousand raised metal discs resolve into a single sunburst.",
+    "form": "Arrange the guards in rings. Solve each pair of elbows back from fixed crossbars on the concave side of a bronze cap.",
+    "surface": "Disturb each cap with chased radial grooves and let green patina collect between polished bands.",
+    "optics": "Reflect the sky and sun from tilted caps and reduce groove detail as their projected radius shrinks.",
+    "timing": "Delay the lift by 0.0265 of the shot per radial unit plus up to 0.039 of individual variation.",
+    "frame": 36,
+    "check": "Look for different glints across adjacent raised shields. If all discs match, restore individual tilt before evaluating reflections.",
+    "bypass": "Diffuse armour without sky reflections",
+    "source": "sun.h shield and sun.h soldier"
+  },
+  "description": "Red helmet crests peek between the hammered gold shields of a packed army.",
+  "entry": {
+    "main": "cinema.cpp:6",
+    "shared": "Reuse Raster and Image from canvas.h, keeping ssq and the final rgb call together so supersampling and output dimensions agree.",
+    "start": "sun.h:272",
+    "keep": "Keep shield computing each cap normal for foil so the same reflected strip crosses differently tilted discs.",
+    "change": "Redesign the sun mask in paint and retime wave per rank, preserving val in soldier because it controls the final tilt as well as brightness."
+  },
+  "visual": {
+    "hue": 36.15,
+    "colour": "Orange",
+    "brightness": 35.5,
+    "saturation": 33.3,
+    "palette": [
+      "#6b4e24",
+      "#b38e3e",
+      "#926224",
+      "#321f0f",
+      "#7c2013"
+    ],
+    "motion": 25.567,
+    "place": [
+      0.0455,
+      0.5455
+    ],
+    "path": 339,
+    "near": [
+      "101a",
+      "70a",
+      "79b",
+      "72b",
+      "73a",
+      "69b",
+      "76d",
+      "101d",
+      "70d",
+      "80c"
+    ]
+  },
+  "variant": {
+    "sha256": "0a856a4d29800c0a735d26434d9af1aafd2c4bdbed0ebee9aba8e98f0da090e3",
+    "label": "Diffuse armour without sky reflections"
+  },
+  "simple": false
+}

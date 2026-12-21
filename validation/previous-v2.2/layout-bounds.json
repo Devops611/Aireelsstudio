@@ -1,0 +1,94 @@
+{
+  "scope": "Real FFmpeg glyph pixels in deployed fonts; no audio or duration changes",
+  "passed": true,
+  "checks": [
+    {
+      "case": "long_scene",
+      "zoom": false,
+      "font_size": 46,
+      "bounds": [
+        216,
+        497,
+        858,
+        1182
+      ]
+    },
+    {
+      "case": "long_scene",
+      "zoom": true,
+      "font_size": 46,
+      "bounds": [
+        179,
+        443,
+        899,
+        1210
+      ]
+    },
+    {
+      "case": "wide_token",
+      "zoom": false,
+      "font_size": 36,
+      "bounds": [
+        149,
+        502,
+        929,
+        1177
+      ]
+    },
+    {
+      "case": "wide_token",
+      "zoom": true,
+      "font_size": 36,
+      "bounds": [
+        104,
+        448,
+        978,
+        1204
+      ]
+    },
+    {
+      "case": "wide_symbols",
+      "zoom": false,
+      "font_size": 36,
+      "bounds": [
+        180,
+        498,
+        898,
+        1181
+      ]
+    },
+    {
+      "case": "wide_symbols",
+      "zoom": true,
+      "font_size": 36,
+      "bounds": [
+        139,
+        444,
+        944,
+        1208
+      ]
+    },
+    {
+      "case": "bengali",
+      "zoom": false,
+      "font_size": 40,
+      "bounds": [
+        316,
+        479,
+        762,
+        1198
+      ]
+    },
+    {
+      "case": "bengali",
+      "zoom": true,
+      "font_size": 40,
+      "bounds": [
+        292,
+        422,
+        791,
+        1228
+      ]
+    }
+  ]
+}

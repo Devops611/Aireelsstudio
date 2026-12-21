@@ -1,0 +1,97 @@
+{
+  "id": "30a",
+  "number": 333,
+  "style": "Renaissance",
+  "title": "The Weight of a Glance",
+  "action": "The masons catch the litter by its carrying irons and buckle under the swing before one looks up into a marble eye.",
+  "mechanism": "Build an axial loggia with nested semicircular arches over a tiled vanishing grid. Model the closing triangle in a shared sequence of earth shadow, warm half-light and lead white, carrying blue air into the far bays.",
+  "risk": "Watch the fingers close over the irons as the knees give and look for daylight between the profiles at the end.",
+  "poster": 133,
+  "control": "STUDY_CONTROL=1 gives each surface a crisp local diffuse response.",
+  "transfer": "A goldsmith presents a tiny mechanical bird at the centre of a processional court.",
+  "sha256": "75b4967b0dff4bb37fc85c300d099d06a7bf63335038e709a347667bb94a2355",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Awe",
+    "scale": "Monumental",
+    "camera": "Push in",
+    "movement": "Balance",
+    "light": "Daylight",
+    "tags": [
+      "High Renaissance",
+      "Italian Renaissance",
+      "sfumato",
+      "linear perspective",
+      "aerial perspective",
+      "sculpture",
+      "marble",
+      "mason",
+      "cloister",
+      "laurel"
+    ],
+    "signature": "Converging arches pass the eye to two profiles modelled in the same softly joined passages of light.",
+    "form": "Set columns 3380 units apart in depth. Echo their intervals at floor level and close the diagonal of two braced bodies against that axis.",
+    "surface": "Lay a warm earth shadow beneath every material. Glaze through the half-light into lead white and rub back hard edges with two sizes of soft brush.",
+    "optics": "Move 1120 units along the tiled axis. Save a further 2320 units of travel for the paired profiles after the load stops.",
+    "timing": "Close the fingers over separate irons by frame 67. Drop the hips 252 units under the swing and delay the answering gaze until frame 83.",
+    "frame": 133,
+    "check": "Read the carved iris opposite the living eye, above both clenched hands. Keep the distant arch quieter than the two profiles.",
+    "bypass": "Crisp local diffuse shading",
+    "source": "loggia.hpp Set::model and Set::build, palette.hpp grade"
+  },
+  "classic": {
+    "tradition": "Renaissance",
+    "category": "Painting",
+    "aliases": [
+      "Italian Renaissance",
+      "High Renaissance",
+      "Renaissance painting"
+    ],
+    "direction": "Place the figures and the vanishing point together. Tie the gazes into a stable group, then let one gesture gently upset the balance."
+  },
+  "description": "A mason in puffed red sleeves leans towards the huge carved eye of a white marble head.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Link the chosen lettered .cpp with a trimmed main.cpp, passing frame numbers to Stage and keeping two samples per axis for the depth effects.",
+    "start": "loggia.hpp:270",
+    "keep": "Preserve the shade, wine and light blends in Set::model and the final grade to carry the same tonal transitions across skin and stone.",
+    "change": "Stage a new arrival in Set::build by replacing head and man together, since both depend on the moving mount and scaled skull frames."
+  },
+  "visual": {
+    "hue": 25.57,
+    "colour": "Orange",
+    "brightness": 55.4,
+    "saturation": 26.3,
+    "palette": [
+      "#a48369",
+      "#e9c296",
+      "#684e3c",
+      "#a1341f",
+      "#9ca6a0"
+    ],
+    "motion": 5.472,
+    "place": [
+      0.1818,
+      0.0
+    ],
+    "path": 3,
+    "near": [
+      "30c",
+      "30d",
+      "35d",
+      "130c",
+      "08d",
+      "32a",
+      "27a",
+      "35c",
+      "50a",
+      "44b"
+    ]
+  },
+  "variant": {
+    "sha256": "c42d54bea9c31bb45305cef87214bd4694f355a49f4c275ed234cb0741b4c5ab",
+    "label": "Crisp local diffuse shading"
+  },
+  "simple": false
+}

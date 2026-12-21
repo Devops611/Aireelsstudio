@@ -1,0 +1,87 @@
+{
+  "id": "115c",
+  "number": 213,
+  "style": "Spun aerial perspective",
+  "title": "Bring the city closer",
+  "action": "A brass comb draws the haze out of a mountain pass and spins it into a blue roll, exposing a distant city.",
+  "mechanism": "Clip four depth intervals at a moving comb and integrate their extinction up to each visible surface. Wind the removed haze onto a turning cylinder with displaced translucent ribs.",
+  "risk": "Watch the skyline to distinguish the clearing from camera movement and check that haze strands pass behind the railing.",
+  "poster": 70,
+  "control": "STUDY_CONTROL=1 takes the same comb across intact atmospheric depth and runs the empty spindle.",
+  "transfer": "A diver winds the green murk of an estuary onto a line and reveals a submerged village.",
+  "sha256": "1c4860df03faca5d5437d5e87f890252edab2c0d4c623f0936b82fe6640c8ea4",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Atmosphere",
+    "mood": "Awe",
+    "scale": "Landscape",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Sunset",
+    "tags": [
+      "haze",
+      "fog",
+      "atmospheric perspective",
+      "spool",
+      "mountains",
+      "city",
+      "depth",
+      "mist",
+      "sunset",
+      "thread"
+    ],
+    "signature": "Blue distance gathers as thread on a foreground spool while a hidden city comes into focus behind the moving comb.",
+    "form": "Layer a terraced city between terrain meshes. Run a toothed comb between two cables and connect it to a foreground reel with three ribbons.",
+    "surface": "Displace a turning cylinder with three frequencies of helical ribs. Increase squared radius from 441 by 12,544 times the collected fraction.",
+    "optics": "Integrate four wedges of 1,127 depth units, cutting the final interval at the visible surface. Reduce extinction behind the teeth by 95.5 percent.",
+    "timing": "Move the comb from frame 3 to 132. Stagger the clearing boundary slightly by depth so the ridges separate as the city emerges.",
+    "frame": 70,
+    "check": "The western towers should be clear while the eastern slopes stay blue. If the railing turns milky, stop integrating at its depth.",
+    "bypass": "Uncollected atmospheric depth",
+    "source": "c.hpp Distance::haze, Distance::cloudTip and Distance::yarn"
+  },
+  "description": "Strands of blue mist stretch from a brass comb to a large reel beside a mountain town.",
+  "entry": {
+    "main": "main.cpp:11",
+    "shared": "Keep Film in tools.hpp for the frame clock and four-hit expose pass, adding player.hpp only where the scene uses the Player head rig.",
+    "start": "c.hpp:330",
+    "keep": "Project rake in haze to clip the fog layers and reuse that same comb in cloudTip to anchor the departing ribbons.",
+    "change": "Replace hills and capital in print, keeping distant subjects behind the foreground cutoff in haze so the comb can reveal them."
+  },
+  "visual": {
+    "hue": 23.49,
+    "colour": "Orange",
+    "brightness": 48.5,
+    "saturation": 22.8,
+    "palette": [
+      "#7397af",
+      "#7d615b",
+      "#b16d4c",
+      "#323d3c",
+      "#e8ce95"
+    ],
+    "motion": 1.823,
+    "place": [
+      0.5455,
+      0.2727
+    ],
+    "path": 86,
+    "near": [
+      "83d",
+      "12a",
+      "89c",
+      "83b",
+      "83a",
+      "120d",
+      "61d",
+      "52c",
+      "30d",
+      "147c"
+    ]
+  },
+  "variant": {
+    "sha256": "ddd59a54d2aa303f2d11e890ed408ded2fc8414f34085f365f0e9422723d37c2",
+    "label": "Uncollected atmospheric depth"
+  },
+  "simple": false
+}

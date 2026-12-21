@@ -1,0 +1,86 @@
+{
+  "id": "90d",
+  "number": 359,
+  "style": "The spiral room",
+  "title": "Vacant Possession",
+  "action": "A striped crab peers into an empty shell, backs in and lifts the room off the sand.",
+  "mechanism": "Place the camera inside a ribbed spiral tube with a rolled lip. Transport warmth into the interior by turn, cast the visitor’s shadows from the mouth and rotate the outside reef as the shell rises.",
+  "risk": "Check the probing legs at the lip and watch the abdomen tuck into the right wall.",
+  "poster": 45,
+  "control": "STUDY_CONTROL=1 removes the cached interior bounce while retaining direct entrance light and the moving exterior.",
+  "transfer": "Watch a lantern procession from the throat of a great brass horn.",
+  "sha256": "4a0716391d86bd04742b7e060cbeeb5bcb79d6f96bd9c3276dde25945b50818f",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Mischievous",
+    "scale": "Macro",
+    "camera": "Locked",
+    "movement": "Reveal",
+    "light": "Reflected",
+    "tags": [
+      "spiral shell",
+      "conch",
+      "hermit crab",
+      "nacre",
+      "bounce light",
+      "interior",
+      "reef",
+      "point of view",
+      "seashell"
+    ],
+    "signature": "Peach light carries around the shell’s ridges while a narrow window onto the reef starts to roll.",
+    "form": "Seat the eye inside a tapered curved tube. Turn the lip back with a half circle and offset the opening asymmetrically.",
+    "surface": "Keep growth bands tied to angle and distance along the tube. Modulate the cooler sheen by the surface’s angle to the viewer.",
+    "optics": "Propagate light from the opening through 144 sections with a 0.989 maximum carry factor. Return 15.7 percent from the deeper neighbour.",
+    "timing": "Bring the visitor back tail first. Wait until the final fifth to lift and roll the reef while the room stays fixed.",
+    "frame": 45,
+    "check": "Check both walls for warm ridges during the inspection. They should fall nearly black in the bypass while the crab remains lit.",
+    "bypass": "Direct light alone",
+    "source": "conch.hpp Lip::draw and conch.hpp outside"
+  },
+  "description": "The rippled pink opening of a shell frames an orange crab with striped legs and raised claws.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Call the chosen take with a frame index and preserve its Stage::resolve boundary, since several takes add fine details directly to the shaded image.",
+    "start": "conch.hpp:180",
+    "keep": "Keep both sweeps of bounce in Lip::draw and carry the result into the Shell vertices so light wraps from the opening into the throat.",
+    "change": "Replace Visitor and the reef in outside, applying its world transform only to the exterior so the camera remains fixed inside the lip."
+  },
+  "visual": {
+    "hue": 18.08,
+    "colour": "Orange",
+    "brightness": 48.0,
+    "saturation": 27.9,
+    "palette": [
+      "#774d3d",
+      "#c07b60",
+      "#7f6760",
+      "#61bcb5",
+      "#baa470"
+    ],
+    "motion": 2.198,
+    "place": [
+      0.5,
+      0.3182
+    ],
+    "path": 192,
+    "near": [
+      "90a",
+      "55a",
+      "146a",
+      "58b",
+      "51c",
+      "58c",
+      "60a",
+      "144a",
+      "146b",
+      "143b"
+    ]
+  },
+  "variant": {
+    "sha256": "8b5ce3a9fb13b7dacd94275be3831f2983195d8e5b073683f2f9bb7ec194937e",
+    "label": "Direct light alone"
+  },
+  "simple": false
+}

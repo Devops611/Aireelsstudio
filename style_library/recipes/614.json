@@ -1,0 +1,91 @@
+{
+  "id": "154b",
+  "number": 614,
+  "style": "Backlit beverage photography",
+  "title": "Backlit beverage photography",
+  "action": "Condensation runs down a citrus spritz while bubbles rise around turning ice.",
+  "mechanism": "The brightest light comes through the drink, revealing its colour and clarity. A cold rim of light separates the outside beads from the rising bubbles.",
+  "risk": "Follow one drop as it crosses a bubble. The drop should distort the surface beneath it while the bubble stays behind the glass. Inspect the ice for flat white patches.",
+  "poster": 78,
+  "transfer": "Change the glass proportions, absorption, garnish and character of the background light to suit a new drink.",
+  "sha256": "ca0a785d8fe2b923ec84ac1000a64ce3fd3ad0df30c26168a6c5a0cf117776b0",
+  "collection": "Cinematography",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Elegant",
+    "scale": "Macro",
+    "camera": "Push in",
+    "movement": "Flow",
+    "light": "Backlit",
+    "tags": [
+      "beverage",
+      "condensation",
+      "bubbles",
+      "glass",
+      "ice",
+      "citrus",
+      "mint",
+      "bokeh",
+      "backlight",
+      "transmission"
+    ],
+    "signature": "The brightest light comes through the drink, revealing its colour and clarity. A cold rim of light separates the outside beads from the rising bubbles.",
+    "form": "Build a hollow cylinder with separate inner and outer radii, a rolled lip and a heavy base. Place rounded ice, a wheel of citrus and curled mint leaves at different depths.",
+    "surface": "Vary the size of bubbles and attach separate beads of water to the outer wall. Leave a narrow wet trail after each running drop.",
+    "optics": "Refract through both glass boundaries and attenuate the transmitted light by liquid path length. Keep the garden out of focus and let the glass concentrate a warm streak on the pale stone.",
+    "timing": "Bring the camera a little closer while three droplets descend at different rates. Give the rising bubbles a slight sideways drift and turn the floating ice slowly.",
+    "frame": 78,
+    "check": "Follow one drop as it crosses a bubble. The drop should distort the surface beneath it while the bubble stays behind the glass. Inspect the ice for flat white patches.",
+    "bypass": "The liquid becomes opaque and flat",
+    "source": "spritz.hpp SurfaceDetail::dew, Soda::hit and Ice::hit supply the details. main.cpp Terrace::path and Terrace::shoot trace and expose the glass."
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep transmitted colour, legible glass edges and opposing motion inside and outside the vessel.",
+    "change": "Change the glass proportions, absorption, garnish and character of the background light to suit a new drink.",
+    "shared": "The camera rays test the outer beads and inner bubbles separately before the lens blurs the terrace.",
+    "start": "spritz.hpp:13",
+    "main": "main.cpp:264"
+  },
+  "buildSha256": "ff23377343fc1418a383e493af038aa17524cc2df7c2c7522a36aa2a3cf2bbfc",
+  "description": "Condensation runs down a citrus spritz while bubbles rise around turning ice.",
+  "visual": {
+    "hue": 35.25,
+    "colour": "Orange",
+    "brightness": 55.4,
+    "saturation": 25.2,
+    "palette": [
+      "#a29775",
+      "#cfbf7f",
+      "#63775b",
+      "#dd7235",
+      "#224f49"
+    ],
+    "motion": 0.944,
+    "place": [
+      0.4,
+      0.16
+    ],
+    "path": 282,
+    "near": [
+      "148a",
+      "143b",
+      "90a",
+      "58b",
+      "126a",
+      "60d",
+      "90d",
+      "51c",
+      "146a",
+      "156b"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "drink commercial",
+    "product photography",
+    "cold drink",
+    "condensation",
+    "glass refraction"
+  ]
+}

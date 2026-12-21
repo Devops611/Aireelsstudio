@@ -1,0 +1,86 @@
+{
+  "id": "81c",
+  "number": 100,
+  "style": "Diving bell silver",
+  "title": "A Breath for Later",
+  "action": "A spider backs down a reed and deposits the air on its abdomen beneath a silk canopy.",
+  "mechanism": "Trace a smooth union of two moving air pockets. Transfer their volume during contact, refract the centre onto the spider and reflect the reed bed around the rim.",
+  "risk": "Check for a torn neck where the air pockets meet or a loose foot as the spider pauses.",
+  "poster": 91,
+  "control": "STUDY_CONTROL=1 makes both air pockets optically identical to water, leaving the spider and the expanding silk intact.",
+  "transfer": "Carry a bead of gas through submerged clockwork until it escapes through the escapement.",
+  "sha256": "a43f2778befd46f806737f9f7842ae06c8ca2bf4c7d035c14ef58f0aa0d2707f",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Tender",
+    "scale": "Macro",
+    "camera": "Follow",
+    "movement": "Release",
+    "light": "Underwater",
+    "tags": [
+      "diving bell",
+      "water spider",
+      "silver",
+      "air bubble",
+      "total internal reflection",
+      "silk",
+      "refraction",
+      "reed",
+      "underwater macro"
+    ],
+    "signature": "A mirrored coat separates from the animal and keeps its shine as it inflates the roof.",
+    "form": "Anchor each claw to the reed through the stance. Build the bell from 37 sagging silk rays and shorter arcs on a flexible ellipsoid.",
+    "surface": "Give the surrounding water bright overhead gaps and dark reeds. Let the pocket normal move them across the silver rim.",
+    "optics": "March up to 28 steps on the joined surfaces, refracting into the moving body image below the critical angle and reflecting beyond it.",
+    "timing": "Between 63.9 and 79.3 percent, transfer ellipsoid volume by scaling the radii with a cube root. Let the net oscillate on release.",
+    "check": "A bright neck connects the two pockets and the stripes start to emerge. If the neck disappears early, extend the overlap before shrinking the source.",
+    "bypass": "Air matched to water",
+    "source": "bell.hpp Bell::Air::field and Bell::Pose",
+    "frame": 91
+  },
+  "description": "A brown spider clings to a green reed with a silvery air bubble over its abdomen.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Call initNoise before constructing a Study and reuse it across frames, since some constructors paint background plates that draw samples throughout the shot.",
+    "start": "bell.hpp:12",
+    "keep": "Keep Air::field blending the two implicit surfaces as give transfers volume so their highlights join and then separate without a mesh swap.",
+    "change": "Restage spider and Pose together, since pack follows the body axes and the camera in Bell::draw shifts its aim from the carrier to the bell."
+  },
+  "visual": {
+    "hue": 154.85,
+    "colour": "Teal",
+    "brightness": 36.5,
+    "saturation": 19.4,
+    "palette": [
+      "#27493b",
+      "#5f8e73",
+      "#36681d",
+      "#583e24",
+      "#a47539"
+    ],
+    "motion": 3.893,
+    "place": [
+      0.9091,
+      0.3182
+    ],
+    "path": 246,
+    "near": [
+      "81a",
+      "89b",
+      "99a",
+      "87a",
+      "20d",
+      "93b",
+      "90b",
+      "91c",
+      "74d",
+      "147a"
+    ]
+  },
+  "variant": {
+    "sha256": "03a63a7f943333c685ecc0cdc4f6c512fefd0cb498faa62bff12b4ab6d14ba7f",
+    "label": "Air matched to water"
+  },
+  "simple": false
+}

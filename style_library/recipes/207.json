@@ -1,0 +1,88 @@
+{
+  "id": "25c",
+  "number": 207,
+  "style": "Silverpoint on rose ground",
+  "title": "A Third Eye",
+  "action": "A dressmaker misses high, misses low and finally threads the needle with a flourish of crimson.",
+  "mechanism": "Wind hairline metal marks around each fingertip, spool, lens and rim. Deepen their shadows with repeated passes and feed a cable through the hollow needle.",
+  "risk": "Check the two near misses against the rim, then follow the frayed end as it crosses in front of the spectacles.",
+  "poster": 135,
+  "control": "STUDY_CONTROL=1 retains the first contours and drops the repeated passes, including the iris rays.",
+  "transfer": "A moth unfolds its wings beside a jeweller’s loupe.",
+  "sha256": "1d15d81e5249e602e8afa060a3d580a383215e913478caa2b912945a7796b3c1",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Tender",
+    "scale": "Macro",
+    "camera": "Push in",
+    "movement": "Gesture",
+    "light": "Studio",
+    "tags": [
+      "silverpoint",
+      "metalpoint",
+      "drawing",
+      "rose paper",
+      "hatching",
+      "needle",
+      "thread",
+      "sewing",
+      "eye",
+      "spectacles",
+      "fingers"
+    ],
+    "signature": "Silver lines deepen into shadow by circling a form again and again on a pale pink ground.",
+    "form": "Build a hollow torus around an ellipse. Keep the wire passing through it thinner than the rim, here 0.013 against 0.027 in radius.",
+    "surface": "Wrap 117 sections around each finger pad, shifting repeat passes by about two line radii. Reserve vivid pigment for the moving thread.",
+    "optics": "Use a 35° vertical lens. Ease forward by 0.216 units and let the approaching cable swell in perspective.",
+    "timing": "Aim high at frame 23 and low at 57. Hold the opening steady as the tip enters on frame 98.",
+    "frame": 132,
+    "check": "Compare the iris and spool against the control. If the lines melt into flat tone, increase spacing or reduce the stroke radius.",
+    "bypass": "First contours only",
+    "source": "point.hpp Point::plate, Point::needle and Point::fibre"
+  },
+  "description": "A dressmaker peers through a round lens at a fine red thread curled through a needle’s eye.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep pigment.hpp for Paint and the Canvas stroke helpers, passing normalised time to each constructor before its animation runs in frames.",
+    "start": "point.hpp:228",
+    "keep": "Keep plate for the tangent silhouette and metal for the offset traces that deepen the silver line on repeated passes.",
+    "change": "Restage pinch and tip in shoot, bringing tip to eye before threaded rises because fibre starts its outgoing segment at eye."
+  },
+  "visual": {
+    "hue": 13.8,
+    "colour": "Red",
+    "brightness": 62.5,
+    "saturation": 16.5,
+    "palette": [
+      "#d4b4a5",
+      "#c8958b",
+      "#bc9f97",
+      "#958287",
+      "#745d6b"
+    ],
+    "motion": 1.95,
+    "place": [
+      0.5909,
+      0.0909
+    ],
+    "path": 118,
+    "near": [
+      "25a",
+      "27a",
+      "145a",
+      "30a",
+      "05d",
+      "34c",
+      "24a",
+      "32c",
+      "145c",
+      "30c"
+    ]
+  },
+  "variant": {
+    "sha256": "dc1f37ce19265371a8fb7622b909aac04bf3f5595f48b2bdc7fd740916d714e3",
+    "label": "First contours only"
+  },
+  "simple": false
+}

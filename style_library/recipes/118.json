@@ -1,0 +1,86 @@
+{
+  "id": "37b",
+  "number": 118,
+  "style": "Two-faced spangle cloth",
+  "title": "One Up My Sleeve",
+  "action": "A white glove brushes a sleeve and a hare races through its sequins before poking its head through the cuff.",
+  "mechanism": "Lay overlapping discs on a rippling sleeve and articulate a running silhouette in its surface coordinates. Tip each disc around the diameter between two stitch marks to expose its ivory reverse.",
+  "risk": "Fast rotations can close the gaps between the legs or cost the hare its black eye.",
+  "poster": 48,
+  "control": "STUDY_CONTROL=1 gives both faces a dark finish while retaining the moving discs.",
+  "transfer": "A small flotilla crosses the folds of a blue ballroom gown.",
+  "sha256": "87bf972a590b28514826436da5645c8405519b18d674ad9fe593a6c83619127b",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Textile",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Studio",
+    "tags": [
+      "sequins",
+      "paillettes",
+      "reversible fabric",
+      "spangles",
+      "sleeve",
+      "rabbit",
+      "magic trick",
+      "hare",
+      "embroidery"
+    ],
+    "signature": "A running animal appears in the ivory backs of thousands of rocking sequins.",
+    "form": "Stagger rows by 0.028 units. Tip each shallow dish around the axis between its two stitch marks, tangent to the curved surface.",
+    "surface": "Sample articulated shapes in unfolded cloth coordinates. Map signed distance from +0.048 to −0.046 across a half turn at each hinge.",
+    "optics": "Use two soft reflected strips on black and ivory. Leave enough contrast for the silhouette to survive the specular band.",
+    "timing": "The hare advances 1.96 units per stride. Compress the ears at the lip, then release the folds as the head emerges.",
+    "frame": 48,
+    "check": "Compare the bright ear gap and dark eye with the black control. Increase the feature width above one disc if an eye disappears.",
+    "bypass": "Both faces black",
+    "source": "b.hpp Hare::body and spangles, pigment.hpp SPANGLE"
+  },
+  "description": "White sequins form a running hare on a black sleeve with an ornate gold cuff.",
+  "entry": {
+    "main": "studio.cpp:12",
+    "shared": "Keep theatre.hpp before lens.hpp and let Stage::material include pigment.hpp inside its body, since the fabric shaders use its local lighting variables.",
+    "start": "b.hpp:165",
+    "keep": "Retain spangles with its local cloth tangents and the reverse-side flag in the third texture coordinate of SPANGLE vertices.",
+    "change": "Redraw Hare::body as a signed distance with negative values inside and replace solid separately for the figure emerging from the cuff."
+  },
+  "visual": {
+    "hue": 336.09,
+    "colour": "Pink",
+    "brightness": 24.0,
+    "saturation": 14.0,
+    "palette": [
+      "#2f2b2f",
+      "#4c1028",
+      "#9f6844",
+      "#e7e0c6",
+      "#e6bd6b"
+    ],
+    "motion": 8.975,
+    "place": [
+      0.0,
+      0.7273
+    ],
+    "path": 332,
+    "near": [
+      "10b",
+      "16b",
+      "47d",
+      "64d",
+      "115b",
+      "37d",
+      "37c",
+      "115d",
+      "48a",
+      "47b"
+    ]
+  },
+  "variant": {
+    "sha256": "3fd2520f7ead3917fce1eda55605e7e285abdc03065270e2f228cb2c50bf0350",
+    "label": "Both faces black"
+  },
+  "simple": true
+}

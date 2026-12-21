@@ -1,0 +1,87 @@
+{
+  "id": "90b",
+  "number": 345,
+  "style": "A cave hung with fishing lines",
+  "title": "Golden Catch",
+  "action": "A moth catches a bead of silk and pulls the glowing roof of a cave into a trembling V.",
+  "mechanism": "Span an elastic web between fixed ends and attach threads to its displaced knots. Sum nearby emissions at each drop and place a small reflected and inverted highlight inside the curved rim.",
+  "risk": "Watch the contact between the moth and the last drop as the thread swings through vertical.",
+  "poster": 91,
+  "control": "STUDY_CONTROL=1 removes the incident glow from the beads and their silk while leaving the sources lit.",
+  "transfer": "Hang a net of rain above a night market and put the lanterns in each drop.",
+  "sha256": "79b394854a233e68ad59ad317173b8fbc0d8155969897bf8dd9b1e58f37a2824",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Dreamlike",
+    "scale": "Intimate",
+    "camera": "Pull back",
+    "movement": "Collision",
+    "light": "Emissive",
+    "tags": [
+      "glowworm",
+      "cave",
+      "moth",
+      "bioluminescence",
+      "silk",
+      "insect",
+      "droplets",
+      "sticky thread",
+      "caustic",
+      "glint"
+    ],
+    "signature": "Each bead carries a diminishing copy of the light hanging above its strand.",
+    "form": "Anchor an elastic span at both ends. Attach each vertical line to a displaced point and keep a fixed bead count through the deflection.",
+    "surface": "Use elliptical beads 1.24 times taller than wide. Add a bright upper glint, a softer inverted one and a narrow rim.",
+    "optics": "Sum source contributions inside a squared radius of 2.83 with inverse squared distance falloff. Keep a separate direct term for the parent strand.",
+    "timing": "Match the approaching subject to the last knot at frame 54. Dampen horizontal recoil separately from the downward sag.",
+    "frame": 91,
+    "check": "The central chain should stay legible all the way to the insect. If the lights alone stand out, strengthen the parent source term.",
+    "bypass": "Unlit beads and silk",
+    "source": "silk.hpp bead and silk.hpp Net::anchor"
+  },
+  "description": "A golden moth spreads four spotted wings beneath hanging strands of glowing blue droplets.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Call the chosen take with a frame index and preserve its Stage::resolve boundary, since several takes add fine details directly to the shaded image.",
+    "start": "silk.hpp:135",
+    "keep": "Preserve Net::anchor and distribute bead samples by strand parameter so the strings sag with the loaded span without changing bead count.",
+    "change": "Replace moth and match the end of its approach to Net::knot, keeping the 0.374 handoff time in sync with the recoil clock in Net."
+  },
+  "visual": {
+    "hue": 196.24,
+    "colour": "Blue",
+    "brightness": 26.9,
+    "saturation": 24.5,
+    "palette": [
+      "#132634",
+      "#255d73",
+      "#41acbf",
+      "#dda83e",
+      "#8e7854"
+    ],
+    "motion": 6.091,
+    "place": [
+      1.0,
+      0.7727
+    ],
+    "path": 464,
+    "near": [
+      "89b",
+      "01c",
+      "96b",
+      "74d",
+      "110a",
+      "20d",
+      "73b",
+      "17c",
+      "125d",
+      "94b"
+    ]
+  },
+  "variant": {
+    "sha256": "df34c4b78286071de87737b4a1df1c9652cdb85addfb7c7aff12c27161a02476",
+    "label": "Unlit beads and silk"
+  },
+  "simple": false
+}

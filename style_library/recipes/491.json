@@ -1,0 +1,87 @@
+{
+  "id": "80c",
+  "number": 491,
+  "style": "Concert scrim architecture",
+  "title": "A Single Ting",
+  "action": "A conductor raises his baton, four striped gauzes fly, and a lone triangle player steals the first beat from a marching band.",
+  "mechanism": "Hang separate woven surfaces between raised ranks. Exchange front light for backlight before lifting each hem and compare its depth with every musician.",
+  "risk": "Watch the raised gloves as the second hem passes. A depth mistake prints stripes over the nearest musicians.",
+  "poster": 67,
+  "control": "STUDY_CONTROL=1 hangs uniformly translucent cloth on the same moving battens.",
+  "transfer": "Unveil a hothouse of flowering trees behind alternating bands of fog and gauze.",
+  "sha256": "96b4c7b656ac49ca93ea2baa2d97c90bf006c283b799fc1f4cc8f4e6f5eded3c",
+  "collection": "Design",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Mischievous",
+    "scale": "Monumental",
+    "camera": "Push in",
+    "movement": "Reveal",
+    "light": "Backlit",
+    "tags": [
+      "concert",
+      "theatre",
+      "scrim",
+      "gauze",
+      "curtains",
+      "marching band",
+      "conductor",
+      "triangle",
+      "stage lighting",
+      "backlight"
+    ],
+    "signature": "A solid striped wall turns transparent in stages and opens into four ranks of red and gold.",
+    "form": "Interleave four independent gauzes with tiers 748 mm high and 1530 mm deep. Lower the nearest cloth in front of the soloist.",
+    "surface": "Attach each stripe and its narrow gold selvedges to the folds. Feather each edge by one projected pixel and vary thread density along the warp.",
+    "optics": "Composite the cloth from back to front against a shared depth buffer. Trade incident light for stronger rim light on the rank behind.",
+    "timing": "Begin the front light change at frame 13 and the first lift at 27. Delay subsequent lifts by 14 frames per rank.",
+    "frame": 49,
+    "check": "Look for exposed red uniforms left of the hem and dim ones through the stripes on the right. Check the depth comparison before changing opacity.",
+    "bypass": "Uniformly translucent cloth",
+    "source": "c.hpp scrim, opening and run"
+  },
+  "description": "A lone triangle player in green stands before tiered rows of drummers in red uniforms.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include tailoring.hpp for clothes and venue::Set, create a fresh Stage for each frame number and call emit after the chosen run.",
+    "start": "c.hpp:328",
+    "keep": "Composite scrim in descending rank order and keep the light change in opening independent of the physical cloth motion in lift.",
+    "change": "Replace drummer and solo in c::run, preserving the special front cloth at Z 1010 since only the rear gauzes follow rankDepth."
+  },
+  "visual": {
+    "hue": 18.35,
+    "colour": "Orange",
+    "brightness": 26.2,
+    "saturation": 30.8,
+    "palette": [
+      "#66321f",
+      "#2e1b14",
+      "#a53a22",
+      "#985c33",
+      "#d3793d"
+    ],
+    "motion": 11.401,
+    "place": [
+      0.0909,
+      0.6364
+    ],
+    "path": 312,
+    "near": [
+      "69b",
+      "124a",
+      "14b",
+      "75a",
+      "49c",
+      "107d",
+      "45d",
+      "75d",
+      "44b",
+      "61d"
+    ]
+  },
+  "variant": {
+    "sha256": "c6905b91595ace7bbd813125603426d142d9f13bd88efedd4859ec774bb3e299",
+    "label": "Uniformly translucent cloth"
+  },
+  "simple": false
+}

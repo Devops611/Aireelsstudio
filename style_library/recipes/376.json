@@ -1,0 +1,87 @@
+{
+  "id": "61c",
+  "number": 376,
+  "style": "Runway shimmer",
+  "title": "Carry-on Mirage",
+  "action": "A baggage driver glances sideways as jet exhaust tears the wheels from beneath a train of suitcases.",
+  "mechanism": "March through a widening exhaust plume and differentiate the weighted integral of its refractive index. Bend rays to the carts and terminal separately while the turbine remains sharp.",
+  "risk": "Keep the top of the driver’s head above the strongest gradient and watch for broken towbars after the air clears.",
+  "poster": 82,
+  "control": "STUDY_CONTROL=1 keeps the turbulent volume and sets the ray offsets to zero.",
+  "transfer": "A salt truck seems to drive across a sheet of silver above a hot desert road.",
+  "sha256": "c3969aba2379911e0263be3d738f52e77a6642251ca8cd83516e86d620f7c452",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Mischievous",
+    "scale": "Street",
+    "camera": "Track",
+    "movement": "Transformation",
+    "light": "Sunset",
+    "tags": [
+      "heat haze",
+      "mirage",
+      "refraction",
+      "jet exhaust",
+      "suitcases",
+      "airport",
+      "baggage carts",
+      "turbine",
+      "runway",
+      "turbulence"
+    ],
+    "signature": "The wheels split into boiling strips under a driver whose cap remains sharp above the hot air.",
+    "form": "Work in nozzle coordinates. Start with a 463 mm radius and widen it by 146 mm per metre downstream, with a cooler upper edge.",
+    "surface": "Stretch moving cells along the exhaust. Layer fine vertical gradients over a rolling core and add a narrow hot band through the wheels.",
+    "optics": "Accumulate index changes every 79 mm, weighted by inverse distance minus inverse receiver distance. Differentiate across the image for three separate receiver depths.",
+    "timing": "Ramp the plume from frame 10 to 70. Hold through the driver’s sideways glance, then ease back as the last trolley comes in.",
+    "frame": 82,
+    "check": "Look for a doubled wheel and intact cap. If the turbine tears too, composite its nearer depth layer after bending the background rays.",
+    "bypass": "Zero ray deflection",
+    "source": "prism.hpp Exhaust::index, integrate and develop, turbo.hpp act"
+  },
+  "description": "A baggage driver and colourful suitcases appear distorted in the shimmering air behind a jet engine.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include air.hpp for Film and Mist and keep the camera fixed through each volume pass because sampled scatter is indexed by screen position and depth.",
+    "start": "turbo.hpp:174",
+    "keep": "Keep Exhaust::integrate in nozzle coordinates and use develop to select the displacement for each visible receiver depth.",
+    "change": "Replace airport, procession and turbine in act while preserving the n0 and n1 triangle boundaries that feed the three Image passes."
+  },
+  "visual": {
+    "hue": 21.68,
+    "colour": "Orange",
+    "brightness": 41.9,
+    "saturation": 15.1,
+    "palette": [
+      "#362f30",
+      "#966851",
+      "#e0c9ad",
+      "#999190",
+      "#3b6273"
+    ],
+    "motion": 5.121,
+    "place": [
+      0.3636,
+      0.3636
+    ],
+    "path": 273,
+    "near": [
+      "65c",
+      "51b",
+      "65a",
+      "124c",
+      "119a",
+      "96a",
+      "54c",
+      "54a",
+      "119b",
+      "147a"
+    ]
+  },
+  "variant": {
+    "sha256": "4ebcd04e2dee05b138b96954b9cbac047e95632214cd80bd18291326e91d2bda",
+    "label": "Zero ray deflection"
+  },
+  "simple": false
+}

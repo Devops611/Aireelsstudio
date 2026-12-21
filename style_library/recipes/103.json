@@ -1,0 +1,86 @@
+{
+  "id": "51d",
+  "number": 103,
+  "style": "Black velvet levitation",
+  "title": "A Pair of Hands",
+  "action": "Two empty shoes dance above the footlights until a stray beam catches their operators in the act.",
+  "mechanism": "Solve both hidden wrists into the uppers. Match the velvet to the unlit void and bring back its pile on grazing faces as a lamp sweeps across.",
+  "risk": "Look for the raised sleeve peeking through the rim of a spat during the high kick.",
+  "poster": 101,
+  "control": "STUDY_CONTROL=1 gives the operators an ordinary diffuse cotton return.",
+  "transfer": "A chandelier changes its own candles in an empty ballroom.",
+  "sha256": "a7493ab933aaf9dd15748279cd4fe16e8fb968cf208eafcbf3b278570d82de2e",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Puppetry",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Pull back",
+    "movement": "Reveal",
+    "light": "Chiaroscuro",
+    "tags": [
+      "black theatre",
+      "velvet",
+      "puppeteer",
+      "levitation",
+      "tap dance",
+      "shoes",
+      "magic",
+      "footlights",
+      "patent leather"
+    ],
+    "signature": "The patent toes keep catching light even when the operators behind them disappear into their costumes.",
+    "form": "Loft the shoe on thirteen sections, then attach the wrist inside the opening. Solve the forearm and shoulder back from each accent.",
+    "surface": "Return just 0.003 of the cool diffuse wash from velvet. During the sweep add the fourth power of the grazing factor for pile.",
+    "optics": "Give the polished leather a strip light and reflected footlights. Keep direct bulbs ahead of the operators’ knees.",
+    "timing": "Alternate the toe lifts in opposite phase. Pull back from frames 56 to 93, then let the free hands fly up on 98.",
+    "frame": 35,
+    "check": "You should see daylight between each shoe and its shadow. Check the wrist socket in the cotton comparison before lowering the diffuse return.",
+    "bypass": "Ordinary diffuse cotton",
+    "source": "velvet.hpp puppeteer, lacquer and shot"
+  },
+  "description": "Two masked figures in dark suits each hold a white lace-up boot above a row of glowing footlights.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Include people.hpp before the shot headers to bring in theatre.hpp and keep Stage at 2× sampling because the floor reflection indexes half-resolution pixels.",
+    "start": "velvet.hpp:178",
+    "keep": "Keep lacquer on both passes and assign BLACK to the operators before drawing the reflective props for the raking light reveal.",
+    "change": "Replace oxford in both the mirror and live passes and adjust the wrist in puppeteer to the same Beat::foot transform."
+  },
+  "visual": {
+    "hue": 229.11,
+    "colour": "Blue",
+    "brightness": 16.7,
+    "saturation": 9.0,
+    "palette": [
+      "#13101a",
+      "#464a69",
+      "#6d5444",
+      "#b58f52",
+      "#cecacf"
+    ],
+    "motion": 8.831,
+    "place": [
+      0.9091,
+      0.6818
+    ],
+    "path": 468,
+    "near": [
+      "122d",
+      "39c",
+      "21c",
+      "133d",
+      "10c",
+      "97c",
+      "04d",
+      "39d",
+      "128d",
+      "116c"
+    ]
+  },
+  "variant": {
+    "sha256": "de046a07aa90f2fbce7c97eefdde02739b5b27f947a5c140b0bd2643733b2f3c",
+    "label": "Ordinary diffuse cotton"
+  },
+  "simple": false
+}

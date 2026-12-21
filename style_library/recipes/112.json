@@ -1,0 +1,86 @@
+{
+  "id": "97a",
+  "number": 112,
+  "style": "Swept clearance solids",
+  "title": "Flight of Stairs",
+  "action": "A hoist draws an upright piano back from the newel and lifts one end past the finial.",
+  "mechanism": "Build the turn envelope in horizontal bands, including a deeper one at keyboard height. Render the first proposed path through a second depth buffer and colour its overlap with the stone red.",
+  "risk": "Watch the right castor and the brass finial as the sling shortens.",
+  "poster": 104,
+  "control": "STUDY_CONTROL=1 removes the translucent envelope and contact patch throughout both lifts.",
+  "transfer": "Track a folding bridge as a tall ship passes beneath.",
+  "sha256": "b5bb5e85633f91bdafbcc05ec377baee5abe865e5c41710c26cfbacdc7cb0e44",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Tense",
+    "scale": "Room",
+    "camera": "Orbit",
+    "movement": "Balance",
+    "light": "Daylight",
+    "tags": [
+      "swept volume",
+      "clearance",
+      "collision",
+      "transparent",
+      "piano",
+      "stairs",
+      "lifting",
+      "engineering",
+      "glass"
+    ],
+    "signature": "A stationary blue shell records the failed turn while the load finds another path through it.",
+    "form": "Split a rigid prop at changes of cross section. For each band, hull its corners at 37 proposed poses and extrude between heights.",
+    "surface": "Draw narrow luminous rims along the hull and vermilion where the sweep enters an obstacle. Keep historic marks in world coordinates.",
+    "optics": "Compare the nearest shell and opaque depths at twice delivery resolution. Reduce shell opacity over live wood and fabric to 18% of normal.",
+    "timing": "Stop the load short of the projected endpoint. Hold the full shell from frame 41 while the load banks 0.71 radians and climbs.",
+    "frame": 104,
+    "check": "The keyboard projects farther into red than the cabinet. If the blue hides the pedals, attenuate the shell over the live materials.",
+    "bypass": "No clearance shell or contact marks",
+    "source": "landing.hpp Landing::envelope and Landing::layer, optics.hpp Lab::shoot"
+  },
+  "description": "Two green straps suspend a carved wooden upright piano at an angle beside a grand staircase.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Pass normalised time to the selected Lab subclass and let its constructor call shoot once, including athlete.hpp explicitly if you separate Rink from ranks.hpp.",
+    "start": "landing.hpp:7",
+    "keep": "Keep the cross section hulls in envelope tied to first so the ghost retains the original route while the live load banks away.",
+    "change": "Replace piano and redraw the height bands in envelope, moving the fixed collision region in layer to the new obstruction."
+  },
+  "visual": {
+    "hue": 35.33,
+    "colour": "Orange",
+    "brightness": 43.3,
+    "saturation": 26.4,
+    "palette": [
+      "#2f2e27",
+      "#936f46",
+      "#e5ca79",
+      "#5e8e84",
+      "#792f1f"
+    ],
+    "motion": 10.107,
+    "place": [
+      0.0909,
+      0.3636
+    ],
+    "path": 26,
+    "near": [
+      "101c",
+      "101d",
+      "102b",
+      "104c",
+      "44b",
+      "96d",
+      "98a",
+      "113c",
+      "97d",
+      "104d"
+    ]
+  },
+  "variant": {
+    "sha256": "31c8b86afb4ae33d641df2d18435453934b6a75ad4676ea7b026a0658b3ff7fc",
+    "label": "No clearance shell or contact marks"
+  },
+  "simple": false
+}

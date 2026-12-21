@@ -1,0 +1,88 @@
+{
+  "id": "122d",
+  "number": 416,
+  "style": "Palm-sized stage recursion",
+  "title": "An Encore in the Palm",
+  "action": "A giant hand holds out a limp glove for a little brass hand whose first wave opens a puppet theatre in its palm.",
+  "mechanism": "Clip the incoming fingers at the wrist binding. Fill the glove one finger at a time and lift two smaller gloved hands through working curtains on the moving palms.",
+  "risk": "Watch the brass thumb at the cuff and look for knuckles showing through the velvet when the curtains open.",
+  "poster": 137,
+  "control": "STUDY_CONTROL=1 keeps the handover and the wave but replaces the stages with a lined blue palm.",
+  "transfer": "An old diver passes a helmet to a child whose visor opens onto another inhabited submersible.",
+  "sha256": "dc6643fa00b667486774ffab969ba8993564abc9aeda1abd8b21fe877cd4d0df",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Puppetry",
+    "mood": "Tender",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Gesture",
+    "light": "Chiaroscuro",
+    "tags": [
+      "puppet theatre",
+      "velvet",
+      "glove",
+      "hands",
+      "brass",
+      "stage",
+      "recursion",
+      "embroidery",
+      "curtains",
+      "miniature",
+      "wave"
+    ],
+    "signature": "A limp glove gains a wave. Each palm becomes a miniature proscenium where the gesture starts again.",
+    "form": "Fit a stage at 0.581 scale to the filled palm. Raise a 0.548 scale glove from its sill and clip the sleeve there.",
+    "surface": "Transport a frame along each joint chain to carry gold piping around bent knuckles. Gather velvet folds at the curtain ties.",
+    "optics": "Light the blue fingers from upper left. Follow the wrist when moving in and keep the next curtain clear of the parent palm.",
+    "timing": "Start filling successive fingers five frames apart. Delay each curtain by 27 frames so the audience can follow the transfer.",
+    "frame": 137,
+    "check": "Two sets of red curtains frame a light on the smallest palm. Move the backing forward if blue cloth breaks through the folds.",
+    "bypass": "Plain lining in the waving palm",
+    "source": "glove.hpp harlequin::occupied, trimSleeve, Pulse::finger and stitchFinger"
+  },
+  "description": "A blue glove holds a theatre with red curtains framing a smaller glove and stage.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Keep the local stage.hpp with Salon because raster uses gates and openings to control visibility inside nested scenes.",
+    "start": "glove.hpp:283",
+    "keep": "Keep stitchFinger transporting a frame along each joint chain so the piping follows the bends without twisting.",
+    "change": "Stage the next act inside occupied after booth and record first before adding the child, since trimSleeve clips every triangle from that index."
+  },
+  "visual": {
+    "hue": 214.59,
+    "colour": "Blue",
+    "brightness": 21.1,
+    "saturation": 21.5,
+    "palette": [
+      "#1a1c30",
+      "#224066",
+      "#70191a",
+      "#5d4536",
+      "#ac8451"
+    ],
+    "motion": 12.374,
+    "place": [
+      0.8636,
+      0.6364
+    ],
+    "path": 469,
+    "near": [
+      "51d",
+      "39c",
+      "39d",
+      "116c",
+      "10c",
+      "122b",
+      "15c",
+      "125b",
+      "04d",
+      "97c"
+    ]
+  },
+  "variant": {
+    "sha256": "30fc36d415e7f044fb9b8905964ce5ec59e77152ec851fd3d93f30be89760eef",
+    "label": "Plain lining in the waving palm"
+  },
+  "simple": false
+}

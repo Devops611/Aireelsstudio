@@ -1,0 +1,86 @@
+{
+  "id": "103a",
+  "number": 280,
+  "style": "Zebra deflectometry",
+  "title": "Third Time Straight",
+  "action": "The third blow of a slide hammer pops a dent out of a silver door and straightens the reflected stripes.",
+  "mechanism": "Reflect the local normals of a buckled shell into a cylindrical inspection cove. Reverse the curvature for a few frames as the metal springs through its rest shape.",
+  "risk": "Watch the narrowest turns of the white reflections beside the cup at full tension.",
+  "poster": 58,
+  "control": "STUDY_CONTROL=1 replaces the inspection stripes with a uniform light of matching mean output.",
+  "transfer": "A precision mirror relaxes as its last clamp comes off.",
+  "sha256": "f5910ceba6c6a9ae75f25ea8b5becfa12075ab0fee800319eb310a86a2eda16e",
+  "collection": "Science",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Kinetic",
+    "scale": "Intimate",
+    "camera": "Track",
+    "movement": "Release",
+    "light": "Reflected",
+    "tags": [
+      "reflection",
+      "zebra stripes",
+      "sheet metal",
+      "inspection light",
+      "dent",
+      "car",
+      "slide hammer",
+      "silver",
+      "curvature"
+    ],
+    "signature": "Stationary inspection stripes buckle in the reflection as the metal springs through its original shape and straightens.",
+    "form": "Model the stressed skin as a basin with a narrow reverse bend. On this door the joint rolls from radii 0.37 to 1.27.",
+    "surface": "Intersect the reflected ray with a cylinder of radius 5 and stripe its unwrapped circumference at 1.13 cycles per unit.",
+    "optics": "Incline the lights across the surface. Intersect nearby tools separately so their reflections kink and spread with the stripes.",
+    "timing": "Drive the striker into its stop on frames 24, 59 and 88. Let the panel overshoot with a damped oscillation after the last impact.",
+    "frame": 58,
+    "check": "Look for a tight fold beside the red seal. If the control still has stripes, check the cove before adding tool reflections.",
+    "bypass": "Uniform inspection light",
+    "source": "a.hpp Press::sheet and Press::cove"
+  },
+  "description": "Reflected black and white stripes twist around a red slide hammer fixed to a dented silver door.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Each scene sets the lens and light before submitting geometry to Pass, supplies its own materials to develop and leaves optics to print.",
+    "start": "a.hpp:72",
+    "keep": "Preserve cove on the reflected ray from the shell patch so small slope changes bend the strip lights.",
+    "change": "Sculpt a new dent in Press::sheet and move mount with it because both the puller and its reflection in mirror use that point."
+  },
+  "visual": {
+    "hue": 206.21,
+    "colour": "Blue",
+    "brightness": 49.2,
+    "saturation": 13.2,
+    "palette": [
+      "#2f3b4a",
+      "#c9dae1",
+      "#7a8892",
+      "#c44226",
+      "#7d3d3d"
+    ],
+    "motion": 8.572,
+    "place": [
+      1.0,
+      0.1818
+    ],
+    "path": 232,
+    "near": [
+      "72a",
+      "138c",
+      "96a",
+      "49a",
+      "64a",
+      "66c",
+      "12b",
+      "151d",
+      "104a",
+      "114a"
+    ]
+  },
+  "variant": {
+    "sha256": "eef2473d749486278915bc67937065a9cce0a3aebfeb35709fb63b3e41951566",
+    "label": "Uniform inspection light"
+  },
+  "simple": false
+}

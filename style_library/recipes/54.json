@@ -1,0 +1,84 @@
+{
+  "id": "12b",
+  "number": 54,
+  "style": "Sequential trichrome",
+  "title": "The Ground Wire",
+  "action": "Lightning grounds through a prairie wind pump and a steel vane tumbles past the lens.",
+  "mechanism": "Register the camera while the storm advances between red, green and blue exposures. Synchronise the plates briefly as the vane breaks loose, let its spinning edges split into colour against the sky and align the plates again as it passes the lens.",
+  "risk": "The tumbling vane goes nearly edge-on at frame 116. Watch for a broken silhouette there.",
+  "poster": 75,
+  "control": "STUDY_CONTROL=1 exposes all three colour records at the same instant.",
+  "transfer": "Watch a kingfisher dive past a still riverbank and rise with a wriggling fish.",
+  "sha256": "a553d17c8d2da830cf3df5aee73ef99eda392716ddc5e47ba6e7a5866c49d5db",
+  "collection": "Science",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Tense",
+    "scale": "Landscape",
+    "camera": "Track",
+    "movement": "Impact",
+    "light": "Overcast",
+    "tags": [
+      "trichrome",
+      "lightning",
+      "windmill",
+      "storm",
+      "rain",
+      "colour separation",
+      "steel"
+    ],
+    "signature": "Fast edges split into three colours while stationary edges stay aligned.",
+    "form": "Use the rotor angle and axis at release to launch the vane. Integrate its gravity and drag through a 1.48-second pass so it grows against the darkest sky.",
+    "surface": "Combine separate scene samples by colour so the steel carries fringes proportional to projected movement.",
+    "optics": "Use a dark storm field behind the rim and retain the bright strike down the tower.",
+    "timing": "Begin with colour plates 1.24 frames apart. Close the interval from frame 78 to 83 and hold the plates together through 93 for a clear break. Spread them again by 102 against dark sky, align them at 115 with up to 60 shutter samples per channel and restore the interval after 120.",
+    "frame": 102,
+    "check": "Compare the loose blade with the registered barn at 102. The bright blue and red rims should converge by the edge-on turn at 116.",
+    "bypass": "Simultaneous colour exposures",
+    "source": "trichrome.hpp Trichrome::draw and Trichrome::vane"
+  },
+  "description": "Forked lightning strikes a tall metal wind pump beside a red barn under dark storm clouds.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Call initNoise before constructing the Study and reuse it across draw calls, including solid.hpp for the three scenes that use Solid.",
+    "start": "trichrome.hpp:327",
+    "keep": "Preserve the three expose calls in draw with one shared scan for the camera and separate times for moving parts.",
+    "change": "Replace windmill or retime the break in vane, moving the fracture window in draw as well so the colour records align at impact."
+  },
+  "visual": {
+    "hue": 209.69,
+    "colour": "Blue",
+    "brightness": 44.8,
+    "saturation": 23.0,
+    "palette": [
+      "#506f92",
+      "#524c49",
+      "#a07650",
+      "#a5cbe0",
+      "#91372c"
+    ],
+    "motion": 3.876,
+    "place": [
+      0.9545,
+      0.2273
+    ],
+    "path": 231,
+    "near": [
+      "74d",
+      "96a",
+      "36d",
+      "94a",
+      "17c",
+      "81d",
+      "20d",
+      "109d",
+      "94b",
+      "83c"
+    ]
+  },
+  "variant": {
+    "sha256": "12b4a93791382496d85a09ca8399db99cbf3def8114b0accdf66bcd21146cf06",
+    "label": "Simultaneous colour exposures"
+  },
+  "simple": false
+}

@@ -1,0 +1,98 @@
+{
+  "id": "45b",
+  "number": 342,
+  "style": "Korean inlaid celadon",
+  "title": "The Empty Channel",
+  "action": "Rain fills a celadon bowl until one of its inlaid fish swells into relief and vaults over the rim.",
+  "mechanism": "Cut the fish profile into the turned body and seat white slip with dark iron details inside it. Unroll the same marks over the lifting fish and deepen the pooled glaze in its hollow.",
+  "risk": "Watch the turn from the flat inlay into the arched body, especially the fins against the rim.",
+  "poster": 92,
+  "control": "STUDY_CONTROL=1 uses flush motifs under an even finish and removes the incisions and pooled glaze from the lifted shapes.",
+  "transfer": "Let a white inlaid chrysanthemum push its petals out of a green ceramic screen.",
+  "sha256": "43c395e89e0528ed83c13bfc2683faa87b626ed7658b6aeba03436218c427c1d",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Dreamlike",
+    "scale": "Intimate",
+    "camera": "Follow",
+    "movement": "Release",
+    "light": "Reflected",
+    "tags": [
+      "Goryeo celadon",
+      "sanggam",
+      "Korean inlay",
+      "cheongja",
+      "slip",
+      "ceramics",
+      "crackle glaze",
+      "fish",
+      "rain",
+      "incision"
+    ],
+    "signature": "A white figure with iron-dark details lifts out of blue-green glaze, revealing its own deeper green impression.",
+    "form": "Use one longitudinal profile for the white slip and the negative cut. Sink the body 0.068 to 0.089 units below the turned surface.",
+    "surface": "Outline the white inlay in iron slip and carry the dark details around each section. Tint recesses more deeply beneath a fine crackle.",
+    "optics": "Run a narrow reflected window across the glaze as the lens dips towards the rim. Keep water highlights weaker than the ceramic highlights.",
+    "timing": "Build relief between frames 24 and 69 before pitching the cross sections into flight. Return above the vessel to reveal the empty channel.",
+    "frame": 92,
+    "check": "Look for a dark hollow beneath the leaping fish, with highlights on its bevel. A pale flat patch means the cut has lost depth.",
+    "bypass": "Flush paint under an even finish",
+    "source": "jade.hpp Kiln::bowl, Kiln::fish and slip"
+  },
+  "classic": {
+    "tradition": "Korean inlaid celadon",
+    "category": "World traditions",
+    "aliases": [
+      "Goryeo celadon",
+      "Sanggam",
+      "Inlaid celadon",
+      "Cheongja"
+    ],
+    "direction": "Inlay pale and dark forms in the clay. Let variations in the depth of a translucent blue-green glaze reveal the edges of the cuts."
+  },
+  "description": "Water drips from a cream fish with wavy black stripes above a pale green bowl decorated with flowers.",
+  "entry": {
+    "main": "run.cpp:6",
+    "shared": "Keep Stage from loom.hpp in frame units and preserve the order of shadow setup, develop and any layers pass before the lens effects.",
+    "start": "jade.hpp:220",
+    "keep": "Use the same profile and side in cavity and Kiln::fish so the glaze pattern and the recess in Kiln::bowl match the resting silhouette.",
+    "change": "Set the new flight path in Kiln and edit the calls in jade::run, remembering that only the positive sign in fish gets the jump."
+  },
+  "visual": {
+    "hue": 154.11,
+    "colour": "Teal",
+    "brightness": 46.9,
+    "saturation": 13.1,
+    "palette": [
+      "#6d8779",
+      "#3c554a",
+      "#72b399",
+      "#3d3128",
+      "#b2caad"
+    ],
+    "motion": 14.2,
+    "place": [
+      0.8182,
+      0.4545
+    ],
+    "path": 127,
+    "near": [
+      "152c",
+      "56c",
+      "25b",
+      "68b",
+      "42d",
+      "38b",
+      "64c",
+      "09c",
+      "01a",
+      "41d"
+    ]
+  },
+  "variant": {
+    "sha256": "54e1aba9404ce7decd154ee0d9dce7fb45e2631e709826a361c9fd6fb9ace851",
+    "label": "Flush paint under an even finish"
+  },
+  "simple": false
+}

@@ -1,0 +1,91 @@
+{
+  "id": "145c",
+  "number": 579,
+  "style": "Historiated initial",
+  "title": "Historiated initial",
+  "action": "A dragon leans over the gold lip of its D and spits a star into the margin. The star opens into a scarlet rose.",
+  "mechanism": "A miniature story lives inside the first capital of the word. Gilded relief catches the light as the action spills over the ruled page and into the floral margin.",
+  "risk": "At tile size, can you read the large D as the first letter of Draco? Follow the star from mouth to stem and inspect the wing tips against the patterned ground.",
+  "poster": 134,
+  "transfer": "Rebuild the initial and the remaining strokes of the word together, then stage a new miniature story within its counter.",
+  "sha256": "a26ff2cb0856440bad89d22b48036cc72178ebd74bf129623ebd95d77cd03ee1",
+  "collection": "Painting",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Playful",
+    "scale": "Macro",
+    "camera": "Push in",
+    "movement": "Growth",
+    "light": "Reflected",
+    "tags": [
+      "manuscript illumination",
+      "gold leaf",
+      "vellum",
+      "blackletter",
+      "lapis lazuli",
+      "dragon",
+      "rose",
+      "floral border",
+      "miniature painting"
+    ],
+    "signature": "A miniature story lives inside the first capital of the word. Gilded relief catches the light as the action spills over the ruled page and into the floral margin.",
+    "form": "Build the bowl and spine over a patterned lapis ground. Coil the creature inside the counter and let its claws grip the lower rim, then cut the smaller letters from strokes of a broad nib.",
+    "surface": "Set opaque green and red pigments against ridges of burnished gold. Break up the gilding with tiny changes of reflection and leave a little tooth in the vellum.",
+    "optics": "Keep the page close to square. Let a slight change of angle sweep across the raised gold and separate the creature, its shadow and the text.",
+    "timing": "Raise the wing as the jaw opens. Send the star across the open strip below the word, pause at the calyx and unfurl the two rows of petals in succession.",
+    "frame": 134,
+    "check": "At tile size, can you read the large D as the first letter of Draco? Follow the star from mouth to stem and inspect the wing tips against the patterned ground.",
+    "bypass": "A decorated capital beside an unrelated creature",
+    "source": "In main.cpp, Leaf::initial builds the letter, beast articulates the dragon and garden follows the star. Atelier::sweep and paint in atelier.hpp form and gild the relief."
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the illustration inside the opening of a real letter, with one gesture crossing its gold boundary.",
+    "change": "Rebuild the initial and the remaining strokes of the word together, then stage a new miniature story within its counter.",
+    "shared": "The miniature, its gilded setting and the botanical ornament share a depth buffer, a shadow map and a moving reflection on the leaf.",
+    "start": "main.cpp:45",
+    "main": "main.cpp:291"
+  },
+  "buildSha256": "fcaad3fa6edfca12f21da58909d12e7ad3de1e03dbab8c95f69c2c736f6de641",
+  "description": "A dragon leans over the gold lip of its D and spits a star into the margin. The star opens into a scarlet rose.",
+  "visual": {
+    "hue": 39.25,
+    "colour": "Gold",
+    "brightness": 60.3,
+    "saturation": 31.5,
+    "palette": [
+      "#dbc796",
+      "#be472e",
+      "#725a40",
+      "#234283",
+      "#3a8a64"
+    ],
+    "motion": 0.891,
+    "place": [
+      0.24,
+      0.04
+    ],
+    "path": 171,
+    "near": [
+      "145a",
+      "153b",
+      "152b",
+      "129c",
+      "35c",
+      "25c",
+      "130c",
+      "23c",
+      "24a",
+      "35b"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "medieval illuminated manuscript",
+    "bestiary",
+    "gilded initial letter",
+    "illuminated capital",
+    "medieval marginalia",
+    "Gothic lettering"
+  ]
+}

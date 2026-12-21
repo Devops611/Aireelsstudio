@@ -1,0 +1,244 @@
+{
+  "id": "e01c347f64d14a35b440fbfd5ad89c53",
+  "title": "Studio workbench · imported media proof",
+  "style": "cinematic",
+  "scenes": [
+    "Use the reference to arrange your studio workspace.",
+    "Keep the visual and complete narration together in every scene.",
+    "Review the finished video with captions and sound before export."
+  ],
+  "storyboard": [
+    {
+      "duration": 0.0,
+      "transition": "fade",
+      "visual": "orbit",
+      "media_asset_id": "85319adfbb6f463d9a1bf71cb1e52256",
+      "media_fit": "contain",
+      "media_start": 0.0,
+      "headline": "Your studio. Your workflow."
+    },
+    {
+      "duration": 0.0,
+      "transition": "fade",
+      "visual": "orbit",
+      "media_asset_id": "2700cd0513b34bcfb76224aaa2fb9936",
+      "media_fit": "cover",
+      "media_start": 0.1,
+      "headline": "One scene. One complete voice."
+    },
+    {
+      "duration": 0.0,
+      "transition": "fade",
+      "visual": "orbit",
+      "visual_kind": "publishing",
+      "headline": "Review. Then export."
+    }
+  ],
+  "target_seconds": 30,
+  "pacing_mode": "natural",
+  "media_assets": {
+    "2700cd0513b34bcfb76224aaa2fb9936": {
+      "id": "2700cd0513b34bcfb76224aaa2fb9936",
+      "kind": "video",
+      "extension": ".mp4",
+      "mime_type": "video/mp4",
+      "bytes": 83347,
+      "sha256": "4611707f423e07c0ac9dccab10b8e457cc7c81c9245fc4e4dfff86fae0c258a7",
+      "width": 1080,
+      "height": 1920,
+      "duration": 3.0,
+      "has_audio": true,
+      "codec": "h264"
+    },
+    "85319adfbb6f463d9a1bf71cb1e52256": {
+      "id": "85319adfbb6f463d9a1bf71cb1e52256",
+      "kind": "image",
+      "extension": ".png",
+      "mime_type": "image/png",
+      "bytes": 718120,
+      "sha256": "31dd7c576c61319fa2f1b2326c907d425d4fc3acf03ec2615ef5977dec38bab8",
+      "width": 1919,
+      "height": 871,
+      "duration": 0.0,
+      "has_audio": false,
+      "codec": "png"
+    }
+  },
+  "language": "en",
+  "transition": "fade",
+  "voice_provider": "offline",
+  "voice_gender": "female",
+  "alignment": "native",
+  "caption_mode": "plain",
+  "speed": 0,
+  "music": true,
+  "sfx": true,
+  "voice_volume": 1.0,
+  "music_volume": 0.5,
+  "reference_style": null,
+  "publishing": {},
+  "actual_durations": [
+    4.233333333333333,
+    4.333333333333333,
+    4.466666666666667
+  ],
+  "duration": 13.033333333333333,
+  "actual_frames": 391,
+  "fps": 30,
+  "narration_seconds": 11.328125,
+  "timing_mode": "natural",
+  "container_duration": 13.033333,
+  "added_hold_seconds": 1.705208,
+  "unused_target_seconds": 16.966667,
+  "scene_timing": [
+    {
+      "scene": 1,
+      "frames": 127,
+      "duration": 4.233333333333333,
+      "narration_seconds": 3.653125,
+      "added_hold_seconds": 0.5802083333333333
+    },
+    {
+      "scene": 2,
+      "frames": 130,
+      "duration": 4.333333333333333,
+      "narration_seconds": 3.767625,
+      "added_hold_seconds": 0.5657083333333334
+    },
+    {
+      "scene": 3,
+      "frames": 134,
+      "duration": 4.466666666666667,
+      "narration_seconds": 3.907375,
+      "added_hold_seconds": 0.5592916666666666
+    }
+  ],
+  "visual_sync": {
+    "schema": "ai-reels-studio.visual-sync.v1",
+    "fps": 30,
+    "scene_count": 3,
+    "hold_ratio": 0.130834,
+    "warnings": [
+      "Caption timing is estimated from text length, not measured word boundaries. Review the phrase timing.",
+      "Automatic or abstract visuals need editorial review. Keyword selection does not verify semantic accuracy.",
+      "Some phrase times are estimated from narration duration. This render does not claim exact word alignment for those scenes.",
+      "Imported visuals require editorial review; no semantic-match claim is made. Source audio is muted. Short clips freeze their last frame; palette colors affect only overlays and letterboxing."
+    ],
+    "scenes": [
+      {
+        "scene": 1,
+        "start_frame": 0,
+        "end_frame": 127,
+        "narration_start_frame": 0,
+        "narration_end_frame": 110,
+        "kind": "imported_media",
+        "headline": "Your studio. Your workflow.",
+        "source": "library",
+        "needs_review": true,
+        "caption_mode": "plain",
+        "timing_source": "estimated_duration",
+        "timing_precision": "estimated",
+        "caption_segments": [
+          {
+            "start": 0.0,
+            "end": 1.411435,
+            "text": "Use the reference to"
+          },
+          {
+            "start": 1.411435,
+            "end": 3.653125,
+            "text": "arrange your studio workspace."
+          }
+        ],
+        "media_source": {
+          "id": "85319adfbb6f463d9a1bf71cb1e52256",
+          "sha256": "31dd7c576c61319fa2f1b2326c907d425d4fc3acf03ec2615ef5977dec38bab8",
+          "kind": "image",
+          "fit": "contain",
+          "start_seconds": 0.0,
+          "source_duration_seconds": 0.0,
+          "source_audio": "muted",
+          "end_behavior": "hold_image",
+          "planned_frozen_tail_seconds": 0.0,
+          "palette_scope": "overlay_and_letterbox",
+          "semantic_match_verified": false
+        }
+      },
+      {
+        "scene": 2,
+        "start_frame": 127,
+        "end_frame": 257,
+        "narration_start_frame": 127,
+        "narration_end_frame": 241,
+        "kind": "imported_media",
+        "headline": "One scene. One complete voice.",
+        "source": "library",
+        "needs_review": true,
+        "caption_mode": "plain",
+        "timing_source": "estimated_duration",
+        "timing_precision": "estimated",
+        "caption_segments": [
+          {
+            "start": 4.233333,
+            "end": 6.535771,
+            "text": "Keep the visual and complete narration"
+          },
+          {
+            "start": 6.535771,
+            "end": 8.000958,
+            "text": "together in every scene."
+          }
+        ],
+        "media_source": {
+          "id": "2700cd0513b34bcfb76224aaa2fb9936",
+          "sha256": "4611707f423e07c0ac9dccab10b8e457cc7c81c9245fc4e4dfff86fae0c258a7",
+          "kind": "video",
+          "fit": "cover",
+          "start_seconds": 0.1,
+          "source_duration_seconds": 3.0,
+          "source_audio": "muted",
+          "end_behavior": "freeze_last_frame",
+          "planned_frozen_tail_seconds": 1.433333,
+          "palette_scope": "overlay_and_letterbox",
+          "semantic_match_verified": false
+        }
+      },
+      {
+        "scene": 3,
+        "start_frame": 257,
+        "end_frame": 391,
+        "narration_start_frame": 257,
+        "narration_end_frame": 375,
+        "kind": "publishing",
+        "headline": "Review. Then export.",
+        "source": "storyboard",
+        "needs_review": false,
+        "caption_mode": "plain",
+        "timing_source": "estimated_duration",
+        "timing_precision": "estimated",
+        "caption_segments": [
+          {
+            "start": 8.566667,
+            "end": 10.982135,
+            "text": "Review the finished video with captions"
+          },
+          {
+            "start": 10.982135,
+            "end": 12.474042,
+            "text": "and sound before export."
+          }
+        ]
+      }
+    ]
+  },
+  "output_resolution": "1080x1920",
+  "artifact_bytes": {
+    "video.mp4": 1343986,
+    "captions.srt": 378,
+    "scene-manifest.json": 6773
+  },
+  "status": "ready",
+  "progress": 100,
+  "credit_cost": 3,
+  "error": ""
+}

@@ -1,0 +1,359 @@
+{
+  "release": "2.4.0",
+  "name": "Model Connections & GPU Bridge",
+  "release_date": "2026-12-15",
+  "timezone": "Asia/Dhaka",
+  "status": "passed",
+  "unit_tests": {
+    "release": "2.4.0",
+    "tests": 492,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "duration_seconds": 100.352,
+    "source_unchanged": true,
+    "source_files": 139,
+    "source_snapshot_sha256": "0abaa3667cce792df8af4857152f206b9d94023d75a3b240c93ebd53c28cf775",
+    "excluded_validation_runner": "scripts/check_postgres_v24.py (independent concurrent database rehearsal)",
+    "failure_test_ids": []
+  },
+  "new_distinct_cases_since_v23": 78,
+  "database_tests": {
+    "cross_process_bridge": {
+      "claimed": true,
+      "heartbeat": true,
+      "idempotent_completion": true,
+      "local_provider_calls": 0,
+      "queued_request_encrypted": true,
+      "real_model_inference": false,
+      "result_consumed_and_purged": true,
+      "role": "separate gateway bridge-handler process, not a GPU runtime",
+      "same_lease_poll_recovery": true,
+      "separate_os_process": true,
+      "shared_database": "PostgreSQL"
+    },
+    "messages_sent": 0,
+    "migrations": {
+      "v23": {
+        "all_source_rows_and_blobs_exact": true,
+        "apply": true,
+        "copied_rows": {
+          "account_security": 2,
+          "account_tokens": 1,
+          "agent_tasks": 0,
+          "asset_archives": 0,
+          "audit_events": 0,
+          "auth_rate_limits": 1,
+          "billing_accounts": 1,
+          "billing_checkouts": 0,
+          "billing_events": 0,
+          "billing_invoices": 0,
+          "billing_subscriptions": 0,
+          "billing_workspaces": 3,
+          "brands": 0,
+          "campaign_tasks": 0,
+          "campaigns": 0,
+          "credit_ledger": 2,
+          "credit_reservations": 1,
+          "mail_outbox": 1,
+          "metric_snapshots": 0,
+          "model_bridge_jobs": 0,
+          "model_connections": 0,
+          "model_routes": 0,
+          "publish_delivery": 0,
+          "publish_jobs": 0,
+          "publish_options": 0,
+          "publish_requests": 0,
+          "render_jobs": 1,
+          "render_workers": 0,
+          "sessions": 1,
+          "social_connection_meta": 0,
+          "social_connections": 1,
+          "social_states": 0,
+          "social_targets": 0,
+          "studio_workspaces": 3,
+          "users": 2,
+          "verification_runs": 0,
+          "workspace_invites": 1,
+          "workspace_members": 4,
+          "workspace_sessions": 1
+        },
+        "copied_total": 26,
+        "destination_table_count": 39,
+        "dry_run_no_destination_tables": true,
+        "model_key_decrypted_credential": false,
+        "original_oauth_key_decrypted_token": true,
+        "repeat_apply_rejected": true,
+        "source_files_unchanged": true,
+        "source_table_count": 36,
+        "statuses_unchanged": true
+      },
+      "v24": {
+        "all_source_rows_and_blobs_exact": true,
+        "apply": true,
+        "copied_rows": {
+          "account_security": 2,
+          "account_tokens": 1,
+          "agent_tasks": 0,
+          "asset_archives": 0,
+          "audit_events": 0,
+          "auth_rate_limits": 1,
+          "billing_accounts": 1,
+          "billing_checkouts": 0,
+          "billing_events": 0,
+          "billing_invoices": 0,
+          "billing_subscriptions": 0,
+          "billing_workspaces": 3,
+          "brands": 0,
+          "campaign_tasks": 0,
+          "campaigns": 0,
+          "credit_ledger": 2,
+          "credit_reservations": 1,
+          "mail_outbox": 1,
+          "metric_snapshots": 0,
+          "model_bridge_jobs": 0,
+          "model_connections": 1,
+          "model_routes": 1,
+          "publish_delivery": 0,
+          "publish_jobs": 0,
+          "publish_options": 0,
+          "publish_requests": 0,
+          "render_jobs": 1,
+          "render_workers": 0,
+          "sessions": 1,
+          "social_connection_meta": 0,
+          "social_connections": 1,
+          "social_states": 0,
+          "social_targets": 0,
+          "studio_workspaces": 3,
+          "users": 2,
+          "verification_runs": 0,
+          "workspace_invites": 1,
+          "workspace_members": 4,
+          "workspace_sessions": 1
+        },
+        "copied_total": 28,
+        "destination_table_count": 39,
+        "dry_run_no_destination_tables": true,
+        "model_key_decrypted_credential": true,
+        "original_oauth_key_decrypted_token": true,
+        "repeat_apply_rejected": true,
+        "source_files_unchanged": true,
+        "source_table_count": 39,
+        "statuses_unchanged": true
+      }
+    },
+    "model_service_tests": {
+      "errors": 0,
+      "failures": 0,
+      "isolated_postgresql_schemas": 27,
+      "skipped": 0,
+      "successful": true,
+      "test_log": "model-database-tests.txt",
+      "tests": [
+        "test_model_connections.ModelConnectionTests.test_ciphertext_binding_and_wrong_master_key_fail_without_readback",
+        "test_model_connections.ModelConnectionTests.test_config_change_during_provider_call_cannot_accept_result_or_stale_evidence",
+        "test_model_connections.ModelConnectionTests.test_configuration_limits_and_delete_tombstone_keep_route_explicit",
+        "test_model_connections.ModelConnectionTests.test_cross_workspace_ids_and_missing_session_do_not_grant_access",
+        "test_model_connections.ModelConnectionTests.test_discovery_and_director_test_are_explicit_distinct_revision_evidence",
+        "test_model_connections.ModelConnectionTests.test_final_snapshot_check_runs_inside_caller_transaction_and_rolls_back_stale_write",
+        "test_model_connections.ModelConnectionTests.test_initializer_is_additive_and_preserves_encrypted_records",
+        "test_model_connections.ModelConnectionTests.test_invalid_director_output_or_provider_error_is_recorded_without_secret_echo",
+        "test_model_connections.ModelConnectionTests.test_keys_are_encrypted_bound_and_absent_from_public_records_and_provenance",
+        "test_model_connections.ModelConnectionTests.test_per_process_call_gate_releases_on_success_error_and_busy",
+        "test_model_connections.ModelConnectionTests.test_private_local_key_lifecycle_and_production_key_requirement",
+        "test_model_connections.ModelConnectionTests.test_role_and_session_revocation_are_rechecked_after_network_without_db_lock",
+        "test_model_connections.ModelConnectionTests.test_roles_separate_settings_read_and_generation",
+        "test_model_connections.ModelConnectionTests.test_route_revision_unset_and_disable_have_no_silent_fallback",
+        "test_model_connections.ModelConnectionTests.test_update_keeps_blank_key_until_explicit_clear_and_rejects_stale_revision",
+        "test_model_bridge_queue.ModelBridgeQueueTests.test_bridge_payload_envelope_binding_rejects_swapped_job_identity",
+        "test_model_bridge_queue.ModelBridgeQueueTests.test_deadline_expiry_and_worker_error_are_safe_terminal_failures",
+        "test_model_bridge_queue.ModelBridgeQueueTests.test_director_test_can_use_unrouted_bridge_and_records_only_valid_storyboard_evidence",
+        "test_model_bridge_queue.ModelBridgeQueueTests.test_happy_path_encrypts_prompts_and_results_and_accepts_exact_completion_replay",
+        "test_model_bridge_queue.ModelBridgeQueueTests.test_lease_expiry_is_terminal_and_never_returns_expired_job_again",
+        "test_model_bridge_queue.ModelBridgeQueueTests.test_offline_worker_is_visible_and_does_not_queue_unbounded_work",
+        "test_model_bridge_queue.ModelBridgeQueueTests.test_poll_recovery_returns_same_live_lease_without_second_job_or_inference",
+        "test_model_bridge_queue.ModelBridgeQueueTests.test_role_removal_and_session_revocation_fence_claims_and_completed_results",
+        "test_model_bridge_queue.ModelBridgeQueueTests.test_route_change_and_disable_stop_pending_waits_and_late_completion",
+        "test_model_bridge_queue.ModelBridgeQueueTests.test_token_is_hashed_time_limited_and_only_returned_on_issuance",
+        "test_model_bridge_queue.ModelBridgeQueueTests.test_token_rotation_expiry_and_config_edits_invalidate_old_worker_authority",
+        "test_model_bridge_queue.ModelBridgeQueueTests.test_worker_mismatch_wrong_connection_and_secret_echo_never_complete_a_job"
+      ],
+      "tests_run": 27
+    },
+    "not_validated": [
+      "live cloud inference",
+      "GPU hardware or model fit",
+      "production deployment",
+      "video encoding"
+    ],
+    "postgresql": {
+      "concurrent_initializations": 8,
+      "deadline_type": "double precision",
+      "encrypted_payload_type": "bytea",
+      "executed": true,
+      "loopback_tcp_only": true,
+      "table_count": 39,
+      "unix_sockets": false,
+      "version": "PostgreSQL 16.2 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 10.2.1 20210130 (Red Hat 10.2.1-11), 64-bit",
+      "server_log_included": false
+    },
+    "real_provider_calls": 0,
+    "release": "2.4.0",
+    "sqlite_upgrade": {
+      "all_legacy_rows_and_blobs_exact": true,
+      "existing_workspace_session_authorized_model_configuration": true,
+      "foreign_keys_valid": true,
+      "local_fixture_generation_after_upgrade": true,
+      "real_provider_calls": 0,
+      "saved_credential_encrypted": true,
+      "source_files_unchanged": true,
+      "source_is_actual_release_process": true,
+      "source_release": "2.3.0",
+      "source_table_count": 36,
+      "upgraded_table_count": 39
+    },
+    "successful": true,
+    "validated_at": "2026-12-14T19:35:55.707423+00:00",
+    "original_receipt_sha256": "35eb7c08b2e3b70c29c1cf9f780e2f8b53276d38c7718305f6f828a1ebaf83c5"
+  },
+  "media_acceptance": {
+    "release": "2.4.0",
+    "result": "passed",
+    "scope": "controlled local inference plus actual media",
+    "real_gpu_inference": false,
+    "live_provider_api": false,
+    "live_publication": false,
+    "inference_fixture": "deterministic JSON storyboard from loopback HTTP",
+    "renders": [
+      {
+        "transport": "direct",
+        "adapter": "openai",
+        "pacing_mode": "exact",
+        "target_seconds": 17,
+        "actual_seconds": 17.0,
+        "probe": {
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "width": 1080,
+          "height": 1920,
+          "fps": "30/1",
+          "video_frames": 510,
+          "video_packets": 510,
+          "video_duration": 17.0,
+          "container_duration": 17.0,
+          "audio_duration": 17.0,
+          "audio_channels": 2,
+          "audio_sample_rate": 48000,
+          "keyframe_count": 10,
+          "max_keyframe_gap_seconds": 2.0,
+          "bytes": 2475950,
+          "sha256": "18de6225b180f859fa9ae1794a7006333a9378585150ebc06105042e276c1b6c"
+        },
+        "complete_narration_preserved": true,
+        "model_source_preserved": true,
+        "files": {
+          "AI-Reels-Studio-v2.4-Direct-Demo-manifest.json": {
+            "bytes": 1114,
+            "sha256": "c64ebbd7b85928d045184aec8926d637f769fafb05eeeedd58dc671ca59f8e19"
+          },
+          "AI-Reels-Studio-v2.4-Direct-Demo.mp4": {
+            "bytes": 2475950,
+            "sha256": "18de6225b180f859fa9ae1794a7006333a9378585150ebc06105042e276c1b6c"
+          },
+          "AI-Reels-Studio-v2.4-Direct-Demo-project.json": {
+            "bytes": 1819,
+            "sha256": "06f65c3346c29a1caac684432aa6a6d4ac4d48935ae5bf158d31ecbeab86fb4d"
+          },
+          "AI-Reels-Studio-v2.4-Direct-Demo.srt": {
+            "bytes": 709,
+            "sha256": "953932c239990cb3d55b2d19d734a2474fd06f17dbe362efd8d9a2b7fc28b8bb"
+          }
+        }
+      },
+      {
+        "transport": "bridge",
+        "adapter": "ollama",
+        "pacing_mode": "natural",
+        "target_seconds": 17,
+        "actual_seconds": 7.766667,
+        "probe": {
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "width": 1080,
+          "height": 1920,
+          "fps": "30/1",
+          "video_frames": 233,
+          "video_packets": 233,
+          "video_duration": 7.766667,
+          "container_duration": 7.766667,
+          "audio_duration": 7.766667,
+          "audio_channels": 2,
+          "audio_sample_rate": 48000,
+          "keyframe_count": 5,
+          "max_keyframe_gap_seconds": 2.0,
+          "bytes": 1953888,
+          "sha256": "999fae04c20e1d1c4fdc24514e780f7360cc0aa1f3d47990159f56e753c350ca"
+        },
+        "complete_narration_preserved": true,
+        "model_source_preserved": true,
+        "files": {
+          "AI-Reels-Studio-v2.4-Bridge-Demo-project.json": {
+            "bytes": 1915,
+            "sha256": "19f69656523cdfd4d79fe368e17b5f19f5ace7a07b5d033500a95dab754d3853"
+          },
+          "AI-Reels-Studio-v2.4-Bridge-Demo.srt": {
+            "bytes": 709,
+            "sha256": "9dab41a65ec6c0f41580dce1583eb9a0c6265ae55173e71b92c952a53ee7c286"
+          },
+          "AI-Reels-Studio-v2.4-Bridge-Demo-manifest.json": {
+            "bytes": 1177,
+            "sha256": "27468a2cc4c88dcddbb0b3df1ea42429fadb50595efb8dbb4093e6f0034a8ae1"
+          },
+          "AI-Reels-Studio-v2.4-Bridge-Demo.mp4": {
+            "bytes": 1953888,
+            "sha256": "999fae04c20e1d1c4fdc24514e780f7360cc0aa1f3d47990159f56e753c350ca"
+          }
+        }
+      }
+    ],
+    "duration_seconds": 25.242,
+    "provider_requests": 2,
+    "billing": {
+      "used": 4,
+      "reserved": 0
+    },
+    "bridge_revocation_verified": true,
+    "max_video_seconds": 240,
+    "frozen_source_snapshot_sha256": "0abaa3667cce792df8af4857152f206b9d94023d75a3b240c93ebd53c28cf775"
+  },
+  "capabilities": [
+    "text_generation"
+  ],
+  "connected_protocols": [
+    "openai_chat_completions",
+    "anthropic_messages",
+    "gemini_generateContent",
+    "ollama_chat"
+  ],
+  "max_video_seconds": 240,
+  "verified_live_gpu": false,
+  "verified_paid_provider": false,
+  "verified_browser_rendering": false,
+  "public_deployment": false,
+  "notebook_validation": "JSON/code syntax, clean outputs, disabled startup defaults and safe extraction; no live Kaggle execution",
+  "guides": [
+    "docs/MODEL_CONNECTIONS.md",
+    "docs/API_V24.md",
+    "docs/LOCAL_MODELS.md",
+    "docs/KAGGLE_BRIDGE.md",
+    "docs/GPU_GUIDE_BN.md"
+  ],
+  "limitations": [
+    "Other model capabilities need separate adapters.",
+    "GPU runtime/model/driver/VRAM support must be checked on the chosen host.",
+    "Workspace inference uses local fixtures in this release validation.",
+    "Legacy server default AI retains its existing transport.",
+    "No live social publish, real payment, external message or cloud deployment was performed."
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "107a",
+  "number": 392,
+  "style": "Queue architecture",
+  "title": "The Other Turnstile",
+  "action": "A red barrier turns a queue of paper tickets into a winding glass wall until a side gate lets them trickle through the next lane.",
+  "mechanism": "Take rank from the arrival and service schedule and raise one glass tier for every waiting place ahead. Refract a second view of the floor through each bevel.",
+  "risk": "On the bend, the inner corners must clear the next stack and the last ticket must stay in view.",
+  "poster": 61,
+  "control": "STUDY_CONTROL=1 routes the same arrivals and departures at one common ticket height.",
+  "transfer": "Follow the changing age of work orders in a factory’s assembly line.",
+  "sha256": "654a85cb1e161c7f2b0bad07ac4edac8c337c3846d69e964495d6929b8c4f2b4",
+  "collection": "Science",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Playful",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Growth",
+    "light": "Daylight",
+    "tags": [
+      "queue",
+      "ticket gate",
+      "station",
+      "turnstile",
+      "wait time",
+      "data visualisation",
+      "stacked glass",
+      "miniature",
+      "service slots"
+    ],
+    "signature": "A bottleneck draws a rising wall in the plan of a station, then dismantles it one place at a time.",
+    "form": "Separate the route from the queue state. Place each waiting item 0.395 units behind its predecessor and shrink the inside footprint on bends.",
+    "surface": "Give each waiting place a bevelled turquoise slat 0.084 units high. Sample the station floor through each stack with a normal offset.",
+    "optics": "Place the return track behind the front row. Raise the lens with the queue so the tallest rear ticket stays legible.",
+    "timing": "Pause after the fifth call. Open a side route on frame 76 and advance one place every 3.2 frames.",
+    "frame": 61,
+    "check": "Eighteen tickets wait behind the closed gate. The first should be level and the eighteenth should have 17 slats beneath it.",
+    "bypass": "All tickets at floor level",
+    "source": "a.hpp Dispatch::served and route"
+  },
+  "description": "Turquoise stacks of paper tickets curve round a tiled floor towards a red and white striped barrier.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Pass with photometry.hpp and keep plumage.hpp and stage.hpp in their original order inside namespace d, where both depend on Show.",
+    "start": "a.hpp:62",
+    "keep": "Keep Dispatch::served advancing fractional ranks and route returning orientation and curvature so tickets follow the bends without crowding.",
+    "change": "Replace ticket and adjust call in Dispatch, matching the first diverted index in scene to the number served before the pause."
+  },
+  "visual": {
+    "hue": 36.47,
+    "colour": "Orange",
+    "brightness": 51.4,
+    "saturation": 12.6,
+    "palette": [
+      "#988f81",
+      "#bfaf95",
+      "#5d594f",
+      "#4d8787",
+      "#222b2c"
+    ],
+    "motion": 7.984,
+    "place": [
+      0.0,
+      0.2727
+    ],
+    "path": 65,
+    "near": [
+      "100c",
+      "67b",
+      "49c",
+      "122a",
+      "45a",
+      "104d",
+      "150a",
+      "06c",
+      "75d",
+      "80d"
+    ]
+  },
+  "variant": {
+    "sha256": "2d0d349631b23f08ac649eb1c6e57b0748c3e47b3ecab026ff1b8c4371991bbb",
+    "label": "All tickets at floor level"
+  },
+  "simple": false
+}

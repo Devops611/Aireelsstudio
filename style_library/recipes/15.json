@@ -1,0 +1,84 @@
+{
+  "id": "15a",
+  "number": 15,
+  "style": "Gilt smalti",
+  "title": "Her Last Wish",
+  "action": "A queen blows out her birthday candle, permits herself a smile and watches the wick catch again.",
+  "mechanism": "Bend staggered rows of glass tesserae around the sockets and cheekbones of a moving face. Give each piece a bevel, a slightly different pitch and its own response to the light cast by the flame.",
+  "risk": "Check the far eyelid as she leans in and the brightest pieces of icing as the wick relights.",
+  "poster": 104,
+  "control": "STUDY_CONTROL=1 removes the glass pieces, bevels and grout while retaining the same sculpture and lighting.",
+  "transfer": "A fishing fleet raises wet sails at sunrise.",
+  "sha256": "c27750edc246eb7d29fd81c877fe67b15c5a4121d61398ecac5783eeaf95dd9c",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Locked",
+    "movement": "Gesture",
+    "light": "Firelight",
+    "tags": [
+      "mosaic",
+      "glass",
+      "tesserae",
+      "queen",
+      "cake",
+      "trick candle",
+      "birthday"
+    ],
+    "signature": "A candle switches hundreds of little cheek highlights off and on.",
+    "form": "Shape the face and eyelids first and reserve continuous surfaces for the eyes, lashes and gems.",
+    "surface": "Stagger cells in surface coordinates and shade a bevel and a slightly different normal per tile.",
+    "optics": "Tie the warm local light to the bent flame position and retain a cool rim when it goes out.",
+    "timing": "Fade the flame over frames 51–58. From 91 the ember spreads down the wick before the flame returns over 95–100.",
+    "frame": 102,
+    "check": "Check for broken sparks down the lit cheek. If it shines as a single patch, vary the tile pitch by cell.",
+    "bypass": "Smooth face without tiles or grout",
+    "source": "smalto.hpp Scene::shade and smalto.hpp Scene::dame"
+  },
+  "description": "A queen made of tiny mosaic tiles stares at a single burning candle on a cake.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Build Stage through player.hpp with t in frame units from 0 to 143, and retain the study’s own print pass for final colour and depth effects.",
+    "start": "smalto.hpp:97",
+    "keep": "Preserve the material-dependent tile scale and per-cell normal variation in shade, feeding it continuous local surface coordinates.",
+    "change": "Rekey dame and reposition cake, keeping wick as the shared origin for the moving lamp and the smoke."
+  },
+  "visual": {
+    "hue": 20.82,
+    "colour": "Orange",
+    "brightness": 24.3,
+    "saturation": 14.5,
+    "palette": [
+      "#1b1923",
+      "#463d3c",
+      "#8f5f51",
+      "#d6804f",
+      "#dcc69a"
+    ],
+    "motion": 3.599,
+    "place": [
+      0.3182,
+      0.9091
+    ],
+    "path": 353,
+    "near": [
+      "17d",
+      "62a",
+      "78d",
+      "36c",
+      "41a",
+      "42d",
+      "99d",
+      "07a",
+      "105d",
+      "102d"
+    ]
+  },
+  "variant": {
+    "sha256": "93f253dfb7c682e1e8e482b145045127de76bfe543cfaf1fca81d836d1a75da1",
+    "label": "Smooth face without tiles or grout"
+  },
+  "simple": false
+}

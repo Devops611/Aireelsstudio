@@ -1,0 +1,94 @@
+{
+  "id": "142a",
+  "number": 565,
+  "style": "Spectral waterfall",
+  "title": "Spectral waterfall",
+  "action": "A trombone slide extends and returns, bending a whole ridge of harmonics behind it.",
+  "mechanism": "A bright orange frequency trace leaves a violet wake. The pitch bends once in the newest row and that bend travels backwards through a three-dimensional field of harmonics.",
+  "risk": "Track the first two peaks on the nearest edge. Both should move towards lower frequencies when the slide extends, with the second moving twice as far as the first.",
+  "poster": 67,
+  "transfer": "Replace the slide motion and synthetic waveform with another periodic mechanism and its matching signal, then refit the range of bins.",
+  "sha256": "8f2db4ccb7f87f6b42136b8921f1c421a0d1ffb15213dbb4003854057b7e1990",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Kinetic",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Flow",
+    "light": "Emissive",
+    "tags": [
+      "waterfall",
+      "spectrum",
+      "frequency",
+      "harmonics",
+      "FFT",
+      "signal processing",
+      "time series",
+      "data visualisation",
+      "trombone",
+      "brass",
+      "spectrogram",
+      "pitch bend"
+    ],
+    "signature": "A bright orange frequency trace leaves a violet wake. The pitch bends once in the newest row and that bend travels backwards through a three-dimensional field of harmonics.",
+    "form": "Generate an illustrative test signal with pitch inversely proportional to the length of the two slide tubes and fixed bore. Transform overlapping Hann windows, then loft the successive spectra into a surface.",
+    "surface": "Map compressed magnitude to height and elapsed time to hue. Place the luminous isolines at the original sample rows and give the brass a rolled lip with a dark inner wall.",
+    "optics": "Raise the orthographic view enough to separate consecutive ridges. Leave a strip of dark space between the instrument and the newest waveform.",
+    "timing": "Extend the U slide over 54 frames, hold it briefly and return over 55. Retain just over two and a half seconds of spectral history while the older bend rolls away.",
+    "frame": 67,
+    "check": "Track the first two peaks on the nearest edge. Both should move towards lower frequencies when the slide extends, with the second moving twice as far as the first.",
+    "bypass": "One flat frequency trace without its history",
+    "source": "analysis.hpp extension and Spectra::fft with main.cpp Ensemble::spectrum, trombone and frame"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Preserve the shared timing between the source gesture and the sample windows, with the newest spectrum facing the viewer.",
+    "change": "Replace the slide motion and synthetic waveform with another periodic mechanism and its matching signal, then refit the range of bins.",
+    "shared": "The slide extension determines both the visible brass geometry and the instantaneous frequency that feeds the silent spectral analysis.",
+    "start": "analysis.hpp:7",
+    "main": "main.cpp:141"
+  },
+  "buildSha256": "60d6d5c7115ec49859cc1bdf1a928d181d352f2c1d6942b9e32de2fb9bbde383",
+  "description": "A trombone slide extends and returns, bending a whole ridge of harmonics behind it.",
+  "visual": {
+    "hue": 16.03,
+    "colour": "Orange",
+    "brightness": 11.1,
+    "saturation": 11.7,
+    "palette": [
+      "#0e0917",
+      "#3f3763",
+      "#682b3e",
+      "#a64a2f",
+      "#a18555"
+    ],
+    "motion": 1.387,
+    "place": [
+      0.8,
+      0.92
+    ],
+    "path": 509,
+    "near": [
+      "139b",
+      "141a",
+      "110c",
+      "141b",
+      "103d",
+      "06b",
+      "110b",
+      "141d",
+      "18c",
+      "134d"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "waterfall plot",
+    "3D spectrogram",
+    "frequency waterfall",
+    "spectral ridges",
+    "spectrum analyser",
+    "harmonic analysis"
+  ]
+}

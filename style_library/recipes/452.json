@@ -1,0 +1,98 @@
+{
+  "id": "34b",
+  "number": 452,
+  "style": "Abstract Expressionism",
+  "title": "A Long White Breath",
+  "action": "A loaded broom bends against the canvas and whips a long loop of white paint over the dried black tangle.",
+  "mechanism": "Build up shallow raised strokes in physical order. Let stored bend separate the tufts, then vary the width and height of each airborne strand as the load thins and spreads on landing.",
+  "risk": "Watch the connection to the brush at release and look for white threads separating across the loop.",
+  "poster": 103,
+  "control": "STUDY_CONTROL=1 merges the split loads into continuous strokes of uniform width and suppresses thrown droplets.",
+  "transfer": "Pull a line of wet blue slip from a spinning ceramic wheel.",
+  "sha256": "880fca726d436cb1ae3efd3b9ee505573549e71880c83c8aabe1ff606c50e734",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Kinetic",
+    "scale": "Room",
+    "camera": "Overhead",
+    "movement": "Release",
+    "light": "Studio",
+    "tags": [
+      "action painting",
+      "gestural abstraction",
+      "New York School",
+      "drip painting",
+      "abstract expressionism",
+      "bristle",
+      "broom",
+      "canvas",
+      "impasto",
+      "paint"
+    ],
+    "signature": "A single thrust leaves an allover tangle of loaded, broken and almost dry lines.",
+    "form": "Layer shallow paint ridges before the sweep. Fan 232 independently bent bristles across a ferrule and keep the tips on the surface until release.",
+    "surface": "Carry pressure into the gaps between strands. Broaden the wet cross section by 76% on landing while flattening its crown.",
+    "optics": "Rise from 0.483 radians above the canvas to a near vertical view. Rake a hard light across crossings to expose their order.",
+    "timing": "Release between 36.4% and 57.1% of the shot. Give the tail the longest flight so it travels back across the first mark.",
+    "frame": 103,
+    "check": "Fine white strands should cross their own broad base. Narrow the middle of the thrown thread if the loop reads as a uniform ribbon.",
+    "bypass": "Uniform paint cord",
+    "source": "sweep.hpp broom, airborne and release"
+  },
+  "classic": {
+    "tradition": "Abstract Expressionism",
+    "category": "Painting",
+    "aliases": [
+      "Action painting",
+      "gestural abstraction",
+      "New York School",
+      "Abstract Expressionist painting"
+    ],
+    "direction": "Treat the image as a record of physical effort. Preserve the changes in speed, pressure and paint load across the entire field."
+  },
+  "description": "A broad stroke of white paint loops across a tangle of black, red and turquoise lines.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use atelier.hpp with the local Stage and drive each run function with normalised time, converting frame cues such as impacts by dividing by 143.",
+    "start": "sweep.hpp:202",
+    "keep": "Keep airborne sampling brush at each strand’s launch and let release build the parallel ribbons from those individual flights.",
+    "change": "Redraw trail, brush and splat together and match the path at 0.364, where the stroke leaves the ground."
+  },
+  "visual": {
+    "hue": 34.0,
+    "colour": "Orange",
+    "brightness": 33.6,
+    "saturation": 14.0,
+    "palette": [
+      "#282728",
+      "#505c51",
+      "#937244",
+      "#6f3c30",
+      "#cdcaae"
+    ],
+    "motion": 15.706,
+    "place": [
+      0.4545,
+      0.8182
+    ],
+    "path": 427,
+    "near": [
+      "45c",
+      "31a",
+      "34a",
+      "22d",
+      "35d",
+      "18d",
+      "32d",
+      "136b",
+      "26a",
+      "22b"
+    ]
+  },
+  "variant": {
+    "sha256": "1f421baeda9e5f82231632146718251531aac3c8c000ae2071923b4c2e9c53a8",
+    "label": "Uniform paint cord"
+  },
+  "simple": false
+}

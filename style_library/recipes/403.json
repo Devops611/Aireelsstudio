@@ -1,0 +1,98 @@
+{
+  "id": "32c",
+  "number": 403,
+  "style": "Pre-Raphaelite",
+  "title": "A Vow at the Wicket",
+  "action": "A woman shears off her copper plait amid flowering hawthorn and leaves it in an armoured hand.",
+  "mechanism": "Work a bright ground under fine glazes of vermilion and emerald. Pick out the veins and toothed edges of the leaves as intently as the goldwork on the cuff and the strands of the cut braid.",
+  "risk": "The separate locks must clear the closing blades and keep their weight on the upturned palm.",
+  "poster": 48,
+  "control": "STUDY_CONTROL=1 replaces the transparent colour and drawn detail with opaque modelling.",
+  "transfer": "Two children trade a kingfisher feather for a ring through a flowering trellis.",
+  "sha256": "3ea22a1c64c5035c5dd52c7b060eb80760a228d4c02855fe79c58c4131c0a55a",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Tender",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Release",
+    "light": "Daylight",
+    "tags": [
+      "Pre-Raphaelite",
+      "jewel colour",
+      "white ground",
+      "glazing",
+      "embroidery",
+      "braid",
+      "copper hair",
+      "scissors",
+      "hawthorn",
+      "chain mail",
+      "medieval"
+    ],
+    "signature": "The veins of the hawthorn and the loose ends of the cut plait each catch light through a fine layer of colour.",
+    "form": "Weave three locks around a chain of 24 links. Use a second harmonic in depth so each lock alternates over and under.",
+    "surface": "Blend nine parts pigment with one part chalk for the lit ground. Trace leaf veins and woven gold in the mesh coordinates.",
+    "optics": "Push the lens from 1.216 to 1.297 image widths. Hold focus across the hedge, letting the bars behind it break the green.",
+    "timing": "Release the upper end at frame 62. Solve four steps per frame, coupling the loose chain to the sinking palm over frames 64–71.",
+    "frame": 48,
+    "check": "Follow the copper strands through the blades and the veins to the serrations. If these merge, reduce the final softening and separate the glazes.",
+    "bypass": "Opaque local colour",
+    "source": "wicket.hpp Vow::paint and Vow::settle"
+  },
+  "classic": {
+    "tradition": "Pre-Raphaelite",
+    "category": "Painting",
+    "aliases": [
+      "Pre-Raphaelitism",
+      "Pre-Raphaelite painting",
+      "Pre-Raphaelite Brotherhood"
+    ],
+    "direction": "Carry clear, jewel-like colour into the smallest living detail. Make one precise physical action disturb a closely observed natural pattern."
+  },
+  "description": "Among white blossoms, a woman in red holds scissors around her copper plait above an armoured hand.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Pass frame numbers to Stage and link the selected lettered .cpp with main.cpp after removing the other switch cases.",
+    "start": "wicket.hpp:277",
+    "keep": "Preserve the material branches in Vow::paint and map the long axis of each hair or leaf consistently so the bands of wash follow it.",
+    "change": "Restage the handover with Vow::hold and Vow::palm, which settle samples at quarter frames from the start to rebuild the cord."
+  },
+  "visual": {
+    "hue": 9.72,
+    "colour": "Red",
+    "brightness": 36.0,
+    "saturation": 23.9,
+    "palette": [
+      "#464737",
+      "#4d6a38",
+      "#6e211d",
+      "#b3a388",
+      "#bf4e38"
+    ],
+    "motion": 3.075,
+    "place": [
+      0.1364,
+      0.0455
+    ],
+    "path": 44,
+    "near": [
+      "35d",
+      "32a",
+      "22d",
+      "25a",
+      "05d",
+      "34a",
+      "45c",
+      "30a",
+      "130c",
+      "35c"
+    ]
+  },
+  "variant": {
+    "sha256": "e3baa90f58b2cee0b25b54e209c25161a18ad0c50cc2a5f87ced826d077e6019",
+    "label": "Opaque local colour"
+  },
+  "simple": false
+}

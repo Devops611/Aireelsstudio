@@ -1,0 +1,115 @@
+{
+  "id": "112a",
+  "number": 115,
+  "style": "Watercolour storybook animation",
+  "title": "The Bell at Snowbreak",
+  "action": "A scarfed kid leaps onto the ice trailing a brass bell, skids downhill and catches a lift by the horns.",
+  "mechanism": "Glaze moving forms with two scales of local pigment and drag a broken stroke along the fur. Darken each wet edge in proportion to the pigment it loses to adjacent paper.",
+  "risk": "The lip can overtake the goat on the return swing. Watch the clapper settle between both horns.",
+  "poster": 8,
+  "control": "STUDY_CONTROL=1 dries the fills and removes pigment pooling, feathering and paper resistance.",
+  "transfer": "A school of fish spreads red poppy petals across an orchard in flood.",
+  "sha256": "526969f760f03740e124669d7c2fd0c9f2463fdc4c9c3d134535a48974877611",
+  "collection": "Animation",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Tender",
+    "scale": "Landscape",
+    "camera": "Track",
+    "movement": "Flight",
+    "light": "Daylight",
+    "tags": [
+      "watercolour",
+      "watercolor animation",
+      "picture book illustration",
+      "storybook watercolour",
+      "granulation",
+      "dry brush",
+      "wash",
+      "goat",
+      "bell",
+      "ice",
+      "snow",
+      "scarf"
+    ],
+    "signature": "Pigment catches on the tooth of the paper and pools on the dark bank of each spreading wash.",
+    "form": "Sculpt a compact silhouette with swept ridges and a few tapering locks. Break the smooth saddle with 36 separate ochre strokes.",
+    "surface": "Layer local pigment noise at 4.63 and 10.72 cycles per unit. Mix in bare paper where a coarser grain interrupts the stroke.",
+    "optics": "Compare original colour to four neighbours at one pixel and again at two to four pixels. Deposit the lost density inside each darker contour.",
+    "timing": "Build the wet front from the clapper position. Let the subject follow 32 frames later so a fresh indigo seam survives ahead.",
+    "frame": 8,
+    "check": "The bell lip and scarf should have feathery cut edges. If the snow reads as grey grain, reserve more white in the brightest wash.",
+    "bypass": "Even dry fills",
+    "source": "a.hpp aFinish and aShade, snow::valley for the wet edge"
+  },
+  "classic": {
+    "tradition": "Watercolour storybook animation",
+    "category": "Animation",
+    "aliases": [
+      "watercolor animation",
+      "picture book illustration",
+      "storybook watercolour"
+    ],
+    "direction": "Leave the paper visible through the lightest shapes. Put a dark pool of pigment at the edge of a wash and register it to the turning form."
+  },
+  "description": "A young goat in a red scarf stands on a snowy ledge beside an enormous brass bell.",
+  "entry": {
+    "main": "main.cpp:20",
+    "shared": "Keep the Stage scene, shading and finish calls together when trimming main.cpp and light.hpp because resolve runs before the study’s final image treatment.",
+    "start": "a.hpp:280",
+    "keep": "Preserve aShade and the two sampling distances in aFinish so paper grain breaks the wash and pigment collects at edges.",
+    "change": "Replace goat and the motion in Kid, coordinating chime with the leading edge in valley because both follow sweep."
+  },
+  "visual": {
+    "hue": 34.7,
+    "colour": "Orange",
+    "brightness": 73.2,
+    "saturation": 17.1,
+    "palette": [
+      "#e1e2d9",
+      "#6e8396",
+      "#f2b65d",
+      "#b18868",
+      "#ce4840"
+    ],
+    "motion": 9.634,
+    "place": [
+      0.6818,
+      0.0455
+    ],
+    "path": 97,
+    "near": [
+      "27a",
+      "35a",
+      "21a",
+      "24a",
+      "50c",
+      "08d",
+      "50a",
+      "30c",
+      "35c",
+      "22a"
+    ]
+  },
+  "variant": {
+    "sha256": "9ee9dc917689a15b971b3cd5c79ee991a6c1ecd3b2ef03d3c5245630217f53ec",
+    "label": "Even dry fills"
+  },
+  "other": {
+    "title": "A kite in the mountains",
+    "note": "The cord uncoils as pigment pools along the tips of the kite.",
+    "file": "examples/112a.mp4",
+    "sha256": "71aa57ac5855077be7f1d87b5dbc2457c1334b28ea4d22fe9968ef051f8cf43a",
+    "frames": 144,
+    "terms": [
+      "red kite",
+      "kite",
+      "mountain kite"
+    ],
+    "tile": "examples/112a-47.webp",
+    "poster": 47,
+    "code": "examples/112a.zip",
+    "sourceSha256": "5a9f5530741236f4ac36ce8b5c10bb122e612bb4d1955d1c2f6b175b9672ac85"
+  },
+  "simple": false
+}

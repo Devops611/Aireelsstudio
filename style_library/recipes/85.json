@@ -1,0 +1,87 @@
+{
+  "id": "66a",
+  "number": 85,
+  "style": "Anamorphic freight graphics",
+  "title": "Bay Right",
+  "action": "An orange forklift sets a crate down between two vans and backs away along the enormous arrow it has just finished.",
+  "mechanism": "Project one arrow from a fixed high camera onto the roofs, the crate and the road in the delivered pose. Subtract crate motion before projection to keep the white cuts attached.",
+  "risk": "If a rear wheel or tine interrupts the point as the truck clears, the arrow reads as separate chevrons.",
+  "poster": 107,
+  "control": "STUDY_CONTROL=1 lays broad parallel fleet stripes across the same machines and paving.",
+  "transfer": "A flock of painted fishing boats converges on a harbour wall to draw a leaping salmon.",
+  "sha256": "a22a2bb5dbaf17d37a7024cfa9b157e5402334790ac84fbdb8787b531de917c9",
+  "collection": "Design",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Playful",
+    "scale": "Street",
+    "camera": "Overhead",
+    "movement": "Assembly",
+    "light": "Daylight",
+    "tags": [
+      "anamorphosis",
+      "perspective",
+      "forced perspective",
+      "fleet graphics",
+      "forklift",
+      "arrow",
+      "truck",
+      "delivery",
+      "optical illusion",
+      "cobalt"
+    ],
+    "signature": "A camera rising over ribbed roofs makes fragments of road paint snap together as a single traffic sign.",
+    "form": "Give the moving part two independent offsets. The load travels 2.45 units sideways and drops 1.43 between two stationary roofs.",
+    "surface": "Undo both offsets before projecting the arrow onto the crate. Let the cream ink inherit rib shadows and omit the hidden patch of pavement.",
+    "optics": "Aim the projection from 15 units above the road and 7.65 back. Return the live lens to those coordinates with a quintic ease.",
+    "timing": "Lower the load through frame 76, lock the view at 83 and let the tines retreat another 3.04 units.",
+    "frame": 107,
+    "check": "The point should clear both forks and the van tyre. Move the axle or widen the travel if the white fails to join.",
+    "bypass": "Parallel fleet stripes",
+    "source": "freight.hpp letterSpace, arrow, lift and surface"
+  },
+  "description": "Seen from above, a white arrow crosses two blue vans and a crate, pointing towards an orange forklift.",
+  "entry": {
+    "main": "main.cpp:23",
+    "shared": "Include kit.hpp and pair set in Stage::run with surface in Stage::material under the same id in main.cpp.",
+    "start": "freight.hpp:13",
+    "keep": "Keep letterSpace tied to lockEye and lockAim and undo both lift offsets on BIN in surface before applying the shared marking.",
+    "change": "Redraw arrow and retime lift, letting the crate settle before the camera in set arrives at lockEye."
+  },
+  "visual": {
+    "hue": 221.32,
+    "colour": "Blue",
+    "brightness": 35.9,
+    "saturation": 46.2,
+    "palette": [
+      "#174ac1",
+      "#122e6d",
+      "#e7eae6",
+      "#896027",
+      "#578ccb"
+    ],
+    "motion": 7.244,
+    "place": [
+      1.0,
+      0.5909
+    ],
+    "path": 139,
+    "near": [
+      "140d",
+      "76b",
+      "70c",
+      "133b",
+      "151b",
+      "107b",
+      "131a",
+      "14d",
+      "71c",
+      "116b"
+    ]
+  },
+  "variant": {
+    "sha256": "10dbd88192ce534cc68d9c58b14c8ededf65bf560d361b26c44c38186a450feb",
+    "label": "Parallel fleet stripes"
+  },
+  "simple": false
+}

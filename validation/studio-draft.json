@@ -1,0 +1,57 @@
+{
+  "id": "e3b2765ee7984e17a0d1e897ab3a8812",
+  "title": "Studio workbench · imported media proof",
+  "revision": 2,
+  "created_at": 1797515549,
+  "updated_at": 1797515549,
+  "document": {
+    "scenes": [
+      {
+        "duration": 0,
+        "headline": "Your studio. Your workflow.",
+        "media_asset_id": "85319adfbb6f463d9a1bf71cb1e52256",
+        "media_fit": "contain",
+        "narration": "Use the reference to arrange your studio workspace.",
+        "transition": "fade",
+        "visual": "orbit"
+      },
+      {
+        "duration": 0,
+        "headline": "One scene. One complete voice.",
+        "media_asset_id": "2700cd0513b34bcfb76224aaa2fb9936",
+        "media_fit": "cover",
+        "media_start": 0.1,
+        "narration": "Keep the visual and complete narration together in every scene.",
+        "transition": "fade",
+        "visual": "orbit"
+      },
+      {
+        "duration": 0,
+        "headline": "Review. Then export.",
+        "narration": "Review the finished video with captions and sound before export.",
+        "transition": "fade",
+        "visual": "orbit",
+        "visual_kind": "publishing"
+      }
+    ],
+    "settings": {
+      "alignment": "native",
+      "caption_mode": "plain",
+      "language": "en",
+      "music": true,
+      "music_volume": 0.5,
+      "pacing_mode": "natural",
+      "reference_style": "",
+      "script": "Use the reference to arrange your studio workspace.\nKeep the visual and complete narration together in every scene.\nReview the finished video with captions and sound before export.",
+      "sfx": true,
+      "speed": 0,
+      "style": "cinematic",
+      "target_seconds": 30,
+      "title": "Studio workbench · imported media proof",
+      "transition": "fade",
+      "voice_gender": "female",
+      "voice_provider": "offline",
+      "voice_volume": 1
+    }
+  }
+}

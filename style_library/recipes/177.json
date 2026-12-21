@@ -1,0 +1,87 @@
+{
+  "id": "84b",
+  "number": 177,
+  "style": "Pulsed woodland illumination",
+  "title": "The Far Bank Answers",
+  "action": "Two fireflies trade signals over a brook until the answering swarm lights up the forest.",
+  "mechanism": "Couple delayed flash clocks by proximity and deposit the light from each abdomen in a voxel grid around the roots. Shade the bark and sample the same volume along the brook’s reflected rays.",
+  "risk": "The brightest cluster can merge with the trunk when several beetles pass the same root.",
+  "poster": 96,
+  "control": "STUDY_CONTROL=1 cuts the shared irradiance volume while retaining the individual flashes, glints and optical glow.",
+  "transfer": "Use the passing lamps of a bicycle race to reveal pillars in a dark colonnade.",
+  "sha256": "55ac79c88775c0fed2265f31a4feb90860f8bdcdd3214a5c116c8c2cd61841e6",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Atmosphere",
+    "mood": "Dreamlike",
+    "scale": "Intimate",
+    "camera": "Pull back",
+    "movement": "Reveal",
+    "light": "Emissive",
+    "tags": [
+      "fireflies",
+      "glowworms",
+      "bioluminescence",
+      "swarm",
+      "night",
+      "forest",
+      "irradiance",
+      "reflection",
+      "stream",
+      "synchronisation"
+    ],
+    "signature": "A distant answer becomes visible in the shapes it illuminates, from ribbed bark to broken reflections.",
+    "form": "Model the nearest beetles with separate wing cases and hind wings. Register obstacles along each root in a 77 by 46 by 73 grid.",
+    "surface": "Deposit coloured energy and a directional sum per voxel. Test three points along each light path for intervening wood.",
+    "optics": "Gather trilinear irradiance at surfaces and three samples along each reflected water ray. Add soft halos only where the sources are visible.",
+    "timing": "Let two solos establish the rhythm, then average response times twice among neighbours within 1.6 units.",
+    "frame": 96,
+    "check": "Look for amber patches high in the fork and cyan in the water. Suppress the volume to check that each original abdomen remains visible.",
+    "bypass": "Flashes without shared illumination",
+    "source": "sceneB.hpp Pharos::radiance and Pharos::chorus"
+  },
+  "description": "Two glowing fireflies face each other over a blue stream in a dark forest dotted with yellow lights.",
+  "entry": {
+    "main": "studio.cpp:15",
+    "shared": "When extracting Stage::run, keep Fiddlers::mirror between raster passes for d and Pharos::scatter between resolve and print for b.",
+    "start": "sceneB.hpp:371",
+    "keep": "Clear voxels each frame and register obstacle positions before radiance accumulates energy so intervening roots still block the flashes.",
+    "change": "Replace firefly and time the replies in chorus, keeping each visible emitter at the position used to inject its light into the grid."
+  },
+  "visual": {
+    "hue": 69.77,
+    "colour": "Gold",
+    "brightness": 28.3,
+    "saturation": 14.1,
+    "palette": [
+      "#1b2721",
+      "#3f5331",
+      "#87a153",
+      "#7ed7c6",
+      "#4f8b8d"
+    ],
+    "motion": 2.649,
+    "place": [
+      0.7273,
+      0.5455
+    ],
+    "path": 157,
+    "near": [
+      "94c",
+      "52c",
+      "81a",
+      "87a",
+      "91a",
+      "91c",
+      "83d",
+      "13c",
+      "61d",
+      "96b"
+    ]
+  },
+  "variant": {
+    "sha256": "aa9d323511feca6ac03f24203767d5b0982abb653e0da89e8afd257a006e7a7b",
+    "label": "Flashes without shared illumination"
+  },
+  "simple": false
+}

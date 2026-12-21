@@ -1,0 +1,84 @@
+{
+  "id": "18c",
+  "number": 69,
+  "style": "Palladium micrograph",
+  "title": "Touch Me Not",
+  "action": "Five seams unzip on a tense seed pod and the walls coil back, throwing one honeycombed seed straight at us.",
+  "mechanism": "Bend each valve at fixed arc length behind a travelling tear. Simulate electron escape by brightening exposed ridges across two depth scales and suppressing the return from deep pits in the seed coat.",
+  "risk": "A bright bristle can flicker at the edge of the pod. The nearest seed needs enough surface samples to keep its pits intact.",
+  "poster": 63,
+  "control": "STUDY_CONTROL=1 replaces the electron escape response with plain diffuse light.",
+  "transfer": "Watch a steel fountain pen nib split under pressure and rake up individual fibres of paper.",
+  "sha256": "4b37f3e1e8744007fad80f332cfe4a97fd731879f879cd5bc9eb1f5466e84e49",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Awe",
+    "scale": "Microscopic",
+    "camera": "Change focus",
+    "movement": "Release",
+    "light": "Chiaroscuro",
+    "tags": [
+      "electron microscopy",
+      "SEM",
+      "seed",
+      "pod",
+      "pollen",
+      "honeycomb",
+      "monochrome"
+    ],
+    "signature": "Silver ridges roll back to release grains with dark cellular pits.",
+    "form": "Bend five valves at constant arc length behind a moving tear and curl only the freed length.",
+    "surface": "Model each grain with recessed cells and suppress the return from their deepest regions.",
+    "optics": "Sample depth contrast at 0.28 and 0.97 percent of image height for fine ridges and broader lips.",
+    "timing": "Move focus between 71.7 and 92.3 percent so one approaching grain takes over from the spent capsule.",
+    "frame": 72,
+    "check": "Look for white lips around dark cells on the nearest grain. Uniform grey calls for both depth comparisons.",
+    "bypass": "Diffuse shading only",
+    "source": "valves.hpp seed and valves.hpp edgeContrast"
+  },
+  "description": "A silvery seed pod curls open against a black background, scattering seeds with honeycomb patterns.",
+  "entry": {
+    "main": "botanical.cpp:6",
+    "shared": "Reuse Image and write from shared.hpp, with Mesh and Film for the solid studies and Slide accumulating optical channels directly for the cell.",
+    "start": "valves.hpp:150",
+    "keep": "Keep Coat driving both the positions and the pigment in seed, with edgeContrast reading the depth changes around the pits.",
+    "change": "Rekey launch in cargo and preserve the sampled Shot at release, checking index three because it has its own trajectory and finer coat."
+  },
+  "visual": {
+    "hue": 363.1,
+    "colour": "Neutral",
+    "brightness": 12.9,
+    "saturation": 2.0,
+    "palette": [
+      "#05090a",
+      "#191e20",
+      "#7a7e7e",
+      "#575b5c",
+      "#a4a6a4"
+    ],
+    "motion": 5.645,
+    "place": [
+      0.6818,
+      0.8636
+    ],
+    "path": 454,
+    "near": [
+      "141a",
+      "110c",
+      "139b",
+      "06b",
+      "102b",
+      "128d",
+      "142a",
+      "97c",
+      "98d",
+      "07d"
+    ]
+  },
+  "variant": {
+    "sha256": "dd605370fc6bc9475b7f0b6db769b1b1a1e24623b4cd9cfd271ba8df474daa4e",
+    "label": "Diffuse shading only"
+  },
+  "simple": false
+}

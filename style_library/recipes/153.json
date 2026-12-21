@@ -1,0 +1,86 @@
+{
+  "id": "38c",
+  "number": 153,
+  "style": "Lost-wax bronze and refractory plaster",
+  "title": "The King of the Kiln",
+  "action": "A stag dips its head and shakes a white shell loose, exposing the fluted bronze beneath.",
+  "mechanism": "Carry opposing plaster half-shells along each swept antler. Break the jacket in stages and give each part the velocity of its attachment at release.",
+  "risk": "Look for the dark channels inside the cups before the pieces cross, especially where the outer tines fork.",
+  "poster": 104,
+  "control": "STUDY_CONTROL=1 smooths the matching grooves and relief on the inner faces of the jacket.",
+  "transfer": "Open a bell mould in a foundry and follow an inscription from the white negative to the ringing metal.",
+  "sha256": "4254681f31f614d5b385fa9cea2d2edf4c8a15e3bbf40304021e9fe203feff1c",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Awe",
+    "scale": "Monumental",
+    "camera": "Track",
+    "movement": "Rupture",
+    "light": "Firelight",
+    "tags": [
+      "lost wax",
+      "bronze",
+      "stag",
+      "antlers",
+      "plaster mould",
+      "casting",
+      "patina",
+      "kiln",
+      "negative relief"
+    ],
+    "signature": "A chalk casing breaks into fluted cups whose grooves match the newly exposed bronze.",
+    "form": "Sweep an elliptical frame along each branch and split the shell lengthwise on two uneven seams. Use nine ridges around each section.",
+    "surface": "Raise ridges by 32% of local radius. Leave dark casting residue in the matching recesses and warm highlights on the bronze.",
+    "optics": "Frame cold reflections against a hot kiln mouth. Keep the shell fragments in focus long enough to compare the two surfaces.",
+    "timing": "Open the brow first. Release the branch cups 2.4 frames apart and inherit 47% of the attachment velocity before gravity takes over.",
+    "frame": 78,
+    "check": "Compare the inner grooves on either side of the brow against the surviving metal. If they disappear, turn each front half towards the lens during separation.",
+    "bypass": "Smooth inner faces on the plaster",
+    "source": "stag.hpp Stag::branch and Stag::released, kiln.hpp Unmould::take"
+  },
+  "description": "Curved white fragments fly around a ridged bronze stag’s head against a glowing orange circle.",
+  "entry": {
+    "main": "main.cpp:8",
+    "shared": "Include studio.hpp before the selected take header and pass a frame number to Stage, keeping any cached impression separate from per-frame geometry.",
+    "start": "stag.hpp:196",
+    "keep": "Build mould and metal from the same fluted sections in Stag::branch and retain Stag::released to inherit motion at each fracture.",
+    "change": "Reshape the curves in Stag::crown and assign each branch its release order through its ID, which also controls the launch speed."
+  },
+  "visual": {
+    "hue": 23.55,
+    "colour": "Orange",
+    "brightness": 29.5,
+    "saturation": 23.2,
+    "palette": [
+      "#271716",
+      "#623e2d",
+      "#b45b2d",
+      "#9a7e6a",
+      "#f5bc4a"
+    ],
+    "motion": 6.299,
+    "place": [
+      0.2273,
+      0.9545
+    ],
+    "path": 414,
+    "near": [
+      "16c",
+      "38d",
+      "111a",
+      "47b",
+      "116a",
+      "74b",
+      "41b",
+      "29c",
+      "41c",
+      "40c"
+    ]
+  },
+  "variant": {
+    "sha256": "8cae0a4e365361a29253f21462eb89f6e3842cb0ab1ba7397f60df68cbd53556",
+    "label": "Smooth inner faces on the plaster"
+  },
+  "simple": false
+}

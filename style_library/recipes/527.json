@@ -1,0 +1,93 @@
+{
+  "id": "132c",
+  "number": 527,
+  "style": "Isometric architectural cutaway",
+  "title": "Isometric architectural cutaway",
+  "action": "A red car drives onto a turntable, rises a storey on a scissor lift and slips through a striped barrier.",
+  "mechanism": "An open corner exposes two working levels at once. Mint architecture and striped yellow machinery frame the single vermilion object that passes between them.",
+  "risk": "Follow one yellow marking on the turntable. It should turn with the car while the square platform keeps its alignment and the wheels stay on the disc.",
+  "poster": 103,
+  "transfer": "Replace the approach road, rotating lift and roof garden with the two ends of a different transfer, then set the travel and clearances in construct.",
+  "sha256": "20941e463618722cd992a867ac2f94de602c6205a64983b784fcb71fb7436f4c",
+  "collection": "Architecture",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Playful",
+    "scale": "Street",
+    "camera": "Push in",
+    "movement": "Turn",
+    "light": "Daylight",
+    "tags": [
+      "isometric",
+      "orthographic",
+      "cutaway",
+      "pastel",
+      "model",
+      "scissor lift",
+      "car park",
+      "parking garage",
+      "turntable",
+      "section drawing",
+      "miniature",
+      "barrier"
+    ],
+    "signature": "An open corner exposes two working levels at once. Mint architecture and striped yellow machinery frame the single vermilion object that passes between them.",
+    "form": "Cut the roof and two near walls away. Set two shortened wings at right angles so the empty corner makes room for a rotating lift, then repeat the road and kerb dimensions on both floors.",
+    "surface": "Use flat pastel masonry, slim cream slab edges and a brighter enamel on the vehicle. Confine the strongest stripes to the mechanism and the barrier.",
+    "optics": "Keep an orthographic lens on the equal XYZ diagonal and let it creep in less than two percent. Give the contact shadows short reach so the bay stays readable under the raised road.",
+    "timing": "Roll to a stop in 39 frames. Open the scissors first, turn the table through 90 degrees during the rise, then lift the arm before the car moves again.",
+    "frame": 103,
+    "check": "Follow one yellow marking on the turntable. It should turn with the car while the square platform keeps its alignment and the wheels stay on the disc.",
+    "bypass": "Enclosed exterior with perspective convergence",
+    "source": "main.cpp Garage::construct, turntable, access and picture with atelier.hpp Lens and Target"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the equal-axis view, the sectioned slab edges and one saturated payload moving through both levels.",
+    "change": "Replace the approach road, rotating lift and roof garden with the two ends of a different transfer, then set the travel and clearances in construct.",
+    "shared": "The wheel contacts, scissor links, rotor markings and barrier take their phase from the same frame clock.",
+    "start": "main.cpp:219",
+    "main": "main.cpp:272"
+  },
+  "buildSha256": "697384c9065901b8f507153a57e1b42fcc565f5da811052aaecd61ffd78235a6",
+  "description": "A red car drives onto a turntable, rises a storey on a scissor lift and slips through a striped barrier.",
+  "visual": {
+    "hue": 50.95,
+    "colour": "Gold",
+    "brightness": 79.2,
+    "saturation": 11.1,
+    "palette": [
+      "#f2f0df",
+      "#91aca2",
+      "#518e82",
+      "#365758",
+      "#b16b37"
+    ],
+    "motion": 0.683,
+    "place": [
+      0.64,
+      0.04
+    ],
+    "path": 190,
+    "near": [
+      "150a",
+      "134c",
+      "145b",
+      "132d",
+      "155a",
+      "156d",
+      "100c",
+      "152b",
+      "157d",
+      "135d"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "isometric illustration",
+    "architectural section",
+    "dollhouse cutaway",
+    "axonometric diagram",
+    "isometric animation"
+  ]
+}

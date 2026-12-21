@@ -1,0 +1,84 @@
+{
+  "id": "17a",
+  "number": 63,
+  "style": "Brilliant cut",
+  "title": "The spring in the rose",
+  "action": "Tweezers lower a ruby into eight gold claws and release two ranks of diamond petals.",
+  "mechanism": "Cut each stone from intersecting planes and follow red, green and blue rays through the largest stones for up to seven internal reflections. Hinge the settings separately so their facets catch different parts of a moving bank of studio lights.",
+  "risk": "Watch the nearest tweezer as it leaves the closing claws and the brief white reflection that crosses the ruby during the reveal.",
+  "poster": 66,
+  "control": "STUDY_CONTROL=1 replaces the internal paths with solid colour under the same surface reflections.",
+  "transfer": "Watch a glassblower pinch a hot paperweight around a spiral of coloured rods.",
+  "sha256": "d565f070c8896da0f044af579ba818b319eae7884cd98ebd601409ae273c3350",
+  "collection": "Design",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Elegant",
+    "scale": "Macro",
+    "camera": "Pull back",
+    "movement": "Assembly",
+    "light": "Studio",
+    "tags": [
+      "ruby",
+      "diamond",
+      "brooch",
+      "facets",
+      "refraction",
+      "jewellery",
+      "tweezers"
+    ],
+    "signature": "A red faceted centre settles before the surrounding diamond petals open.",
+    "form": "Cut stones from intersecting planes and hinge their mounts around a central crown.",
+    "surface": "Trace separate colour paths through large stones for up to seven internal bounces and preserve hard facet boundaries.",
+    "optics": "Sweep a narrow reflection with an adjacent dark strip along the burnished claws. Close the barn doors of the high panel as the ruby turns, revealing red facets behind the moving highlight.",
+    "timing": "Open the tweezers from 31.2% to 39.8% and start closing the claws at 35.3%.",
+    "frame": 54,
+    "check": "Look for alternating dark and bright red triangles inside the stone. Restore internal paths if the centre looks painted.",
+    "bypass": "Surface reflection only",
+    "source": "facets.hpp Room and a.hpp Brooch::crown"
+  },
+  "description": "Gold claws grip a round red ruby surrounded by petals set with diamonds.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep bench.hpp and its lens.hpp dependency for Shop geometry, Raster depth and Img optics, with each take’s additional headers for its optical effect.",
+    "start": "a.hpp:88",
+    "keep": "Register stones through Brooch::set so the material index still selects the corresponding entry in gems for Room::jewel.",
+    "change": "Restage crown and grow in frame, keeping the ruby last because the sampling shortcut treats the final gem specially."
+  },
+  "visual": {
+    "hue": 20.45,
+    "colour": "Orange",
+    "brightness": 32.0,
+    "saturation": 21.4,
+    "palette": [
+      "#13171d",
+      "#a77b4a",
+      "#9d9897",
+      "#5c211a",
+      "#d0292a"
+    ],
+    "motion": 11.15,
+    "place": [
+      0.3182,
+      0.5909
+    ],
+    "path": 383,
+    "near": [
+      "73d",
+      "108d",
+      "77d",
+      "106b",
+      "49d",
+      "103b",
+      "119b",
+      "74b",
+      "54c",
+      "77b"
+    ]
+  },
+  "variant": {
+    "sha256": "abfdd6e148222b0999b2fe549e13c1037a0a5cbb514daef140df5350fe1249e1",
+    "label": "Surface reflection only"
+  },
+  "simple": false
+}

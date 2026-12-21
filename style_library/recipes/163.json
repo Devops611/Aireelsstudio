@@ -1,0 +1,87 @@
+{
+  "id": "83d",
+  "number": 163,
+  "style": "Sunlight through moving lace",
+  "title": "The Golden Meander",
+  "action": "Three shafts of sunlight meet over a red canyon and a bend in the river catches fire.",
+  "mechanism": "Project the gaps in a moving cloud along the solar direction, then sample each opening across a finite disc. Use the resulting light for suspended dust, sunlit cliffs and glare on water.",
+  "risk": "Dust leaking over the nearer spires flattens the canyon. Stop the integration at the depth of each rock.",
+  "poster": 73,
+  "control": "STUDY_CONTROL=1 replaces the cloud openings with their mean transmission each frame and retains all shadows cast by rock.",
+  "transfer": "Use the same optics for light coming through gaps in a station roof and glancing off wet tracks.",
+  "sha256": "7ff38904ae17c7b2650fde665690e2d6cdc0f8ab5f24d42ee973d3618f466fef",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Atmosphere",
+    "mood": "Awe",
+    "scale": "Landscape",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Sunset",
+    "tags": [
+      "crepuscular rays",
+      "god rays",
+      "light shafts",
+      "dust",
+      "cloud shadows",
+      "desert mesas",
+      "river",
+      "canyon",
+      "sunbeams",
+      "glare"
+    ],
+    "signature": "Bands of gold cross the valley floor and catch the same ripples that shimmer beneath the illuminated dust.",
+    "form": "Sweep a height field along the sunlight direction to cache terrain visibility. Project moving openings into a separate plane perpendicular to gravity.",
+    "surface": "Cut the surface into hard beds and softer fluted slopes. Use the same projected openings on rock and rippled water.",
+    "optics": "Spread seven taps across the projected solar disc. Integrate dust every 6.21 metres, interpolating cumulative light to the visible depth.",
+    "timing": "Drift the pattern 47 metres across the shot. Widen the central breach between 24% and 80% of the move.",
+    "check": "At frame 73 the river glitters under a split beam. If foreground towers glow too, sample cumulative light at their front faces.",
+    "bypass": "Mean cloud transmission",
+    "source": "canyon.hpp Canyon::clouds, Canyon::dust and Canyon::tone",
+    "frame": 73
+  },
+  "description": "Shafts of golden sunlight illuminate a bend in a river winding between tall red canyon walls.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Run initNoise once before constructing the chosen Study and keep relief.hpp for the Relief terrain shared by the saddle and canyon.",
+    "start": "canyon.hpp:105",
+    "keep": "Keep dust and tone sampling the same aperture projection so a shaft and the patch it illuminates move together.",
+    "change": "Edit the holes and drift in clouds or rebuild the landscape in rock, matching the cast grid in the constructor to the spacing used by occlusion."
+  },
+  "visual": {
+    "hue": 19.37,
+    "colour": "Orange",
+    "brightness": 31.1,
+    "saturation": 15.0,
+    "palette": [
+      "#3e2632",
+      "#4b3f56",
+      "#5c373d",
+      "#be9675",
+      "#8c635b"
+    ],
+    "motion": 1.076,
+    "place": [
+      0.6364,
+      0.2727
+    ],
+    "path": 88,
+    "near": [
+      "89c",
+      "115c",
+      "83c",
+      "83b",
+      "83a",
+      "12a",
+      "136c",
+      "61d",
+      "151a",
+      "84b"
+    ]
+  },
+  "variant": {
+    "sha256": "446939cf8053f93855da2fe6458e6505e9a7096ce7fcc1c2bff2c647e13d7b17",
+    "label": "Mean cloud transmission"
+  },
+  "simple": false
+}

@@ -1,0 +1,87 @@
+{
+  "id": "52b",
+  "number": 117,
+  "style": "Barefoot varnish",
+  "title": "Leave Them by the Pillar",
+  "action": "Wet footsteps reach an empty pair of red shoes, hesitate and sneak away on tiptoe.",
+  "mechanism": "Sweep pressure along the heel, outside arch, ball and five toe pads on the boards. Vary the skylight reflection around the wet rim while a reversed camera supplies the columns and shoes.",
+  "risk": "A crisp blue outline can make a print look painted. Watch the window bars pass over the pads.",
+  "poster": 100,
+  "control": "STUDY_CONTROL=1 stops water reaching the floor.",
+  "transfer": "A leaking ice sculpture crosses a ballroom on a catering trolley.",
+  "sha256": "034f83f5596e5b447746e08cc22377d5f19f30f2d0a872ff57bcbd0c2fdfa697",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Pursuit",
+    "light": "Reflected",
+    "tags": [
+      "footsteps",
+      "footprints",
+      "wet floor",
+      "shoe",
+      "varnish",
+      "wood",
+      "skylight",
+      "water",
+      "phantom",
+      "hotel"
+    ],
+    "signature": "A moving stripe of skylight disappears into a footprint and catches on the uneven meniscus.",
+    "form": "Join a heel and ball with a narrow outside arch. Place the five pads independently and reverse the transverse coordinate for alternate feet.",
+    "surface": "Interrupt the advancing contact field with board grain and small detached beads. Keep the film in floor coordinates as the camera travels.",
+    "optics": "Reflect the camera through the boards for nearby objects. Project the roof 215 cm above the floor and perturb the ray near wet edges.",
+    "timing": "Advance the contact over nine frames. Pause 25 frames at the shoes, then raise the heel threshold to print toes alone.",
+    "frame": 100,
+    "check": "The step beyond the shoes should lack a heel. If the wet area reads as ink, let the roof bars cross the pad.",
+    "bypass": "Dry boards",
+    "source": "varnish.hpp sole and ceiling"
+  },
+  "description": "Wet bare footprints cross a polished wooden floor beside a pair of empty red shoes with bows.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include atelier.hpp first and use Studio::frame for exposure cues, reserving Stage::t for motion normalised over frames 0–143.",
+    "start": "varnish.hpp:13",
+    "keep": "Preserve the floor coordinates of Film and the reflected lobby pass so ceiling highlights break at each moving wet edge.",
+    "change": "Redraw the contact shape in sole and edit trail in increasing Step::h order because the loop stops at the first future step."
+  },
+  "visual": {
+    "hue": 25.86,
+    "colour": "Orange",
+    "brightness": 30.4,
+    "saturation": 22.3,
+    "palette": [
+      "#614129",
+      "#9a6d46",
+      "#272e2a",
+      "#575950",
+      "#a44331"
+    ],
+    "motion": 8.686,
+    "place": [
+      0.1818,
+      0.6364
+    ],
+    "path": 347,
+    "near": [
+      "42d",
+      "56a",
+      "62c",
+      "56d",
+      "11b",
+      "56b",
+      "01a",
+      "77b",
+      "07a",
+      "91d"
+    ]
+  },
+  "variant": {
+    "sha256": "f5c02296b1a9eed1d133e38f733ac0bcb454d7f59c1b2230e72e44a9c81fb746",
+    "label": "Dry boards"
+  },
+  "simple": false
+}

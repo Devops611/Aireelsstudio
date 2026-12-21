@@ -1,0 +1,87 @@
+{
+  "id": "56c",
+  "number": 236,
+  "style": "Bottling foam",
+  "title": "One for the Neighbour",
+  "action": "A green bottle tips under its filling head. Orange soda strikes the rim and carries clumps of foam into the next bottle.",
+  "mechanism": "Track the moving mouths at departure and arrival. Grow bubbles around the jet, pin a second population to each rim and bend the view of the rising fill through a separate glass pass.",
+  "risk": "A continuous band of bubbles hides the change of direction. Look for amber liquid between clumps above the tilted neck.",
+  "poster": 55,
+  "control": "STUDY_CONTROL=1 sends clear soda along the same trajectory and removes the froth from the lips and fill.",
+  "transfer": "Carry a wave of milk from the whisk of a moving mixer to the rim of a second bowl.",
+  "sha256": "ddca85f5be65bf185593ee6bd96234706f27b5b1738b2c418a72f6581344fc57",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Playful",
+    "scale": "Macro",
+    "camera": "Follow",
+    "movement": "Flow",
+    "light": "Transmitted",
+    "tags": [
+      "bottles",
+      "foam",
+      "bubbles",
+      "fizzy drink",
+      "soda",
+      "refraction",
+      "green glass",
+      "liquid",
+      "factory",
+      "carousel"
+    ],
+    "signature": "Foam breaks into moving clumps on a rising amber jet that stays attached to two moving mouths.",
+    "form": "Tip the first vessel by 0.195 radians. Aim each parcel from the struck lip at launch to the receiving mouth at touchdown.",
+    "surface": "Advect 821 bubbles around the amber core. Vary their density and size by launch time to leave gaps, then pin separate clusters to each rim.",
+    "optics": "Render glass last. Use the visible shell normal to displace the transmitted image and strengthen its tint at rolled edges.",
+    "timing": "Allow 16.5 frames in flight and eight more down the second neck. Vary launch height around 4.81 cm and break the closing stream into droplets.",
+    "frame": 55,
+    "check": "Trace amber between the white clumps and look for foam descending behind the second rim. Compare the clear trajectory with bubbles removed.",
+    "bypass": "Clear soda without foam",
+    "source": "bottling.hpp bottle, flow, bridge and the glassLayer pass in shoot"
+  },
+  "description": "A frothy orange jet bounces off the lip of a tilted green bottle into its neighbour.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include mill.hpp for Studio and foundry, and keep the main 2× sampling grid aligned with secondary layers that index four hits per output pixel.",
+    "start": "bottling.hpp:169",
+    "keep": "Keep flow sampling both mouth transforms at their own event times and composite glassLayer after the liquid so the shell refracts the jet.",
+    "change": "Replace bottle and shell together, aligning the height and lip offset used by mouth with the new opening for both vessel indices."
+  },
+  "visual": {
+    "hue": 146.56,
+    "colour": "Green",
+    "brightness": 36.1,
+    "saturation": 15.7,
+    "palette": [
+      "#395f49",
+      "#243731",
+      "#91aa8f",
+      "#4da263",
+      "#cba35f"
+    ],
+    "motion": 7.097,
+    "place": [
+      0.8636,
+      0.4091
+    ],
+    "path": 134,
+    "near": [
+      "62c",
+      "62d",
+      "59c",
+      "109c",
+      "78a",
+      "45b",
+      "02b",
+      "20d",
+      "87b",
+      "36c"
+    ]
+  },
+  "variant": {
+    "sha256": "2e17a554f9cec1e2d1e82db78136ca219ae128278dffff44ec110b5bf8d7651a",
+    "label": "Clear soda without foam"
+  },
+  "simple": false
+}

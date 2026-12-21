@@ -1,0 +1,86 @@
+{
+  "id": "99a",
+  "number": 168,
+  "style": "Frustrated reflection",
+  "title": "One Rib Left",
+  "action": "A gecko slips down a pane until the last toe shines on a single ridge and a second foot slaps back.",
+  "mechanism": "Compare each curved lamella to the glass at the internal bounce and attenuate escaped light exponentially with gap. Gather a wider halo around individual toes from their summed ridge contacts.",
+  "risk": "Keep the last bar legible against the green skin as the second foot approaches.",
+  "poster": 74,
+  "control": "STUDY_CONTROL=1 transmits ordinary surface light through clear glass.",
+  "transfer": "Show the pressure shifting across a violinist’s finger on a glass string.",
+  "sha256": "4398af0806f6d9edf5fbe6ab3cdfb75764dea857a2bd8db5fabfa0a1609e82d0",
+  "collection": "Science",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Tense",
+    "scale": "Macro",
+    "camera": "Push in",
+    "movement": "Release",
+    "light": "Transmitted",
+    "tags": [
+      "frustrated total internal reflection",
+      "contact",
+      "gecko",
+      "toe pads",
+      "glass",
+      "lamellae",
+      "light leak",
+      "reptile",
+      "adhesion"
+    ],
+    "signature": "A fan of brilliant ribs goes dark one contact at a time, leaving the lifted pads fully visible.",
+    "form": "Loft the animal around a bent spine. Put 12 separate low ridges under each toe, keeping the supporting skin behind their contact plane.",
+    "surface": "Keep scaly skin and amber irises independent of the glass. Set ridge emission to exp(−399 × gap) and pool the leakage around each toe.",
+    "optics": "Trace the sight line to the pane and offset a second bounce along an oblique internal ray. Use the bounce position to tint the leak.",
+    "timing": "Stagger adjacent peels by 7 frames. Keep the final ridge touching until the returning foot finishes its six-frame descent.",
+    "frame": 74,
+    "check": "Several pads should blaze while the uppermost fan loses its bars. If the lit ribs split at the centre, sink the toe skin farther.",
+    "bypass": "Clear glass transmission",
+    "source": "slip.hpp Slip::feet, Slip::surface and Slip::pane"
+  },
+  "description": "A gecko with an amber eye spreads its green toes, four of them glowing along fine ridges.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Reuse Lab::shoot and construct a fresh scene at normalised time, clearing Thermal::history if a new run changes the pressure mask or cloth path.",
+    "start": "slip.hpp:82",
+    "keep": "Keep the ridge gap calculation in surface consistent with strength in feet so the light at a contact and its halo in pane fade together.",
+    "change": "Repose the limbs and peel sequence in feet, keeping the touching tips at Z zero and updating the 12 ridge contributions per pad if the count changes."
+  },
+  "visual": {
+    "hue": 180.64,
+    "colour": "Teal",
+    "brightness": 25.0,
+    "saturation": 21.2,
+    "palette": [
+      "#0c393b",
+      "#236347",
+      "#428a4a",
+      "#82d5c5",
+      "#a58344"
+    ],
+    "motion": 4.035,
+    "place": [
+      0.8636,
+      0.8636
+    ],
+    "path": 462,
+    "near": [
+      "81c",
+      "74d",
+      "89b",
+      "91c",
+      "81a",
+      "109d",
+      "87a",
+      "110a",
+      "108b",
+      "96b"
+    ]
+  },
+  "variant": {
+    "sha256": "d05058b4feaa7c716a63f3f18925932d429aeed8a07e6878ccf467bf1675a4e7",
+    "label": "Clear glass transmission"
+  },
+  "simple": true
+}

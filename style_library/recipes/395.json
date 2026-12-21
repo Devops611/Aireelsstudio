@@ -1,0 +1,87 @@
+{
+  "id": "122a",
+  "number": 395,
+  "style": "Nested removals",
+  "title": "The House Porters",
+  "action": "Two penguins wheel a townhouse across its own doorstep while smaller crews push their own houses down the hall.",
+  "mechanism": "Put a 47.3% copy of the building on each red trolley. Turn the spoked wheels by distance travelled and lay brass threshold strips in the stationary floor.",
+  "risk": "Check that both axles read against the threshold before the camera lines up the arches.",
+  "poster": 51,
+  "control": "STUDY_CONTROL=1 keeps the original wheeled load but leaves its hall empty.",
+  "transfer": "A car ferry opens its bow to let a smaller ferry sail into its hold.",
+  "sha256": "afdfbd03f67a8d26947c4e7577e8813bec5eb81a693294acf5cb87d12ae7b7bb",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Playful",
+    "scale": "Street",
+    "camera": "Orbit",
+    "movement": "Assembly",
+    "light": "Daylight",
+    "tags": [
+      "recursive architecture",
+      "miniature",
+      "nested houses",
+      "dollhouse",
+      "penguins",
+      "removals",
+      "clock",
+      "trolley",
+      "wheels",
+      "porters"
+    ],
+    "signature": "A wheeled house passes through its own front door. As the camera swings into line the next crew comes into view.",
+    "form": "Fit a 2.95 unit trolley to a 3.6 unit opening. Repeat the house on its deck at 0.473 scale.",
+    "surface": "Outline the red bed in brass. Put an ivory spoke on each wheel and a dark inlaid border across each stationary threshold.",
+    "optics": "Hold a 70 degree side view as the leading wheel crosses the sill. Arc to the doorway axis and push into the moving hall.",
+    "timing": "Divide travel by 0.177 to roll each wheel in radians. Delay each shove by 37 frames and fix the feet at successive stations.",
+    "frame": 51,
+    "check": "The near trailing wheel should straddle the patterned sill. If the opening reads as a fixed tunnel, hold the side view longer.",
+    "bypass": "Empty hall on the first trolley",
+    "source": "homeward.hpp moving::house, Run::location, porter and homeward"
+  },
+  "description": "Two penguins in red hats wheel a blue townhouse through the doorway of an identical larger house.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Keep the local stage.hpp with Salon because raster uses gates and openings to control visibility inside nested scenes.",
+    "start": "homeward.hpp:102",
+    "keep": "Use Run::location for the cart and both foot stations in porter so the feet stay planted as the carrier turns.",
+    "change": "Replace the recursive load in house inside the scaled inner frame, preserving the child depth limit and enough clearance through the arch."
+  },
+  "visual": {
+    "hue": 30.3,
+    "colour": "Orange",
+    "brightness": 58.0,
+    "saturation": 26.2,
+    "palette": [
+      "#4c6d93",
+      "#decfba",
+      "#898080",
+      "#e2b26f",
+      "#a4583d"
+    ],
+    "motion": 15.253,
+    "place": [
+      0.0,
+      0.1818
+    ],
+    "path": 59,
+    "near": [
+      "80d",
+      "49c",
+      "44b",
+      "45a",
+      "100c",
+      "117b",
+      "80a",
+      "107a",
+      "67b",
+      "124d"
+    ]
+  },
+  "variant": {
+    "sha256": "7fde72ce4bad28d75568e0dbedda2851b2d9584f869d56e10205c5decc715e43",
+    "label": "Empty hall on the first trolley"
+  },
+  "simple": false
+}

@@ -1,0 +1,87 @@
+{
+  "id": "88c",
+  "number": 296,
+  "style": "Hopper salt",
+  "title": "The Last Channel",
+  "action": "Staircases open in the faces of growing salt crystals as the last stretch of black brine closes.",
+  "mechanism": "Fold concentric square rims down into all six faces of each crystal. Catch alternate faces of the steps in opposite bands of cool and warm reflection.",
+  "risk": "Check the focus on the near ridges and watch for broken reflections around the rising corners.",
+  "poster": 115,
+  "control": "STUDY_CONTROL=1 replaces each terraced cavity with a single flat facet of the same outer dimensions.",
+  "transfer": "Grow a brutalist city in the hollow walls of an open pit.",
+  "sha256": "5e24c12180e2765fca96da5504a46f8fb9ad84dd4dc64d4c03f269488206bfad",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Elegant",
+    "scale": "Microscopic",
+    "camera": "Push in",
+    "movement": "Growth",
+    "light": "Reflected",
+    "tags": [
+      "salt",
+      "halite",
+      "hopper crystal",
+      "brine",
+      "staircase",
+      "crystallisation",
+      "cubic crystal",
+      "specular",
+      "evaporation",
+      "micrograph"
+    ],
+    "signature": "Hollow square steps multiply the reflected horizon into alternating warm and cool stripes.",
+    "form": "Extrude inward from each face of an oriented cube. Use eight concentric bands for a hero crystal and a recess depth of 0.738 times radial travel.",
+    "surface": "Separate tread, narrow bevel and riser. Grow small lattice neighbours directly on the parent edges and keep their orientations close.",
+    "optics": "Project lit facets across the brine plane and blur the reflection twice. Move focus towards the upper ledges while lowering the camera.",
+    "timing": "Time nucleation by distance from the retreating liquid. Give the last crystal three quarters of the shot to overtake its neighbour.",
+    "frame": 128,
+    "check": "Look for two nested squares on the large crystal. If the cavity reads as stripes on a plane, check the depth of each riser.",
+    "bypass": "Solid flat faces",
+    "source": "halite.hpp Crystal::make and halite.hpp take"
+  },
+  "description": "Warm light catches the edges of square salt crystals with hollow centres and stepped sides.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include lens.hpp for Stage and its scene.hpp dependencies, call initNoise once and pass an integer frame to the chosen namespace’s take.",
+    "start": "halite.hpp:53",
+    "keep": "Preserve the stepped faces from Crystal::make and the ledge value passed into the shader so studio reflections alternate across successive recesses.",
+    "change": "Replant the nucleus calls in halite::take and move the exclusion zone with the largest crystal, since the seeded background skips a fixed patch around it."
+  },
+  "visual": {
+    "hue": 22.25,
+    "colour": "Orange",
+    "brightness": 46.8,
+    "saturation": 10.7,
+    "palette": [
+      "#6e696d",
+      "#988278",
+      "#79849a",
+      "#3b3b41",
+      "#d0a585"
+    ],
+    "motion": 3.308,
+    "place": [
+      0.5455,
+      0.1818
+    ],
+    "path": 183,
+    "near": [
+      "53a",
+      "105d",
+      "93d",
+      "02b",
+      "152c",
+      "09c",
+      "25b",
+      "42d",
+      "41a",
+      "87b"
+    ]
+  },
+  "variant": {
+    "sha256": "7c7dac55fc49be9ebd7b630b08771a7fe0ceac6c85959876497060554ea24231",
+    "label": "Solid flat faces"
+  },
+  "simple": false
+}

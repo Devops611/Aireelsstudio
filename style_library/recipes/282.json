@@ -1,0 +1,86 @@
+{
+  "id": "88a",
+  "number": 282,
+  "style": "Hair ice on black alder",
+  "title": "Winter Comb",
+  "action": "Two curls of ice grow from the underside of a mossy branch and prise a chip loose.",
+  "mechanism": "Extrude a circular sweep at each pore, varying its curvature slowly across the branch. Integrate fine projected widths and light each thread by its tangent.",
+  "risk": "Watch for dashed edges against green and a gap between roots and bark.",
+  "poster": 65,
+  "control": "STUDY_CONTROL=1 gives each pore an independent radius, bend direction and tilt.",
+  "transfer": "Draw wet silk away from the teeth of a comb.",
+  "sha256": "34d243bb1e78ad687908fffef5bc7800588a75fc5a66a266421db562b10b27fa",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Quiet",
+    "scale": "Macro",
+    "camera": "Pull back",
+    "movement": "Growth",
+    "light": "Backlit",
+    "tags": [
+      "hair ice",
+      "frost",
+      "ice needles",
+      "bark",
+      "alder",
+      "winter",
+      "fibres",
+      "time lapse",
+      "forest"
+    ],
+    "signature": "Hundreds of lit curves merge into a white lock that separates into individual threads at its tips.",
+    "form": "Seed 30 bands of pores across the substrate. Sweep tilted arcs with local noise shared between neighbours and vary radius across each bundle.",
+    "surface": "Project the width of each thread and integrate coverage along the longer screen axis. Taper its final eighth and darken its root.",
+    "optics": "A grazing key catches tangents perpendicular to the half vector. Focus moves from the wood to the loosening flake.",
+    "timing": "Extend a fixed arc in 0.1 radian steps with a fractional tip. Let the trapped object tilt before it falls at frame 100.",
+    "frame": 65,
+    "check": "The arch should sweep beneath the bark chip in one stroke. If individual tips look dashed, exclude the distant background from their focus estimate.",
+    "bypass": "Independent curl at each pore",
+    "source": "alder.hpp frost and lens.hpp Stage::hair"
+  },
+  "description": "Fine white strands of ice curl around a loose chip of bark beneath a mossy branch.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include lens.hpp for Stage and its scene.hpp dependencies, call initNoise once and pass an integer frame to the chosen namespace’s take.",
+    "start": "alder.hpp:112",
+    "keep": "Draw frost after resolve and keep the depth write in Stage::hair so thin, partly transparent threads occlude later strands.",
+    "change": "Reshape log for both the bark and the pore roots, then rekey chip in world coordinates since its fall follows a separate path."
+  },
+  "visual": {
+    "hue": 196.37,
+    "colour": "Blue",
+    "brightness": 43.0,
+    "saturation": 14.3,
+    "palette": [
+      "#415f5b",
+      "#a5c4d4",
+      "#646d4d",
+      "#402f28",
+      "#955e37"
+    ],
+    "motion": 1.528,
+    "place": [
+      0.7273,
+      0.4545
+    ],
+    "path": 218,
+    "near": [
+      "86a",
+      "18a",
+      "94c",
+      "06a",
+      "87c",
+      "86c",
+      "95c",
+      "82a",
+      "93c",
+      "91b"
+    ]
+  },
+  "variant": {
+    "sha256": "5541d7410938fcd24e72a3107ab2fb0432d2f4c5c9557022ba3321bdfc424406",
+    "label": "Independent curl at each pore"
+  },
+  "simple": false
+}

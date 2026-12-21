@@ -1,0 +1,100 @@
+{
+  "id": "126b",
+  "number": 502,
+  "style": "Minimalist character animation",
+  "title": "Minimalist character animation",
+  "action": "A pear-shaped creature bumps its crest on a low bar, bows its way under and springs back up with a look of delight.",
+  "mechanism": "A single satin silhouette carries an entire reaction. The soft tip follows the belly into a bump and curls forward into a deep bow.",
+  "risk": "Cover the eyes and check that the first impact, second attempt and recovery read in silhouette. Inspect the tip against the rod at the bump and through the lower pass.",
+  "poster": 3,
+  "transfer": "Replace the bar with a different physical challenge, then update the contact surface and the pauses that precede each new attempt.",
+  "sha256": "3e42c052c8d7ce65326db7b7e2ededce5e24616ce79dc63248b7f5c65b1ced75",
+  "collection": "Sculpture",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Playful",
+    "scale": "Room",
+    "camera": "Locked",
+    "movement": "Gesture",
+    "light": "Studio",
+    "tags": [
+      "minimalism",
+      "whole body acting",
+      "simple shapes",
+      "pear",
+      "squash and stretch",
+      "silent comedy",
+      "soft light",
+      "pantomime",
+      "creature",
+      "bow",
+      "jump"
+    ],
+    "signature": "A single satin silhouette carries an entire reaction. The soft tip follows the belly into a bump and curls forward into a deep bow.",
+    "form": "Loft circular sections along a bending spine. Keep the bottom rings level, turn the high rings with the tangent and widen the belly as the height falls.",
+    "surface": "Sink two glossy ovals into a continuous ivory surface. Curve their openings into crescents on the smile and let the nearby obstacle tint the surface at contact.",
+    "optics": "Hold a shallow three-quarter angle. A broad key rolls over the crest and its floor shadow spreads as the body lifts.",
+    "timing": "Land the bump at frame 24. Delay the doubtful look until the recoil, then bow below the obstacle and cross in two short surges before springing up.",
+    "frame": 3,
+    "check": "Cover the eyes and check that the first impact, second attempt and recovery read in silhouette. Inspect the tip against the rod at the bump and through the lower pass.",
+    "bypass": "A rigid body gliding past a fixed obstacle",
+    "source": "main.cpp Drop::surface, Drop::sculpt, gate and Stage::material"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Retain one continuous volume, a responsive contact patch and the delayed curl at the top of the gesture.",
+    "change": "Replace the bar with a different physical challenge, then update the contact surface and the pauses that precede each new attempt.",
+    "shared": "studio.hpp projects and depth tests the curved meshes, while lens.hpp resolves the samples and rolls off bright highlights.",
+    "start": "main.cpp:22",
+    "main": "main.cpp:222"
+  },
+  "buildSha256": "adc058a51488ed054d677172c9202e8f067afd28c758767c7ef71327def5da1e",
+  "description": "A pear-shaped creature bumps its crest on a low bar, bows its way under and springs back up with a look of delight.",
+  "visual": {
+    "hue": 183.44,
+    "colour": "Teal",
+    "brightness": 41.6,
+    "saturation": 26.6,
+    "palette": [
+      "#246168",
+      "#3e8b8b",
+      "#e4d7c1",
+      "#857f78",
+      "#a73d2a"
+    ],
+    "motion": 1.492,
+    "place": [
+      0.76,
+      0.44
+    ],
+    "path": 488,
+    "near": [
+      "137a",
+      "137b",
+      "148c",
+      "151c",
+      "78a",
+      "145b",
+      "23a",
+      "71d",
+      "137c",
+      "15d"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "minimal character",
+    "simple animation",
+    "simple character acting",
+    "abstract mascot",
+    "cartoon mascot",
+    "simple character",
+    "minimal CGI",
+    "pear shaped creature",
+    "blob animation",
+    "limbless acting",
+    "soft cartoon",
+    "minimal 3D",
+    "squash and stretch"
+  ]
+}

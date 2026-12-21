@@ -1,0 +1,87 @@
+{
+  "id": "109a",
+  "number": 448,
+  "style": "Capillary staircase",
+  "title": "One Drop Higher",
+  "action": "A tray of red dye touches eight glass tubes and the narrowest column reaches a pleated paper wick.",
+  "mechanism": "Advance a damped liquid level towards a head set by the reciprocal bore radius. Refract the background through concentric walls, colour the liquid chord and spread a stain through the fibres only after contact.",
+  "risk": "Too broad a highlight can hide the meniscus or make the narrowest bore look solid.",
+  "poster": 101,
+  "control": "STUDY_CONTROL=1 makes every equilibrium head 2.25 units and retains the radius-dependent damping.",
+  "transfer": "Show brine climbing the unequal pores in a salt sculpture.",
+  "sha256": "2b76713d797da0598378244eed04c935739f09bc96013d393437c9419ccbbb6d",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Elegant",
+    "scale": "Macro",
+    "camera": "Push in",
+    "movement": "Growth",
+    "light": "Transmitted",
+    "tags": [
+      "capillary action",
+      "meniscus",
+      "glass tubes",
+      "absorption",
+      "dye",
+      "wick",
+      "paper",
+      "fluid",
+      "refraction",
+      "laboratory"
+    ],
+    "signature": "A row of curved red surfaces climbs together, settles into distinct levels and triggers a stain at the very last mouth.",
+    "form": "Space the eight bores from 0.288 to 0.08 units in radius. Add 0.048 units of wall thickness and roll both lips.",
+    "surface": "Use the refracted chord for dye absorption. Turn up each meniscus at the wall and darken the liquid just beneath it.",
+    "optics": "Refract through glass at index 1.516 into air or dye at 1.34. Keep a frosted background visible through every empty bore.",
+    "timing": "Drive the vertical head towards 0.296 divided by radius. Start the wick only on contact and let the stain follow the folds for 66 frames.",
+    "frame": 99,
+    "check": "Check that the paper is beginning to stain while the next tube still has an air gap. Equal heads should leave the wick dry.",
+    "bypass": "Equal capillary heads",
+    "source": "a.hpp Rig::Rig, Rig::shell and Rig::coverage, liquid.hpp refract"
+  },
+  "description": "Red dye rises highest in the narrowest of eight glass tubes and stains the folded paper above it.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include liquid.hpp after optics.hpp when extracting b or d because both use Plate and normally receive its definition through a.hpp.",
+    "start": "a.hpp:252",
+    "keep": "Preserve the separate Plate overlays for shell and reservoir so each refracts the previous colour pass while respecting its depth.",
+    "change": "Resize the bores in Rig and move wick with the chosen tube, updating the index seven test that starts coverage on contact."
+  },
+  "visual": {
+    "hue": 0.16,
+    "colour": "Red",
+    "brightness": 59.7,
+    "saturation": 16.8,
+    "palette": [
+      "#84a2a5",
+      "#c4d6d1",
+      "#bb2625",
+      "#3b4b50",
+      "#904748"
+    ],
+    "motion": 0.912,
+    "place": [
+      0.5,
+      0.0455
+    ],
+    "path": 166,
+    "near": [
+      "105c",
+      "18b",
+      "98c",
+      "96d",
+      "102c",
+      "88c",
+      "131b",
+      "25c",
+      "17b",
+      "78c"
+    ]
+  },
+  "variant": {
+    "sha256": "fd3f40df515245309db180ad7f5b48308fad31406c68f641449e92b7dec76142",
+    "label": "Equal capillary heads"
+  },
+  "simple": true
+}

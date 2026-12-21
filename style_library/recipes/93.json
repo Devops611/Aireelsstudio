@@ -1,0 +1,87 @@
+{
+  "id": "81b",
+  "number": 93,
+  "style": "Inferior mirage",
+  "title": "Eight Hooves",
+  "action": "An oryx outruns its inverted legs as the salt pan rises and the hooves start to throw dust.",
+  "mechanism": "Integrate the vertical ray slope through a shallow exponential gradient. Reuse the resulting elevation table for the running mesh and the distant ridge, clipping any ray that strikes the pan first.",
+  "risk": "Look for a second horizon glued to the legs or an early disappearance of the returning rays as the salt rises.",
+  "poster": 30,
+  "control": "STUDY_CONTROL=1 removes the thermal gradient and its small variations so rays travel straight.",
+  "transfer": "Follow a cyclist past the apparent lake at the end of a hot runway.",
+  "sha256": "36de7e74a8d490f21dbd4db2976a249f4d0f10d5845ad44542d0ad4e05aba387",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Kinetic",
+    "scale": "Landscape",
+    "camera": "Track",
+    "movement": "Pursuit",
+    "light": "Daylight",
+    "tags": [
+      "mirage",
+      "heat haze",
+      "oryx",
+      "gemsbok",
+      "antelope",
+      "salt flat",
+      "desert",
+      "telephoto",
+      "refraction",
+      "gallop"
+    ],
+    "signature": "A second gallop hangs upside down under the first until a low ridge cuts through the image.",
+    "form": "Model a single galloping animal with separate elbow, knee and hock solutions. Hold the hoof against the pan for 20.4 percent of each stride.",
+    "surface": "Keep the dark stockings and pale shins separate. Move thermal variations more slowly than the camera so returning rays break into coherent ripples.",
+    "optics": "Start 0.36 metres above the pan. Integrate 275 one-metre steps through a refractive index change of 0.00000885 over a 24 mm scale height.",
+    "timing": "Lower the thermal gradient after 15.42 metres of travel. Bring up the pan and release dust from the same planted foot positions.",
+    "check": "Both sets of hooves should clear the horizon. If their gap remains fixed as they descend, check the minimum height of the bent rays.",
+    "bypass": "Straight rays over the pan",
+    "source": "pan.hpp Pan::trace and Pan::animal",
+    "frame": 30
+  },
+  "description": "A long-horned oryx gallops across a pale salt flat, its legs mirrored beneath it.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Call initNoise before constructing a Study and reuse it across frames, since some constructors paint background plates that draw samples throughout the shot.",
+    "start": "pan.hpp:260",
+    "keep": "Keep the height lookup built by trace and the bank cutoff so one rendered gait produces both the upright and inverted views.",
+    "change": "Rebuild animal around Gait, matching the lens height to the eye in trace and retiming the heat falloff in Pan::draw if travel distance changes."
+  },
+  "visual": {
+    "hue": 33.29,
+    "colour": "Orange",
+    "brightness": 68.8,
+    "saturation": 15.3,
+    "palette": [
+      "#c7c0be",
+      "#cdb391",
+      "#9c9fb1",
+      "#5181b2",
+      "#6c533d"
+    ],
+    "motion": 4.872,
+    "place": [
+      0.5909,
+      0.1364
+    ],
+    "path": 181,
+    "near": [
+      "61c",
+      "66c",
+      "06d",
+      "27a",
+      "01d",
+      "119a",
+      "65c",
+      "57d",
+      "114a",
+      "64a"
+    ]
+  },
+  "variant": {
+    "sha256": "870790f46200a21e2a30f43d82d2ce0c2e879e5022ad562cedb311ada2c89f6c",
+    "label": "Straight rays over the pan"
+  },
+  "simple": true
+}

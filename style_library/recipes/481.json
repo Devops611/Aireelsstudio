@@ -1,0 +1,98 @@
+{
+  "id": "65b",
+  "number": 481,
+  "style": "Analogue video art",
+  "title": "After You",
+  "action": "A concierge waves into a security feed and reaches for the gloved hand still answering him inside the monitor.",
+  "mechanism": "Rebuild the lobby for every earlier pose visible inside the curved screens. A rolled security view feeds the next dimension of phosphor, line drift and delayed red.",
+  "risk": "If the delay is too short, the nested gloves seem to wave in unison. At the reach the last copy should still be moving independently.",
+  "poster": 66,
+  "control": "STUDY_CONTROL=1 feeds a direct lobby view with the monitor bank absent from the returning signal.",
+  "transfer": "A jazz drummer stops playing and watches the fill travel down a wall of old television sets.",
+  "sha256": "d5a589d23b152543d3d41470179bdc2736f4872ebc845e645f6e5cb02f91fb4c",
+  "collection": "Cinema",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Gesture",
+    "light": "Emissive",
+    "tags": [
+      "analogue video art",
+      "CRT feedback",
+      "video feedback",
+      "closed circuit video",
+      "recursive video",
+      "security monitor",
+      "phosphor",
+      "scanlines",
+      "concierge",
+      "hotel"
+    ],
+    "signature": "A white glove keeps moving deeper into a spiral of blue-green television glass.",
+    "form": "Shape each faceplate as a rounded rectangle with a 42 mm crown. Rebuild the scene inside that screen from a second, rolled camera.",
+    "surface": "Distort scan lines with a drifting return bar and offset red by 0.0048 screen widths. Give the nearby sleeve and buttons a cyan bounce.",
+    "optics": "Use roughly 0.12 radians of roll and reduce each successive render to 68.6% width. Stop after five returns.",
+    "timing": "Delay each return by nine frames. Give the subject time to watch the delayed gesture before attempting to touch it.",
+    "frame": 66,
+    "check": "The real glove and its first copy should lean different ways. If all the copies stack vertically, check camera roll and the prior pose index.",
+    "bypass": "Direct lobby feed",
+    "source": "feedback.cpp relay and Lobby::capture"
+  },
+  "classic": {
+    "tradition": "Analogue video art",
+    "category": "Cinematography",
+    "aliases": [
+      "video feedback",
+      "closed circuit video",
+      "CRT feedback",
+      "recursive video"
+    ],
+    "direction": "Feed the previous image back into the scene through a curved display. Make the delay legible by carrying a gesture on after it has stopped."
+  },
+  "description": "A concierge in burgundy waves beside a monitor showing smaller and smaller copies of his raised hand.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep studio.hpp for cast and lighting and remove unused calls in main.cpp before linking a single scene because each has its own object file.",
+    "start": "feedback.cpp:175",
+    "keep": "Keep relay building each smaller delayed Stage before Lobby::capture projects it through the rolled camera onto the curved screen.",
+    "change": "Rework bellhop and Lobby::set, respecting the terminal flag because the deepest capture has no earlier frame to supply the screen."
+  },
+  "visual": {
+    "hue": 180.36,
+    "colour": "Teal",
+    "brightness": 21.0,
+    "saturation": 14.0,
+    "palette": [
+      "#222020",
+      "#2a4b49",
+      "#44171e",
+      "#795b34",
+      "#439994"
+    ],
+    "motion": 6.576,
+    "place": [
+      0.7273,
+      0.5909
+    ],
+    "path": 398,
+    "near": [
+      "139c",
+      "143a",
+      "63d",
+      "57a",
+      "133c",
+      "58a",
+      "55d",
+      "65d",
+      "126c",
+      "144b"
+    ]
+  },
+  "variant": {
+    "sha256": "b8911133144e008f95e136ac9e49c0d81371323595307da23dc593622297f676",
+    "label": "Direct lobby feed"
+  },
+  "simple": false
+}

@@ -1,0 +1,96 @@
+{
+  "id": "135c",
+  "number": 539,
+  "style": "Mesh gradient abstraction",
+  "title": "Mesh gradient abstraction",
+  "action": "A half-twist travels around a floating ribbon, drawing a peach fold through a pool of violet and back to the start.",
+  "mechanism": "One broad surface carries several merging pools of colour. A travelling twist brings the far side forward without a cut or a colour seam.",
+  "risk": "Trace the peach through the violet overlap and across the loop boundary. A jump in hue at the join means the cross section reversed without its colour field.",
+  "poster": 96,
+  "transfer": "Reshape the spine and adjust its width, bow and palette while preserving the reversal at the join.",
+  "sha256": "d58ac027615839e1eed6f3bdbe6c3a808b53a2b65ccaed7c24e7a8e89327d4d2",
+  "collection": "Graphics",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Elegant",
+    "scale": "Intimate",
+    "camera": "Locked",
+    "movement": "Flow",
+    "light": "Studio",
+    "tags": [
+      "gradient mesh",
+      "Möbius strip",
+      "satin",
+      "violet",
+      "coral",
+      "pastel",
+      "loop",
+      "ribbon",
+      "colour interpolation",
+      "abstract motion"
+    ],
+    "signature": "One broad surface carries several merging pools of colour. A travelling twist brings the far side forward without a cut or a colour seam.",
+    "form": "Start with a closed elliptical spine. Sweep a thin, bowed oval around it and introduce exactly half a turn into the transverse frame on each circuit.",
+    "surface": "Bind colour to both surface coordinates. Reverse the transverse colour field at the join and blend iris, coral and peach through broad overlapping ramps.",
+    "optics": "Estimate soft occlusion from 144 patches across the band. Keep a white sweep, a shallow pool of shadow and enough light on the inner face to read the returning fold.",
+    "timing": "Advance the twist one full circuit in six seconds. Bank the band as the narrow edge approaches, then open it towards the viewer again.",
+    "frame": 96,
+    "check": "Trace the peach through the violet overlap and across the loop boundary. A jump in hue at the join means the cross section reversed without its colour field.",
+    "bypass": "Use a single diffuse pigment on the same ribbon",
+    "source": "main.cpp Ribbon::section, Ribbon::point, Ribbon::tint and Ribbon::fold"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the continuous colour field, broad soft lighting and slight thickness on the edge.",
+    "change": "Reshape the spine and adjust its width, bow and palette while preserving the reversal at the join.",
+    "shared": "The same parametric surface supplies the visible mesh, the occlusion patches and the framing correction.",
+    "start": "main.cpp:23",
+    "main": "main.cpp:102"
+  },
+  "buildSha256": "3b14b021c6a115d0894b064819a2ea16da5cbb726b795078171bb981f67fb363",
+  "description": "A half-twist travels around a floating ribbon, drawing a peach fold through a pool of violet and back to the start.",
+  "visual": {
+    "hue": 249.06,
+    "colour": "Blue",
+    "brightness": 87.5,
+    "saturation": 14.8,
+    "palette": [
+      "#fdfdfd",
+      "#fdb496",
+      "#9459ea",
+      "#f873ae",
+      "#9092ee"
+    ],
+    "motion": 1.19,
+    "place": [
+      0.84,
+      0.0
+    ],
+    "path": 156,
+    "near": [
+      "135a",
+      "154d",
+      "155a",
+      "132a",
+      "131b",
+      "141c",
+      "155c",
+      "157b",
+      "156d",
+      "135d"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "mesh gradient",
+    "gradient",
+    "abstract gradient",
+    "gradient background",
+    "gradient mesh",
+    "abstract 3D loop",
+    "Möbius ribbon",
+    "flowing pastel gradient",
+    "soft gradient branding",
+    "iridescent gradient"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "152d",
+  "number": 608,
+  "style": "Tingatinga enamel painting",
+  "title": "Tingatinga enamel painting",
+  "action": "A crowned crane bows, lifts a foot and opens its wing. Its partner repeats the dance, then the two bills meet.",
+  "mechanism": "Spotted black birds stand in clear profile against a wide smooth band of colour. Glossy wing marks, crown tips and bright round eyes carry the movement.",
+  "risk": "Watch the nearer wing through its lift. Its rings must turn with the feathers while the eye and the red throat stay visible.",
+  "poster": 109,
+  "transfer": "Replace the dancers in bird and define a new contact point between their gestures.",
+  "sha256": "e1e2a8b63195d4aa7b1b031299fb4a6de3f9a311de96126f0a49a17671082ab6",
+  "collection": "Painting",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Track",
+    "movement": "Gesture",
+    "light": "Sunset",
+    "tags": [
+      "Tingatinga",
+      "Tanzania",
+      "enamel",
+      "hardboard",
+      "animal painting",
+      "cranes",
+      "bird dance",
+      "plumes",
+      "spots",
+      "sunset"
+    ],
+    "signature": "Spotted black birds stand in clear profile against a wide smooth band of colour. Glossy wing marks, crown tips and bright round eyes carry the movement.",
+    "form": "Sweep a separate S-shaped neck between each body and head. Nest three rows of curved flight feathers and fit round, bright eyes on both sides of the head.",
+    "surface": "Work from dark enamel to a scattering of ivory spots, then add one repeated ring to each feather. Blend the board from hot red into a wide band of yellow.",
+    "optics": "Let the wing carry a moving stripe of reflected light and leave the painted field behind it quiet. Keep both faces legible through the angle change.",
+    "timing": "Give the second dancer a delayed response. Bring the bills to a common point only after both lifted feet have returned to the ground.",
+    "frame": 109,
+    "check": "Watch the nearer wing through its lift. Its rings must turn with the feathers while the eye and the red throat stay visible.",
+    "bypass": "Matte plumage with the spots and rings removed",
+    "source": "main.cpp Cranes::bird, Cranes::flight and Cranes::paint"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Preserve the silhouette, the contrast of enamel against a blended ground and the repeated painted marks.",
+    "change": "Replace the dancers in bird and define a new contact point between their gestures.",
+    "shared": "The same timing controls the weight shift, wing fan, responding bow and final touch.",
+    "start": "main.cpp:85",
+    "main": "main.cpp:178"
+  },
+  "buildSha256": "8079e9039feac78894e904c5afd0da956a126a19bea3607a03338e14ea34d1f0",
+  "description": "A crowned crane bows, lifts a foot and opens its wing. Its partner repeats the dance, then the two bills meet.",
+  "visual": {
+    "hue": 25.64,
+    "colour": "Orange",
+    "brightness": 46.8,
+    "saturation": 54.3,
+    "palette": [
+      "#e05433",
+      "#f3b73e",
+      "#26262e",
+      "#832a49",
+      "#7d7a5e"
+    ],
+    "motion": 3.129,
+    "place": [
+      0.2,
+      0.0
+    ],
+    "path": 18,
+    "near": [
+      "153b",
+      "05d",
+      "130c",
+      "20a",
+      "84d",
+      "35c",
+      "138b",
+      "23c",
+      "129c",
+      "08a"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "Tinga Tinga painting",
+    "Tanzanian enamel painting",
+    "Tingatinga art"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "27d",
+  "number": 270,
+  "style": "Fauvism",
+  "title": "A Length of Vermilion",
+  "action": "A swimmer braces against the tiles, folds into the turn and kicks the arcade into red hooks all the way to the shade.",
+  "mechanism": "Paint the body in warm and cool planes, cutting narrow strips of pale ground between them. Project the arcade through a mirrored lens and use the slope of the spreading wake to pull each red arch apart.",
+  "risk": "Check the far hand during the turn and the departing toes against the blue wall.",
+  "poster": 101,
+  "control": "STUDY_CONTROL=1 gives continuous local modelling to the same pool, swimmer and disturbed reflections.",
+  "transfer": "An orange tram turning through the reflected windows of a violet street.",
+  "sha256": "d4e29474af3ba4d2e2eca6901b5911766e522bf19297128373c77b79a1be9080",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Kinetic",
+    "scale": "Street",
+    "camera": "Track",
+    "movement": "Turn",
+    "light": "Reflected",
+    "tags": [
+      "Fauvism",
+      "Fauve painting",
+      "Les Fauves",
+      "raw ground",
+      "non-naturalistic colour",
+      "vermilion",
+      "pool",
+      "swimming",
+      "arcade",
+      "reflections"
+    ],
+    "signature": "Vermilion and ultramarine clash at the wake, then the reflected arches turn into hooks cut apart by unpainted ground.",
+    "form": "Subdivide the long pool wall into 44 strips so the near plane clips only its end. Reflect the arcade before introducing the swimmer.",
+    "surface": "Break skin into five hue planes. At the turn, measure distance to the silhouette and replace red with blue within 21 pixels, tapering to 123.",
+    "optics": "Rock the overhead view through the turn. Displace mirrored colour by 11 pixels on ordinary waves and 23 more on the kick at 1024 wide.",
+    "timing": "Keep the ankles planted from 53% to 65% of the shot. Let submerged grout and pressure shadows show through the cool reflections during contact.",
+    "frame": 79,
+    "check": "Both feet should press against the submerged tiles. If a limb vanishes into vermilion, widen the band of blue measured from the silhouette.",
+    "bypass": "Continuous local colour and reflections",
+    "source": "d.hpp lido, Lagoon::reserve and Lagoon::liquid"
+  },
+  "classic": {
+    "tradition": "Fauvism",
+    "category": "Painting",
+    "aliases": [
+      "Fauve painting",
+      "Les Fauves",
+      "Fauvist painting"
+    ],
+    "direction": "Choose colour for its emotional force. Pit broad, unexpected hues against each other and let the bare ground cut through at the joins."
+  },
+  "description": "A swimmer in a lime green swimsuit stretches both arms through the rippling red reflections of poolside pillars.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Keep the Stage sampling choice in main.cpp when isolating a take, since waltz::run paints at output size while the other three use double resolution on each axis.",
+    "start": "d.hpp:359",
+    "keep": "Keep Lagoon::reserve and Lagoon::liquid together and give subject materials values at or below Rim to leave a strip of bare ground around them.",
+    "change": "Replace Swimmer and spume inside Lagoon::expose after the mirror pass, then update Lap so the wake follows the new body."
+  },
+  "visual": {
+    "hue": 33.46,
+    "colour": "Orange",
+    "brightness": 45.2,
+    "saturation": 60.6,
+    "palette": [
+      "#2349a6",
+      "#f3a832",
+      "#4192a4",
+      "#e55625",
+      "#94ca1e"
+    ],
+    "motion": 15.817,
+    "place": [
+      0.0,
+      0.0909
+    ],
+    "path": 56,
+    "near": [
+      "31d",
+      "23b",
+      "33c",
+      "08d",
+      "24c",
+      "27c",
+      "22d",
+      "45c",
+      "116d",
+      "27a"
+    ]
+  },
+  "variant": {
+    "sha256": "15efe6a27485f6e0fde519c7e3e3ac88736c5b28f1179a5690963d818cd71b72",
+    "label": "Continuous local colour and reflections"
+  },
+  "simple": false
+}

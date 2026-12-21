@@ -1,0 +1,97 @@
+{
+  "id": "47b",
+  "number": 398,
+  "style": "Chulucanas pottery",
+  "title": "Second Helpings",
+  "action": "A clay pelican shakes off its brittle firing crust and coughs a somersaulting black fish onto a dish.",
+  "mechanism": "Set thin masks over curved terracotta reserves and smoke the exposed body black. Lift the masks in flakes, keeping the same burnished reflection across the exposed clay and the black slip.",
+  "risk": "Follow the spiral as its grey skin breaks away. The moving highlight should pass smoothly from terracotta onto black.",
+  "poster": 92,
+  "control": "STUDY_CONTROL=1 lets smoke darken the reserves beneath the same falling crust.",
+  "transfer": "Let a row of jug dancers shake off their masks in sequence and reveal a single moving frieze.",
+  "sha256": "a0dc6cd99f16c1f2e125cf772c76c0dbdfc4eceef434a458bfceced4ea687651",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Chiaroscuro",
+    "tags": [
+      "Chulucanas",
+      "cerámica de Chulucanas",
+      "Peruvian negative pottery",
+      "burnished clay",
+      "smoke firing",
+      "terracotta",
+      "reserve",
+      "pelican",
+      "fish",
+      "kiln"
+    ],
+    "signature": "A brittle grey skin breaks away to expose warm clay bands inside smoke black pottery. The same soft glint crosses both colours.",
+    "form": "Shape generous rounded volumes. Map a tapered spiral through 1.327 turns on a wing and bend four reserve bands around the swelling pouch.",
+    "surface": "Use the same curved coordinates for a terracotta reserve and its dry cover. Place them 0.004 and 0.029 units above the black body respectively.",
+    "optics": "Move a broad strip reflection over both clays. Keep the cover rough and matte so the burnish becomes visible as it falls.",
+    "timing": "Scatter the release times by up to ten frames. Freeze each flake at its own release pose before applying spin and gravity.",
+    "frame": 57,
+    "check": "Watch the exposed spiral cross a warm reflection while loose grey chips fall. If the chips follow the next shake, freeze their coordinates sooner.",
+    "bypass": "Smoke penetrates every reserve",
+    "source": "pottery.hpp Kiln::reserve, Pose::wing and run"
+  },
+  "classic": {
+    "tradition": "Chulucanas pottery",
+    "category": "World traditions",
+    "aliases": [
+      "Cerámica de Chulucanas",
+      "Peruvian negative pottery",
+      "Chulucanas ceramics"
+    ],
+    "direction": "Let smoke-darkened areas and reserved clay share one burnished surface. Show an edge where the viewer can discover how the pattern was made."
+  },
+  "description": "A black clay pelican with orange swirls watches a little black fish tumble above a matching plate.",
+  "entry": {
+    "main": "run.cpp:6",
+    "shared": "Reuse loom.hpp and pass frame numbers to Stage, preserving the local coordinates stored by Point because the material patterns depend on them.",
+    "start": "pottery.hpp:249",
+    "keep": "Retain Kiln::reserve with one frozen Pose per shard so the shell follows the clay up to release and then falls independently.",
+    "change": "Replace the surface maps in Pose and their calls in Kiln, keeping the depth offset argument that separates each shard from its exposed clay base."
+  },
+  "visual": {
+    "hue": 21.42,
+    "colour": "Orange",
+    "brightness": 24.9,
+    "saturation": 21.9,
+    "palette": [
+      "#442517",
+      "#231612",
+      "#8d5232",
+      "#ddc178",
+      "#d27e4a"
+    ],
+    "motion": 8.473,
+    "place": [
+      0.2273,
+      0.9091
+    ],
+    "path": 409,
+    "near": [
+      "40c",
+      "08b",
+      "38d",
+      "38c",
+      "41b",
+      "29c",
+      "41c",
+      "111a",
+      "38a",
+      "49b"
+    ]
+  },
+  "variant": {
+    "sha256": "ebda588aceed7783bd002fe3c0fdb0cf12d70f6581833613ae5c4e1c87113bc5",
+    "label": "Smoke penetrates every reserve"
+  },
+  "simple": false
+}

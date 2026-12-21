@@ -1,0 +1,86 @@
+{
+  "id": "92d",
+  "number": 415,
+  "style": "Sky cut from duckweed",
+  "title": "Four Little Windows",
+  "action": "As a capybara paddles under a floating green roof, patches of sky close one by one behind its feet.",
+  "mechanism": "Pack floating rosettes with collision radii and a weak attraction between neighbours. Drive each wake from a moving foot and sample the changing gaps to project sunlight into the water.",
+  "risk": "Watch for leaves snagging on the swimmer’s eyes and a wake that closes too fast to see.",
+  "poster": 45,
+  "control": "STUDY_CONTROL=1 disables current from the feet while the head still parts the surface.",
+  "transfer": "Part a raft of floating candles with the strokes of an oar.",
+  "sha256": "972204d816f5ab12909e0935bd08e93d3a40720dd5b95fd58f0bf98eb9f00923",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Backlit",
+    "tags": [
+      "capybara",
+      "duckweed",
+      "swimming",
+      "floating plants",
+      "rosettes",
+      "roots",
+      "surface current",
+      "underwater",
+      "backlight"
+    ],
+    "signature": "Paddle strokes tear windows in a roof of leaves. Each gap briefly lights the water below.",
+    "form": "Give every floating centre three cupped leaves and a trailing root. Resolve overlapping collision radii twice per frame and attract near neighbours weakly.",
+    "surface": "Turn each rosette with its lateral velocity. Attach branched veins to leaf coordinates and let the roots trail behind the plant.",
+    "optics": "Keep the camera below the swimmer. Project plant coverage onto a 224 by 161 grid and sample 16 points along each sight line.",
+    "timing": "Offset the rear stroke by 2.29 radians. Push water sideways at each kick, then let the plants drift back to their resting centres.",
+    "frame": 92,
+    "check": "Look for a broad opening above the hind feet. If only a narrow slit appears, check that each paddle applies its own lateral impulse.",
+    "bypass": "No current from the feet",
+    "source": "quilt.hpp Pool::advance and quilt.hpp shafts"
+  },
+  "description": "Seen from underwater, a brown capybara paddles beneath small green leaves floating on the surface.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Pass frame numbers to take and preserve the rewind check in quilt::take, which replaces its static Pool when the requested frame precedes the simulated one.",
+    "start": "quilt.hpp:285",
+    "keep": "Keep Pool::advance driving the same buds used by shafts so the map of open water changes with the actual gaps between plants.",
+    "change": "Restage Swim::paw with the new swimmer, since both the visible limbs and the forces pushing buds aside use that function."
+  },
+  "visual": {
+    "hue": 80.76,
+    "colour": "Green",
+    "brightness": 49.6,
+    "saturation": 29.6,
+    "palette": [
+      "#2d6753",
+      "#8a5f36",
+      "#8daf3b",
+      "#669248",
+      "#c7e9e8"
+    ],
+    "motion": 6.185,
+    "place": [
+      0.5909,
+      0.3636
+    ],
+    "path": 201,
+    "near": [
+      "82b",
+      "86b",
+      "40d",
+      "130b",
+      "86c",
+      "82c",
+      "90a",
+      "89d",
+      "95d",
+      "87c"
+    ]
+  },
+  "variant": {
+    "sha256": "9888fa8557fca55c66c27c3da4c8afcba4a959c70fff852116f4b233ca06eb22",
+    "label": "No current from the feet"
+  },
+  "simple": true
+}

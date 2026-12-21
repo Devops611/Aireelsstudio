@@ -1,0 +1,38 @@
+{
+  "release": "2.5.0",
+  "method": "Assistant inspection of timestamped frames from the actual final MP4 using video_view; source transcript and measured audio evidence reviewed separately.",
+  "file": "AI-Reels-Studio-v2.5-Storyboard-Demo.mp4",
+  "sha256": "dcd4a86b0fe325383dd341f259562f7356586b4803d0091b890ad1e795fa6ffd",
+  "observations": [
+    {
+      "seconds": 0.0,
+      "subject": "idea",
+      "visible": "Bulb illustration visible immediately; short headline and caption occupy separate areas."
+    },
+    {
+      "seconds": 6.666666667,
+      "subject": "model",
+      "visible": "Chip and connected nodes illustrate the authored model scene; readable headline and caption."
+    },
+    {
+      "seconds": 10.0,
+      "subject": "voice",
+      "visible": "Microphone and waveform visible for the narration scene; separated from headline and caption."
+    },
+    {
+      "seconds": 13.333333333,
+      "subject": "publishing",
+      "visible": "Calendar and send illustration visible for review/schedule/publish narration."
+    }
+  ],
+  "scope_limits": [
+    "This is sampled visual review, not frame-by-frame motion assessment or a general semantic accuracy benchmark.",
+    "Audio input was unavailable to the reviewing model. No listening, pronunciation or subjective mix-quality claim is made.",
+    "Offline captions are estimated phrase timings, not reference-validated word alignment.",
+    "Real browser/mobile editor layout QA remains pending; JavaScript tests use controlled DOM/network doubles."
+  ],
+  "caption_polish": {
+    "file": "AI-Reels-Studio-v2.5-Same-Script-Natural.srt",
+    "checked": "Turn one clear idea / into a video. avoids an isolated one-word final cue; all original words preserved."
+  }
+}

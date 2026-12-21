@@ -1,0 +1,88 @@
+{
+  "id": "108b",
+  "number": 427,
+  "style": "Dark-field suspension",
+  "title": "Crown of the Last Drop",
+  "action": "An evaporating drop gathers glass needles along its edge and tips them into a crown of white light.",
+  "mechanism": "Return light to the objective only where a facet or the meniscus can redirect a ring of off-axis illumination. Refract submerged rods separately and expose their tips as the contact line retreats.",
+  "risk": "Thin needles can break into isolated flashes if the condenser acceptance is too narrow.",
+  "poster": 89,
+  "control": "STUDY_CONTROL=1 admits the direct beam to the objective and exposes the bright field.",
+  "transfer": "Expose stress cracks opening around a drill bit in clear resin.",
+  "sha256": "fcef5031c7bb0f656fb92ba350b330d7944a70fb64799bdc3acba786cd71542b",
+  "collection": "Science",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Awe",
+    "scale": "Microscopic",
+    "camera": "Push in",
+    "movement": "Assembly",
+    "light": "Transmitted",
+    "tags": [
+      "dark field",
+      "microscope",
+      "annular condenser",
+      "scattering",
+      "evaporation",
+      "droplet",
+      "needles",
+      "glass",
+      "crystals",
+      "refraction",
+      "crown"
+    ],
+    "signature": "Transparent edges kindle against black as the moving liquid tips each facet towards an annular condenser.",
+    "form": "Place 632 tapered glass rods on a shallow cap. Catch each foot at the retreating perimeter and rotate its long axis towards the normal.",
+    "surface": "Use five to seven long facets per rod. Refract the submerged image through a separate cap and depth-test protruding tips against it.",
+    "optics": "Reverse each reflected ray towards two condenser bands at direction cosines 0.54 and 0.34. Broaden the response on the rougher rod faces.",
+    "timing": "Contract the footprint from 3.84 to 1.37 units. Spread the final rotation over 0.51 units of travel to stagger neighbouring rods.",
+    "frame": 89,
+    "check": "Look for bright edges framing dark faces on the near rim. If every face turns white, narrow the angular response before reducing bloom.",
+    "bypass": "Direct beam admitted",
+    "source": "b.hpp Drop::ringCone, Drop::spicule and Drop::shoot"
+  },
+  "description": "A ring of bright glass needles surrounds a clear droplet on a reflective black surface.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Construct a fresh Stage per frame and keep the study’s own expose, develop and write sequence because some shots merge several depth or colour passes.",
+    "start": "b.hpp:101",
+    "keep": "Keep ringCone on the facets and cap, preserving base and before across the reset so protruding tips occlude the refraction.",
+    "change": "Redesign spicule inside Drop using rim and level for attachment, keeping the seed tied to the rod index as the cap shrinks."
+  },
+  "visual": {
+    "hue": 363.5,
+    "colour": "Neutral",
+    "brightness": 14.6,
+    "saturation": 7.0,
+    "palette": [
+      "#03070e",
+      "#252f3f",
+      "#4f5f73",
+      "#77899b",
+      "#a6b8c5"
+    ],
+    "motion": 3.417,
+    "place": [
+      0.4545,
+      0.5455
+    ],
+    "path": 484,
+    "near": [
+      "09a",
+      "36d",
+      "110a",
+      "74d",
+      "109d",
+      "141a",
+      "55c",
+      "77d",
+      "108d",
+      "72c"
+    ]
+  },
+  "variant": {
+    "sha256": "c49373beecb51a41a992b11709b06d133ebea61a4eb10cc62d13009f928b53b9",
+    "label": "Direct beam admitted"
+  },
+  "simple": false
+}

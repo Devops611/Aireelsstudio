@@ -1,0 +1,93 @@
+{
+  "id": "137a",
+  "number": 545,
+  "style": "Tidal land art",
+  "title": "Tidal land art",
+  "action": "A wave rolls through a fish built from limestone on the beach. The lower stones vanish and a skeleton stands in the shallows.",
+  "mechanism": "Two arrangements of the same local material share a footprint. A natural change in water level makes the second one legible.",
+  "risk": "Follow a low stone through the breaker. It should remain fixed to the sand and dim under water while its taller neighbour catches the sun.",
+  "poster": 77,
+  "transfer": "Redraw the spine and side pieces in installation and choose which ones should survive the wave.",
+  "sha256": "f2b606edcc65fdde84d2d99a2bd1be865d4ef9d8ad1141eb36db620d2cfb60ff",
+  "collection": "Sculpture",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Quiet",
+    "scale": "Landscape",
+    "camera": "Overhead",
+    "movement": "Reveal",
+    "light": "Daylight",
+    "tags": [
+      "land art",
+      "shoreline",
+      "beach",
+      "installation",
+      "limestone",
+      "pebbles",
+      "tide",
+      "wave",
+      "fish",
+      "skeleton",
+      "foam",
+      "sand"
+    ],
+    "signature": "Two arrangements of the same local material share a footprint. A natural change in water level makes the second one legible.",
+    "form": "Set long limestone slabs on edge around a spine of rounded stones. Half the slabs sit below the high water mark. A single dark pebble gives the fish its eye.",
+    "surface": "Leave pale veins and small chips in the limestone. Set the arrangement against russet sand with scattered dark shingle.",
+    "optics": "Intersect each sightline with the rising water and the stone beneath. Let foam gather against the exposed edges and carry broken sunlight through the gaps.",
+    "timing": "Start low enough to see the height of the stones. Rise as the wave overtakes them and hold the whole figure in view as the wash draws back.",
+    "frame": 77,
+    "check": "Follow a low stone through the breaker. It should remain fixed to the sand and dim under water while its taller neighbour catches the sun.",
+    "bypass": "Equal heights keep the first outline intact",
+    "source": "main.cpp Shore::installation, Shore::sea and Shore::tide"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Give the tide two distinct heights of stone to expose in the same design.",
+    "change": "Redraw the spine and side pieces in installation and choose which ones should survive the wave.",
+    "shared": "The dry beach and the submerged view share stone positions, light and depth.",
+    "start": "main.cpp:49",
+    "main": "main.cpp:171"
+  },
+  "buildSha256": "eb8557ac26a863b081781974a1f26ca13249bdec253048146110ed68573e27c3",
+  "description": "A wave rolls through a fish built from limestone on the beach. The lower stones vanish and a skeleton stands in the shallows.",
+  "visual": {
+    "hue": 178.24,
+    "colour": "Teal",
+    "brightness": 50.2,
+    "saturation": 21.9,
+    "palette": [
+      "#275f61",
+      "#50928b",
+      "#b0aa95",
+      "#bcd9d0",
+      "#a17651"
+    ],
+    "motion": 3.252,
+    "place": [
+      0.76,
+      0.4
+    ],
+    "path": 489,
+    "near": [
+      "126b",
+      "15d",
+      "92b",
+      "121a",
+      "137b",
+      "153d",
+      "40b",
+      "20b",
+      "07b",
+      "145b"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "land art",
+    "beach art",
+    "environmental sculpture",
+    "earthworks",
+    "tidal sculpture"
+  ]
+}

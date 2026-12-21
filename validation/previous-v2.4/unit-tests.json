@@ -1,0 +1,13 @@
+{
+  "release": "2.4.0",
+  "tests": 492,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "duration_seconds": 100.352,
+  "source_unchanged": true,
+  "source_files": 139,
+  "source_snapshot_sha256": "0abaa3667cce792df8af4857152f206b9d94023d75a3b240c93ebd53c28cf775",
+  "excluded_validation_runner": "scripts/check_postgres_v24.py (independent concurrent database rehearsal)",
+  "failure_test_ids": []
+}

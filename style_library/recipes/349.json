@@ -1,0 +1,122 @@
+{
+  "id": "45c",
+  "number": 349,
+  "style": "Vietnamese lacquer painting",
+  "title": "The Contrary Curl",
+  "action": "A loose spiral unwinds as two compressed curls spring back and fling their combs apart.",
+  "mechanism": "Carve broad lotus petals into cinnabar lacquer. Set broken eggshell and torn gold leaf beneath a varnish reflection that crosses every join.",
+  "risk": "Check that the teeth indent both locks and the loose spiral stays legible as the combs fly back.",
+  "poster": 85,
+  "control": "STUDY_CONTROL=1 substitutes flat paint for varnish, exposed eggshell and foil.",
+  "transfer": "Two folding shutters close to complete a lacquer painting of a river crossing.",
+  "sha256": "a684c90a4321d4750bed6e64ddd9420e9ac9b3fac715e7b77e8358fd0a649162",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Release",
+    "light": "Studio",
+    "tags": [
+      "Vietnamese lacquer",
+      "sơn mài",
+      "son mai",
+      "eggshell mosaic",
+      "gold leaf",
+      "lacquer finish",
+      "strip lights",
+      "polished varnish",
+      "studio reflections",
+      "cinnabar",
+      "combs",
+      "hair",
+      "chignon",
+      "varnish",
+      "lotus"
+    ],
+    "signature": "Pale fields of cracked eggshell emerge through red lacquer under a wet reflection that travels unbroken over the joins.",
+    "form": "Overlap ten pointed petals on a curved panel. Lift the carved silhouette by 0.019 units and raise the inner edges another 0.004.",
+    "surface": "Set ivory fragments in a warped 10.49 by 29.41 cell field. Fracture 47 percent again, then expose red lacquer along the sanded edges.",
+    "optics": "Bind the eggshell and torn foil to each panel in a 512 by 1280 map. Reflect two studio strips across the varnish above it.",
+    "timing": "Bend two locks around 13 tooth tips apiece. Hold full pressure for six frames, then fling the combs apart as a loose spiral uncoils.",
+    "frame": 75,
+    "check": "Check that the tines dent the locks and one wet highlight crosses many shell fragments. If they glitter separately, share the relief normal across joins.",
+    "bypass": "Flat opaque paint on the relief",
+    "source": "lacquer.hpp lotus, paste, Ground::sample and Dressing::curl"
+  },
+  "classic": {
+    "tradition": "Vietnamese lacquer painting",
+    "category": "World traditions",
+    "aliases": [
+      "Sơn mài",
+      "Son mai",
+      "Vietnamese lacquer art",
+      "Eggshell lacquer"
+    ],
+    "direction": "Bury fractured eggshell and precious leaf beneath a continuous polished surface. Let a single highlight cross many separate fragments."
+  },
+  "description": "Two red combs decorated with white lotus flowers flank a glossy curl of dark hair.",
+  "entry": {
+    "main": "run.cpp:6",
+    "shared": "Keep Stage from loom.hpp in frame units and preserve the order of shadow setup, develop and any layers pass before the lens effects.",
+    "start": "lacquer.hpp:350",
+    "keep": "Keep Ground::sample interpolating both pigment and thickness, and use the sign of the FOLD colour’s first component to select the painted side.",
+    "change": "Change Dressing::bearing to move both the comb and its lock, matching the tooth positions in comb and curl if you redesign the tool."
+  },
+  "visual": {
+    "hue": 20.33,
+    "colour": "Orange",
+    "brightness": 32.3,
+    "saturation": 27.3,
+    "palette": [
+      "#291210",
+      "#723b27",
+      "#c5a284",
+      "#c79851",
+      "#c14522"
+    ],
+    "motion": 16.458,
+    "place": [
+      0.1364,
+      0.5909
+    ],
+    "path": 16,
+    "near": [
+      "22d",
+      "34b",
+      "31a",
+      "35d",
+      "32c",
+      "116d",
+      "32a",
+      "136b",
+      "35c",
+      "23c"
+    ]
+  },
+  "variant": {
+    "sha256": "8d86ef38da6fa63837e92eb9fcb7b494ce63022931a38b98ee52c5e21006c410",
+    "label": "Flat opaque paint on the relief"
+  },
+  "other": {
+    "title": "A lacquered camera",
+    "note": "The aperture closes. Two studio lights slide across the inlaid koi without breaking at the joins.",
+    "file": "examples/45c.mp4",
+    "sha256": "7fffb3d1b0b7e8919244230cc9046b62d231d6668ab702b24058a8e172a651de",
+    "frames": 132,
+    "terms": [
+      "camera iris",
+      "camera aperture",
+      "black lacquer",
+      "lacquered camera",
+      "camera lens",
+      "inlaid koi"
+    ],
+    "tile": "examples/45c-102.webp",
+    "poster": 102,
+    "code": "examples/45c.zip",
+    "sourceSha256": "3c8b3a45ae472cce1b2acfc34885ab8433dfb5c7fef96805e112eae0acead7a8"
+  },
+  "simple": false
+}

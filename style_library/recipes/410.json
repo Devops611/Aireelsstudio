@@ -1,0 +1,97 @@
+{
+  "id": "32d",
+  "number": 410,
+  "style": "Symbolism",
+  "title": "The House Is Full",
+  "action": "A performer bows to an empty theatre whose gilded seats close their eyes as her mouth falls away from her painted smile.",
+  "mechanism": "Carry the red crescent from the cheeks to the carved seat backs. Echo it in the lids and the dying arc of footlights as the ivory face rises out of violet shadow.",
+  "risk": "The painted curve must follow the turning cheeks while remaining independent of the mouth.",
+  "poster": 105,
+  "control": "STUDY_CONTROL=1 makes the painted and carved smiles bend with the lips.",
+  "transfer": "A widow watches the moon wane in every mirror except the locket she wears.",
+  "sha256": "0cbf627f1cc707102ea1e11255b23a1b1e7759b5e60b57fb2ebff5df9fac6e8d",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Eerie",
+    "scale": "Intimate",
+    "camera": "Tilt",
+    "movement": "Reveal",
+    "light": "Chiaroscuro",
+    "tags": [
+      "Symbolist painting",
+      "theatre",
+      "gilding",
+      "mask",
+      "bow",
+      "crescent",
+      "veil",
+      "face paint",
+      "eyes",
+      "gold leaf"
+    ],
+    "signature": "A smile passes from the cheeks to the entire theatre and survives the expression that gave it meaning.",
+    "form": "Sample the curved cheek surface under a tapered crescent. Repeat its parabola at smaller scale on the carved faces in four receding rows.",
+    "surface": "Stipple gold on a plum ground with two scales of grain. Hold the red mark bright as the deeper gilding darkens.",
+    "optics": "Rise with the chin and tighten the lens from 0.931 to 1.037 image widths. Bleed light from the gilding into violet shadow.",
+    "timing": "Drop the real mouth 6.41 units over frames 69–107. Start each row of closing eyes 11 frames after the one in front.",
+    "frame": 105,
+    "check": "Look for a pale gap between the two mouths. The gilded faces must still smile as the nearest lids close and those farther back follow.",
+    "bypass": "All smiles follow the lips",
+    "source": "ovation.hpp House::emblem, House::mask and House::player"
+  },
+  "classic": {
+    "tradition": "Symbolism",
+    "category": "Painting",
+    "aliases": [
+      "Symbolist painting",
+      "Symbolist art",
+      "pictorial Symbolism"
+    ],
+    "direction": "Let a repeated shape inherit the meaning of a gesture. Hold on the shape after the gesture ends."
+  },
+  "description": "A painted red smile curves above a performer's downturned mouth, with rows of golden faces behind her.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Pass frame numbers to Stage and link the selected lettered .cpp with main.cpp after removing the other switch cases.",
+    "start": "ovation.hpp:213",
+    "keep": "Keep House::emblem on both surfaces and shade its edging as GILT in House::tempera to carry the same raised contour from face to mask.",
+    "change": "Change the performance in House::player and the row delays in House::mask separately, since only the control version lets the masks follow grief."
+  },
+  "visual": {
+    "hue": 25.39,
+    "colour": "Orange",
+    "brightness": 25.5,
+    "saturation": 14.1,
+    "palette": [
+      "#231c30",
+      "#453435",
+      "#b69e9b",
+      "#75533d",
+      "#bd834e"
+    ],
+    "motion": 3.817,
+    "place": [
+      0.4545,
+      0.8636
+    ],
+    "path": 422,
+    "near": [
+      "20a",
+      "138b",
+      "30b",
+      "34a",
+      "18d",
+      "110a",
+      "24d",
+      "32b",
+      "34b",
+      "32a"
+    ]
+  },
+  "variant": {
+    "sha256": "ad55c01288ef0c4eded32863dcc81a5c772f3a1ade733d159d172eb3ad7e59cc",
+    "label": "All smiles follow the lips"
+  },
+  "simple": false
+}

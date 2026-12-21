@@ -1,0 +1,87 @@
+{
+  "id": "104d",
+  "number": 329,
+  "style": "Dissection by shadow",
+  "title": "The Architect’s Bath",
+  "action": "A tiled pavilion rises and three roofs change places, dividing a courtyard pool into two square wells.",
+  "mechanism": "Translate four congruent right triangles between two exact tilings. Extend the pavilion walls to a dark cistern so the exposed area reads as a deep shaft of shade.",
+  "risk": "Check the airborne block clears the finials. The shadows should resolve into two squares when the view rises again.",
+  "poster": 81,
+  "control": "STUDY_CONTROL=1 brings the floor to grade and removes the arcade walls below the roofs.",
+  "transfer": "Reassemble offset skylights to divide one shaft of sunlight across two museum galleries.",
+  "sha256": "15243ff701c260ba8107d734ae68ffac5034477bd93400ad7159de93753b0617",
+  "collection": "Science",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Elegant",
+    "scale": "Street",
+    "camera": "Overhead",
+    "movement": "Transformation",
+    "light": "Daylight",
+    "tags": [
+      "dissection",
+      "Pythagoras",
+      "geometry",
+      "negative space",
+      "roof tiles",
+      "Mediterranean",
+      "courtyard",
+      "fountains",
+      "cistern",
+      "shadow"
+    ],
+    "signature": "The dark space between solid tiled roofs changes from one tilted square to two smaller squares of the same combined area.",
+    "form": "Use four right triangles with legs 2.381 and 3.939 in a 6.32 square. The open area at either end is 21.184882 square units.",
+    "surface": "Trim barrel tile rows to the hypotenuse and keep their orientation fixed to each pavilion. Sink arcaded walls 1.429 units below grade.",
+    "optics": "Rake sunlight across the terracotta, shade the exposed pool with blue depth falloff and rise towards plan view for the final comparison.",
+    "timing": "Raise the crossing pavilion 2.105 units before sending it above the sliding pair. Lower it once the destination clears at frame 98.",
+    "frame": 81,
+    "check": "The moving pavilion should reveal its arcade and cast a shadow into the pool. Check that its underside clears every neighbouring finial.",
+    "bypass": "Paving brought up to grade",
+    "source": "court.hpp myrtle::roof, grounds and court"
+  },
+  "description": "From above, triangular red roofs cover part of a courtyard pool between two rows of fountains.",
+  "entry": {
+    "main": "film.cpp:30",
+    "shared": "Preserve the study’s method assignment on Stage and guard the call to shutter after resolve if you remove the tower header.",
+    "start": "court.hpp:216",
+    "keep": "Build each roof along positive X and Z so the quarter turns in court place its right angle at the matching corner in points.",
+    "change": "Change the paths in court and adjust lift before the crossing, allowing clearance for the full depth of roof below its origin."
+  },
+  "visual": {
+    "hue": 29.6,
+    "colour": "Orange",
+    "brightness": 43.2,
+    "saturation": 29.7,
+    "palette": [
+      "#cf9e61",
+      "#2d3a3b",
+      "#397560",
+      "#877b5b",
+      "#983a17"
+    ],
+    "motion": 6.373,
+    "place": [
+      0.0455,
+      0.3636
+    ],
+    "path": 67,
+    "near": [
+      "100c",
+      "45a",
+      "49c",
+      "44b",
+      "45d",
+      "124c",
+      "124b",
+      "107a",
+      "44a",
+      "14b"
+    ]
+  },
+  "variant": {
+    "sha256": "7a2922eb49638abb162e5df4a9d4f509dde65fdea8d0850693f0c504441287e7",
+    "label": "Paving brought up to grade"
+  },
+  "simple": false
+}

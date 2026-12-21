@@ -1,0 +1,85 @@
+{
+  "id": "54a",
+  "number": 166,
+  "style": "Corner shop hemisphere",
+  "title": "A Very Steady Hand",
+  "action": "A grocer stacks the last tin and catches a toppling tower of toilet rolls with his free hand in the shop mirror.",
+  "mechanism": "Solve the normal that bisects the viewer and each point of both aisles on a spherical cap. Project the contact into its oval frame before applying abrasion to the silver.",
+  "risk": "The curved view compresses depth. Keep the wrist behind the lid during the stack and let the opposite arm yield as the roll slips.",
+  "poster": 66,
+  "control": "STUDY_CONTROL=1 substitutes the plane tangent at the cap’s pole.",
+  "transfer": "Watch a curving runway through the chrome visor of a landing pilot.",
+  "sha256": "08905935ce9fc3fe6ce2a285c4469c2da32e510ce478e87388cdc68f40082571",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Playful",
+    "scale": "Room",
+    "camera": "Push in",
+    "movement": "Balance",
+    "light": "Reflected",
+    "tags": [
+      "security mirror",
+      "convex",
+      "spherical reflection",
+      "shop",
+      "grocer",
+      "tins",
+      "toilet rolls",
+      "slapstick"
+    ],
+    "signature": "A whole shop bends into one oval so a gesture at the far edge can save the day.",
+    "form": "Subdivide the counter before projection. Wrap finger pads round a 6.2 cm radius and clear the wrist behind the stack before lowering the elbow.",
+    "surface": "Keep missing silver near the rim in mirror coordinates. The reflected goods should slide under the marks as they move.",
+    "optics": "Use a 106 cm sphere with the eye 162 cm from its centre. Relax the surface normal towards the angle bisector six times per vertex.",
+    "timing": "Stagger the rows from frames 20, 28 and 33. Release the tin on frame 51 and yield to the slipping roll through frame 70.",
+    "frame": 66,
+    "check": "Both hands should separate clearly from the new tin as the catch lands. Check the arm meshes against every lid before reflection.",
+    "bypass": "Plane tangent to the mirror",
+    "source": "market.hpp Cap, Carry::grip and Beat"
+  },
+  "description": "An oval shop mirror reflects a grocer reaching between stacked tins and a leaning tower of toilet rolls.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Include atelier.hpp then player.hpp before the scenes and retain the local Stage::imagePoint hook for the projection in Cap.",
+    "start": "market.hpp:261",
+    "keep": "Keep Cap on reflected.imagePoint so each vertex solves for its own reflection point before the separate mount pass.",
+    "change": "Replace store and its Beat cues, subdividing long straight edges with grid so they can bend under the spherical projection."
+  },
+  "visual": {
+    "hue": 30.06,
+    "colour": "Orange",
+    "brightness": 39.2,
+    "saturation": 22.6,
+    "palette": [
+      "#5f483e",
+      "#bb8c4e",
+      "#21433c",
+      "#979280",
+      "#9f3528"
+    ],
+    "motion": 2.152,
+    "place": [
+      0.3636,
+      0.5
+    ],
+    "path": 299,
+    "near": [
+      "54c",
+      "54b",
+      "19c",
+      "51a",
+      "119b",
+      "119a",
+      "49d",
+      "127a",
+      "64a",
+      "87a"
+    ]
+  },
+  "variant": {
+    "sha256": "752b3e8a775377f91629dd4c7131643baf5821490034143fe43ae1c9122b60e3",
+    "label": "Plane tangent to the mirror"
+  },
+  "simple": false
+}

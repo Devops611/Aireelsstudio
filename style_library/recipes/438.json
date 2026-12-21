@@ -1,0 +1,87 @@
+{
+  "id": "33d",
+  "number": 438,
+  "style": "Expanding penumbra wash",
+  "title": "The Giant of Bell Street",
+  "action": "A string puppet cups a glowing lamp and the shadow of its hand spreads over the roofs behind it.",
+  "mechanism": "Project the puppet from a disc inside the globe onto a folded town. Map partial visibility to five indigo washes with a darker line where each dries.",
+  "risk": "Keep a strip of unshadowed sky between fingertips and head as the hand settles.",
+  "poster": 124,
+  "control": "STUDY_CONTROL=1 collapses the disc into a point and prints one hard silhouette.",
+  "transfer": "Let a paper moth eclipse the lanterns of a floating market.",
+  "sha256": "266591ef17196e29f95ff36862a80433ad4edffa61c5790100125c4cdae4f62f",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Dreamlike",
+    "scale": "Room",
+    "camera": "Push in",
+    "movement": "Growth",
+    "light": "Emissive",
+    "tags": [
+      "penumbra",
+      "watercolour",
+      "wash",
+      "marionette",
+      "puppet",
+      "shadow play",
+      "village",
+      "oil lamp",
+      "pigment",
+      "wood"
+    ],
+    "signature": "Each finger grows a series of widening indigo tidelines as the palm nears the globe.",
+    "form": "Fold the sky into bays 1.46 m wide. Keep the head to one side of the lamp axis and reach across it.",
+    "surface": "Use five occlusion thresholds from 0.091 to 0.89. Set a darker drying line 0.018 inside each one.",
+    "optics": "Sample 21 projection centres over a 10.3 mm luminous disc. Average visibility across the folds before thresholding.",
+    "timing": "Start lifting at 37% of the shot. End with the wrist 207 mm behind the source and the fingers still shifting.",
+    "frame": 124,
+    "check": "Look for four separate fingertips between the towers and clear sky to the right. Shift the walking line sideways if the head merges.",
+    "bypass": "Point source and one hard shadow",
+    "source": "theatre.hpp Wash, marionette and run"
+  },
+  "description": "A puppet leans over a glowing globe as the shadow of a huge hand stretches across the rooftops.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep atelier.hpp with its local Stage because startTri and endTri restrict shadow casters independently of what the camera sees.",
+    "start": "theatre.hpp:211",
+    "keep": "Keep the first camera raster before Wash and use Wash::read to turn fractional lamp coverage into successive pigment rings.",
+    "change": "Replace marionette before the end marker and build receivers before bg because Wash separates casters from scenery by triangle order."
+  },
+  "visual": {
+    "hue": 30.69,
+    "colour": "Orange",
+    "brightness": 43.9,
+    "saturation": 18.5,
+    "palette": [
+      "#362e3c",
+      "#e4ca91",
+      "#a6a78b",
+      "#647d79",
+      "#90523c"
+    ],
+    "motion": 2.71,
+    "place": [
+      0.1818,
+      0.0909
+    ],
+    "path": 46,
+    "near": [
+      "22d",
+      "35d",
+      "24a",
+      "50a",
+      "35b",
+      "23c",
+      "32c",
+      "12d",
+      "30a",
+      "05d"
+    ]
+  },
+  "variant": {
+    "sha256": "f83b00ff48fd89bf39f001604610adc7f3b6f028d5d816dcdbe97da4b40c6a26",
+    "label": "Point source and one hard shadow"
+  },
+  "simple": false
+}

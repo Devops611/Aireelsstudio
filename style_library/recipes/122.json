@@ -1,0 +1,98 @@
+{
+  "id": "112b",
+  "number": 122,
+  "style": "Mixed frame rate action",
+  "title": "Express Delivery",
+  "action": "A sprinting courier ducks under a giant pedal in a snow tunnel, then looks back at the wheel she passed.",
+  "mechanism": "Hold the giant on threes and the courier on twos while the wheels, cranks and lens run on singles. Release both holds at the duck and solve the limbs to the moving contact points.",
+  "risk": "Watch the satchel clear the pedal at the bottom of the downstroke. The scarf should carry the change of tempo.",
+  "poster": 79,
+  "control": "STUDY_CONTROL=1 samples every motion on singles throughout the chase.",
+  "transfer": "A freediver passes through the opening jaws of a mechanical whale.",
+  "sha256": "650ad533c4cd2836c8b5c7e9a7337243c3b4c8895312f67b00c018352edea3c4",
+  "collection": "Animation",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Kinetic",
+    "scale": "Street",
+    "camera": "Follow",
+    "movement": "Pursuit",
+    "light": "Daylight",
+    "tags": [
+      "mixed frame rates",
+      "animation on twos",
+      "stepped animation",
+      "variable exposure animation",
+      "courier",
+      "cycling",
+      "bicycle",
+      "pedal",
+      "tunnel",
+      "speed"
+    ],
+    "signature": "Held shoulders break against smooth running gear until both bodies spring into full motion at the tightest clearance.",
+    "form": "Give rigid drive parts their own clock. Anchor hands and shoes first and solve knees and elbows from the held shoulder and hip poses.",
+    "surface": "Tie a striped streamer to each held shoulder. Wrap the smaller rider’s bars in turquoise and set a yellow reflector on the turning rim.",
+    "optics": "Track on every exposure, tightening from 19.1 metres to 4.01 under the pedal. Integrate a sprint after frame 89 to pull the hub clear of the glance.",
+    "timing": "Sample the giant every three frames and courier every two except on frames 63 to 94. Drop the near shoulder over ten frames at 108 before holding the look back.",
+    "frame": 119,
+    "check": "On frames 118 and 119 the yellow helmet and scarf hold against the turning wheel. In the bypass the chin and scarf keep moving. Compare the giant’s longer hold at 9 to 11.",
+    "bypass": "All motion on singles",
+    "source": "b.hpp road::Ride constructor and road::Ride::rider, bScene for the tracking lens"
+  },
+  "classic": {
+    "tradition": "Mixed frame rate action",
+    "category": "Animation",
+    "aliases": [
+      "mixed frame rates",
+      "animation on twos",
+      "stepped animation",
+      "variable exposure animation"
+    ],
+    "direction": "Establish two simultaneous rhythms in the same frame. Keep one action smooth while the other holds, then synchronise them at a decisive instant."
+  },
+  "description": "A courier in a yellow helmet crouches over an orange bicycle beneath the pedal of a much larger bike.",
+  "entry": {
+    "main": "main.cpp:20",
+    "shared": "Keep the Stage scene, shading and finish calls together when trimming main.cpp and light.hpp because resolve runs before the study’s final image treatment.",
+    "start": "b.hpp:297",
+    "keep": "Keep Ride sampling the upper body at pose while the wheel phase and crank angle advance every frame.",
+    "change": "Change rider and the contact points in arm and leg together, preserving the moving pedal targets even while the shoulders hold."
+  },
+  "visual": {
+    "hue": 190.75,
+    "colour": "Teal",
+    "brightness": 50.9,
+    "saturation": 13.8,
+    "palette": [
+      "#292f41",
+      "#a2b4b8",
+      "#e9efe6",
+      "#ae662f",
+      "#64bab7"
+    ],
+    "motion": 21.067,
+    "place": [
+      0.9545,
+      0.0
+    ],
+    "path": 105,
+    "near": [
+      "60c",
+      "120a",
+      "154c",
+      "106d",
+      "50b",
+      "153d",
+      "116b",
+      "144c",
+      "15b",
+      "11a"
+    ]
+  },
+  "variant": {
+    "sha256": "76a43afb37efc584a987a64c3bd0f645423cc6f71b492606566383e841089e0d",
+    "label": "All motion on singles"
+  },
+  "simple": false
+}

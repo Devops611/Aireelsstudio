@@ -1,0 +1,98 @@
+{
+  "id": "69a",
+  "number": 169,
+  "style": "Art Nouveau",
+  "title": "Under the Iris",
+  "action": "A gust turns a commuter’s umbrella inside out and the station rail unfurls a glass shelter that pours the rain past her boots.",
+  "mechanism": "Branch a tapering iron rail into a reverse curve. Spread eight petals of opaline glazing from its moving spine and pinch the runoff through one curled lip.",
+  "risk": "Check the gust against the umbrella ribs, the glass as the ribs diverge and the stream where it reaches the paving.",
+  "poster": 111,
+  "control": "STUDY_CONTROL=1 extends a straight post and a rectangular glazed canopy from the same base.",
+  "transfer": "A steam ferry grows a curving, translucent gangway to receive a bicycle.",
+  "sha256": "da74701e3db3e5089fdc85a1e568ca1c43038c51f8b51d8160ce1ba3feaa24aa",
+  "collection": "Design",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Dreamlike",
+    "scale": "Street",
+    "camera": "Orbit",
+    "movement": "Unfold",
+    "light": "Night",
+    "tags": [
+      "Art Nouveau",
+      "Jugendstil",
+      "whiplash curve",
+      "sinuous ironwork",
+      "opal glass",
+      "rain",
+      "umbrella",
+      "underground station",
+      "wet pavement",
+      "botanical"
+    ],
+    "signature": "An iron whiplash rolls back on itself and opens a shell of luminous glass over the passenger.",
+    "form": "Join two cubic curves at a raised crown. Share the growing spine between eight glazed bays, tapered ribs and the scroll at their base.",
+    "surface": "Bow each coloured pane by 43 mm between ribs and model a second pointed petal inside the leadwork. Mottle the transmitted colour at two scales.",
+    "optics": "Render a second camera reflected in the paving before adding the ground. Blur that view by one sample and displace it with ripples.",
+    "timing": "Invert the umbrella by frame 26. Start raising the iron on 25 and delay the glass fan by 14 frames so the stem leads.",
+    "frame": 111,
+    "check": "Trace the rail from its foot through the reverse bend and the pointed panes. If the roof reads separately, eliminate any gap at the branching point.",
+    "bypass": "Straight post and flat glazing",
+    "source": "iris.hpp Study::pane and Study::canopy, mirror.hpp Mirror::silver"
+  },
+  "classic": {
+    "tradition": "Art Nouveau",
+    "category": "Design",
+    "aliases": [
+      "Jugendstil",
+      "Style 1900",
+      "Stile Liberty",
+      "Modernisme"
+    ],
+    "direction": "Draw a long botanical curve through the structure and its decoration. Let the gesture travel through the material as the object opens."
+  },
+  "description": "A woman in an orange raincoat holds an upturned umbrella as water pours from a curved glass shelter.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Retain each print method because Mirror scenes call silver before adding the receiving surface and Lounge::Room uses Atelier directly.",
+    "start": "iris.hpp:221",
+    "keep": "Use pane for the glass, ribs and leadwork and call silver before adding the pavement so the reflected view stays clear.",
+    "change": "Reshape the two curves in pane and retime grow and open in Study, keeping the new passenger after tris.clear in print so it survives the distant pass."
+  },
+  "visual": {
+    "hue": 200.37,
+    "colour": "Blue",
+    "brightness": 26.8,
+    "saturation": 16.3,
+    "palette": [
+      "#233542",
+      "#436e60",
+      "#6f5042",
+      "#c65129",
+      "#c4b25d"
+    ],
+    "motion": 2.97,
+    "place": [
+      0.8636,
+      0.7273
+    ],
+    "path": 473,
+    "near": [
+      "126c",
+      "69b",
+      "72c",
+      "150d",
+      "75a",
+      "75c",
+      "123b",
+      "111c",
+      "75d",
+      "74d"
+    ]
+  },
+  "variant": {
+    "sha256": "9d5292668beda1dc0dcebf63671341898d2e44ecd35b84c532c431bf206f92ec",
+    "label": "Straight post and flat glazing"
+  },
+  "simple": false
+}

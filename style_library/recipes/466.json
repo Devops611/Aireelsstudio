@@ -1,0 +1,97 @@
+{
+  "id": "34d",
+  "number": 466,
+  "style": "Precisionism",
+  "title": "A Bushel of Sun",
+  "action": "A hydraulic platform tips a red truck between the silos, lifting the tailgate to pour grain through a blue shadow.",
+  "mechanism": "Extend the angles of gantry and hopper through the silo gradients. Stagger the falling grain across the width of the gate and carry the same blue cut through the loose kernels.",
+  "risk": "If the diagonal breaks at the grain edge, the air and silos stop reading as a single painted space.",
+  "poster": 89,
+  "control": "STUDY_CONTROL=1 uses local lighting and the actual projected shadows of the machinery.",
+  "transfer": "Watch a tug enter the slanting shade of a shipyard crane.",
+  "sha256": "fd541926ca2ac5e21c056d4bacb694113169936fae619a483318c2abf14144d2",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Elegant",
+    "scale": "Monumental",
+    "camera": "Track",
+    "movement": "Flow",
+    "light": "Daylight",
+    "tags": [
+      "American Precisionism",
+      "Cubo-Realism",
+      "grain elevator",
+      "silos",
+      "hydraulics",
+      "truck",
+      "industrial painting",
+      "geometry",
+      "gantry",
+      "grain"
+    ],
+    "signature": "One blade of blue shade crosses the curved silo walls and the moving curtain of grain.",
+    "form": "Group truck and lift around one pivot. Build the cylinders with 84 radial divisions and stagger 55 granular streams across the gate.",
+    "surface": "Lay a clean ivory gradient on the cylinder. Extend two architectural cuts through that gradient with opposing slopes of 0.619 and 0.558.",
+    "optics": "Climb 2.16 units with the rams while widening the lens. Preserve the long diagonals through the projected air.",
+    "timing": "Tip through 0.488 radians. Start loose kernels at 44.7%, let the centre outrun the edges and rebound in short parabolas above the heap.",
+    "frame": 89,
+    "check": "The blue cut should cross both the dense flow and the loose leading grains. If the front looks squared, increase the delay at both shoulders.",
+    "bypass": "Local shading and cast shadows",
+    "source": "elevator.hpp truck, fall and run"
+  },
+  "classic": {
+    "tradition": "Precisionism",
+    "category": "Painting",
+    "aliases": [
+      "American Precisionism",
+      "Precisionist painting",
+      "Cubo-Realism"
+    ],
+    "direction": "Simplify a working landscape into exact interlocking masses. Move a crisp boundary of light across them to disclose the underlying geometry."
+  },
+  "description": "Golden grain pours from a red lorry on a tilted platform between tall white silos.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use atelier.hpp with the local Stage and drive each run function with normalised time, converting frame cues such as impacts by dividing by 143.",
+    "start": "elevator.hpp:205",
+    "keep": "Keep the world-space top and low cuts in elevator::run aligned with the set so one shadow crosses the structures and falling grain.",
+    "change": "Replace truck in its rotating frame and update the lip offset in fall, which reconstructs that outlet in world coordinates from the same pivot and gate."
+  },
+  "visual": {
+    "hue": 204.21,
+    "colour": "Blue",
+    "brightness": 52.0,
+    "saturation": 24.2,
+    "palette": [
+      "#5e869c",
+      "#e0d5c2",
+      "#274361",
+      "#e04228",
+      "#b36c4a"
+    ],
+    "motion": 1.684,
+    "place": [
+      0.7727,
+      0.2273
+    ],
+    "path": 121,
+    "near": [
+      "149a",
+      "27b",
+      "24a",
+      "07b",
+      "34c",
+      "35d",
+      "35b",
+      "33d",
+      "23a",
+      "27a"
+    ]
+  },
+  "variant": {
+    "sha256": "cf7cd988b0c4cdb3d139dbd4b304b02f88927f859ffee11194efa6ae15eb20a2",
+    "label": "Local shading and cast shadows"
+  },
+  "simple": true
+}

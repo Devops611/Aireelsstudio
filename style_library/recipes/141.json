@@ -1,0 +1,88 @@
+{
+  "id": "68a",
+  "number": 141,
+  "style": "Flexographic air pillows",
+  "title": "Open Wide",
+  "action": "A pair of rollers squeezes a grinning snack packet until its printed teeth split and it sticks out a corrugated crisp.",
+  "mechanism": "Lay the ink on the unrolled film before sealing and swelling the sleeve. Separate both panels along the same curved cut and pull the crimped cheek highlights toward the rollers.",
+  "risk": "A tight lip falloff folds the film over itself and makes the nose disappear. Widen the deformation before enlarging the opening.",
+  "poster": 112,
+  "control": "STUDY_CONTROL=1 moves the face to a rigid label with a fixed aperture on the same inflating wrapper.",
+  "transfer": "A grinning ceremonial kite inflates and opens its beak to release a fabric dragon.",
+  "sha256": "e56086e8a3dc8b34e2f2d9615cf5de991f557d952f125194a20f8aed27fa85b7",
+  "collection": "Design",
+  "recipe": {
+    "family": "Print",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Rupture",
+    "light": "Studio",
+    "tags": [
+      "packet",
+      "snack",
+      "flexography",
+      "printed foil",
+      "crisp",
+      "packaging",
+      "inflation",
+      "teeth",
+      "smile",
+      "rollers",
+      "food"
+    ],
+    "signature": "A halftone grin becomes a working seam, pulling the printed teeth apart as pressure builds.",
+    "form": "Wrap a four-unit web around a pillow. As the rollers narrow the half width by 0.301, add 0.531 to the unvented depth.",
+    "surface": "Paint eyes, cheeks, stripes and teeth in web coordinates. Pin the seam to the same quadratic as the smile and apply wrinkles afterwards.",
+    "optics": "Use paired strip lights in the reflected direction to expose small crimps. Swing the lens across the nose to reveal the crisp’s length.",
+    "timing": "Split the smile from frames 65 to 80. Spread the cheek displacement over 0.222 of the web height so the film can stretch.",
+    "frame": 112,
+    "check": "Both rows of teeth should trace the opening and the ridges should cast separate shadows. Widen the falloff if the printed face doubles back.",
+    "bypass": "Rigid face label",
+    "source": "crinkle.hpp state, flexo, crinkle and chip"
+  },
+  "description": "A yellow face on a striped packet pokes out a ridged crisp between two rows of rollers.",
+  "entry": {
+    "main": "main.cpp:23",
+    "shared": "Load kit.hpp first for Local transforms and keep the same id in Stage::run and Stage::material when extracting one scene.",
+    "start": "crinkle.hpp:129",
+    "keep": "Pass the original web coordinates from bag to flexo and use smile for both sides of the crinkle mesh so the print opens on its own seam.",
+    "change": "Draw the replacement motif in flexo and retime split in state, matching gap to the width of the opening and its dark lining."
+  },
+  "visual": {
+    "hue": 165.6,
+    "colour": "Teal",
+    "brightness": 49.4,
+    "saturation": 33.8,
+    "palette": [
+      "#2a7363",
+      "#63ceae",
+      "#24312e",
+      "#e3c239",
+      "#bc8c6b"
+    ],
+    "motion": 5.633,
+    "place": [
+      0.8182,
+      0.1818
+    ],
+    "path": 178,
+    "near": [
+      "78a",
+      "68b",
+      "68c",
+      "38b",
+      "40b",
+      "26c",
+      "79d",
+      "52d",
+      "149b",
+      "104a"
+    ]
+  },
+  "variant": {
+    "sha256": "2e29b7c3e34115b526d6bae3bbfac3f22532da726dbacf4b849ac64bcb695396",
+    "label": "Rigid face label"
+  },
+  "simple": false
+}

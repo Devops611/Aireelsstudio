@@ -1,0 +1,87 @@
+{
+  "id": "66d",
+  "number": 106,
+  "style": "Couture in negative space",
+  "title": "Between the Milliners",
+  "action": "Two porcelain profiles cut a black evening dress out of darkness and its wearer steps through the gap, swinging a scarlet train.",
+  "mechanism": "Blend the jaw and nose profile into a smooth cheek ellipsoid. Align the pinch with the belt and wash only the neckline, flutes and hem in crimson before the wearer crosses the beam.",
+  "risk": "An early facial highlight gives away the wearer before the audience can see the empty dress.",
+  "poster": 54,
+  "control": "STUDY_CONTROL=1 exchanges the sharp dressmaking profiles for convex hat stands under the same lighting cues.",
+  "transfer": "Two mountain faces trace a violin before a player carries it into the light.",
+  "sha256": "9898ce84ee94112fc8f109b7b065b6a086678053cedcb0c7b08244a16420d9cc",
+  "collection": "Design",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Elegant",
+    "scale": "Room",
+    "camera": "Push in",
+    "movement": "Reveal",
+    "light": "Chiaroscuro",
+    "tags": [
+      "negative space",
+      "figure and ground",
+      "Rubin vase",
+      "faces",
+      "silhouette",
+      "fashion",
+      "dress",
+      "porcelain",
+      "hat",
+      "millinery"
+    ],
+    "signature": "Two faces cut the waist and flare of an empty gown as a line of crimson light picks out its seams.",
+    "form": "Shape the nose with a 0.184 unit projection. Blend the profile into broad cheeks with a 0.371 unit falloff narrowing to 0.208 at the bridge.",
+    "surface": "Use a red cord of radius 0.025 along the sweetheart neckline. Give the hem its own red return over the final 5.6 percent of each flute.",
+    "optics": "Set the central view 15.2 units back. Rake the outer flutes with red light while keeping skin at the backdrop value.",
+    "timing": "Turn the profiles into register by frame 44 and light the dress by 50. Hold the face back until frame 74.",
+    "frame": 54,
+    "check": "Both noses must touch the belt visually, with the red neckline and hem enclosing a readable dress. Lower the belt if the pinched waist appears twice.",
+    "bypass": "Convex mannequin profiles",
+    "source": "maison.hpp porcelain, stand, couturier and surface"
+  },
+  "description": "Two white porcelain faces in flowered hats frame the shape of a black dress edged in red.",
+  "entry": {
+    "main": "main.cpp:23",
+    "shared": "Include kit.hpp and pair set in Stage::run with surface in Stage::material under the same id in main.cpp.",
+    "start": "maison.hpp:75",
+    "keep": "Keep stand mounting both profiles with opposite turns about centre so the inner edges of porcelain frame the shared outline.",
+    "change": "Reshape outline in porcelain and restage couturier in set, keeping the new subject within the opening until the stands turn away."
+  },
+  "visual": {
+    "hue": 28.85,
+    "colour": "Orange",
+    "brightness": 43.2,
+    "saturation": 18.5,
+    "palette": [
+      "#af9a85",
+      "#1a0e15",
+      "#ebd6b8",
+      "#775332",
+      "#b71f23"
+    ],
+    "motion": 2.632,
+    "place": [
+      0.4091,
+      0.3636
+    ],
+    "path": 83,
+    "near": [
+      "70d",
+      "131b",
+      "149d",
+      "67d",
+      "134b",
+      "78b",
+      "66c",
+      "60d",
+      "65c",
+      "150b"
+    ]
+  },
+  "variant": {
+    "sha256": "1c1a549c755191439d1337b3942d925a23bdb4b27b8bcd65fc61ae99e05a3211",
+    "label": "Convex mannequin profiles"
+  },
+  "simple": true
+}

@@ -1,0 +1,87 @@
+{
+  "id": "117b",
+  "number": 262,
+  "style": "Harmonic brickwork",
+  "title": "The Quiet Flue",
+  "action": "A brass comb plays the skyline until a smoking chimney pot somersaults onto the one still stack.",
+  "mechanism": "Integrate a damped combination of bending modes up a fixed chain of 31 courses. Rotate each row of bricks intact and expose the dark flue as neighbouring rows diverge.",
+  "risk": "Check the retracting final tooth near the chimney pot and the change of direction on landing.",
+  "poster": 55,
+  "control": "STUDY_CONTROL=1 keeps each stack straight and rocks it about its base.",
+  "transfer": "Stepped aqueduct piers sing under the wheels of a passing carriage.",
+  "sha256": "fd7da023bb1e68dead9453d3c63a8b0c177cfd82d8ee99c84558fd51605060b2",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Playful",
+    "scale": "Street",
+    "camera": "Follow",
+    "movement": "Release",
+    "light": "Sunset",
+    "tags": [
+      "chimney",
+      "bricks",
+      "masonry",
+      "standing waves",
+      "organ pipes",
+      "soot",
+      "smoke",
+      "brass",
+      "roofs",
+      "industrial"
+    ],
+    "signature": "Tapering brick chimneys curl into different notes while their mortar gaps fan open.",
+    "form": "Integrate tangent direction in 31 fixed steps from the footing. Place staggered courses in those frames around an inset dark core.",
+    "surface": "Keep brick faces rigid. Reduce their visible height by up to 31 percent where adjoining tangents turn sharply, exposing wedges of soot.",
+    "optics": "Place a low sun just behind the music box. Preserve contrast through the depth of the row before adding coloured haze.",
+    "timing": "Release successive towers 13 frames apart. Add higher modes at 1.66 and 2.21 times the fundamental and decay them together.",
+    "frame": 55,
+    "check": "At frame 55 the first three flues should bend both ways. If each leans in one direction, increase the second mode near mid-height.",
+    "bypass": "Rigid stacks pivot at the roof",
+    "source": "foundry.h Stack, courses and comb"
+  },
+  "description": "Red brick chimneys bend beneath a brass mechanism against a sunlit skyline of rooftops and a clock tower.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Build geometry on Loom and keep the Print pass order in each render function, since the study returns a finished Frame for the caller to output.",
+    "start": "foundry.h:294",
+    "keep": "Retain the fixed step lengths in Stack and let courses compare the axes of adjacent tiers to open the mortar gaps.",
+    "change": "Rework comb and pluck together, remembering that Stack sets the drive to zero for tower index five."
+  },
+  "visual": {
+    "hue": 39.25,
+    "colour": "Gold",
+    "brightness": 51.7,
+    "saturation": 28.9,
+    "palette": [
+      "#6f4528",
+      "#46564b",
+      "#e9d778",
+      "#be8346",
+      "#bbcfb5"
+    ],
+    "motion": 9.728,
+    "place": [
+      0.0909,
+      0.1818
+    ],
+    "path": 76,
+    "near": [
+      "124c",
+      "124b",
+      "44b",
+      "44a",
+      "76d",
+      "122a",
+      "45a",
+      "70d",
+      "75c",
+      "120a"
+    ]
+  },
+  "variant": {
+    "sha256": "9cc0c873df7e4780e047d58c3dcb387a006ffb09468a7b50015b3174c89d6b96",
+    "label": "Rigid stacks pivot at the roof"
+  },
+  "simple": false
+}

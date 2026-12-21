@@ -1,0 +1,86 @@
+{
+  "id": "37d",
+  "number": 132,
+  "style": "Laddered silk stockings",
+  "title": "The Escape Artist",
+  "action": "An ermine dashes away with a red loop in its teeth and a ladder races up a circus stocking.",
+  "mechanism": "Interlock shiny loops on a moving tapered leg. Pull a band of stitches into thin rungs, letting the adjacent columns recoil as the striped lining appears.",
+  "risk": "Check for popping or reversed tension where the new rung meets the loops on its sides.",
+  "poster": 32,
+  "control": "STUDY_CONTROL=1 leaves the same opening and lining but removes the released yarn.",
+  "transfer": "A climbing vine unpicks a hammock under a sleeping traveller.",
+  "sha256": "f442e18cc061e68eda38d7a396ea0598d749891e937cee10cc73452ac3757482",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Textile",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Tilt",
+    "movement": "Release",
+    "light": "Studio",
+    "tags": [
+      "knitting",
+      "ladder",
+      "stocking",
+      "silk",
+      "unravelling",
+      "yarn",
+      "ermine",
+      "circus",
+      "striped lining"
+    ],
+    "signature": "The knit opens one row at a time, leaving wavering threads stretched across a striped lining.",
+    "form": "Work 62 rows around a tapered leg. Bend each stitch above and below the course and offset its depth to pass through neighbouring loops.",
+    "surface": "Extend the middle twelve loops into a single rung. Reduce the yarn radius from 0.023 to 0.012 while stretching it.",
+    "optics": "Light the strands from above and left. Keep the high contrast lining 0.052 units below the surface so each thread casts a shadow.",
+    "timing": "Send the release front upward over frames 23–114. Dampen each row’s recoil behind it so the lower ladder settles before the upper edge.",
+    "frame": 79,
+    "check": "The loose rungs should catch light over several dark stripes. Check the slit control to distinguish individual threads from lines printed on the lining.",
+    "bypass": "Open slit without loose yarn",
+    "source": "d.hpp Sock::knit and Sock::lining, pigment.hpp NYLON"
+  },
+  "description": "A tiny white ermine tugs a red thread from a striped circus stocking above a spotted shoe.",
+  "entry": {
+    "main": "studio.cpp:12",
+    "shared": "Keep theatre.hpp before lens.hpp and let Stage::material include pigment.hpp inside its body, since the fabric shaders use its local lighting variables.",
+    "start": "d.hpp:149",
+    "keep": "Keep Sock::knit and Sock::lining on the same tube with a radial offset so the stripes show through each released row.",
+    "change": "Reshape Sock::taper and retime Sock::front for the new ladder, matching the camera rise in D::shoot to the new release height."
+  },
+  "visual": {
+    "hue": 355.3,
+    "colour": "Red",
+    "brightness": 40.9,
+    "saturation": 34.4,
+    "palette": [
+      "#cc9f60",
+      "#ac2230",
+      "#3d1e30",
+      "#e7dec8",
+      "#276b7c"
+    ],
+    "motion": 11.967,
+    "place": [
+      0.0,
+      0.7727
+    ],
+    "path": 328,
+    "near": [
+      "115b",
+      "16b",
+      "37b",
+      "42b",
+      "10b",
+      "48a",
+      "37c",
+      "59d",
+      "47d",
+      "70b"
+    ]
+  },
+  "variant": {
+    "sha256": "c35dc7e0f072b82513b97d682124dcfc205cee1b22a8190d609a6f7d296d7471",
+    "label": "Open slit without loose yarn"
+  },
+  "simple": false
+}

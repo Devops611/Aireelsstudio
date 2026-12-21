@@ -1,0 +1,92 @@
+{
+  "id": "151d",
+  "number": 604,
+  "style": "Lenticular 3D print",
+  "title": "Lenticular 3D print",
+  "action": "Tip the card and a red biplane flies out through a gold hoop. Tip it back and the plane retreats through the clouds.",
+  "mechanism": "Fine vertical lenses run across the face of a rigid card. The border turns as a single object while near and far details slide in opposite directions inside it.",
+  "risk": "Compare two frames with the same tilt on opposite parts of the turn. The propeller and cloud positions should agree. Inspect the far edge for bands of moiré.",
+  "poster": 69,
+  "transfer": "Replace the biplane and hoop in Flight::draw with objects that clearly exchange depth as the card turns.",
+  "sha256": "ea0dc795d59690646e60b96afba2a21d56a58da05c4c6ec759e2ab92e4495475",
+  "collection": "Optics",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Locked",
+    "movement": "Reveal",
+    "light": "Reflected",
+    "tags": [
+      "lenticular print",
+      "stereo depth",
+      "motion parallax",
+      "optical illusion",
+      "ridged plastic",
+      "3D postcard",
+      "biplane",
+      "collectible card",
+      "flip image"
+    ],
+    "signature": "Fine vertical lenses run across the face of a rigid card. The border turns as a single object while near and far details slide in opposite directions inside it.",
+    "form": "Build a biplane, hoop and banks of clouds at different depths. Place a printed border between the layers and let the nearest forms pass in front of its edge.",
+    "surface": "Give the card a rounded rim and a narrow gold edge. Across each lenticule, compress the corresponding strip of the angular view and carry a soft reflection along the ridge.",
+    "optics": "Project the inner scene from the eye in card coordinates with an off-centre lens. Reduce ridge contrast as the projected spacing falls towards two pixels.",
+    "timing": "Drive the plane, propeller and viewpoint from the tilt angle alone. Reverse the turn after the plane has cleared the hoop and let the image retrace its flight.",
+    "frame": 69,
+    "check": "Compare two frames with the same tilt on opposite parts of the turn. The propeller and cloud positions should agree. Inspect the far edge for bands of moiré.",
+    "bypass": "An ordinary postcard turning with a fixed picture",
+    "source": "main.cpp Postcard::plastic and Postcard::draw, flight.hpp Flight::draw and Flight::fuselage"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the print border fixed to the plane of the card and use the viewing angle as the only input to the scene inside it.",
+    "change": "Replace the biplane and hoop in Flight::draw with objects that clearly exchange depth as the card turns.",
+    "shared": "film.hpp renders the angular view and main.cpp projects its striped surface onto a thick rounded card.",
+    "start": "flight.hpp:158",
+    "main": "main.cpp:90"
+  },
+  "buildSha256": "79df2ed936817692eb6b636c987c95390c69d8b9ca3264234ae9d5b5ebf15ad5",
+  "description": "Tip the card and a red biplane flies out through a gold hoop. Tip it back and the plane retreats through the clouds.",
+  "visual": {
+    "hue": 205.27,
+    "colour": "Blue",
+    "brightness": 54.6,
+    "saturation": 29.3,
+    "palette": [
+      "#94765f",
+      "#dfdcc4",
+      "#50a5cb",
+      "#1b65c1",
+      "#aa521f"
+    ],
+    "motion": 3.459,
+    "place": [
+      1.0,
+      0.16
+    ],
+    "path": 134,
+    "near": [
+      "66c",
+      "58d",
+      "135b",
+      "138c",
+      "96c",
+      "49a",
+      "104a",
+      "103a",
+      "127a",
+      "152c"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "lenticular depth",
+    "lenticular animation",
+    "tilt card",
+    "lenticular postcard",
+    "stereoscopic print",
+    "3D optical illusion",
+    "autostereoscopic"
+  ]
+}

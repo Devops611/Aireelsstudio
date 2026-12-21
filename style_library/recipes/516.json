@@ -1,0 +1,93 @@
+{
+  "id": "129d",
+  "number": 516,
+  "style": "Japanese gyotaku fish printing",
+  "title": "Japanese gyotaku fish printing",
+  "action": "A damp sheet turns back over a sea bream, revealing a reversed impression from snout to forked tail. One brush dab completes the eye.",
+  "mechanism": "The object and its reversed imprint meet at a rolling crease. Broad fields of black ink break into the fine repeated grain of scales and rays.",
+  "risk": "Pause at the gill. The corresponding ridges should meet in reverse order across the fold, and dark ink must remain attached to the paper as it settles.",
+  "poster": 44,
+  "transfer": "Replace the specimen in model and move the reserved brush mark to a new anatomical landmark.",
+  "sha256": "50f3e7f1a4afc2fc3cba344db1a04ccabe6828dde1e10237385b6e63ae3f516c",
+  "collection": "Print",
+  "recipe": {
+    "family": "Print",
+    "mood": "Quiet",
+    "scale": "Intimate",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Studio",
+    "tags": [
+      "gyotaku",
+      "Japan",
+      "direct print",
+      "fish rubbing",
+      "sea bream",
+      "ink",
+      "washi",
+      "contact printing",
+      "fin rays",
+      "scales",
+      "brush"
+    ],
+    "signature": "The object and its reversed imprint meet at a rolling crease. Broad fields of black ink break into the fine repeated grain of scales and rays.",
+    "form": "Loft a solid flank around transverse sections. Flute the fan webs between spreading spines, then sample the same relief to seat the paper and record the impression.",
+    "surface": "Deposit more ink on high ridges, less in crevices. Vary the transfer with dry patches and paper tooth, reserving a pale socket for the brush.",
+    "optics": "Track the fold from slightly above the bench. Let the silver specimen and its black mirror share the frame as the damp sheet turns through half a circle.",
+    "timing": "Peel past the eye first and the tail last. Settle the sheet on the table, then compress the brush tip in the blank socket and lift it away.",
+    "frame": 44,
+    "check": "Pause at the gill. The corresponding ridges should meet in reverse order across the fold, and dark ink must remain attached to the paper as it settles.",
+    "bypass": "Lift a blank sheet without transferring the relief",
+    "source": "main.cpp model, deposit, Plate and Proof::drape"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Preserve contact with a real textured relief, the reversed impression and one small detail completed by hand.",
+    "change": "Replace the specimen in model and move the reserved brush mark to a new anatomical landmark.",
+    "shared": "One depth and ink map supplies both the draped paper height and the pressure trace on its underside.",
+    "start": "main.cpp:21",
+    "main": "main.cpp:267"
+  },
+  "buildSha256": "5e2e20ad16350046b40405cfa01049978d0620c5a17fe9381446d2134fe27b33",
+  "description": "A damp sheet turns back over a sea bream, revealing a reversed impression from snout to forked tail. One brush dab completes the eye.",
+  "visual": {
+    "hue": 24.42,
+    "colour": "Orange",
+    "brightness": 40.6,
+    "saturation": 12.8,
+    "palette": [
+      "#442618",
+      "#eee6ce",
+      "#9e9c90",
+      "#636e6f",
+      "#3c4344"
+    ],
+    "motion": 4.812,
+    "place": [
+      0.52,
+      0.44
+    ],
+    "path": 375,
+    "near": [
+      "144d",
+      "28a",
+      "29a",
+      "99b",
+      "65a",
+      "149d",
+      "08c",
+      "28c",
+      "33a",
+      "39a"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "gyotaku",
+    "Japanese fish rubbing",
+    "fish print",
+    "nature printing",
+    "direct contact printing",
+    "sumi ink fish"
+  ]
+}

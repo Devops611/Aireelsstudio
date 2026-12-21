@@ -1,0 +1,89 @@
+{
+  "id": "150b",
+  "number": 598,
+  "style": "Memphis Milano",
+  "title": "Memphis Milano",
+  "action": "At noon the pink doors of a clock cabinet open. A yellow cuckoo rides out on a blue shelf and calls twice.",
+  "mechanism": "A clock balances on splayed red legs and a ball foot. Crooked black marks follow the printed laminate while larger black and white stripes turn through the arch.",
+  "risk": "Shrink the view until the bird disappears. The asymmetric supports, graphic laminate, arch and wedge should still identify the style.",
+  "poster": 94,
+  "transfer": "Replace the clock and doors with a new piece of furniture and animate one useful fitting.",
+  "sha256": "b85839f5a1e06713b78b27e61bbebec3dfe6ef4cd2af3cb9d92388afc6ecdb64",
+  "collection": "Graphics",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Playful",
+    "scale": "Room",
+    "camera": "Orbit",
+    "movement": "Reveal",
+    "light": "Studio",
+    "tags": [
+      "Memphis Milano",
+      "Italian postmodernism",
+      "1980s design",
+      "patterned laminate",
+      "furniture design",
+      "graphic furniture",
+      "cuckoo clock",
+      "primary colours",
+      "geometric forms"
+    ],
+    "signature": "A clock balances on splayed red legs and a ball foot. Crooked black marks follow the printed laminate while larger black and white stripes turn through the arch.",
+    "form": "Set the large dial off centre. Let its circular edge cut into a triangle and use a striped arch over a pair of working doors to give the opposite end equal weight.",
+    "surface": "Apply opaque enamel and coloured laminate to solid timber shapes. Keep the tight repeat on one broad panel so the plain primary colours stay distinct.",
+    "optics": "Move across the cabinet with one large source above camera left. The knobs, clock hands and little platform should all cast separate shadows.",
+    "timing": "Bring all three hands to noon. Swing the doors wide enough to clear the sliding shelf, then let the bird lean forward for two calls.",
+    "frame": 94,
+    "check": "Shrink the view until the bird disappears. The asymmetric supports, graphic laminate, arch and wedge should still identify the style.",
+    "bypass": "An ordinary symmetrical cuckoo clock",
+    "source": "main.cpp uses Furniture::cabinet for the assembly, Furniture::arch for the doors, Furniture::bird for the mechanism and Catalogue::squiggles for the printed finish."
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep one asymmetric construction, two different scales of pattern and broad unprinted colour.",
+    "change": "Replace the clock and doors with a new piece of furniture and animate one useful fitting.",
+    "shared": "The physical joinery in space.hpp feeds a pair of shadow views using light.hpp.",
+    "start": "main.cpp:20",
+    "main": "main.cpp:217"
+  },
+  "buildSha256": "f4357ae86c578e33c48b5cbe6d80bcaf04e05287ed5fd0eee8f5bce975f245a9",
+  "description": "At noon the pink doors of a clock cabinet open. A yellow cuckoo rides out on a blue shelf and calls twice.",
+  "visual": {
+    "hue": 25.97,
+    "colour": "Orange",
+    "brightness": 61.6,
+    "saturation": 38.5,
+    "palette": [
+      "#efa880",
+      "#a1b6a2",
+      "#1b1520",
+      "#d4a112",
+      "#363aa2"
+    ],
+    "motion": 0.754,
+    "place": [
+      0.4,
+      0.0
+    ],
+    "path": 169,
+    "near": [
+      "156d",
+      "130a",
+      "157a",
+      "134c",
+      "135d",
+      "158b",
+      "154d",
+      "140b",
+      "131b",
+      "155d"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "Memphis design",
+    "Italian postmodern furniture",
+    "eighties graphic furniture",
+    "squiggle laminate"
+  ]
+}

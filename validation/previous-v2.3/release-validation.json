@@ -1,0 +1,719 @@
+{
+  "release": "2.3.0",
+  "name": "Narration Pacing & Fit",
+  "release_date": "2026-12-15",
+  "timezone": "Asia/Dhaka",
+  "status": "locally_validated_private_pilot",
+  "maximum_duration_seconds": 240,
+  "pacing_modes": [
+    "exact",
+    "natural"
+  ],
+  "default_pacing_mode": "exact",
+  "baseline": {
+    "archive": "AI-Reels-Studio-v2.2-Custom-Duration.zip",
+    "sha256": "5a70948a89bf54d86422797d749b18293c1dcd83eece2c5f9de14fbba52d4969",
+    "verified_manifest_entries": 183
+  },
+  "unit_tests": {
+    "release": "2.3.0",
+    "tests_run": 414,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "elapsed_seconds": 77.323,
+    "source_unchanged_during_run": true,
+    "source_files": 121,
+    "source_snapshot_sha256": "6a4f4c7f8d28a9779226fe0cf559d093610bb737057be0cb95e6874a4724f5ca",
+    "result": "passed"
+  },
+  "real_media_acceptance": {
+    "release": "2.3.0",
+    "result": "passed",
+    "database": "sqlite",
+    "pipeline": "real HTTP \u2192 durable queue \u2192 offline English speech \u2192 FFmpeg \u2192 authenticated download",
+    "provider_credentials_inherited": false,
+    "live_charges": 0,
+    "real_social_posts": 0,
+    "maximum_supported_video_seconds": 240,
+    "outputs": [
+      {
+        "requested_seconds": 17,
+        "pacing_mode": "exact",
+        "scene_count": 1,
+        "credit_cost": 1,
+        "complete_script_and_captions": true,
+        "idempotent_submission": true,
+        "preparation_fit_report": {
+          "basis": "heuristic",
+          "pacing_mode": "exact",
+          "target_seconds": 17,
+          "estimated_speech_seconds": 9.32,
+          "estimated_required_seconds": 9.433333,
+          "estimated_output_seconds": 17.0,
+          "estimated_added_hold_seconds": 7.68,
+          "suggested_target_seconds": 10,
+          "status": "substantial_holds",
+          "scenes": [
+            {
+              "scene": 1,
+              "estimated_speech_seconds": 9.32,
+              "minimum_seconds": 0.0,
+              "estimated_required_seconds": 9.433333,
+              "estimated_output_seconds": 17.0,
+              "estimated_added_hold_seconds": 7.68
+            }
+          ]
+        },
+        "timing": {
+          "duration": 17.0,
+          "actual_frames": 510,
+          "fps": 30,
+          "narration_seconds": 7.72525,
+          "timing_mode": "target",
+          "container_duration": 17.0,
+          "pacing_mode": "exact",
+          "added_hold_seconds": 9.27475,
+          "unused_target_seconds": 0.0,
+          "scene_timing": [
+            {
+              "scene": 1,
+              "frames": 510,
+              "duration": 17.0,
+              "narration_seconds": 7.72525,
+              "added_hold_seconds": 9.27475
+            }
+          ]
+        },
+        "media": {
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "width": 1080,
+          "height": 1920,
+          "fps": "30/1",
+          "video_frames": 510,
+          "video_packets": 510,
+          "video_duration": 17.0,
+          "container_duration": 17.0,
+          "audio_duration": 17.0,
+          "audio_channels": 2,
+          "audio_sample_rate": 48000,
+          "keyframe_count": 9,
+          "max_keyframe_gap_seconds": 2.0,
+          "bytes": 2740272,
+          "sha256": "57c7b1762244e14fc2e6e67dca80b7b21ccf5f6236d4cf29789a49eb944f52ce"
+        }
+      },
+      {
+        "requested_seconds": 17,
+        "pacing_mode": "natural",
+        "scene_count": 1,
+        "credit_cost": 1,
+        "complete_script_and_captions": true,
+        "idempotent_submission": true,
+        "preparation_fit_report": {
+          "basis": "heuristic",
+          "pacing_mode": "natural",
+          "target_seconds": 17,
+          "estimated_speech_seconds": 9.32,
+          "estimated_required_seconds": 9.9,
+          "estimated_output_seconds": 9.9,
+          "estimated_added_hold_seconds": 0.58,
+          "suggested_target_seconds": 10,
+          "status": "within_estimate",
+          "scenes": [
+            {
+              "scene": 1,
+              "estimated_speech_seconds": 9.32,
+              "minimum_seconds": 0.0,
+              "estimated_required_seconds": 9.9,
+              "estimated_output_seconds": 9.9,
+              "estimated_added_hold_seconds": 0.58
+            }
+          ]
+        },
+        "timing": {
+          "duration": 8.3,
+          "actual_frames": 249,
+          "fps": 30,
+          "narration_seconds": 7.72525,
+          "timing_mode": "natural",
+          "container_duration": 8.3,
+          "pacing_mode": "natural",
+          "added_hold_seconds": 0.57475,
+          "unused_target_seconds": 8.7,
+          "scene_timing": [
+            {
+              "scene": 1,
+              "frames": 249,
+              "duration": 8.3,
+              "narration_seconds": 7.72525,
+              "added_hold_seconds": 0.57475
+            }
+          ]
+        },
+        "media": {
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "width": 1080,
+          "height": 1920,
+          "fps": "30/1",
+          "video_frames": 249,
+          "video_packets": 249,
+          "video_duration": 8.3,
+          "container_duration": 8.3,
+          "audio_duration": 8.3,
+          "audio_channels": 2,
+          "audio_sample_rate": 48000,
+          "keyframe_count": 5,
+          "max_keyframe_gap_seconds": 2.0,
+          "bytes": 1791781,
+          "sha256": "7a071f40dbb1377d78ffb2ebe0d2b3588cd6c6666fbf8c6ed3c8a287dfa03556"
+        }
+      },
+      {
+        "requested_seconds": 240,
+        "pacing_mode": "exact",
+        "scene_count": 11,
+        "credit_cost": 11,
+        "complete_script_and_captions": true,
+        "idempotent_submission": true,
+        "preparation_fit_report": {
+          "basis": "heuristic",
+          "pacing_mode": "exact",
+          "target_seconds": 240,
+          "estimated_speech_seconds": 187.43,
+          "estimated_required_seconds": 188.633333,
+          "estimated_output_seconds": 240.0,
+          "estimated_added_hold_seconds": 52.57,
+          "suggested_target_seconds": 189,
+          "status": "within_estimate",
+          "scenes": [
+            {
+              "scene": 1,
+              "estimated_speech_seconds": 18.17,
+              "minimum_seconds": 0.0,
+              "estimated_required_seconds": 18.3,
+              "estimated_output_seconds": 23.266667,
+              "estimated_added_hold_seconds": 5.096667
+            },
+            {
+              "scene": 2,
+              "estimated_speech_seconds": 21.06,
+              "minimum_seconds": 0.0,
+              "estimated_required_seconds": 21.166667,
+              "estimated_output_seconds": 26.933333,
+              "estimated_added_hold_seconds": 5.873333
+            },
+            {
+              "scene": 3,
+              "estimated_speech_seconds": 18.83,
+              "minimum_seconds": 0.0,
+              "estimated_required_seconds": 18.933333,
+              "estimated_output_seconds": 24.1,
+              "estimated_added_hold_seconds": 5.27
+            },
+            {
+              "scene": 4,
+              "estimated_speech_seconds": 15.93,
+              "minimum_seconds": 0.0,
+              "estimated_required_seconds": 16.033333,
+              "estimated_output_seconds": 20.4,
+              "estimated_added_hold_seconds": 4.47
+            },
+            {
+              "scene": 5,
+              "estimated_speech_seconds": 18.8,
+              "minimum_seconds": 0.0,
+              "estimated_required_seconds": 18.9,
+              "estimated_output_seconds": 24.066667,
+              "estimated_added_hold_seconds": 5.266667
+            },
+            {
+              "scene": 6,
+              "estimated_speech_seconds": 17.29,
+              "minimum_seconds": 0.0,
+              "estimated_required_seconds": 17.4,
+              "estimated_output_seconds": 22.133333,
+              "estimated_added_hold_seconds": 4.843333
+            },
+            {
+              "scene": 7,
+              "estimated_speech_seconds": 17.85,
+              "minimum_seconds": 0.0,
+              "estimated_required_seconds": 17.966667,
+              "estimated_output_seconds": 22.866667,
+              "estimated_added_hold_seconds": 5.016667
+            },
+            {
+              "scene": 8,
+              "estimated_speech_seconds": 15.09,
+              "minimum_seconds": 0.0,
+              "estimated_required_seconds": 15.2,
+              "estimated_output_seconds": 19.333333,
+              "estimated_added_hold_seconds": 4.243333
+            },
+            {
+              "scene": 9,
+              "estimated_speech_seconds": 15.3,
+              "minimum_seconds": 0.0,
+              "estimated_required_seconds": 15.4,
+              "estimated_output_seconds": 19.6,
+              "estimated_added_hold_seconds": 4.3
+            },
+            {
+              "scene": 10,
+              "estimated_speech_seconds": 21.95,
+              "minimum_seconds": 0.0,
+              "estimated_required_seconds": 22.066667,
+              "estimated_output_seconds": 28.066667,
+              "estimated_added_hold_seconds": 6.116667
+            },
+            {
+              "scene": 11,
+              "estimated_speech_seconds": 7.16,
+              "minimum_seconds": 0.0,
+              "estimated_required_seconds": 7.266667,
+              "estimated_output_seconds": 9.233333,
+              "estimated_added_hold_seconds": 2.073333
+            }
+          ]
+        },
+        "timing": {
+          "duration": 240.0,
+          "actual_frames": 7200,
+          "fps": 30,
+          "narration_seconds": 147.438312,
+          "timing_mode": "target",
+          "container_duration": 240.0,
+          "pacing_mode": "exact",
+          "added_hold_seconds": 92.561688,
+          "unused_target_seconds": 0.0,
+          "scene_timing": [
+            {
+              "scene": 1,
+              "frames": 713,
+              "duration": 23.766666666666666,
+              "narration_seconds": 14.6166875,
+              "added_hold_seconds": 9.149979166666666
+            },
+            {
+              "scene": 2,
+              "frames": 836,
+              "duration": 27.866666666666667,
+              "narration_seconds": 17.1485625,
+              "added_hold_seconds": 10.718104166666667
+            },
+            {
+              "scene": 3,
+              "frames": 725,
+              "duration": 24.166666666666668,
+              "narration_seconds": 14.856,
+              "added_hold_seconds": 9.310666666666666
+            },
+            {
+              "scene": 4,
+              "frames": 566,
+              "duration": 18.866666666666667,
+              "narration_seconds": 11.59125,
+              "added_hold_seconds": 7.275416666666667
+            },
+            {
+              "scene": 5,
+              "frames": 735,
+              "duration": 24.5,
+              "narration_seconds": 15.0616875,
+              "added_hold_seconds": 9.4383125
+            },
+            {
+              "scene": 6,
+              "frames": 653,
+              "duration": 21.766666666666666,
+              "narration_seconds": 13.3735625,
+              "added_hold_seconds": 8.393104166666667
+            },
+            {
+              "scene": 7,
+              "frames": 634,
+              "duration": 21.133333333333333,
+              "narration_seconds": 12.9871875,
+              "added_hold_seconds": 8.146145833333334
+            },
+            {
+              "scene": 8,
+              "frames": 589,
+              "duration": 19.633333333333333,
+              "narration_seconds": 12.0369375,
+              "added_hold_seconds": 7.596395833333333
+            },
+            {
+              "scene": 9,
+              "frames": 670,
+              "duration": 22.333333333333332,
+              "narration_seconds": 13.715125,
+              "added_hold_seconds": 8.618208333333333
+            },
+            {
+              "scene": 10,
+              "frames": 785,
+              "duration": 26.166666666666668,
+              "narration_seconds": 16.0799375,
+              "added_hold_seconds": 10.086729166666666
+            },
+            {
+              "scene": 11,
+              "frames": 294,
+              "duration": 9.8,
+              "narration_seconds": 5.971375,
+              "added_hold_seconds": 3.828625
+            }
+          ]
+        },
+        "media": {
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "width": 1080,
+          "height": 1920,
+          "fps": "30/1",
+          "video_frames": 7200,
+          "video_packets": 7200,
+          "video_duration": 240.0,
+          "container_duration": 240.0,
+          "audio_duration": 240.0,
+          "audio_channels": 2,
+          "audio_sample_rate": 48000,
+          "keyframe_count": 125,
+          "max_keyframe_gap_seconds": 2.0,
+          "bytes": 45060080,
+          "sha256": "d004be60781f976f0b01ccdfc7d487124e033d065213b44b6ee266d95df18b2f"
+        }
+      },
+      {
+        "requested_seconds": 240,
+        "pacing_mode": "natural",
+        "scene_count": 11,
+        "credit_cost": 11,
+        "complete_script_and_captions": true,
+        "idempotent_submission": true,
+        "preparation_fit_report": {
+          "basis": "heuristic",
+          "pacing_mode": "natural",
+          "target_seconds": 240,
+          "estimated_speech_seconds": 187.43,
+          "estimated_required_seconds": 193.666667,
+          "estimated_output_seconds": 193.666667,
+          "estimated_added_hold_seconds": 6.236667,
+          "suggested_target_seconds": 194,
+          "status": "within_estimate",
+          "scenes": [
+            {
+              "scene": 1,
+              "estimated_speech_seconds": 18.17,
+              "minimum_seconds": 0.0,
+              "estimated_required_seconds": 18.733333,
+              "estimated_output_seconds": 18.733333,
+              "estimated_added_hold_seconds": 0.563333
+            },
+            {
+              "scene": 2,
+              "estimated_speech_seconds": 21.06,
+              "minimum_seconds": 0.0,
+              "estimated_required_seconds": 21.633333,
+              "estimated_output_seconds": 21.633333,
+              "estimated_added_hold_seconds": 0.573333
+            },
+            {
+              "scene": 3,
+              "estimated_speech_seconds": 18.83,
+              "minimum_seconds": 0.0,
+              "estimated_required_seconds": 19.4,
+              "estimated_output_seconds": 19.4,
+              "estimated_added_hold_seconds": 0.57
+            },
+            {
+              "scene": 4,
+              "estimated_speech_seconds": 15.93,
+              "minimum_seconds": 0.0,
+              "estimated_required_seconds": 16.5,
+              "estimated_output_seconds": 16.5,
+              "estimated_added_hold_seconds": 0.57
+            },
+            {
+              "scene": 5,
+              "estimated_speech_seconds": 18.8,
+              "minimum_seconds": 0.0,
+              "estimated_required_seconds": 19.366667,
+              "estimated_output_seconds": 19.366667,
+              "estimated_added_hold_seconds": 0.566667
+            },
+            {
+              "scene": 6,
+              "estimated_speech_seconds": 17.29,
+              "minimum_seconds": 0.0,
+              "estimated_required_seconds": 17.866667,
+              "estimated_output_seconds": 17.866667,
+              "estimated_added_hold_seconds": 0.576667
+            },
+            {
+              "scene": 7,
+              "estimated_speech_seconds": 17.85,
+              "minimum_seconds": 0.0,
+              "estimated_required_seconds": 18.4,
+              "estimated_output_seconds": 18.4,
+              "estimated_added_hold_seconds": 0.55
+            },
+            {
+              "scene": 8,
+              "estimated_speech_seconds": 15.09,
+              "minimum_seconds": 0.0,
+              "estimated_required_seconds": 15.666667,
+              "estimated_output_seconds": 15.666667,
+              "estimated_added_hold_seconds": 0.576667
+            },
+            {
+              "scene": 9,
+              "estimated_speech_seconds": 15.3,
+              "minimum_seconds": 0.0,
+              "estimated_required_seconds": 15.866667,
+              "estimated_output_seconds": 15.866667,
+              "estimated_added_hold_seconds": 0.566667
+            },
+            {
+              "scene": 10,
+              "estimated_speech_seconds": 21.95,
+              "minimum_seconds": 0.0,
+              "estimated_required_seconds": 22.5,
+              "estimated_output_seconds": 22.5,
+              "estimated_added_hold_seconds": 0.55
+            },
+            {
+              "scene": 11,
+              "estimated_speech_seconds": 7.16,
+              "minimum_seconds": 0.0,
+              "estimated_required_seconds": 7.733333,
+              "estimated_output_seconds": 7.733333,
+              "estimated_added_hold_seconds": 0.573333
+            }
+          ]
+        },
+        "timing": {
+          "duration": 153.66666666666666,
+          "actual_frames": 4610,
+          "fps": 30,
+          "narration_seconds": 147.438312,
+          "timing_mode": "natural",
+          "container_duration": 153.666667,
+          "pacing_mode": "natural",
+          "added_hold_seconds": 6.228354,
+          "unused_target_seconds": 86.333333,
+          "scene_timing": [
+            {
+              "scene": 1,
+              "frames": 456,
+              "duration": 15.2,
+              "narration_seconds": 14.6166875,
+              "added_hold_seconds": 0.5833125
+            },
+            {
+              "scene": 2,
+              "frames": 531,
+              "duration": 17.7,
+              "narration_seconds": 17.1485625,
+              "added_hold_seconds": 0.5514375
+            },
+            {
+              "scene": 3,
+              "frames": 463,
+              "duration": 15.433333333333334,
+              "narration_seconds": 14.856,
+              "added_hold_seconds": 0.5773333333333334
+            },
+            {
+              "scene": 4,
+              "frames": 365,
+              "duration": 12.166666666666666,
+              "narration_seconds": 11.59125,
+              "added_hold_seconds": 0.5754166666666667
+            },
+            {
+              "scene": 5,
+              "frames": 469,
+              "duration": 15.633333333333333,
+              "narration_seconds": 15.0616875,
+              "added_hold_seconds": 0.5716458333333333
+            },
+            {
+              "scene": 6,
+              "frames": 418,
+              "duration": 13.933333333333334,
+              "narration_seconds": 13.3735625,
+              "added_hold_seconds": 0.5597708333333333
+            },
+            {
+              "scene": 7,
+              "frames": 407,
+              "duration": 13.566666666666666,
+              "narration_seconds": 12.9871875,
+              "added_hold_seconds": 0.5794791666666667
+            },
+            {
+              "scene": 8,
+              "frames": 378,
+              "duration": 12.6,
+              "narration_seconds": 12.0369375,
+              "added_hold_seconds": 0.5630625
+            },
+            {
+              "scene": 9,
+              "frames": 428,
+              "duration": 14.266666666666667,
+              "narration_seconds": 13.715125,
+              "added_hold_seconds": 0.5515416666666667
+            },
+            {
+              "scene": 10,
+              "frames": 499,
+              "duration": 16.633333333333333,
+              "narration_seconds": 16.0799375,
+              "added_hold_seconds": 0.5533958333333333
+            },
+            {
+              "scene": 11,
+              "frames": 196,
+              "duration": 6.533333333333333,
+              "narration_seconds": 5.971375,
+              "added_hold_seconds": 0.5619583333333333
+            }
+          ]
+        },
+        "media": {
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "width": 1080,
+          "height": 1920,
+          "fps": "30/1",
+          "video_frames": 4610,
+          "video_packets": 4610,
+          "video_duration": 153.666667,
+          "container_duration": 153.666667,
+          "audio_duration": 153.666667,
+          "audio_channels": 2,
+          "audio_sample_rate": 48000,
+          "keyframe_count": 82,
+          "max_keyframe_gap_seconds": 2.0,
+          "bytes": 33766472,
+          "sha256": "38840558afa913e6deb7af649f619156dc06ace521d5ebb13990f9e754a53227"
+        }
+      }
+    ],
+    "comparisons": [
+      {
+        "target_seconds": 17,
+        "same_narration_seconds": 7.72525,
+        "exact_duration": 17.0,
+        "natural_duration": 8.3,
+        "exact_added_hold_seconds": 9.27475,
+        "natural_added_hold_seconds": 0.57475,
+        "removed_target_padding_seconds": 8.7
+      },
+      {
+        "target_seconds": 240,
+        "same_narration_seconds": 147.438312,
+        "exact_duration": 240.0,
+        "natural_duration": 153.66666666666666,
+        "exact_added_hold_seconds": 92.561688,
+        "natural_added_hold_seconds": 6.228354,
+        "removed_target_padding_seconds": 86.333334
+      }
+    ],
+    "unfit_narration": [
+      {
+        "pacing_mode": "exact",
+        "status": "failed",
+        "message": "The complete narration and scene minimums need at least 6 seconds, but the selected duration is 1 seconds. Choose at least 6 seconds (maximum 240), or shorten the script or reduce scene minimums. No narration was cut. Reserved credits released.",
+        "output_video_created": false,
+        "credits_captured": 0
+      },
+      {
+        "pacing_mode": "natural",
+        "status": "failed",
+        "message": "The complete narration and scene minimums need at least 6 seconds, but the selected maximum duration is 1 seconds. Choose at least 6 seconds (maximum 240), or shorten the script or reduce scene minimums. No narration was cut. Reserved credits released.",
+        "output_video_created": false,
+        "credits_captured": 0
+      }
+    ],
+    "credits": {
+      "captured": 24,
+      "reserved_after_completion": 0
+    },
+    "elapsed_seconds": 290.03
+  },
+  "final_artifact_checks": {
+    "release": "2.3.0",
+    "result": "passed",
+    "verified_with_final_frozen_code": true,
+    "source_files_still_match_full_suite": 121,
+    "outputs": [
+      {
+        "target_seconds": 17,
+        "pacing_mode": "exact",
+        "actual_frames": 510,
+        "duration": 17.0,
+        "scene_count": 1,
+        "complete_receipt_accepted": true,
+        "current_video_audio_checks_passed": true
+      },
+      {
+        "target_seconds": 17,
+        "pacing_mode": "natural",
+        "actual_frames": 249,
+        "duration": 8.3,
+        "scene_count": 1,
+        "complete_receipt_accepted": true,
+        "current_video_audio_checks_passed": true
+      },
+      {
+        "target_seconds": 240,
+        "pacing_mode": "exact",
+        "actual_frames": 7200,
+        "duration": 240.0,
+        "scene_count": 11,
+        "complete_receipt_accepted": true,
+        "current_video_audio_checks_passed": true
+      },
+      {
+        "target_seconds": 240,
+        "pacing_mode": "natural",
+        "actual_frames": 4610,
+        "duration": 153.66666666666666,
+        "scene_count": 11,
+        "complete_receipt_accepted": true,
+        "current_video_audio_checks_passed": true
+      }
+    ]
+  },
+  "ui_verification": {
+    "python_unittest_cases": 2,
+    "contract_groups_per_case": 8,
+    "actual_production_javascript": true,
+    "new_reports_from_real_python_preparation": true,
+    "rendered_browser_test": false,
+    "included_in_unit_test_count": true
+  },
+  "database": {
+    "current": "sqlite",
+    "schema_changes": false,
+    "fresh_postgresql_run": false
+  },
+  "source_snapshot_sha256": "6a4f4c7f8d28a9779226fe0cf559d093610bb737057be0cb95e6874a4724f5ca",
+  "limits": [
+    "Preparation fit is a text/speed heuristic, not a measured voice preview.",
+    "Narration audio includes its intrinsic pauses; natural mode omits unused target padding but retains tails and manual minima.",
+    "Current real speech demos use offline English. Real Bengali speech needs eSpeak/eSpeak NG or a configured provider.",
+    "No live social publishing, real payments, external mail, cloud storage writes or hosted deployment was exercised.",
+    "Connected AI and online TTS are not live-validated. TikTok/X upload adapters and native HyperFrames execution remain pending.",
+    "Earlier PostgreSQL/recovery evidence is historical, as labelled in the package."
+  ]
+}

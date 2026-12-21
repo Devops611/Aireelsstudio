@@ -1,0 +1,86 @@
+{
+  "id": "41b",
+  "number": 230,
+  "style": "Sgraffito in the round",
+  "title": "The Fastest Furrow",
+  "action": "A tiny red motorcyclist chases three brass teeth through black slip and launches off a freshly cut ridge.",
+  "mechanism": "Cut through the dark skin of a rolling clay surface with three unequal tools. Raise irregular burrs along both banks and run the wheels on the floor of the broadest trench.",
+  "risk": "Check that the wheels sit below the burrs before the jump and the wet curls stay put as the camera passes.",
+  "poster": 29,
+  "control": "STUDY_CONTROL=1 sets the three reserves flush with the hill, removes the burrs and keeps both the tool and tyres on the new surface.",
+  "transfer": "A tailor inscribes white lacework on a black porcelain coat.",
+  "sha256": "107e7ca51fc4dcf774a04792f6bb41dc6baf3a7c4412e090c7cd5f4c71c13502",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Kinetic",
+    "scale": "Macro",
+    "camera": "Follow",
+    "movement": "Pursuit",
+    "light": "Sunset",
+    "tags": [
+      "sgraffito",
+      "pottery",
+      "incised slip",
+      "motorbike",
+      "rake",
+      "clay",
+      "motorcycle",
+      "engraving",
+      "carved roads"
+    ],
+    "signature": "A bright cut runs between two ragged banks of the darker skin it has displaced.",
+    "form": "Sample across three paths at half widths of 0.166, 0.237 and 0.115 units. Lower the middle floor by 0.151 units.",
+    "surface": "Expose cream clay in the cuts. Raise the black skin 0.038 units outside each edge and anchor curled shavings by distance along the cut.",
+    "optics": "Graze the hills with warm sunlight from the left. Keep the nearest tool and the distant peaks progressively softer than the rider.",
+    "timing": "Sweep the tool 0.102 units per frame. Sample the floor beneath both axles to carry its slope into the pitch of the bike.",
+    "frame": 29,
+    "check": "Check both banks beside the rear wheel. The control has the same pale stripe but loses its shadows and raised silhouette.",
+    "bypass": "Flush reserves without burrs",
+    "source": "b.hpp groove, mountain and grade"
+  },
+  "description": "A tiny motorcyclist in red follows three golden rake teeth along pale grooves in dark clay.",
+  "entry": {
+    "main": "studio.cpp:12",
+    "shared": "Keep the selected material cases in pigment.hpp inside Stage::material and let Stage::run clear the geometry before rebuilding each requested frame.",
+    "start": "b.hpp:175",
+    "keep": "Retain all three outputs of groove for mountain so the cut floor, exposed colour and displaced rim follow the same advancing edge.",
+    "change": "Redraw road and grade for the new route, then match the axle offsets in motor and the camera’s averaging loop in B::shoot."
+  },
+  "visual": {
+    "hue": 25.26,
+    "colour": "Orange",
+    "brightness": 23.5,
+    "saturation": 14.3,
+    "palette": [
+      "#261c20",
+      "#4d362f",
+      "#865939",
+      "#d9b775",
+      "#b22420"
+    ],
+    "motion": 9.27,
+    "place": [
+      0.5455,
+      0.5909
+    ],
+    "path": 482,
+    "near": [
+      "47b",
+      "08b",
+      "38c",
+      "14c",
+      "72d",
+      "44c",
+      "05b",
+      "16c",
+      "40c",
+      "38d"
+    ]
+  },
+  "variant": {
+    "sha256": "ae49a9c788cd184c209470b72e4ce577756cb90cfefeb864280f274e4b028e48",
+    "label": "Flush reserves without burrs"
+  },
+  "simple": false
+}

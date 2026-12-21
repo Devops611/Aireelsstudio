@@ -1,0 +1,89 @@
+{
+  "id": "140d",
+  "number": 560,
+  "style": "Sports broadcast opener",
+  "title": "Sports broadcast opener",
+  "action": "A spinning football comes through a crown of folding blades as gold and blue fins sweep past the lens.",
+  "mechanism": "An orbiting camera catches two arcs travelling at different speeds around a single sporting emblem. The open blades close into a crest as the orbit settles.",
+  "risk": "Watch the closest pass at thumbnail size. The gold sweep should briefly lead the eye along the ball, with the black pentagons still readable against the silver blades.",
+  "poster": 105,
+  "transfer": "Exchange the ball for equipment from another sport, resize the aperture and choose two team colours for the blades.",
+  "sha256": "bf0860f7703ec9b8e94b65327fb62c0444794318ebeb05772ee7bc5b48301743",
+  "collection": "Graphics",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Kinetic",
+    "scale": "Room",
+    "camera": "Orbit",
+    "movement": "Reveal",
+    "light": "Studio",
+    "tags": [
+      "sports ident",
+      "television graphics",
+      "broadcast package",
+      "football",
+      "soccer",
+      "stadium lights",
+      "metallic fins",
+      "motion graphics",
+      "sports opener"
+    ],
+    "signature": "An orbiting camera catches two arcs travelling at different speeds around a single sporting emblem. The open blades close into a crest as the orbit settles.",
+    "form": "Truncate an icosahedron and round each leather panel over a dark core. Give the rings real depth so the near fin can sweep in front of the ball.",
+    "surface": "Separate the granular leather from polished blue enamel, silver bevels and a narrow gold leading edge. A cool kick on the underside of the ball ties it to the stage.",
+    "optics": "Arc from one bank of floodlights to the other, move close at the pass and ease back to a centred view. Use a short shutter and keep bloom local to the lights.",
+    "timing": "Pitch the blades out of the way in sequence. Spin the ball forward through the gap and close the blades behind it before the turn slows.",
+    "frame": 105,
+    "check": "Watch the closest pass at thumbnail size. The gold sweep should briefly lead the eye along the ball, with the black pentagons still readable against the silver blades.",
+    "bypass": "A football spinning against a plain background",
+    "source": "main.cpp uses Cue for timing, Arena::football for the stitched shell, Arena::stadium for the rotating set and Broadcast::print for the shutter and lamp glow."
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the staggered sweep, a clear sporting silhouette and the return to a centred emblem.",
+    "change": "Exchange the ball for equipment from another sport, resize the aperture and choose two team colours for the blades.",
+    "shared": "The mesh camera in studio.hpp handles all three shutter samples with a separate depth pass for each.",
+    "start": "main.cpp:26",
+    "main": "main.cpp:270"
+  },
+  "buildSha256": "9d227a9a5125f9340d9fab722b6faadf25744e082eb9dbe45d8e28212f771558",
+  "description": "A spinning football comes through a crown of folding blades as gold and blue fins sweep past the lens.",
+  "visual": {
+    "hue": 219.92,
+    "colour": "Blue",
+    "brightness": 32.5,
+    "saturation": 34.3,
+    "palette": [
+      "#111f3b",
+      "#8ca5b6",
+      "#1a54de",
+      "#326ccb",
+      "#cbab43"
+    ],
+    "motion": 11.841,
+    "place": [
+      1.0,
+      0.64
+    ],
+    "path": 521,
+    "near": [
+      "76b",
+      "131a",
+      "66a",
+      "14d",
+      "107b",
+      "158a",
+      "22b",
+      "71c",
+      "133b",
+      "141d"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "sports broadcast graphics",
+    "football opener",
+    "sports channel ident",
+    "soccer bumper"
+  ]
+}

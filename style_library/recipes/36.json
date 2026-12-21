@@ -1,0 +1,84 @@
+{
+  "id": "08c",
+  "number": 36,
+  "style": "Moonlit mezzotint",
+  "title": "The Last Umbrella",
+  "action": "A gust turns an umbrella inside out, shakes the rain from its ribs and lifts it off the bridge to tumble across the moon.",
+  "mechanism": "Rock a fixed plate with two crossing rows of irregular pits, then burnish away the ink according to light on the moving meshes. Let the handle change from silver under the lamps to black against the moon.",
+  "risk": "Check the shaft against the tower when the lamplight leaves it halfway through the tumble.",
+  "poster": 139,
+  "control": "STUDY_CONTROL=1 prints continuous greys in place of the rocked plate.",
+  "transfer": "Pick out a pit pony and its harness as a miner raises a lantern in a dark gallery.",
+  "sha256": "a1b6c1d230795e62bd66d215041f5f0e720512f0c783e72f889927920f9bca52",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Print",
+    "mood": "Eerie",
+    "scale": "Street",
+    "camera": "Tilt",
+    "movement": "Release",
+    "light": "Night",
+    "tags": [
+      "mezzotint",
+      "umbrella",
+      "moon",
+      "rain",
+      "engraving",
+      "bridge",
+      "storm"
+    ],
+    "signature": "A silver canopy turns to black ink as the wind carries it beyond the lamps.",
+    "form": "Seat the inner curve of the hook against the round peg. Invert the ribs under tension and slide the hook clear along the peg before flight.",
+    "surface": "Cross two patterns of pits on the plate. Burnish with mesh lighting, preserving a strip of ink under the silver shaft as it crosses the cloth.",
+    "optics": "Tilt from twin lamp halos to a pale moon, adding distance mist from 5.8 to 21.6 units.",
+    "timing": "Free the hook at 47.6 percent and fade the silver over the first fifth of flight.",
+    "frame": 54,
+    "check": "Look for broken grain across pale fabric and dark roofs. Smooth grey means the fixed plate pass is missing.",
+    "bypass": "Continuous greys",
+    "source": "nocturne.hpp draw and nocturne.hpp storm"
+  },
+  "description": "A black umbrella with a curved handle floats across a bright full moon above rain-streaked towers.",
+  "entry": {
+    "main": "frames.cpp:6",
+    "shared": "Create a fresh Screen from media.hpp per frame and pass material IDs and surface coordinates through Sample for the study’s own print callback.",
+    "start": "nocturne.hpp:259",
+    "keep": "Keep Plate as the final mapping from light to ink and draw storm with casts disabled to avoid thousands of rain shadows.",
+    "change": "Rekey the release in Gale and replace brolly, keeping center current because the camera in draw follows it before switching to a fixed destination."
+  },
+  "visual": {
+    "hue": 370.54,
+    "colour": "Neutral",
+    "brightness": 43.9,
+    "saturation": 8.4,
+    "palette": [
+      "#363f4c",
+      "#535b6a",
+      "#767f8a",
+      "#ebe8d8",
+      "#141923"
+    ],
+    "motion": 6.976,
+    "place": [
+      0.5455,
+      0.6818
+    ],
+    "path": 386,
+    "near": [
+      "26a",
+      "29a",
+      "129d",
+      "25b",
+      "30d",
+      "14c",
+      "99b",
+      "28a",
+      "32d",
+      "144d"
+    ]
+  },
+  "variant": {
+    "sha256": "90268710871f4f12a8397583d5945f4a05bda598818ca35a48de7171f8a8e404",
+    "label": "Continuous greys"
+  },
+  "simple": true
+}

@@ -1,0 +1,87 @@
+{
+  "id": "21a",
+  "number": 81,
+  "style": "Split brush ink",
+  "title": "Red Bank",
+  "action": "A charging bison checks both forefeet at a scarlet drop and wheels across the lens.",
+  "mechanism": "Part a wet brush into six unequal paths as each stroke leaves the articulated muscle. Let the raised beard trail the turn, then catch up with the cheek.",
+  "risk": "The beard can hide the planting toes head on. Watch the footprint shadows and spray as the view swings round.",
+  "poster": 94,
+  "control": "STUDY_CONTROL=1 replaces each fan with an even, rounded ribbon.",
+  "transfer": "A mountain rescue where a rope unravels under a climber.",
+  "sha256": "5326a52dbb1c56dfbfd8030078b4967c8c6414c747367b71fcc794caf64fe068",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Tense",
+    "scale": "Landscape",
+    "camera": "Follow",
+    "movement": "Turn",
+    "light": "Overcast",
+    "tags": [
+      "ink",
+      "dry brush",
+      "Chinese ink",
+      "calligraphy",
+      "buffalo",
+      "bison",
+      "ravine",
+      "bristles",
+      "gallop",
+      "red sun"
+    ],
+    "signature": "Deep banks of black ink break into individual hairs at the end of each stroke.",
+    "form": "Place cubic guides on successive rib sections. Carry the strands down past the silhouette so their tips can travel independently.",
+    "surface": "Split a typical brush into six strands. Stagger starts by up to 10.5% and spread their offsets quadratically as the ink thins.",
+    "optics": "Keep a low camera close to the line of travel. Use warm paper behind the frayed edges and keep the cliffs much lighter.",
+    "timing": "Slow the root over 22 frames and swing the loose ends past it. Reverse the beard drift 16 frames after its peak.",
+    "frame": 94,
+    "check": "Paper should show between the beard tips as the head turns. If the edge looks blunt, increase the final spread and taper pressure.",
+    "bypass": "Uniform rounded ribbons",
+    "source": "bison.hpp brush and Bison::face"
+  },
+  "description": "A shaggy black bison kicks up flecks of scarlet paint at the edge of a cliff.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Canvas from mark.hpp for projected strokes and paper grain, feeding normalised time to the constructor before shoot works in frames.",
+    "start": "bison.hpp:250",
+    "keep": "Keep a stable id for each brush call and supply an axis across the stroke so its individual filaments fan apart without flicker.",
+    "change": "Change course and the poses in shoot before replacing back and face, remembering that the camera pivot also follows course."
+  },
+  "visual": {
+    "hue": 9.11,
+    "colour": "Red",
+    "brightness": 65.5,
+    "saturation": 9.3,
+    "palette": [
+      "#efeddf",
+      "#a7a9a6",
+      "#1f2023",
+      "#bd3f2d",
+      "#575655"
+    ],
+    "motion": 12.277,
+    "place": [
+      0.6364,
+      0.0455
+    ],
+    "path": 95,
+    "near": [
+      "35a",
+      "22a",
+      "112a",
+      "27a",
+      "26b",
+      "12d",
+      "24a",
+      "24b",
+      "08d",
+      "145a"
+    ]
+  },
+  "variant": {
+    "sha256": "b3eba34e1cdbf61384e8953ae027fe135c7cfe72821a9d94b2c68fd792bf2423",
+    "label": "Uniform rounded ribbons"
+  },
+  "simple": true
+}

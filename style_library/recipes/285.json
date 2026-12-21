@@ -1,0 +1,99 @@
+{
+  "id": "58b",
+  "number": 285,
+  "style": "Hyperreal macro photography",
+  "title": "The Last C",
+  "action": "A cellist stops a wound string, slides up the neck and lifts a pad that still bears a pale groove.",
+  "mechanism": "Track the same contact point with a close lens. Wrap the core in helical wire and displace the pad along the moving line of pressure while preserving the print in resting skin coordinates.",
+  "risk": "Check the groove immediately after release and the wire turns as the camera slides past them.",
+  "poster": 108,
+  "control": "STUDY_CONTROL=1 keeps the finger rigid and brings it to the top tangent of the wire without leaving a furrow.",
+  "transfer": "A wet climbing rope comes free of a leather palm.",
+  "sha256": "11e88d58295eaddab407583b0ee86f4c75672fab7d85fb5d69988ddd8ff52b7c",
+  "collection": "Cinema",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Quiet",
+    "scale": "Macro",
+    "camera": "Track",
+    "movement": "Release",
+    "light": "Studio",
+    "tags": [
+      "hyperreal macro",
+      "extreme close-up",
+      "cellist",
+      "fingertip",
+      "fingerprint",
+      "wound string",
+      "wire",
+      "skin",
+      "impression",
+      "ebony"
+    ],
+    "signature": "A single contact reveals the scale of the materials when the wire springs away and skin remembers the pressure.",
+    "form": "Wrap a 0.104 mm radius strand around the core at 0.213 mm pitch. Fit the soft surface to the loaded cylinder.",
+    "surface": "Lay the fingerprint over arc length on the resting pad. Carry the whorl through compression and lighten only the loaded tissue.",
+    "optics": "Track at board height with a 53.8 mm lens. Roll about ten degrees so the wire sweeps through the shallow focal plane.",
+    "timing": "Release the wire over frames 83–92 and damp its sideways wave. Delay the return of colour and pad volume until frames 99–143.",
+    "frame": 108,
+    "check": "The wire and pale hollow must both resolve with air between them. If the dent vanishes early, delay recovery separately from release.",
+    "bypass": "Rigid fingertip at the wire",
+    "source": "cello.hpp Portamento::deform, Portamento::strings and Portamento::skin"
+  },
+  "classic": {
+    "tradition": "Hyperreal macro photography",
+    "category": "Cinematography",
+    "aliases": [
+      "extreme close-up",
+      "photoreal macro",
+      "extreme macro cinematography",
+      "photo real macro",
+      "photorealistic macro"
+    ],
+    "direction": "Use a shallow focus plane to show two different materials giving way at contact. Let a fine surface mark register the recovery."
+  },
+  "description": "A close-up shows a deep pale groove across the ridges of a fingertip above a silver cello string.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Lens::f for frame cues and Stage::t for normalised travel, setting any custom focus after Lens::camera because it resets focus to the aim distance.",
+    "start": "cello.hpp:7",
+    "keep": "Use load from deform to lighten the compressed pad in finger and delay heal until after release so the imprint outlasts contact.",
+    "change": "Change the press and slide curves in Portamento, keeping cx shared by the string support in height and the close focus in run."
+  },
+  "visual": {
+    "hue": 24.23,
+    "colour": "Orange",
+    "brightness": 41.2,
+    "saturation": 23.3,
+    "palette": [
+      "#6b4028",
+      "#d29f76",
+      "#594c48",
+      "#c6bbab",
+      "#130f1b"
+    ],
+    "motion": 3.829,
+    "place": [
+      0.4545,
+      0.2727
+    ],
+    "path": 195,
+    "near": [
+      "146a",
+      "51b",
+      "143b",
+      "57c",
+      "60d",
+      "57b",
+      "90d",
+      "58c",
+      "07c",
+      "146d"
+    ]
+  },
+  "variant": {
+    "sha256": "ca283eb26e22b9bc466e4944c68a7448239adbc827b90050e9b9da794bf7959c",
+    "label": "Rigid fingertip at the wire"
+  },
+  "simple": false
+}

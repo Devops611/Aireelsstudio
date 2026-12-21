@@ -1,0 +1,97 @@
+{
+  "id": "132a",
+  "number": 525,
+  "style": "Hidden-line instruction drawing",
+  "title": "Hidden-line instruction drawing",
+  "action": "Four red links swing a sewing box apart to reveal three spools, then the two lids lift in succession.",
+  "mechanism": "A heavy ink contour encloses white parts. Finer strokes stop at the first solid surface and a single spot red picks out the moving linkage.",
+  "risk": "Follow each top rivet past the vertical. It must stay centred in the bar, with the rear rim and any concealed screws disappearing behind the rising drawer.",
+  "poster": 52,
+  "transfer": "Replace the cantilever hinges and drawer pans in Cabinet with the parts and rigid joints of another operation.",
+  "sha256": "94f19984ef608d5289df615daeac6c9a7e1e0f9efb933e59723ea3c55252befa",
+  "collection": "Graphics",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Elegant",
+    "scale": "Intimate",
+    "camera": "Pull back",
+    "movement": "Unfold",
+    "light": "Studio",
+    "tags": [
+      "technical drawing",
+      "hidden line",
+      "manual",
+      "diagram",
+      "black ink",
+      "red accent",
+      "white background",
+      "sewing box",
+      "cantilever",
+      "hinge",
+      "linkage"
+    ],
+    "signature": "A heavy ink contour encloses white parts. Finer strokes stop at the first solid surface and a single spot red picks out the moving linkage.",
+    "form": "Bend a continuous rim around each drawer and pin equal-length bars to matching pairs of centres on the lower and upper trays. Group the lid and pull around a hinge along the back.",
+    "surface": "Give the shell and fasteners clean paper faces. Flood only the active bars with vermilion, leaving their pivots white and the screw centres black.",
+    "optics": "Resolve depth before stroking. In a 1024 pixel frame use a three pixel outer nib, two pixels on overlaps and one and a half on sharp folds. Pull back as the drawer span increases.",
+    "timing": "Let the links pass vertical together and settle at the same height on the other side. Start the first lid just before the arms stop and delay its mate by six frames.",
+    "frame": 52,
+    "check": "Follow each top rivet past the vertical. It must stay centred in the bar, with the rear rim and any concealed screws disappearing behind the rising drawer.",
+    "bypass": "Plain solids without contour weights or spot red",
+    "source": "main.cpp Cabinet::half, assemble and plate with linework.hpp Drawing::trace and geometry.hpp Target::draw"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the three pen weights, white unshaded surfaces and one spot colour for the assembly that moves.",
+    "change": "Replace the cantilever hinges and drawer pans in Cabinet with the parts and rigid joints of another operation.",
+    "shared": "Every panel, fastener and red lever is depth tested together before the visible creases receive ink.",
+    "start": "main.cpp:61",
+    "main": "main.cpp:127"
+  },
+  "buildSha256": "26f5f905f7a46e5358194d42001e7fb00455979ba1529fbd7d0127f53dae8103",
+  "description": "Four red links swing a sewing box apart to reveal three spools, then the two lids lift in succession.",
+  "visual": {
+    "hue": 382.92,
+    "colour": "Neutral",
+    "brightness": 95.5,
+    "saturation": 1.8,
+    "palette": [
+      "#ffffff",
+      "#c9c9c9",
+      "#9a9797",
+      "#df2e20",
+      "#9e5550"
+    ],
+    "motion": 2.558,
+    "place": [
+      0.8,
+      0.04
+    ],
+    "path": 157,
+    "near": [
+      "141c",
+      "155a",
+      "154d",
+      "131b",
+      "135c",
+      "155c",
+      "157b",
+      "101b",
+      "135d",
+      "135a"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "technical drawing",
+    "instructions",
+    "line drawing",
+    "line art",
+    "instruction manual",
+    "black and white line art",
+    "assembly instructions",
+    "technical illustration",
+    "hidden line removal",
+    "technical line drawing"
+  ]
+}

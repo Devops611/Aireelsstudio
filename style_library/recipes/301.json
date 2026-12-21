@@ -1,0 +1,86 @@
+{
+  "id": "103d",
+  "number": 301,
+  "style": "Speckle interferogram",
+  "title": "The Sound of Glue Giving Way",
+  "action": "A paper loudspeaker pulses until dark fringes crowd one edge and its fibres pull away from the surround.",
+  "mechanism": "Seed a complex return on the rest cone and add a phase-shifted copy driven by the radial and peeling modes. Amplify the gross motion separately for the camera.",
+  "risk": "Look for stationary grain on the moving paper and keep the fringe spacing legible before the split.",
+  "poster": 77,
+  "control": "STUDY_CONTROL=1 keeps the displacement and the speckled red return while removing its reference wave.",
+  "transfer": "Watch a cracked turbine blade give way under alternating stress.",
+  "sha256": "ac3f24556139c549102019e5a2fd7901683aaa86b52e89c0318910d44847493a",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Tense",
+    "scale": "Macro",
+    "camera": "Push in",
+    "movement": "Rupture",
+    "light": "Emissive",
+    "tags": [
+      "interferometry",
+      "laser speckle",
+      "speaker",
+      "acoustics",
+      "vibration",
+      "red light",
+      "fringes",
+      "paper",
+      "stress test"
+    ],
+    "signature": "A slowly travelling fringe breaks into a tight fan of dark arcs just ahead of a tear.",
+    "form": "Use a polar diaphragm with 312 sectors and 72 radial intervals. Retract the failing wedge and reveal the structure behind it.",
+    "surface": "Seed real and imaginary amplitudes with two fixed noise fields on the rest surface. Add their phase-rotated copy and square the magnitude.",
+    "optics": "Keep a cool grazing reflection on the case. Amplify shape and optical phase separately so that the nodes remain readable.",
+    "timing": "Drive the radial mode at 0.184 radians per frame. Grow the local phase from frame 31 and delay actual release until frame 84.",
+    "frame": 77,
+    "check": "Look for dark arcs crowded at the right rim. The bypass must retain the grain and paper deformation while losing the arcs.",
+    "bypass": "Single speckled return",
+    "source": "d.hpp interferogram and Driver::phase"
+  },
+  "description": "Dark ripples cross the glowing orange cone of a loudspeaker set in a black metal rim.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Each scene sets the lens and light before submitting geometry to Pass, supplies its own materials to develop and leaves optics to print.",
+    "start": "d.hpp:50",
+    "keep": "Feed interferogram undeformed positions from radius and displacement from phase so the grain stays attached to the paper.",
+    "change": "Reshape Driver::cone and the failure region in wedge, retaining the angular first coordinate and radial second coordinate of the paper patch."
+  },
+  "visual": {
+    "hue": 9.02,
+    "colour": "Red",
+    "brightness": 19.3,
+    "saturation": 24.4,
+    "palette": [
+      "#251a1f",
+      "#34313f",
+      "#e04723",
+      "#561b1b",
+      "#842118"
+    ],
+    "motion": 4.463,
+    "place": [
+      0.5455,
+      0.9091
+    ],
+    "path": 447,
+    "near": [
+      "102b",
+      "17b",
+      "142a",
+      "103c",
+      "139b",
+      "100d",
+      "06b",
+      "12c",
+      "141a",
+      "07d"
+    ]
+  },
+  "variant": {
+    "sha256": "1fed31cd448b2e3012429825b9996186ad35062437e560a764684d879f9bcf4d",
+    "label": "Single speckled return"
+  },
+  "simple": false
+}

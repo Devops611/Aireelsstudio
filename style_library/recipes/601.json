@@ -1,0 +1,95 @@
+{
+  "id": "151a",
+  "number": 601,
+  "style": "Low-poly landscape",
+  "title": "Low-poly landscape",
+  "action": "A white sail crosses a mountain lake as the stars fade, the snow turns coral and the water fills with turquoise light.",
+  "mechanism": "Large triangular planes carry a few decisive colours from the snow line down to the lake. Each plane holds a single shade while the light changes across the range.",
+  "risk": "Track the main summit in both halves of the shot. Its shape should stay recognisable in the moving water and its triangular faces should keep their boundaries through sunrise.",
+  "poster": 71,
+  "transfer": "Move or replace the ridges in Dawn::peaks and choose one small moving form to set the scale and pace of the crossing.",
+  "sha256": "6225960e627ddbaef99ac2b1e65b0b526a0b68681ea86bd0e8d5ca149d3886ce",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Quiet",
+    "scale": "Landscape",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Daylight",
+    "tags": [
+      "low poly",
+      "faceted landscape",
+      "flat shading",
+      "alpine lake",
+      "polygonal mountains",
+      "sunrise",
+      "time lapse",
+      "sailboat",
+      "water reflections"
+    ],
+    "signature": "Large triangular planes carry a few decisive colours from the snow line down to the lake. Each plane holds a single shade while the light changes across the range.",
+    "form": "Join four irregular rings of rock to each summit. Arrange the peaks in overlapping tiers around a gap for the sun, with a much smaller sail crossing the foreground.",
+    "surface": "Light each triangle from its normal and use altitude to place the snow. Move the whole palette from indigo through coral to clear blue without changing the facets.",
+    "optics": "Render the mountains and boat again below the waterline. Let the normal of each shallow water triangle direct the reflected view and widen the glint in the wake.",
+    "timing": "Carry the boat at a steady pace while dawn accelerates. Bring the sun through the gap just before the sail reaches the centre, then let the boat cross its reflection.",
+    "frame": 71,
+    "check": "Track the main summit in both halves of the shot. Its shape should stay recognisable in the moving water and its triangular faces should keep their boundaries through sunrise.",
+    "bypass": "Smooth rounded hills above a flat blue lake",
+    "source": "main.cpp Dawn::peaks, Dawn::boat, Dawn::view and Dawn::facetWater"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the broad flat planes, the narrow gap for the light and the same silhouettes in the reflection.",
+    "change": "Move or replace the ridges in Dawn::peaks and choose one small moving form to set the scale and pace of the crossing.",
+    "shared": "film.hpp provides the camera and depth buffers used for the two views and the triangular lake surface.",
+    "start": "main.cpp:113",
+    "main": "main.cpp:249"
+  },
+  "buildSha256": "da2072579587db0c588cd7c1bd6cc3206548a459d38753f2e0ed8bb176a21b8d",
+  "description": "A white sail crosses a mountain lake as the stars fade, the snow turns coral and the water fills with turquoise light.",
+  "visual": {
+    "hue": 350.71,
+    "colour": "Red",
+    "brightness": 37.6,
+    "saturation": 27.8,
+    "palette": [
+      "#603967",
+      "#8e4967",
+      "#c5595f",
+      "#c69792",
+      "#f1d49b"
+    ],
+    "motion": 1.64,
+    "place": [
+      0.48,
+      0.36
+    ],
+    "path": 328,
+    "near": [
+      "95b",
+      "84d",
+      "130d",
+      "12a",
+      "13b",
+      "83d",
+      "85d",
+      "95c",
+      "116a",
+      "89c"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "low poly",
+    "low-poly",
+    "lowpoly",
+    "low poly landscape",
+    "minimal low poly",
+    "geometric scenery",
+    "low-poly mountains",
+    "polygon art",
+    "faceted mountains",
+    "alpenglow"
+  ]
+}

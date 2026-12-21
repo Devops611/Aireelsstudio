@@ -1,0 +1,98 @@
+{
+  "id": "69d",
+  "number": 190,
+  "style": "Brutalism",
+  "title": "The Gap Under Five",
+  "action": "A diver folds over the ten-metre lip, disappears behind a lower slab and reappears just before a narrow plume breaks the water.",
+  "mechanism": "Stack deep board-marked decks around an exposed stair. Offset one towards the camera so that its full depth crosses the body during the descent.",
+  "risk": "Watch the wrists through the pike, the last visible foot before occlusion and the hand entry near frame 87.",
+  "poster": 67,
+  "control": "STUDY_CONTROL=1 puts the same take-off surfaces on thin steel trays and open posts.",
+  "transfer": "A courier on an outdoor staircase vanishes behind the landings of a municipal library.",
+  "sha256": "68e26321ae8622f12b18dd8934abd787d72b5141838814efee5240896d477703",
+  "collection": "Design",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Tense",
+    "scale": "Monumental",
+    "camera": "Follow",
+    "movement": "Flight",
+    "light": "Daylight",
+    "tags": [
+      "Brutalism",
+      "béton brut",
+      "board-formed concrete",
+      "form ties",
+      "cantilever",
+      "municipal pool",
+      "platform diving",
+      "pike",
+      "splash",
+      "stairwell"
+    ],
+    "signature": "One red figure measures the full weight of the staggered slabs as the near soffit swallows the dive.",
+    "form": "Cast four decks around a heavy stair spine. Move the 1.321 m thick intermediate deck 2.579 m towards the lens to occlude the descent.",
+    "surface": "Change plank direction across pours. Space boards at 188 mm and darken the form-tie pits on a separate 0.86 by 0.75 m grid.",
+    "optics": "Keep the lens below the lip and follow the fall down into reflected teal light. Let a hard shaft skim the pool behind the entry.",
+    "timing": "Release on frame 30. Advance the ballistic fall at 0.732 of real time and let the fingertips reach the water near frame 87.",
+    "frame": 67,
+    "check": "The folded figure should separate from the upper deck as the foreground guardrail rises. Compare the thickness and surface scale with the steel control.",
+    "bypass": "Thin trays on open steel supports",
+    "source": "brut.hpp Pool::deck, Pool::athlete and Pool::surface"
+  },
+  "classic": {
+    "tradition": "Brutalism",
+    "category": "Design",
+    "aliases": [
+      "Brutalist architecture",
+      "New Brutalism",
+      "Béton brut",
+      "Brutalist"
+    ],
+    "direction": "Put a moving figure beneath a deep overhang. Use the underside, joints and weathering to make the weight of the exposed structure tangible."
+  },
+  "description": "A diver in a red swimsuit arches headfirst between grey concrete platforms with orange railings.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Retain each print method because Mirror scenes call silver before adding the receiving surface and Lounge::Room uses Atelier directly.",
+    "start": "brut.hpp:181",
+    "keep": "Keep deck placement in tower coupled to the low camera in Pool so the projecting slab hides part of the descent before the water reflection appears.",
+    "change": "Restage athlete and reset burst and immersion for plunge using the slowed clock t that begins at the frame 30 release."
+  },
+  "visual": {
+    "hue": 375.6,
+    "colour": "Neutral",
+    "brightness": 65.0,
+    "saturation": 6.9,
+    "palette": [
+      "#edfafb",
+      "#62665e",
+      "#323a3a",
+      "#b1a597",
+      "#915440"
+    ],
+    "motion": 10.853,
+    "place": [
+      0.8182,
+      0.0
+    ],
+    "path": 98,
+    "near": [
+      "75d",
+      "80d",
+      "80a",
+      "120a",
+      "67b",
+      "44b",
+      "44a",
+      "54d",
+      "06c",
+      "124d"
+    ]
+  },
+  "variant": {
+    "sha256": "a4ebd8dc967741aea48a3bfcb9eaea53eb7717c5745805dbd3eddfa3d337eb52",
+    "label": "Thin trays on open steel supports"
+  },
+  "simple": true
+}

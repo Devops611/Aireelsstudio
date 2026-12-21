@@ -1,0 +1,87 @@
+{
+  "id": "86c",
+  "number": 240,
+  "style": "Bamboo shedding its armour",
+  "title": "Borrowed Hat",
+  "action": "A purple shoot bursts through litter and drops a curling sheath onto the wet rim of an old stump.",
+  "mechanism": "Lengthen six internodes in sequence. Let circumferential strain release each conical sleeve, bend along the fibres and fit the last falling piece to the irregular rim.",
+  "risk": "The open sleeve can disappear against another on the way down. Keep the lower curls on the far side of the stalk.",
+  "poster": 103,
+  "control": "STUDY_CONTROL=1 bonds the sleeves to their growing nodes and keeps the camera on the same trajectory.",
+  "transfer": "Burst the foil on a rising loaf and let one folded piece come to rest on a teacup.",
+  "sha256": "ab1c148471e4b323962c64ff3f813d4b548be065995356b456bd8fd895226718",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Playful",
+    "scale": "Macro",
+    "camera": "Follow",
+    "movement": "Rupture",
+    "light": "Backlit",
+    "tags": [
+      "bamboo",
+      "growth",
+      "sheath",
+      "forest",
+      "peeling",
+      "plant",
+      "fibres",
+      "time lapse",
+      "curling",
+      "bark"
+    ],
+    "signature": "A stack of pointed wrappers springs open in succession, separating a glossy growing core from its dry curled skin.",
+    "form": "Fit an open arc to each tapered section. Increase its radius as strain grows, then integrate a separate bend along each long fibre.",
+    "surface": "Anchor dark freckles and two scales of fine streaks in the sleeve coordinates. Taper the edge fibres into individual threads.",
+    "optics": "Keep the key high behind the left edge. Follow the falling piece with an 11-frame weighted average so lens motion glides through its impact.",
+    "timing": "Start each section 11 frames after its neighbour. Release from zero through 31 percent strain and give the falling wrapper a 43-frame descent.",
+    "frame": 103,
+    "check": "Find the free lower edge crossing a bare joint. If it merges with the next wrapper, turn that one towards the rear.",
+    "bypass": "Sleeves bonded to the stalk",
+    "source": "sceneC.hpp Grove::Shoot and Grove::Husk::skin"
+  },
+  "description": "Speckled brown sheaths curl away from a tall purple shoot against a blurred green forest.",
+  "entry": {
+    "main": "studio.cpp:15",
+    "shared": "Build geometry with Stage in frame units and keep light.hpp for resolve, setting the scene’s paint and env callbacks before rendering.",
+    "start": "sceneC.hpp:80",
+    "keep": "Retain the strain calculation in Shoot and pass its release values into Husk::skin through opening so each sleeve peels as its core expands.",
+    "change": "Restage the fall in Husk and the follow shot in sceneC, updating index 4 in detritus if a different sleeve breaks away."
+  },
+  "visual": {
+    "hue": 25.53,
+    "colour": "Orange",
+    "brightness": 37.5,
+    "saturation": 24.4,
+    "palette": [
+      "#5a8a5e",
+      "#254832",
+      "#9b5928",
+      "#8d365a",
+      "#5a2b4f"
+    ],
+    "motion": 8.405,
+    "place": [
+      0.5909,
+      0.4545
+    ],
+    "path": 204,
+    "near": [
+      "86d",
+      "86b",
+      "93c",
+      "92d",
+      "88a",
+      "85d",
+      "82c",
+      "40d",
+      "86a",
+      "82b"
+    ]
+  },
+  "variant": {
+    "sha256": "13b140a46a350c0565e9620b5a1d9fbd9f743a671c85e5204cba35a7a9b20e7b",
+    "label": "Sleeves bonded to the stalk"
+  },
+  "simple": false
+}

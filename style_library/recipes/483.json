@@ -1,0 +1,87 @@
+{
+  "id": "110b",
+  "number": 483,
+  "style": "Event camera chase",
+  "title": "The Still Puck",
+  "action": "A goalie chases a spinning puck past the place where it stops and leaves the net open for the second tap.",
+  "mechanism": "Count positive and negative crossings of log irradiance across a shaded rink. A separate row of receivers tracks the puck silhouette, then coasts when only a dim ice reflection remains.",
+  "risk": "The second stroke can seem to summon a new puck. Keep the blade apart from its reflection until the strike.",
+  "poster": 44,
+  "control": "STUDY_CONTROL=1 shows the same missed save under continuous illumination.",
+  "transfer": "Let a robotic net track a hummingbird until it settles on a branch.",
+  "sha256": "d0b611f414a104f5f2a2fd855b895515bb34c3c622067b8fc6312000acc337f3",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Overhead",
+    "movement": "Pursuit",
+    "light": "False colour",
+    "tags": [
+      "event camera",
+      "neuromorphic vision",
+      "polarity",
+      "motion sensor",
+      "machine vision",
+      "air hockey",
+      "puck",
+      "tracking",
+      "robot",
+      "red and white"
+    ],
+    "signature": "The spinning puck writes white and scarlet crescents, falls silent and leaves its blue reflection stranded under the open goal.",
+    "form": "Set a straight blade against a round puck. Withdraw the blade 0.711 units after contact to expose the stationary disc.",
+    "surface": "Shade four times per frame. Quantise log irradiance in steps of 0.146 and accumulate rising events in white and falling events in red.",
+    "optics": "Keep a dim continuous exposure of the rink. Trace a reflection 0.137 units below the ice to preserve position through the pause.",
+    "timing": "Stop spin and translation together at frame 58. Let a separate line sensor coast on its last velocity until the second tap at 94.",
+    "frame": 79,
+    "check": "Find the dim reflected spiral under the centre star while the red and white returns run right. Keep the blade clear of that reflection.",
+    "bypass": "Continuous illumination",
+    "source": "b.hpp Receiver::sample, Receiver::reflection and Tracker"
+  },
+  "description": "From above, a red mechanical goalkeeper faces a spiral-patterned puck on a dark miniature hockey rink.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Build a fresh Stage per frame and leave the static caches in place so the sensing passes can reuse their measurements across the shot.",
+    "start": "b.hpp:323",
+    "keep": "Retain the quantised log levels in Receiver::sample and the signed differences in expose so opposite changes suppress older trails.",
+    "change": "Rework actors and the trajectory in skater, keeping Arena::view fixed because Still caches the rink colour and depth just once."
+  },
+  "visual": {
+    "hue": 206.88,
+    "colour": "Blue",
+    "brightness": 11.9,
+    "saturation": 10.8,
+    "palette": [
+      "#0a1520",
+      "#1f3545",
+      "#3a1e24",
+      "#8e858c",
+      "#9c3c45"
+    ],
+    "motion": 2.396,
+    "place": [
+      0.7273,
+      0.9545
+    ],
+    "path": 456,
+    "near": [
+      "110d",
+      "141b",
+      "98d",
+      "110c",
+      "141a",
+      "98b",
+      "139b",
+      "128d",
+      "142a",
+      "18c"
+    ]
+  },
+  "variant": {
+    "sha256": "0044615c229023b6e398121d5471a0a84bb11ef0382ba6d2099e6f63c68aba3f",
+    "label": "Continuous illumination"
+  },
+  "simple": false
+}

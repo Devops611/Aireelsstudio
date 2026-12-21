@@ -1,0 +1,86 @@
+{
+  "id": "94c",
+  "number": 464,
+  "style": "Night in the rotten log",
+  "title": "A Careful Step",
+  "action": "A badger breaks a crust of rotten wood, then lifts its paw and sniffs the green filaments beneath.",
+  "mechanism": "Grow forks in cylindrical grain coordinates. Measure the path from each luminous sample to the moving shell and use the exposed colony to light the torn lip.",
+  "risk": "Look for light leaking through the claws or bursting on before the crust yields.",
+  "poster": 99,
+  "control": "STUDY_CONTROL=1 transmits the buried filaments through the full thickness of the bark.",
+  "transfer": "A stone carver chips through a geode and uncovers a travelling seam of phosphorescence.",
+  "sha256": "b4899d9006fd6b51fe207a43dcc024e863325675ab18b014d72d1d634f3fced3",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Eerie",
+    "scale": "Macro",
+    "camera": "Push in",
+    "movement": "Rupture",
+    "light": "Emissive",
+    "tags": [
+      "badger",
+      "foxfire",
+      "bioluminescence",
+      "mycelium",
+      "fungus",
+      "decayed wood",
+      "attenuation",
+      "animal paw",
+      "bark"
+    ],
+    "signature": "The amount of solid material left between the eye and a hidden network determines how suddenly the light appears.",
+    "form": "Grow three generations of forks on a cylinder of radius 1.344. Split the outer shell along the same curving grain.",
+    "surface": "Keep a separate depth for the luminous fibre. Multiply its light by exponential transmission with an extinction coefficient near 10.27 per unit.",
+    "optics": "Give exposed fibres a small bright core and a wider glow. Light surrounding edges by distance and orientation to the nearest bright strand.",
+    "timing": "Delay the fracture by 0.071 shot lengths per unit from the load. Lift the paw only after the light reaches both ends.",
+    "frame": 45,
+    "check": "The intact crust should barely show the buried delta. Compare the clear control and check that both still hide branches behind the paw.",
+    "bypass": "Fully transmitting bark",
+    "source": "c.hpp Split::filament, Split::wood and Split::print"
+  },
+  "description": "A badger holds one clawed paw above branching green threads of light in a split log.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include lens.hpp and call the selected shoot with both normalised time and frame number, rebuilding the static Lake in take a if output dimensions change.",
+    "start": "c.hpp:235",
+    "keep": "Keep separate bark and fungus buffers in Split::print so the depth difference controls transmission through the moving shell.",
+    "change": "Replace colony and shell on the shared grain surface, retaining BARK, CORE or TEAR tags for materials that should transmit hidden light."
+  },
+  "visual": {
+    "hue": 141.18,
+    "colour": "Green",
+    "brightness": 21.0,
+    "saturation": 9.4,
+    "palette": [
+      "#111619",
+      "#2f2d21",
+      "#4c6350",
+      "#519464",
+      "#7ce2ac"
+    ],
+    "motion": 1.908,
+    "place": [
+      0.6818,
+      0.5
+    ],
+    "path": 216,
+    "near": [
+      "92a",
+      "18a",
+      "88a",
+      "86a",
+      "85d",
+      "94d",
+      "84b",
+      "95c",
+      "93c",
+      "87d"
+    ]
+  },
+  "variant": {
+    "sha256": "e4c8639c0c0b8375a4937e2607846f1192c641a1baa1307a0c06826edee01fc8",
+    "label": "Fully transmitting bark"
+  },
+  "simple": false
+}

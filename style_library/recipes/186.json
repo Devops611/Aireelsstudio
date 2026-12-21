@@ -1,0 +1,87 @@
+{
+  "id": "24d",
+  "number": 186,
+  "style": "Spirits in wet lacquer",
+  "title": "The Last Violet",
+  "action": "An ice cube strikes a tilted coupe and a purple crown falls back into a spreading web of clear cells.",
+  "mechanism": "Thin sheets break away from the swell and scatter drops at different angles. The solvent wave that follows leaves colour where clear cells meet.",
+  "risk": "A common launch time locks the spray into a rigid crown. Stagger the leading drops and let the thin bridges snap separately.",
+  "poster": 119,
+  "control": "STUDY_CONTROL=1 keeps the cube, splash, travelling waves and rise up the glass intact while leaving all the lacquer in place.",
+  "transfer": "Let a raindrop break an oily puddle or a tear move through fresh paint on a glazed mask.",
+  "sha256": "f2ca521cd7089d8fa5baad1d412ddd6ac9daf47723aa3a94699946464cee57a9",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Dreamlike",
+    "scale": "Macro",
+    "camera": "Tilt",
+    "movement": "Impact",
+    "light": "Night",
+    "tags": [
+      "lacquer",
+      "alcohol ink",
+      "solvent",
+      "cells",
+      "liquor",
+      "cocktail",
+      "ice cube",
+      "splash",
+      "violet",
+      "glass"
+    ],
+    "signature": "A violet splash breaks into opalescent windows as clear solvent corrals the colour into narrow borders.",
+    "form": "Trace a tilted bowl with a sloping disc and extend its coordinates up the rim. Stretch 16 curved sheets out from the first swell.",
+    "surface": "On a 609 square grid track the two nearest expanding fronts. Push pigment to their shared boundary and wrinkle the lookup in liquid coordinates.",
+    "optics": "Reflect narrow cyan and rose strips across the moving normals. Lower their intensity as the camera rises to expose the pattern.",
+    "timing": "Strike at frame 22. Pinch each flying lip after 1.72 to 7.06 frames and delay each solvent site by half its distance from impact.",
+    "frame": 119,
+    "check": "Follow a violet seam up the rear wall. If it breaks at the waterline, extend coordinates by the height climbed from the same radius.",
+    "bypass": "Splash with stationary pigment",
+    "source": "spirits.hpp Bath::dye, spirits.hpp liquid and spirits.hpp ribbons"
+  },
+  "description": "Ripples circle a single blue ice cube in a shallow glass of shimmering purple liquid.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Load atelier.hpp before the chosen scene for Stage and the sampling helpers, passing normalised time to draw and frame units to its animation code.",
+    "start": "spirits.hpp:48",
+    "keep": "Preserve the nearest two fronts in Bath and sample deposit in dye using liquid coordinates so pigment pools where the expanding regions meet.",
+    "change": "Move strike and retime the plunge in Bath, keeping dt at zero on impact because both the colour fronts and ribbons use that clock."
+  },
+  "visual": {
+    "hue": 334.47,
+    "colour": "Pink",
+    "brightness": 30.4,
+    "saturation": 23.6,
+    "palette": [
+      "#1b0d11",
+      "#6f4ea2",
+      "#a94a74",
+      "#629bbd",
+      "#a59595"
+    ],
+    "motion": 6.983,
+    "place": [
+      0.5,
+      0.8182
+    ],
+    "path": 429,
+    "near": [
+      "32d",
+      "33c",
+      "138b",
+      "22d",
+      "20a",
+      "45c",
+      "34a",
+      "18d",
+      "30d",
+      "30b"
+    ]
+  },
+  "variant": {
+    "sha256": "dd32b663714d63b944a09cfa0ee869f7be38d6c74d726dbd62ef3167861e1210",
+    "label": "Splash with stationary pigment"
+  },
+  "simple": false
+}

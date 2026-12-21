@@ -1,0 +1,87 @@
+{
+  "id": "80d",
+  "number": 498,
+  "style": "Inflatable finish architecture",
+  "title": "The Flag That Finished First",
+  "action": "A cyclist ducks safely under the finish arch, then the gold tip of his pennant catches the checks and flips the tube inside out.",
+  "mechanism": "Follow the gold tip along the underside of the tube. Keep the dent pressed around it as the pole bows, then twist the span back between its fixed shoulders.",
+  "risk": "The far post can hide the snag. Keep sky between the hat and the pole until the gold tip springs free.",
+  "poster": 116,
+  "control": "STUDY_CONTROL=1 carries a rigid straight crossbar over the same central arc.",
+  "transfer": "Make a giant striped beach toy buckle and right itself in the surf.",
+  "sha256": "5b32f3fabf070437d4e5cf5f05689b71bf06264d57da006f60346da60053d416",
+  "collection": "Design",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Mischievous",
+    "scale": "Street",
+    "camera": "Track",
+    "movement": "Collision",
+    "light": "Daylight",
+    "tags": [
+      "inflatable",
+      "pneumatic",
+      "arch",
+      "finish line",
+      "bicycle",
+      "penny-farthing",
+      "racing",
+      "vinyl",
+      "chequered flag",
+      "seaside"
+    ],
+    "signature": "A bright pennant bends back under a chequered arch. The checks crease around the tip and turn into diamonds on release.",
+    "form": "Sweep a tube of radius 451 mm. Centre a squared parabola on the point of contact and taper its slope to zero at each support.",
+    "surface": "Anchor the checks at 338 mm intervals along the undeformed skin. Pinch the rings inward by 224 mm and wrinkle the rim of the dent.",
+    "optics": "Cut inside the arch at frame 68. Track the pole against open sky, then return wide once daylight separates its tip from the fabric.",
+    "timing": "Hold the deepest dent from frames 91 to 106 while the shaft bends. Unwind the middle through 2.78 radians over the next 18 frames.",
+    "frame": 104,
+    "check": "The gold tip should sit inside a folded check with clear sky before the rider. If the two touch, move the camera alongside the pole.",
+    "bypass": "Rigid straight crossbar",
+    "source": "d.hpp Gate::point, Gate::pennant and run"
+  },
+  "description": "A cyclist in a striped jersey rides a penny-farthing past a chequered finish arch beside the sea.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include tailoring.hpp for clothes and venue::Set, create a fresh Stage for each frame number and call emit after the chosen run.",
+    "start": "d.hpp:154",
+    "keep": "Keep Gate::point and tip on the same axis at poleX. Let the shaft bow from its moving socket towards the trapped tip while the dent holds.",
+    "change": "Edit travel and socketZ to set first contact, then retime the catch in pennant and the side view in d::run to separate both silhouettes."
+  },
+  "visual": {
+    "hue": 15.28,
+    "colour": "Orange",
+    "brightness": 63.5,
+    "saturation": 26.9,
+    "palette": [
+      "#77bcc9",
+      "#cdd7c8",
+      "#cea783",
+      "#c23223",
+      "#4b4f4e"
+    ],
+    "motion": 13.582,
+    "place": [
+      0.0,
+      0.2273
+    ],
+    "path": 60,
+    "near": [
+      "122a",
+      "69d",
+      "44a",
+      "80a",
+      "44b",
+      "120a",
+      "100c",
+      "75d",
+      "72b",
+      "14b"
+    ]
+  },
+  "variant": {
+    "sha256": "3e13eb85107b0283427707ddfd98cbd8ff92d8c4727f07ff7c83e8a24e373f67",
+    "label": "Rigid straight crossbar"
+  },
+  "simple": false
+}

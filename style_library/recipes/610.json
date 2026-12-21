@@ -1,0 +1,91 @@
+{
+  "id": "153b",
+  "number": 610,
+  "style": "Byzantine icon painting",
+  "title": "Byzantine icon painting",
+  "action": "A seraph uncovers its face, lifts its gaze and spreads six red wings as light passes over the gilding.",
+  "mechanism": "A solemn three-quarter face rises through bands of warm tempera. Lines of gold divide the vermilion feathers against a luminous, tooled ground.",
+  "risk": "Track the highlight through a wing opening. It should cross the gold and disappear behind opaque paint without bleaching the eye.",
+  "poster": 137,
+  "transfer": "Pose the figure in face and replace the feather fans with the new subject’s layered garment or attribute.",
+  "sha256": "73a3c91e48a8f68979ac7b220f6cb006b349c51b1ce669cf412ee7e3e6597760",
+  "collection": "Painting",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Awe",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Unfold",
+    "light": "Reflected",
+    "tags": [
+      "Byzantine",
+      "icon",
+      "tempera",
+      "gold leaf",
+      "seraph",
+      "angel",
+      "halo",
+      "gilding",
+      "wings",
+      "burnishing"
+    ],
+    "signature": "A solemn three-quarter face rises through bands of warm tempera. Lines of gold divide the vermilion feathers against a luminous, tooled ground.",
+    "form": "Sculpt the sockets, bridge and tapered jaw into a single surface. Fit almond eyes and curved lids to the sockets, then overlap the three pairs of wings in depth.",
+    "surface": "Build the face up from dark umber through ochre to fine pale strokes. Lay square leaves of gold over a bole-coloured ground and punch a narrow ring into the halo.",
+    "optics": "Run one broad reflection over the gilding. Keep the modelling in the paint nearly still so the reflected light belongs to the gold.",
+    "timing": "Spread the nearest pair first. Raise the face through the opening and let the eyes settle as the outermost feathers slow.",
+    "frame": 137,
+    "check": "Track the highlight through a wing opening. It should cross the gold and disappear behind opaque paint without bleaching the eye.",
+    "bypass": "Smooth skin and one uniform yellow background",
+    "source": "main.cpp Icon::face, Icon::wings and Icon::burnish"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Preserve the elongated planes, dark underpainting and independent motion of light on leaf.",
+    "change": "Pose the figure in face and replace the feather fans with the new subject’s layered garment or attribute.",
+    "shared": "The same viewing angle reveals the figure’s modelling and the hand-tooled edge of the halo.",
+    "start": "main.cpp:29",
+    "main": "main.cpp:204"
+  },
+  "buildSha256": "20e638677de225325b7de9e04c40fa8a6cadde5b632df7d1d7e0136f0d03b778",
+  "description": "A seraph uncovers its face, lifts its gaze and spreads six red wings as light passes over the gilding.",
+  "visual": {
+    "hue": 26.24,
+    "colour": "Orange",
+    "brightness": 46.0,
+    "saturation": 51.4,
+    "palette": [
+      "#ce923c",
+      "#872c1d",
+      "#b84129",
+      "#b06d34",
+      "#f4d77a"
+    ],
+    "motion": 2.128,
+    "place": [
+      0.24,
+      0.0
+    ],
+    "path": 17,
+    "near": [
+      "23c",
+      "152d",
+      "145c",
+      "138b",
+      "130c",
+      "129c",
+      "45c",
+      "32c",
+      "05d",
+      "145a"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "Byzantine icons",
+    "tempera on gold",
+    "gold ground",
+    "iconography",
+    "six-winged seraph"
+  ]
+}

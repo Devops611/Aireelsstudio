@@ -1,0 +1,87 @@
+{
+  "id": "33c",
+  "number": 431,
+  "style": "Reflected colour painting",
+  "title": "The Guest of Honour",
+  "action": "A red carpet runs along the theatre queue and draws a wave from the last guest.",
+  "mechanism": "Integrate the rolling carpet as sixteen patches, then split the projected colour into three painted values on the cheeks, gloves and collars. Turn each hand independently to catch and lose the light.",
+  "risk": "The bounce can flood the hats or obscure the different finger angles at the top of the final wave.",
+  "poster": 54,
+  "control": "STUDY_CONTROL=1 removes the reflected red on the guests and rope.",
+  "transfer": "Open a sunlit green awning below a balcony orchestra.",
+  "sha256": "52444e6631e6fbc4146f12374ca31b380574808f28466fb3faa6173115036757",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Playful",
+    "scale": "Street",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Reflected",
+    "tags": [
+      "reflected light",
+      "colour bleed",
+      "bounce light",
+      "red carpet",
+      "theatre",
+      "premiere",
+      "gouache",
+      "monocle",
+      "wave",
+      "violet"
+    ],
+    "signature": "A travelling band of warm underlight shows who has noticed the approaching guest.",
+    "form": "Space varied profiles 637 mm apart alongside the strip. Rotate the wrist and each finger joint separately so the light rolls across them.",
+    "surface": "Paint the canopy in violet. Divide reflected scarlet into three levels on cheeks, coat folds and the undersides of fingers.",
+    "optics": "Integrate an 8 by 2 grid of projected areas across a strip 1900 mm wide. Favour downward normals to keep the coats legible.",
+    "timing": "Delay one turn until 51% of the shot. During the wave, offset neighbouring fingers by 1.06 radians so their highlights arrive separately.",
+    "frame": 54,
+    "check": "The first cheeks glow while the last three faces stay violet. Cut the return on upward normals if it floods the hats.",
+    "bypass": "Direct canopy light alone",
+    "source": "arrival.hpp reflected, guest and gloved"
+  },
+  "description": "A roll of bright red carpet lies before a queue of formally dressed guests behind velvet ropes.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep atelier.hpp with its local Stage because startTri and endTri restrict shadow casters independently of what the camera sees.",
+    "start": "arrival.hpp:315",
+    "keep": "Preserve reflected and the three intensity thresholds in arrival::run so a broad source paints discrete bands of underlight.",
+    "change": "Replace guest and carpet around the same moving front, checking the special delays for guest IDs 4 and 5 if you reorder the line."
+  },
+  "visual": {
+    "hue": 356.03,
+    "colour": "Red",
+    "brightness": 24.0,
+    "saturation": 23.5,
+    "palette": [
+      "#221c3b",
+      "#563d6d",
+      "#f62f39",
+      "#9d8688",
+      "#9e495e"
+    ],
+    "motion": 13.954,
+    "place": [
+      0.5,
+      0.7727
+    ],
+    "path": 428,
+    "near": [
+      "32d",
+      "24d",
+      "27d",
+      "22d",
+      "18d",
+      "34a",
+      "20a",
+      "23b",
+      "116d",
+      "32a"
+    ]
+  },
+  "variant": {
+    "sha256": "b892004fa4e4e303537cf593f32e3636fc9c7135aff3fd4542fa8c1c31d23a7c",
+    "label": "Direct canopy light alone"
+  },
+  "simple": false
+}

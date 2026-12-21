@@ -1,0 +1,98 @@
+{
+  "id": "29c",
+  "number": 319,
+  "style": "Egyptian sunken relief",
+  "title": "One Ticket to Thebes",
+  "action": "A latecomer cracks the cinema door, three rows turn on him and a colossal woman in a lotus diadem raises a finger to her lips.",
+  "mechanism": "Cut moving profiles into curved limestone, leaving the centre below the wall. Trace light from the door and an amber side light across a worn lip, a steep drop and a long return.",
+  "risk": "Check for a warm ledge and a pocket of shadow inside the nose and fingertip as the camera slides past the hand.",
+  "poster": 130,
+  "control": "STUDY_CONTROL=1 raises each portrait above the same wall so its shadow falls outside the figure.",
+  "transfer": "A procession of river pilots tipping their oars as a heron passes.",
+  "sha256": "6b6de924764ca5172753068ae0e08d6ea81872b4f5f77aa49f49f304bd66090e",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Mischievous",
+    "scale": "Monumental",
+    "camera": "Push in",
+    "movement": "Gesture",
+    "light": "Chiaroscuro",
+    "tags": [
+      "Egyptian sunken relief",
+      "sunk relief",
+      "incised relief",
+      "ancient Egyptian carving",
+      "limestone",
+      "kohl",
+      "faience",
+      "cinema",
+      "audience",
+      "popcorn",
+      "shushing"
+    ],
+    "signature": "A sliver of warm stone catches the light above a deep shadow inside each turning profile.",
+    "form": "Keep shoulders frontal as a separate skull turns 175 degrees. Measure distance to the silhouette and to internal boundaries separately on every pose.",
+    "surface": "Carve a 2.3 mm lip, then drop into a 23.4 mm channel. Ease back over 21.3 mm, keeping the centre below the wall.",
+    "optics": "Trace both grazing lights across the cut. Sample the surrounding heights in four directions out to 41 mm to shade the deepest pockets.",
+    "timing": "Stagger the first row by 0.156 seconds. Widen the fingertip on its outer edge to keep first contact with the lips at frame 125.",
+    "frame": 130,
+    "check": "Look for amber stone beside a dark recess at the nose and finger. If the shadow crosses untouched stone, check the sign of the height field.",
+    "bypass": "Raised relief on the same wall",
+    "source": "c.hpp Audience::shush and Quarry::chisel, visibility, enclosure, rake and show"
+  },
+  "classic": {
+    "tradition": "Egyptian sunken relief",
+    "category": "World traditions",
+    "aliases": [
+      "Sunk relief",
+      "Incised relief",
+      "Ancient Egyptian carving"
+    ],
+    "direction": "Carve the contours into the plane. Let a low, moving light catch the inner wall of each cut and leave the surrounding surface level."
+  },
+  "description": "A woman with a jewelled headband and dark blue hair holds a finger to her lips.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Use figure.hpp with the local Stage at normalised time and preserve each namespace’s material IDs, since their values control the print or carving pass.",
+    "start": "c.hpp:285",
+    "keep": "Keep the two boundary distances in Quarry::chisel and the visibility and enclosure tests in Quarry::rake so shadows stay inside the carved recess.",
+    "change": "Restage auditorium and replace Audience::shush, retaining ID zero for the featured gesture and positive material IDs for all carved forms."
+  },
+  "visual": {
+    "hue": 30.21,
+    "colour": "Orange",
+    "brightness": 40.3,
+    "saturation": 28.2,
+    "palette": [
+      "#b78855",
+      "#252827",
+      "#8f6034",
+      "#5d3b22",
+      "#3f4c3c"
+    ],
+    "motion": 9.897,
+    "place": [
+      0.0455,
+      0.4091
+    ],
+    "path": 20,
+    "near": [
+      "40c",
+      "111a",
+      "09b",
+      "40a",
+      "47b",
+      "41c",
+      "38c",
+      "49b",
+      "38a",
+      "44c"
+    ]
+  },
+  "variant": {
+    "sha256": "cf1cb859c592c0ff30ef76b27c8fb63ddc105335feb213ded405cbf76d606004",
+    "label": "Raised relief on the same wall"
+  },
+  "simple": false
+}

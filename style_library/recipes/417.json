@@ -1,0 +1,87 @@
+{
+  "id": "33a",
+  "number": 417,
+  "style": "Subtractive shadow printing",
+  "title": "The Long Way Round",
+  "action": "Two strangers halt across a courtyard and knot their shadows together above the stairs.",
+  "mechanism": "Project each walker from a separate low point source onto the plaster and each stair. Overprint the underlying pattern in red and blue, reserving violet for doubly blocked samples.",
+  "risk": "Watch for stray violet on the cuffs before the projected fingers meet.",
+  "poster": 112,
+  "control": "STUDY_CONTROL=1 lays opaque blue over opaque red at the same depths.",
+  "transfer": "Race two boats across the curved sail of a third.",
+  "sha256": "dd3d9138883248078752c6e7e97884054b079975eb5aad3ee9247c3d6432f05c",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Print",
+    "mood": "Tender",
+    "scale": "Street",
+    "camera": "Push in",
+    "movement": "Gesture",
+    "light": "Backlit",
+    "tags": [
+      "ink",
+      "overprint",
+      "shadows",
+      "romance",
+      "courtyard",
+      "red",
+      "blue",
+      "violet",
+      "silhouette",
+      "theatre"
+    ],
+    "signature": "Two inks find a third colour where their reaching hands meet.",
+    "form": "Separate the actors by four metres and calculate each wrist against the intersection of two projection cones on a wall.",
+    "surface": "Let each plate transmit the plaster pattern and the stair risers. Reserve a dark violet for double coverage.",
+    "optics": "Put the lamps 0.116 m above the paving and 3.35 m behind the walkers. Rasterise each casting group into its own 1488-square depth map.",
+    "timing": "Start the second reach about 11 frames after the first. Lift the wrists together only once the fingers have crossed.",
+    "frame": 112,
+    "check": "Look for a violet knot with separate fingertips above it. If the arms merge, move the lamps closer together.",
+    "bypass": "Opaque plates with blue on top",
+    "source": "court.hpp dancer and run"
+  },
+  "description": "Two people stand apart as their tall red and blue shadows cross hands on a sunlit courtyard wall.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep atelier.hpp with its local Stage because startTri and endTri restrict shadow casters independently of what the camera sees.",
+    "start": "court.hpp:166",
+    "keep": "Retain the two raster shadow passes and the pair of opacity tests in court::run to give overlapping silhouettes their own ink.",
+    "change": "Replace the two dancer calls in order and keep garden before the left and right triangle markers so the scenery casts neither ink."
+  },
+  "visual": {
+    "hue": 30.85,
+    "colour": "Orange",
+    "brightness": 55.6,
+    "saturation": 35.4,
+    "palette": [
+      "#ddb687",
+      "#cb3641",
+      "#1d293a",
+      "#315b5a",
+      "#0f6b91"
+    ],
+    "motion": 1.89,
+    "place": [
+      0.2273,
+      0.1364
+    ],
+    "path": 7,
+    "near": [
+      "05d",
+      "28d",
+      "28a",
+      "145d",
+      "124b",
+      "129d",
+      "29a",
+      "144d",
+      "24b",
+      "126a"
+    ]
+  },
+  "variant": {
+    "sha256": "bb88711358119368f65ada801f1973ffa2c974c4b7e8d50699effe9a0ed0806e",
+    "label": "Opaque plates with blue on top"
+  },
+  "simple": false
+}

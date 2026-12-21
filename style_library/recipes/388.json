@@ -1,0 +1,87 @@
+{
+  "id": "121d",
+  "number": 388,
+  "style": "Dry cavities in motion",
+  "title": "Mind the Bath",
+  "action": "A nervous bather waits out a travelling hole in the pool, pinches his nose and jumps into the water at its trailing edge.",
+  "mechanism": "Join a moving superellipse to the pool edge with a rippled annulus. Grow the inner wall down to the dry tiled floor and carry its raised lip over the drain.",
+  "risk": "Watch the feet as the board unloads and check that the bare tiles stay still inside the moving hole.",
+  "poster": 101,
+  "control": "STUDY_CONTROL=1 fills the dry well and preserves the surface chop, the jump and the splash.",
+  "transfer": "A dry carriage slides through a flooded station and picks up a passenger.",
+  "sha256": "6b8e725b6e597befcba769e688072282308cc1228000def69c9a48a848fcedf5",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Surrealism",
+    "mood": "Tense",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Pursuit",
+    "light": "Daylight",
+    "tags": [
+      "bathtub",
+      "swimming pool",
+      "diver",
+      "springboard",
+      "water",
+      "negative space",
+      "mosaic",
+      "meniscus",
+      "cannonball",
+      "splash"
+    ],
+    "signature": "An opening glides through the pool while the tiles and drain stay fixed at the bottom.",
+    "form": "Loft a sixth-power superellipse with radii 1.364 and 1.091 into the water. Carry a separate inner wall down to the floor at −1.314.",
+    "surface": "Raise a 0.148-unit lip above the local chop. Shade the inner wall from deep blue to turquoise and reveal the dry mosaic inside it.",
+    "optics": "Draw the bath before the water. Distort submerged parts by their distance behind the surface, keeping the exposed tiles sharp.",
+    "timing": "Advance the hole by 0.0341 units per frame. Release the board on frame 91 and let the tucked jumper catch the water around frame 113.",
+    "frame": 54,
+    "check": "The brass drain should emerge beneath the raised rim. If the mosaic follows the hole, anchor its coordinates to the bath floor.",
+    "bypass": "Continuous pool surface",
+    "source": "spring.h pool, Moment::rip and Spa::surface"
+  },
+  "description": "A man pinches his nose in midair beside a rectangular hole in the water of a crowded swimming pool.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep mirror.h for Shape and Print and include solid.h through cravat.h when extracting the study that uses Negative for volume subtraction.",
+    "start": "spring.h:561",
+    "keep": "Use the same lip samples from pool for the inner wall and foam, compositing the liquid over the dry exposure before the spray.",
+    "change": "Move the opening through Moment::well and restage diver around impact, synchronising the entry frame with rip and splash."
+  },
+  "visual": {
+    "hue": 182.93,
+    "colour": "Teal",
+    "brightness": 55.8,
+    "saturation": 37.7,
+    "palette": [
+      "#34a6ab",
+      "#e0ba74",
+      "#336a6a",
+      "#aab09b",
+      "#b4553d"
+    ],
+    "motion": 16.731,
+    "place": [
+      1.0,
+      0.0455
+    ],
+    "path": 110,
+    "near": [
+      "14a",
+      "114b",
+      "123a",
+      "66b",
+      "122c",
+      "93b",
+      "121b",
+      "113c",
+      "100a",
+      "120a"
+    ]
+  },
+  "variant": {
+    "sha256": "608e9115c1033b67f89f685d0e2a64fb1a6ba0e06b30b733ae46c40d8311c2b7",
+    "label": "Continuous pool surface"
+  },
+  "simple": false
+}

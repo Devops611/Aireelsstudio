@@ -1,0 +1,86 @@
+{
+  "id": "105b",
+  "number": 343,
+  "style": "Magnetic compass carpet",
+  "title": "The Shunter Changes Its Mind",
+  "action": "Two toy engines push apart until a turntable swaps their poles and the red and ivory buffers pull together.",
+  "mechanism": "Evaluate two softened dipole fields at each compass pivot. Integrate a damped turn towards their vector sum and keep every needle above its own etched bearing.",
+  "risk": "The red ends must stay associated with the same couplers throughout the half turn.",
+  "poster": 24,
+  "control": "STUDY_CONTROL=1 disconnects the two dipoles while the turntable and engines follow their original motion.",
+  "transfer": "Reveal currents in a flooded market with tiny floating vanes.",
+  "sha256": "19f72c4b858875834229d3fd452267fe7684a47ba4b479f32304bc08704a8462",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Overhead",
+    "movement": "Turn",
+    "light": "Studio",
+    "tags": [
+      "magnetism",
+      "dipoles",
+      "compass needles",
+      "field lines",
+      "toy train",
+      "turntable",
+      "attraction",
+      "repulsion",
+      "brass"
+    ],
+    "signature": "Rigid little arrows turn a moving field into two legible whorls that suddenly become one.",
+    "form": "Set faceted double-ended needles on spaced pivots. Each half extends 0.122 units on a grid pitched at 0.267.",
+    "surface": "Give the north tip and its matching coupler the same red lacquer. Expose the pivot over a dim engraved circle.",
+    "optics": "Climb above the turning table to separate the poles. Lower the lens at contact so wheel travel remains visible.",
+    "timing": "Turn the carriage through half a revolution across frames 54–87. Keep 71.2 percent of each needle’s angular velocity per frame.",
+    "frame": 72,
+    "check": "The right whorl should lag the reversing vehicle. If every tip snaps at once, integrate torque from prior frames before rendering.",
+    "bypass": "Field disconnected",
+    "source": "b.hpp Pair::field and needle"
+  },
+  "description": "Two toy engines face each other on a railway track surrounded by hundreds of red and white compass needles.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Pass for the opaque scene and keep photometry.hpp with darkroom.hpp for the shared windows and metal shading, then let print apply lens effects.",
+    "start": "b.hpp:94",
+    "keep": "Replay the full Pair history in needle so torque from field changes angular speed before the arrows turn.",
+    "change": "Replace loco in scene and drive its position and facing from Pair so each visible pole follows the source used by the grid."
+  },
+  "visual": {
+    "hue": 190.12,
+    "colour": "Teal",
+    "brightness": 33.0,
+    "saturation": 15.1,
+    "palette": [
+      "#284147",
+      "#625348",
+      "#a55244",
+      "#c5c3b3",
+      "#b79767"
+    ],
+    "motion": 6.937,
+    "place": [
+      0.7273,
+      0.8182
+    ],
+    "path": 435,
+    "near": [
+      "107c",
+      "102a",
+      "106a",
+      "110c",
+      "105a",
+      "07d",
+      "97c",
+      "97d",
+      "17b",
+      "110d"
+    ]
+  },
+  "variant": {
+    "sha256": "8b30bb7f8adccdc25bc35d5e189aafd228512d59f73a67fb678e63789817ef63",
+    "label": "Field disconnected"
+  },
+  "simple": false
+}

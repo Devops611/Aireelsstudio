@@ -1,0 +1,91 @@
+{
+  "id": "155c",
+  "number": 619,
+  "style": "Schematic transit map",
+  "title": "Schematic transit map",
+  "action": "A barrier closes across the red line. A yellow marble changes to blue, rolls over the bridge and reaches the lighthouse.",
+  "mechanism": "A yellow passenger changes lines at one white ring. At the next crossing, a raised blue track carries it right over the red.",
+  "risk": "At the white ring the marble must depart on the other colour. At the bridge it should keep rolling on blue without pausing.",
+  "poster": 91,
+  "transfer": "Replace the stops with stages in a service and give one path a temporary interruption.",
+  "sha256": "d064c26298d7069414b3329cd19a30fe12ae63aa5ee789567d553a195cd68db2",
+  "collection": "Graphics",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Overhead",
+    "movement": "Pursuit",
+    "light": "Studio",
+    "tags": [
+      "metro map",
+      "route diagram",
+      "wayfinding",
+      "subway",
+      "train",
+      "transit",
+      "railway",
+      "marble",
+      "lighthouse",
+      "transport network"
+    ],
+    "signature": "A yellow passenger changes lines at one white ring. At the next crossing, a raised blue track carries it right over the red.",
+    "form": "Lay two routes in straight lengths and 45-degree bends. Sweep a rounded section down each one, sink a turntable into the interchange and lift the second crossing over a pair of supports.",
+    "surface": "Use saturated enamel on the tracks, white station centres, a dark border at the transfer and one polished gold sphere.",
+    "optics": "Bring the lens towards the vertical during the transfer. Tilt back down along the coast to show the height of the bridge.",
+    "timing": "Shut the red branch before frame 43. Turn the interchange between frames 51 and 69, then ease into the terminal at frame 130.",
+    "frame": 91,
+    "check": "At the white ring the marble must depart on the other colour. At the bridge it should keep rolling on blue without pausing.",
+    "bypass": "Use level crossings and remove the interchange",
+    "source": "main.cpp Route::rail, Trip::turntable and Trip::travel"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep station size independent of route length and give transfers a different profile from crossings.",
+    "change": "Replace the stops with stages in a service and give one path a temporary interruption.",
+    "shared": "The bead and the enamel rails read the same cumulative distances along the route.",
+    "start": "main.cpp:68",
+    "main": "main.cpp:216"
+  },
+  "buildSha256": "66fa9487e7727910296bb1633c59052eb8593003c4c18bce711f62ecf0c8ed2e",
+  "description": "A barrier closes across the red line. A yellow marble changes to blue, rolls over the bridge and reaches the lighthouse.",
+  "visual": {
+    "hue": 191.52,
+    "colour": "Teal",
+    "brightness": 86.7,
+    "saturation": 17.0,
+    "palette": [
+      "#f7f4e2",
+      "#7dcbd4",
+      "#2e84ce",
+      "#9a8e84",
+      "#ed5a3f"
+    ],
+    "motion": 0.865,
+    "place": [
+      1.0,
+      0.04
+    ],
+    "path": 153,
+    "near": [
+      "141c",
+      "135d",
+      "132a",
+      "135a",
+      "157d",
+      "155a",
+      "139d",
+      "157b",
+      "131b",
+      "154d"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "Tube map",
+    "Metro diagram",
+    "Animated route map",
+    "Transport map",
+    "Transit diagram"
+  ]
+}

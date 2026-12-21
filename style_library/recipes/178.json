@@ -1,0 +1,87 @@
+{
+  "id": "114b",
+  "number": 178,
+  "style": "Rooftop scale breach",
+  "title": "Two in a Teaspoon",
+  "action": "A teaspoon breaks through a bathhouse roof and carries two startled penguins and their pool up to breakfast.",
+  "mechanism": "Fracture the shared surface of the ceiling and tabletop around one moving spoon. Transfer a shallow cap of water and both swimmers to the spoon’s frame as the basin drains.",
+  "risk": "Check the moving rim as the lens rises with the swimmers. Leave room for the camera inside the fracture and keep the water inside the bowl.",
+  "poster": 108,
+  "control": "STUDY_CONTROL=1 replaces the breakfast room above the broken roof with an unbroken rock chamber.",
+  "transfer": "A gardener lifts a village allotment into a greenhouse on a trowel.",
+  "sha256": "92f49ccba3610945c01f5252042af0cea72d773f07c95a9798335364855aafbc",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Surrealism",
+    "mood": "Playful",
+    "scale": "Room",
+    "camera": "Follow",
+    "movement": "Reveal",
+    "light": "Daylight",
+    "tags": [
+      "scale change",
+      "fracture",
+      "miniature world",
+      "giant spoon",
+      "teaspoon",
+      "penguin",
+      "pool",
+      "breakfast",
+      "water",
+      "bathhouse"
+    ],
+    "signature": "A scoop of pool water keeps its swimmers and carries them straight through a ceiling that becomes a table.",
+    "form": "Use a single 53-section fracture for both surfaces. Widen the opening along the near edge to clear the travelling camera.",
+    "surface": "Build a second water mesh at 91 percent of the spoon radius. Fade wave height towards the silver lip and add falling beads under it.",
+    "optics": "Start at water height against cool tiled arches. Rise into warm window light while keeping both the arches and the breakfast service visible.",
+    "timing": "Transfer swimmer positions to the spoon on frames 59 to 74. Drain the basin from 68 to 87, then join the two flippers at 135.",
+    "frame": 108,
+    "check": "Trace the same silver rim between the little tiled arches below and the eggcup above. Keep both scales in view through the lift.",
+    "bypass": "Rock chamber above the rim",
+    "source": "b.hpp bath::Scoop::water and bath::Scoop::bowl, bath::vault for the shared aperture and bath::company for the transfer"
+  },
+  "description": "Two tiny penguins in swimming goggles bob in a spoonful of blue water beside slices of bread.",
+  "entry": {
+    "main": "main.cpp:20",
+    "shared": "Keep each scene paired with its sky, shade and finish functions, since light.hpp dispatches by id and Stage::run calls the selected finish after resolve.",
+    "start": "b.hpp:396",
+    "keep": "Retain vault as the common fractured rim and let water use the same Scoop transform as bowl.",
+    "change": "Replace the passengers in company and blend their positions from the fixed pool to water with skim as the spoon lifts."
+  },
+  "visual": {
+    "hue": 30.7,
+    "colour": "Orange",
+    "brightness": 61.6,
+    "saturation": 31.3,
+    "palette": [
+      "#eee2b4",
+      "#ce8850",
+      "#3b7d7a",
+      "#2d4954",
+      "#8ed6c1"
+    ],
+    "motion": 16.469,
+    "place": [
+      0.1818,
+      0.4091
+    ],
+    "path": 269,
+    "near": [
+      "113a",
+      "115a",
+      "31c",
+      "121d",
+      "121b",
+      "113c",
+      "123a",
+      "122a",
+      "118a",
+      "119c"
+    ]
+  },
+  "variant": {
+    "sha256": "4ef2e8e8f2377c9743224c10722e1b6dee9d186c1b307bfc986e5998bfca1770",
+    "label": "Rock chamber above the rim"
+  },
+  "simple": false
+}

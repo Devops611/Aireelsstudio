@@ -1,0 +1,86 @@
+{
+  "id": "61a",
+  "number": 362,
+  "style": "Rotor curtain",
+  "title": "Two Flags in the Brownout",
+  "action": "A rescue helicopter flies into its own sand cloud, passes a pair of waving flags and plants a skid beside the lens.",
+  "mechanism": "Seed dust where downwash reaches the sand. Roll a noisy torus around the approach axis and integrate warm light through that moving density up to the first solid.",
+  "risk": "The flags should remain readable near the front of the cloud and the ground shadow should join the skid on touchdown.",
+  "poster": 72,
+  "control": "STUDY_CONTROL=1 removes recirculation while retaining ground emission and individual grains.",
+  "transfer": "An industrial fan kicks fallen petals into a rolling wall that hides the far end of a greenhouse.",
+  "sha256": "9abf8fb2a61cbd7549b127558dcf0838a9082c114ac730f8e45cc5788f43488e",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Atmosphere",
+    "mood": "Tense",
+    "scale": "Landscape",
+    "camera": "Tilt",
+    "movement": "Reveal",
+    "light": "Backlit",
+    "tags": [
+      "helicopter",
+      "dust",
+      "brownout",
+      "rotor wash",
+      "sand",
+      "volumetric lighting",
+      "desert",
+      "landing",
+      "turbulence"
+    ],
+    "signature": "A toroidal sand cloud swallows the aircraft but briefly leaves the nearer signal flags clear.",
+    "form": "Sweep the fuselage from changing elliptic sections. Move a noisy dust ring out from a 3.62 m radius as the aircraft settles.",
+    "surface": "Rotate the density coordinates in a radial and vertical cross section. Seed separate grit near the surface to show flow direction.",
+    "optics": "Accumulate transmittance and warm scatter through 77 depth slices. Sample at the measured surface depth so foreground poles break through the bank.",
+    "timing": "Build the torus through frame 67 and carry it past the lens. Lower the machine onto two rockered skids near frame 124.",
+    "frame": 46,
+    "check": "The windows should vanish while the near flag still moves in silhouette. If the same veil covers both, check the depth lookup before increasing density.",
+    "bypass": "Ground dust without recirculation",
+    "source": "rotor.hpp downwash and craft, air.hpp Mist::transport"
+  },
+  "description": "A yellow rescue helicopter hovers beside two red flags in a thick cloud of sunlit sand.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include air.hpp for Film and Mist and keep the camera fixed through each volume pass because sampled scatter is indexed by screen position and depth.",
+    "start": "rotor.hpp:218",
+    "keep": "Keep downwash feeding its rolling density into Mist::transport and sample to the visible surface so foreground objects emerge through the cloud.",
+    "change": "Replace craft inside the helicopter transform and move hub in act to carry both the grit emitter and the dust ring with the new subject."
+  },
+  "visual": {
+    "hue": 34.81,
+    "colour": "Orange",
+    "brightness": 62.8,
+    "saturation": 34.4,
+    "palette": [
+      "#c6aa7d",
+      "#e7c077",
+      "#cb8a4f",
+      "#8f8f78",
+      "#7e6444"
+    ],
+    "motion": 6.754,
+    "place": [
+      0.5909,
+      0.1818
+    ],
+    "path": 159,
+    "near": [
+      "19a",
+      "61d",
+      "12d",
+      "52c",
+      "12a",
+      "93a",
+      "48d",
+      "24b",
+      "61b",
+      "02c"
+    ]
+  },
+  "variant": {
+    "sha256": "4e1a8660cb7dc2b303732c15af13109792525da48ac158f5f311a4abc6402a01",
+    "label": "Ground dust without recirculation"
+  },
+  "simple": true
+}

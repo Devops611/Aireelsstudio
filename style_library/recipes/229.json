@@ -1,0 +1,86 @@
+{
+  "id": "56b",
+  "number": 229,
+  "style": "Rolling copper",
+  "title": "The Copper Accordion",
+  "action": "A battered copper slab squeezes through steel rollers. A single strip light folds into bright pleats in the new ribbon.",
+  "mechanism": "Integrate the local strip cross section through the nip to transport surface marks. Increase residual strain towards both edges, then reflect one long side light in the buckled sheet.",
+  "risk": "Too many reflected lights obscure the travelling wave. Hold the strip light still and keep its reflection straight in the control.",
+  "poster": 115,
+  "control": "STUDY_CONTROL=1 keeps transverse strain uniform and removes the edge buckles.",
+  "transfer": "Roll a sheet of coloured sugar through a confectioner’s hand mill.",
+  "sha256": "6052ff25ba0f331f9e0f55fa95ee907118873eb109e66e718dd1c2c3e34b7cf6",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Kinetic",
+    "scale": "Room",
+    "camera": "Orbit",
+    "movement": "Flow",
+    "light": "Reflected",
+    "tags": [
+      "copper",
+      "rolling mill",
+      "metal",
+      "steel rollers",
+      "industrial",
+      "reflection",
+      "sheet metal",
+      "strain",
+      "ribbon"
+    ],
+    "signature": "One straight strip light folds into several travelling pleats as a rough slab stretches into a thin ribbon.",
+    "form": "Set opposed 41.5 cm rollers 3.16 cm apart. Limit the slab thickness to the available gap and widen it from 96 to 128 cm.",
+    "surface": "Transport scratches by the integrated cross section. Launch a compression wave just past the nip and amplify it quadratically towards each edge.",
+    "optics": "Dip to the nip at entry. View the ribbon from 32 cm above it, with a single 37.5 cm high strip light in reflection.",
+    "timing": "Feed the slab 2.37 cm per frame. Integrate area in 512 steps through the transition so the thinner strip accelerates automatically.",
+    "frame": 115,
+    "check": "Trace three successive bright bends across the copper. The control should show a single straight reflection with the same moving scratches.",
+    "bypass": "Uniform transverse strain",
+    "source": "copper.hpp Flux, Rolling::station and the reflected side light in shoot"
+  },
+  "description": "Bright reflections run across the ripples in a copper sheet emerging from polished steel rollers.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include mill.hpp for Studio and foundry, and keep the main 2× sampling grid aligned with secondary layers that index four hits per output pixel.",
+    "start": "copper.hpp:37",
+    "keep": "Keep Flux::mass as the material coordinate and preserve the reflected windowBank so buckles in Rolling::station bend the strip of light.",
+    "change": "Edit thickness and span with cylinders, updating the fixed cross sections in Flux if you change the incoming or outgoing width."
+  },
+  "visual": {
+    "hue": 13.87,
+    "colour": "Red",
+    "brightness": 36.1,
+    "saturation": 20.4,
+    "palette": [
+      "#1e262d",
+      "#5e7986",
+      "#df8061",
+      "#7e3322",
+      "#cdd5d5"
+    ],
+    "motion": 10.585,
+    "place": [
+      0.3182,
+      0.7273
+    ],
+    "path": 375,
+    "near": [
+      "07a",
+      "01a",
+      "59a",
+      "105d",
+      "52b",
+      "44d",
+      "62c",
+      "109c",
+      "42d",
+      "56a"
+    ]
+  },
+  "variant": {
+    "sha256": "1bb17c828db47463519230c4f8b403279ba4d7b7c26d7b20c563ae2318f4a012",
+    "label": "Uniform transverse strain"
+  },
+  "simple": false
+}

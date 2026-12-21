@@ -1,0 +1,88 @@
+{
+  "id": "96d",
+  "number": 105,
+  "style": "Seismic relief",
+  "title": "The Answering Cliff",
+  "action": "A quarry blast drives a pulse under an alpine saddle and sends the far outcrop tumbling into the valley.",
+  "mechanism": "Advance a scalar wave through two rock beds and loft the signed field out of the section. Light opposite folds in amber and cyan and trigger the fall from the far receiver.",
+  "risk": "If the fast bed is too close to the ridge, the fractured shelf moves before the colours can be followed.",
+  "poster": 68,
+  "control": "STUDY_CONTROL=1 leaves a level section with the same blast, rock flight and camera.",
+  "transfer": "Expose a bowed string inside a piano and follow the pulses into a second bridge.",
+  "sha256": "b83b59633f4d84337542818d747d6e144e569e1eac046fbf006d2f73f65dd45b",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Awe",
+    "scale": "Landscape",
+    "camera": "Track",
+    "movement": "Rupture",
+    "light": "False colour",
+    "tags": [
+      "seismic waves",
+      "quake",
+      "pressure",
+      "cutaway",
+      "geology",
+      "mountains",
+      "section",
+      "avalanche",
+      "rockfall",
+      "blast",
+      "refraction"
+    ],
+    "signature": "Amber creases and blue hollows buckle a geological section as an explosion crosses the ridge.",
+    "form": "Join a mountain mesh to a 363 by 167 section grid. Increase the wave coefficient from 0.132 to 0.404 below a curved bed.",
+    "surface": "Loft pressure with a bounded hyperbolic tangent. Shade the two signs separately and let the facet slopes break up each crest.",
+    "optics": "Start almost square to the cut, then move diagonally up and over the ledge so a block can fall past its own shadow.",
+    "timing": "Run seven wave steps per frame. Release fragments three frames after the ledge receiver crosses 0.009, staggering their departures by another 6.7 frames.",
+    "frame": 68,
+    "check": "The lower arc should overtake the crest above the seam. Compare the flat control to check that the rock strata stay registered.",
+    "bypass": "Unraised section with hidden waves",
+    "source": "seam.hpp Pulse::advance, Pulse::section and rubble"
+  },
+  "description": "Glowing blue and orange bands run through a cutaway of the ground beneath snow-capped mountains.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use bench.hpp and pass the frame first to take, restarting Tank or Pulse for backward jumps because their static simulations only advance.",
+    "start": "seam.hpp:190",
+    "keep": "Use Pulse::arrival from advance to start rubble so the distant fracture responds to the wave displayed by section.",
+    "change": "Move source and destination in tandem with the injection loop bounds and receiver rectangle inside advance, since both windows use fixed coordinates."
+  },
+  "visual": {
+    "hue": 21.17,
+    "colour": "Orange",
+    "brightness": 38.5,
+    "saturation": 17.7,
+    "palette": [
+      "#39354e",
+      "#755a5e",
+      "#c18e79",
+      "#49699a",
+      "#f5daa5"
+    ],
+    "motion": 6.886,
+    "place": [
+      0.5909,
+      0.9091
+    ],
+    "path": 431,
+    "near": [
+      "100d",
+      "102b",
+      "12c",
+      "101c",
+      "103c",
+      "104b",
+      "102a",
+      "07d",
+      "97a",
+      "30d"
+    ]
+  },
+  "variant": {
+    "sha256": "9c3953d23d341f5963ff66cfb98fbfddf343d88f47f246a5b629b2e35d30ab07",
+    "label": "Unraised section with hidden waves"
+  },
+  "simple": false
+}

@@ -1,0 +1,83 @@
+{
+  "id": "06b",
+  "number": 25,
+  "style": "Solar flux filaments",
+  "title": "A Knot Comes Loose",
+  "action": "A magnetic arch pinches shut, throws a loop into space and sends a pulse across the star.",
+  "mechanism": "Trace the contours of a rising current above two buried magnetic poles through a stack of twisted planes. Add light where filaments overlap and separate approaching and receding strands into different colours.",
+  "risk": "Look for the white flash hiding the split just after three seconds, or the surface pulse arriving ahead of the downward jet.",
+  "poster": 81,
+  "control": "STUDY_CONTROL=1 collapses the colour separation while keeping the same emitting curves.",
+  "transfer": "Map the opposing eddies behind the wing of a landing aircraft.",
+  "sha256": "0d9aec190b8ffc2bcee81dbb7f08bc6e0ffe4a3ee7d87fd48186e577f2232234",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Kinetic",
+    "scale": "Cosmic",
+    "camera": "Track",
+    "movement": "Release",
+    "light": "False colour",
+    "tags": [
+      "solar flare",
+      "plasma",
+      "filaments",
+      "sun",
+      "magnetic field",
+      "contours"
+    ],
+    "signature": "Threads of light pinch together and shed a ring. Colour shows which way the plasma moves, and overlapping strands make the brightest knots.",
+    "form": "Trace equal field values through successive twisted planes above a sphere of radius 15.",
+    "surface": "Keep separate approach and recession channels for the colour pass. Favour the three nearest sheets where the hot threads overlap.",
+    "optics": "Compress the peak emission at the pinch before adding velocity colour. Divide signed motion by the original total flux so the dense strands retain their hues.",
+    "timing": "Centre a short exposure pulse at 54.6% with a 4.9% width parameter to mark the split.",
+    "frame": 84,
+    "check": "Inspect the bright neck for coloured threads on both flanks. Restore signed speeds if the two sides match throughout.",
+    "bypass": "Filaments without velocity colour",
+    "source": "plasma.hpp rope and plasma.hpp show"
+  },
+  "description": "A loop of glowing orange threads rises from a bright yellow spot on a purple star.",
+  "entry": {
+    "main": "movie.cpp:6",
+    "shared": "Keep common.hpp for Camera, Image and print, passing an integer frame to each run so its own exposure and time conversion remain intact.",
+    "start": "plasma.hpp:123",
+    "keep": "Preserve thread and the channel ratio in show so opposite signs of speed accumulate separately before the final colour pass.",
+    "change": "Reshape the projected sheets in rope and move contact with the new crossing because its heat boost favours layers zero through two."
+  },
+  "visual": {
+    "hue": 4.87,
+    "colour": "Red",
+    "brightness": 12.4,
+    "saturation": 21.8,
+    "palette": [
+      "#07020a",
+      "#641a60",
+      "#e25630",
+      "#a5263f",
+      "#2b0729"
+    ],
+    "motion": 3.283,
+    "place": [
+      0.5909,
+      0.9545
+    ],
+    "path": 446,
+    "near": [
+      "139b",
+      "142a",
+      "12c",
+      "18c",
+      "103d",
+      "128d",
+      "141b",
+      "102b",
+      "141a",
+      "110d"
+    ]
+  },
+  "variant": {
+    "sha256": "accadfcb41715bf24ab528a96cb80812632ba8989dcf11450ea83ea72b66e6ac",
+    "label": "Filaments without velocity colour"
+  },
+  "simple": false
+}

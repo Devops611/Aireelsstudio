@@ -1,0 +1,87 @@
+{
+  "id": "118c",
+  "number": 297,
+  "style": "Suspended cascade",
+  "title": "Dinner at Eight",
+  "action": "The swing doors strand eight falling plates in midair until a passing trolley catches them in order.",
+  "mechanism": "Assign each plate a slower interval between door opening and closure. Integrate its own clock for the fall and spin, then seat it in the corresponding slot of the moving brass rack.",
+  "risk": "Check the last three catches for a tilted rim clipping a divider.",
+  "poster": 37,
+  "control": "STUDY_CONTROL=1 runs the fall in corridor time and the trolley arrives too late.",
+  "transfer": "A lock gate briefly holds the spray of a breaking wave while a canoe slips through.",
+  "sha256": "953d03061b4e3c447e37da2f1b46e819499e50e10871701a027b1e7ea782e152",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Surrealism",
+    "mood": "Elegant",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Release",
+    "light": "Chiaroscuro",
+    "tags": [
+      "suspended time",
+      "slow motion",
+      "china",
+      "porcelain",
+      "hotel",
+      "doorway",
+      "plates",
+      "serving trolley",
+      "cobalt",
+      "gilding"
+    ],
+    "signature": "The room keeps moving around a suspended cascade and the falling objects find their places as the doors return.",
+    "form": "Turn a scalloped dish with a raised foot and a thickened lip. Lay out one catcher per dish at 0.246 metre intervals.",
+    "surface": "Bind cobalt rosettes and gilt lines to angular and radial coordinates. Vary the glaze between neighbours to make their separate rotations visible.",
+    "optics": "Frame the pale cascade against dark swinging doors. Move across the suspended objects before following the last one down.",
+    "timing": "Integrate the entry and exit ramps separately for each dish. Advance at 0.8% speed between gates and ease into a slot after 82.2% of flight.",
+    "frame": 37,
+    "check": "Both rims and rack should be visible with air between them. If dishes already touch brass, shorten the distance travelled before suspension.",
+    "bypass": "Uninterrupted fall",
+    "source": "supper.hpp gate, tumble and porcelain"
+  },
+  "description": "Eight patterned blue and white plates form a diagonal line in mid-air between open green swing doors.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Pass Salon a normalised clock and a scale of two for expose, and retain any shutter samples around the scene before the single call to emit.",
+    "start": "supper.hpp:207",
+    "keep": "Preserve the two gate integrals in tumble so the dishes slow independently and lock back onto wagon at the end of flight.",
+    "change": "Change china and the slots in trolley, matching their spacing to dx in tumble and keeping the index range in exposeSupper consistent."
+  },
+  "visual": {
+    "hue": 25.71,
+    "colour": "Orange",
+    "brightness": 29.3,
+    "saturation": 18.5,
+    "palette": [
+      "#1c1a1f",
+      "#5a2f21",
+      "#92623b",
+      "#435956",
+      "#d9cea8"
+    ],
+    "motion": 14.524,
+    "place": [
+      0.1364,
+      0.5455
+    ],
+    "path": 344,
+    "near": [
+      "117c",
+      "119c",
+      "115a",
+      "26a",
+      "119b",
+      "124a",
+      "113b",
+      "113c",
+      "118a",
+      "111d"
+    ]
+  },
+  "variant": {
+    "sha256": "b5be8b22882b369d664af11d97025629f93aa433c3cc5109d266a65a1c06befc",
+    "label": "Uninterrupted fall"
+  },
+  "simple": false
+}

@@ -1,0 +1,87 @@
+{
+  "id": "95a",
+  "number": 478,
+  "style": "Frozen plumes",
+  "title": "The Breath Inside",
+  "action": "Two columns of blue ice engulf a cascade and catch its last white plume halfway down.",
+  "mechanism": "Accrete fluted surfaces over falling streams and store the air they carry in sparse depth strips at capture time. Refract through the ridges and resolve the larger bubbles as individual lenses.",
+  "risk": "Watch the narrow flow dwindle and the last surge catch. The trapped air must keep its position as the lens moves.",
+  "poster": 32,
+  "control": "STUDY_CONTROL=1 clears captured air while preserving running water and the fluted shell.",
+  "transfer": "Watch a clear resin casting retain a gesture made with a whisk.",
+  "sha256": "45237eb6567cb7013209f7062aceea47a1ae7c07242e8ead1e58175e15ac4325",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Awe",
+    "scale": "Landscape",
+    "camera": "Push in",
+    "movement": "Transformation",
+    "light": "Transmitted",
+    "tags": [
+      "ice",
+      "bubbles",
+      "waterfall",
+      "icicles",
+      "freezing",
+      "refraction",
+      "crystal",
+      "snow",
+      "time lapse",
+      "volume"
+    ],
+    "signature": "A white surge decelerates into a still pocket of air inside moving reflections.",
+    "form": "Slide the freezing front across 123 streams. Raise fluted relief in place where spray reaches each surface coordinate.",
+    "surface": "Allocate 23 depth samples only at occupied grid sites. Store capture time with air density and model larger bubbles with spherical refraction.",
+    "optics": "Follow the curved water sheet with the grid. Trace into it through each flute and keep the nearest lenses distinct against the diffuse foam.",
+    "timing": "Start the last plume 52.5% into the move. Accelerate it down the remaining channel until the interior freezes around 88%.",
+    "frame": 135,
+    "check": "Compare the suspended white puff to the clear control. If air slides with the highlights, trace to stored positions in the ice.",
+    "bypass": "Clear ice after capture",
+    "source": "a.hpp Air::gather and Cataract::curtain"
+  },
+  "description": "A white waterfall plunges between columns of deep blue ice on a rocky cliff.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include lens.hpp and pass i/143.f and frame i (0–143) to shoot so Autumn::location switches from flight to the cached path on the right frame.",
+    "start": "a.hpp:304",
+    "keep": "Keep Air::fill and Air::gather on the same 196-step clock so refracted rays reveal trapped bubbles at their stored positions as the ice grows.",
+    "change": "Reshape Cataract::curtain and cascade along run, then retime the last plume by changing .525f in both the Air constructor and gather."
+  },
+  "visual": {
+    "hue": 193.54,
+    "colour": "Teal",
+    "brightness": 37.3,
+    "saturation": 18.4,
+    "palette": [
+      "#1a1c28",
+      "#216c84",
+      "#8ebfcb",
+      "#deebdf",
+      "#9c9a8e"
+    ],
+    "motion": 10.138,
+    "place": [
+      0.7727,
+      0.3636
+    ],
+    "path": 220,
+    "near": [
+      "85c",
+      "18a",
+      "91b",
+      "85a",
+      "82a",
+      "88b",
+      "95c",
+      "87c",
+      "13a",
+      "07d"
+    ]
+  },
+  "variant": {
+    "sha256": "3335741932baff62cf72f227480f4844871c9903114b41103609e5149640356c",
+    "label": "Clear ice after capture"
+  },
+  "simple": false
+}

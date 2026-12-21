@@ -1,0 +1,87 @@
+{
+  "id": "93c",
+  "number": 436,
+  "style": "A carpet against the grain",
+  "title": "The Scent of Orange",
+  "action": "A shrew bounds through frost to sniff a toadstool, then doubles back along its own silver track.",
+  "mechanism": "Plant each paw in world coordinates and brush rooted moss alongside the body. Remember the direction of passage so one flank shows wet stems while the other flashes ice.",
+  "risk": "Watch the front paws press into the moss and the shoulders settle after each bound. The silver bank must reverse behind the returning animal.",
+  "poster": 58,
+  "control": "STUDY_CONTROL=1 leaves each shoot pressed only during direct contact.",
+  "transfer": "A skier climbs through furred grass and turns to look at the two luminous stripes.",
+  "sha256": "7568a7484bcbaa4d1544c5d05a6ab9f91f4f609f82d9d81242117bfd52c02c7d",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Tender",
+    "scale": "Macro",
+    "camera": "Follow",
+    "movement": "Turn",
+    "light": "Backlit",
+    "tags": [
+      "shrew",
+      "frost",
+      "moss",
+      "directional pile",
+      "nap",
+      "bent grass",
+      "guard hairs",
+      "ice crystals",
+      "mushrooms",
+      "paw prints"
+    ],
+    "signature": "A trail of wet shadow flanked by silver needles flips sides when the traveller returns.",
+    "form": "Scatter rooted stems at 0.052 unit intervals. Rotate each branch with its stem towards the direction of the last loaded pass.",
+    "surface": "Place dark wet stems below tilted blades. Turn ice facets on one flank into the light while the nap collapses.",
+    "optics": "Keep the sun behind the subject. Lower the lens to expose alternating paw plants and track focus towards the eyes during the pivot.",
+    "timing": "Fix diagonal paw pairs for 39.7 percent of the stride. Drop the shoulders after each 1.083 unit bound and weaken the trail beneath it.",
+    "frame": 58,
+    "check": "The near paw should compress the moss and a dark groove should flank the silver track. Sign the lateral offset by travel direction.",
+    "bypass": "Instant springback",
+    "source": "c.hpp Body::solvePaws, Nap::Nap and carpet"
+  },
+  "description": "A brown shrew stretches its pointed nose towards orange toadstools beside a silvery trail in frosty grass.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include lens.hpp and call the chosen shoot with both normalised time and the frame index, then send its returned Frame to output.",
+    "start": "c.hpp:297",
+    "keep": "Keep Body::solvePaws supplying loaded contacts to Nap so carpet can bend individual tufts along the last pass and reverse them on return.",
+    "change": "Change the route in line and run, updating the outward and return age formulas inside Nap since they assume a fixed travel span of 5.83."
+  },
+  "visual": {
+    "hue": 22.18,
+    "colour": "Orange",
+    "brightness": 26.2,
+    "saturation": 15.0,
+    "palette": [
+      "#233d32",
+      "#714229",
+      "#597577",
+      "#bf6937",
+      "#80654c"
+    ],
+    "motion": 12.709,
+    "place": [
+      0.6364,
+      0.5
+    ],
+    "path": 207,
+    "near": [
+      "125c",
+      "84c",
+      "86c",
+      "95d",
+      "130b",
+      "82c",
+      "86d",
+      "86a",
+      "94c",
+      "95c"
+    ]
+  },
+  "variant": {
+    "sha256": "f620f9adadf29c1217683a407f833f18d79c4059ebe466fab3cc6303b8907ea9",
+    "label": "Instant springback"
+  },
+  "simple": true
+}

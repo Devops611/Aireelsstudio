@@ -1,0 +1,86 @@
+{
+  "id": "40b",
+  "number": 202,
+  "style": "Kerf-cut plywood concertina",
+  "title": "A Very Long Lunch",
+  "action": "A dachshund gallops through a cat flap and snatches a dangling sausage while its hindquarters stay curled on the cushion.",
+  "mechanism": "Open the cuts between plywood ribs along a flexing central web. Trim each inside face to its neighbour as the spine bends, then bunch the ribs together on the recoil.",
+  "risk": "Check that the lower edges close inside each arch and that the sausage turns across the jaws at the catch.",
+  "poster": 74,
+  "control": "STUDY_CONTROL=1 seals the cuts with a continuous skin of laminated plywood along the same spine.",
+  "transfer": "A slotted racing canoe arches over a crest and concertinas at the finish.",
+  "sha256": "3c23c8081d8bd78dc7b12ea6788701d50a0c944df4a7565602b8be357af2a7e7",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Puppetry",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Pursuit",
+    "light": "Daylight",
+    "tags": [
+      "kerf bending",
+      "plywood",
+      "dachshund",
+      "dog",
+      "sausage",
+      "wooden toy",
+      "lamination",
+      "saw cuts",
+      "concertina"
+    ],
+    "signature": "A running wave fans the saw cuts apart on one side of a wooden puppet and presses them shut on the other.",
+    "form": "Sample 25 cross sections on a flexible web. Limit each rib’s half width to 5.3 mm and trim its faces against the midplanes between neighbours.",
+    "surface": "Offset alternate ribs by 2.24 mm. Shade each exposed cheek from dark walnut at the web to honey at the rim.",
+    "optics": "Shoot low across a pale floor. Leave light visible through the widest cuts and cast each rib’s shadow separately.",
+    "timing": "Keep one end pinned. Drive the other with a 23-frame gallop and delay the crest of the bend along the body.",
+    "frame": 74,
+    "check": "The inside edges of the arch should nearly touch. Intersections mean the face width needs a tighter limit against the neighbouring plane.",
+    "bypass": "Continuous plywood skin",
+    "source": "sausage.hpp Fritz::kerfs and Fritz::spine, kitchen.hpp Larder::take"
+  },
+  "description": "A wooden dachshund stretches through a cat flap towards a dangling sausage, its tail still on the cushion.",
+  "entry": {
+    "main": "main.cpp:8",
+    "shared": "Keep studio.hpp before the selected scene header because its nested headers build the moving subject with Stage and Frame in scope.",
+    "start": "sausage.hpp:225",
+    "keep": "Keep Fritz::kerfs on Fritz::crosscut frames to fan the cuts round the curved spine while preserving the thin connecting web.",
+    "change": "Change the endpoints in Fritz and rebuild the attachments in Fritz::make, keeping the spine tangent away from vertical because crosscut uses Y as its reference."
+  },
+  "visual": {
+    "hue": 170.23,
+    "colour": "Teal",
+    "brightness": 49.5,
+    "saturation": 19.4,
+    "palette": [
+      "#b8b398",
+      "#3a5f5d",
+      "#4b8f7f",
+      "#5e3d2a",
+      "#b55939"
+    ],
+    "motion": 4.366,
+    "place": [
+      0.8182,
+      0.2727
+    ],
+    "path": 124,
+    "near": [
+      "48c",
+      "04d",
+      "04a",
+      "03d",
+      "153d",
+      "112c",
+      "23d",
+      "46c",
+      "39a",
+      "137a"
+    ]
+  },
+  "variant": {
+    "sha256": "0d306d6cb4a606af34caeaa6cbbb5c284e59d3cbcd7ce3cb5190b0e5138e7f59",
+    "label": "Continuous plywood skin"
+  },
+  "simple": false
+}

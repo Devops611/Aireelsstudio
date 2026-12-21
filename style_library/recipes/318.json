@@ -1,0 +1,87 @@
+{
+  "id": "119b",
+  "number": 318,
+  "style": "Dissenting convex mirrors",
+  "title": "Hats Off to the Porter",
+  "action": "A porter crosses the lobby while his reflections pass their pillboxes down the stack until the bottom porter buckles under all three.",
+  "mechanism": "Reflect camera rays at the polished cylinders and trace each bounce to a separate furnished lobby. Share the hats’ vertical coordinates across adjacent reflections and compress the receiving figure on impact.",
+  "risk": "Check both rim crossings and the white glove bearing the tray as the porter looks down.",
+  "poster": 79,
+  "control": "STUDY_CONTROL=1 maps a single mirrored lobby and hat pose onto all three boxes.",
+  "transfer": "A marching band trades instruments between the curved fenders of parked cars.",
+  "sha256": "bfdc56279892cbaaf341e09d70f4e82e629317e47e453b22728559a69177b8a4",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Release",
+    "light": "Studio",
+    "tags": [
+      "convex mirror",
+      "hatbox",
+      "bellhop",
+      "porter",
+      "hotel",
+      "reflections",
+      "brass",
+      "cylinder",
+      "comedy",
+      "hats"
+    ],
+    "signature": "Three polished cylinders contain three increasingly disobedient versions of the same porter.",
+    "form": "Seat three silver cylinders on a common local basis. Start at radius 0.812 and decrease by 0.072 for each tier.",
+    "surface": "Build the reflected costume and room in full. Intersect the analytic cylinder and take the outgoing ray to a wall 1.286 radii from its axis.",
+    "optics": "Fade into vertical brass highlights near grazing incidence. Leave the central strip clear enough to see the gloved hands.",
+    "timing": "Blink all four faces at frame 8. Share the hats’ height coordinate across rooms for passes on frames 25 to 45 and 71 to 96.",
+    "frame": 79,
+    "check": "At frame 79 the middle porter should hold two hats to one side. If the red one vanishes, lower the arc beneath the upper rim.",
+    "bypass": "One lobby shared by all mirrors",
+    "source": "bellhop.h MirrorRoom::surface, capAt and world"
+  },
+  "description": "A porter in red holds three stacked glass cylinders with his moustached face peering from each one.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include mirror.h before the selected study to supply Shape and Print, then send the Frame returned by its namespaced render to output.",
+    "start": "bellhop.h:321",
+    "keep": "Keep MirrorRoom::surface tracing the cylinder in stack coordinates and indexing the images in archive by the BOX0 material offset.",
+    "change": "Change the reflected action in world and the handoff in capAt, preserving one shared height coordinate across the three tiers."
+  },
+  "visual": {
+    "hue": 25.52,
+    "colour": "Orange",
+    "brightness": 36.2,
+    "saturation": 31.7,
+    "palette": [
+      "#49242b",
+      "#8b542f",
+      "#d59942",
+      "#c0a998",
+      "#c92d2a"
+    ],
+    "motion": 8.511,
+    "place": [
+      0.2273,
+      0.5455
+    ],
+    "path": 287,
+    "near": [
+      "49d",
+      "111b",
+      "54a",
+      "119a",
+      "117a",
+      "119c",
+      "115b",
+      "65c",
+      "106b",
+      "54b"
+    ]
+  },
+  "variant": {
+    "sha256": "472e1048dcb9ff24fd4803bfb23856b90a7852929ad2702e41da8eb9578c2bbb",
+    "label": "One lobby shared by all mirrors"
+  },
+  "simple": false
+}

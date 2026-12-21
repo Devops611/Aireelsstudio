@@ -1,0 +1,84 @@
+{
+  "id": "07b",
+  "number": 20,
+  "style": "Gilded civic relief",
+  "title": "Room for the Atlantic",
+  "action": "Two bridge leaves rise to let a liner through, and its curling bow wave fills the channel.",
+  "mechanism": "Cut directional light into three limestone planes and use neighbouring depths to gild the exposed bevels and deepen the cobalt recesses. Turn exhaust and breaking water into fluted ridges whose sections spread with the wind and hull.",
+  "risk": "Watch the thin cables against the sun and the transition from the carved wake to open water.",
+  "poster": 74,
+  "control": "STUDY_CONTROL=1 replaces carved light and the rayed sky with continuous shading on the same spans and ship.",
+  "transfer": "A winged seed uncoils between the columns of a greenhouse.",
+  "sha256": "06f3bcced08ec9812fd27096475dc847a05a86650ab4aaa9681093ffcf76b9c0",
+  "collection": "Design",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Elegant",
+    "scale": "Monumental",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Daylight",
+    "tags": [
+      "art deco",
+      "liner",
+      "bridge",
+      "gold",
+      "relief",
+      "ocean",
+      "travel poster"
+    ],
+    "signature": "Pairs of gilded trusses part to frame a growing bow.",
+    "form": "Pivot separate truss leaves at layered cylindrical medallions and carry the ship along the centreline.",
+    "surface": "Alternate raised chalk and gold over cobalt. Cut 16 spokes in each hinge, 64 rays around the sun and a blue underside along each gold lifting cable.",
+    "optics": "Keep the camera near wave height so gold lines silhouette against the sky.",
+    "timing": "Ease both leaves to 73.5 degrees by 74.7% while advancing the bow uniformly through 22.63 units.",
+    "frame": 72,
+    "check": "Check the left lattice stays legible over the sun. Deepen the shaded faces if the bars dissolve.",
+    "bypass": "Plain lighting and sky",
+    "source": "passage.hpp bridge and Time"
+  },
+  "description": "A dark blue liner approaches between the raised halves of a white and gold bridge beneath a yellow sun.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Use Scene and Screen from studio.hpp for geometry and depth, and keep Image::down after each render has combined its own shading passes.",
+    "start": "passage.hpp:403",
+    "keep": "Keep carve and the shadow Screen, labelling geometry with Gold, Blue or Chalk to control reflected accents and relief.",
+    "change": "Replace liner and the two sides of bridge, driving the bow from Time::nose because wave and smoke use that same longitudinal position."
+  },
+  "visual": {
+    "hue": 203.99,
+    "colour": "Blue",
+    "brightness": 48.2,
+    "saturation": 24.1,
+    "palette": [
+      "#366480",
+      "#688e9b",
+      "#bfbda5",
+      "#13305b",
+      "#d6b262"
+    ],
+    "motion": 4.937,
+    "place": [
+      0.8636,
+      0.0455
+    ],
+    "path": 101,
+    "near": [
+      "75b",
+      "124d",
+      "80a",
+      "01b",
+      "150d",
+      "69a",
+      "34d",
+      "149d",
+      "100c",
+      "85a"
+    ]
+  },
+  "variant": {
+    "sha256": "7625b05d6d048d459df54b85b0fa02799786458bd32ea86f45d313ab095f15bc",
+    "label": "Plain lighting and sky"
+  },
+  "simple": false
+}

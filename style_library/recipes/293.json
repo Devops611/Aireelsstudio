@@ -1,0 +1,116 @@
+{
+  "id": "43c",
+  "number": 293,
+  "style": "Korean jogakbo",
+  "title": "The Lodger",
+  "action": "Two hands unfold a ramie house and a kitten reaches out of a window to bat a dangling fish.",
+  "mechanism": "Piece irregular translucent scraps across a common folding volume. Project the sill out of the wall, turn each join twice and composite the dyed cloth in depth order.",
+  "risk": "Check that the kitten rises behind the sill and that overlapping joins remain darker than the cloth.",
+  "poster": 107,
+  "control": "STUDY_CONTROL=1 replaces the turned and sewn ridges with flush joins while preserving the opening motion.",
+  "transfer": "A patchwork greenhouse with a bee tracing its way through the compartments.",
+  "sha256": "7f85eaf5cec3b076ce0366578a49c41a4c280c591a74790d02714002633f4ddd",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Textile",
+    "mood": "Tender",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Unfold",
+    "light": "Transmitted",
+    "tags": [
+      "jogakbo",
+      "chogakpo",
+      "Korean patchwork",
+      "bojagi",
+      "ramie",
+      "enclosed seam",
+      "wrapping cloth",
+      "translucent",
+      "cat",
+      "window"
+    ],
+    "signature": "Daylight pools in irregular scraps and deepens to a narrow dark ridge wherever two hems meet.",
+    "form": "Divide the longer dimension of each scrap at 28 to 74 percent. Bend the entire assembly through one pleat field including the projecting sill.",
+    "surface": "Turn both adjoining edges into raised strips up to 0.058 units wide. Add small running stitches and vary fibre density separately along warp and weft.",
+    "optics": "Composite fine panels from back to front, tinting transmitted light at each crossing. Give the folded hem a second pass over the cloth.",
+    "timing": "Open the width by frame 46, then finish pulling the seams upright by 69. Let the occupant lean through after the floor has settled.",
+    "frame": 98,
+    "check": "Trace the dark double line across the balcony lip. If the cloth resembles coloured glazing, check for a raised fold on both sides of each join.",
+    "bypass": "Flush joins without turned hems",
+    "source": "ramie.hpp Bundle::map and Bundle::hem, loom.hpp Stage::layers"
+  },
+  "classic": {
+    "tradition": "Korean jogakbo",
+    "category": "World traditions",
+    "aliases": [
+      "Jogakbo",
+      "Chogakpo",
+      "Patchwork bojagi",
+      "Korean patchwork wrapping cloth"
+    ],
+    "direction": "Use irregular pieces of translucent cloth to construct the pattern. Give the sewn margins extra optical depth so the seams draw themselves in light."
+  },
+  "description": "A ginger kitten reaches for a blue fish through a window in a house of translucent patchwork.",
+  "entry": {
+    "main": "run.cpp:6",
+    "shared": "Keep loom.hpp and frame-based Stage::t, using Stage::layers after the opaque pass for any GAUZE surfaces that must transmit light.",
+    "start": "ramie.hpp:220",
+    "keep": "Route each patch and Bundle::hem through Bundle::map and retain Stage::layers so overlapped folds still deepen the transmitted colour.",
+    "change": "Rebuild Bundle::block and retime Bundle::kitten through show, which starts before full has finished raising the seams."
+  },
+  "visual": {
+    "hue": 29.19,
+    "colour": "Orange",
+    "brightness": 57.6,
+    "saturation": 26.5,
+    "palette": [
+      "#557567",
+      "#ba9168",
+      "#bacaa5",
+      "#aa5540",
+      "#e7d28c"
+    ],
+    "motion": 9.663,
+    "place": [
+      0.2273,
+      0.3182
+    ],
+    "path": 28,
+    "near": [
+      "53b",
+      "29b",
+      "47a",
+      "47c",
+      "42b",
+      "123c",
+      "16b",
+      "45d",
+      "02c",
+      "10d"
+    ]
+  },
+  "variant": {
+    "sha256": "d5b3be5896c7961d252321cafe2f3d0f8ad8c57815138c190414ec9fac1356a7",
+    "label": "Flush joins without turned hems"
+  },
+  "other": {
+    "title": "Three curtains",
+    "note": "A gust lines up three pieces of translucent patchwork over the pool. Watch the red panels come together and separate.",
+    "file": "examples/43c.mp4",
+    "sha256": "3bf2850ea84505a6f8e5b074abb2fe61facf654f6d95ff742c78624daa2361fb",
+    "frames": 144,
+    "terms": [
+      "curtains",
+      "curtain",
+      "drapes",
+      "reflecting pool",
+      "billowing silk"
+    ],
+    "tile": "examples/43c-74.webp",
+    "poster": 74,
+    "code": "examples/43c.zip",
+    "sourceSha256": "e5b5fb5bc46ca4f8d7e0a286df09d4e0e2d4dbb0f77e065a272e86c27a729510"
+  },
+  "simple": false
+}

@@ -1,0 +1,98 @@
+{
+  "id": "63c",
+  "number": 432,
+  "style": "Natural-light social documentary",
+  "title": "Clean Again",
+  "action": "A laundry worker pulls the washing along the line too late, shuts her eyes against a splash and laughs as the camera finds her again.",
+  "mechanism": "Keep the fingers curled around the moving line as the shoulders recoil. Scatter fine spray across the sunlit veranda. Sidestep behind a second towel and let it steal focus before finding her laugh.",
+  "risk": "An early camera move gives away the splash. Check that her eyes lead the turn and that the operator only sidesteps once the first wave of spray has passed.",
+  "poster": 67,
+  "control": "STUDY_CONTROL=1 flattens water normals for the reflected light pass while preserving the splash and camera.",
+  "transfer": "Follow a ferry porter passing a heavy parcel to someone ashore under the rolling light from the river.",
+  "sha256": "39896c521b4897d1dff61060171e0e6252d00dacbf6a51ede58b9ed97af6711f",
+  "collection": "Cinema",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Tender",
+    "scale": "Intimate",
+    "camera": "Handheld",
+    "movement": "Gesture",
+    "light": "Reflected",
+    "tags": [
+      "available light documentary",
+      "social realism",
+      "direct cinema",
+      "observational documentary",
+      "pool caustics",
+      "open-air baths",
+      "laundry",
+      "handheld",
+      "splash",
+      "laughter"
+    ],
+    "signature": "A smile starts before the washing hides it. The operator sidesteps and catches the laugh off-centre in reflected pool light.",
+    "form": "Bend each finger around the local slope of the line and tuck the thumb beneath it. Solve the elbow from the wrist and shoulder, then drape the sleeve over the upper arm.",
+    "surface": "Trace sunlight off four travelling waves into a 612 × 420 map. Follow ballistic drops through the shutter and scatter diffuse skylight through the finer spray.",
+    "optics": "Keep the light fixed to the veranda as the camera sidesteps. Shift focus to the nearer towel and back to the worker over frames 84–124.",
+    "timing": "Move the eyes before the head turns. Start the splash after frame 54. Wait until frame 72 to sidestep, then recover the laugh as the worker lifts her head.",
+    "frame": 67,
+    "check": "Her eyes should be shut against the spray while the hand still grips the line. Flatten the waves and compare the light on her knuckles, cheek and the shutters.",
+    "bypass": "Still water for reflected sunlight",
+    "source": "baths.hpp Caustics::sample, Baths::grasp, Baths::splash and Baths::shoot"
+  },
+  "classic": {
+    "tradition": "Natural-light social documentary",
+    "category": "Cinematography",
+    "aliases": [
+      "observational documentary",
+      "available light documentary",
+      "social realism",
+      "direct cinema"
+    ],
+    "direction": "Follow the character through the light already in the room. Give the camera time to notice a change in behaviour and adjust its framing."
+  },
+  "description": "A woman in a spotted headscarf closes her eyes as droplets scatter across the washing line.",
+  "entry": {
+    "main": "main.cpp:8",
+    "shared": "Include cast.hpp for the geometry and lighting helpers and pass Stage::t in frames because the factor of 143 in main cancels the earlier division.",
+    "start": "baths.hpp:811",
+    "keep": "Align the grip and wrist to the rope tangent in arm. Keep Caustics::sample tied to world positions throughout the camera move.",
+    "change": "Retarget the gaze and shoulder poses in woman. If you move the foreground towel in drying, update the nearFocus target in shoot."
+  },
+  "visual": {
+    "hue": 171.18,
+    "colour": "Teal",
+    "brightness": 55.8,
+    "saturation": 17.7,
+    "palette": [
+      "#c2e3d1",
+      "#275250",
+      "#739a8b",
+      "#7b563b",
+      "#bd9c70"
+    ],
+    "motion": 13.047,
+    "place": [
+      0.8636,
+      0.3182
+    ],
+    "path": 126,
+    "near": [
+      "154c",
+      "144c",
+      "45b",
+      "60a",
+      "65d",
+      "112b",
+      "146a",
+      "153d",
+      "11a",
+      "96c"
+    ]
+  },
+  "variant": {
+    "sha256": "02b9de351d639fc5888194b87f2e25a65bc44a4c74d7201580542bd21846f4b6",
+    "label": "Still water for reflected sunlight"
+  },
+  "simple": false
+}

@@ -1,0 +1,96 @@
+{
+  "id": "48d",
+  "number": 440,
+  "style": "Sand animation",
+  "title": "Soundings",
+  "action": "A whale of black sand lifts a trawler, slaps the glowing bed bare and leaves the vessel poised on one narrow ridge.",
+  "mechanism": "Shape the back and flukes out of dense grains above a lit table. Raise displaced sand at the edges of each stroke, then let granules spill back into the comb marks.",
+  "risk": "Check the pressure wave beside the hull and watch for unstable grain on the diving flank.",
+  "poster": 72,
+  "control": "STUDY_CONTROL=1 casts the same relief in continuous translucent resin and removes the showers of grains.",
+  "transfer": "Let a desert train push dunes aside and leave a bright track that gradually fills in.",
+  "sha256": "c1f567cbb5f39b8bfd4e9e2d167fcca3c41365684335dd80f3f48a89b1fb56ec",
+  "collection": "Animation",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Dreamlike",
+    "scale": "Landscape",
+    "camera": "Tilt",
+    "movement": "Flow",
+    "light": "Transmitted",
+    "tags": [
+      "sand art",
+      "sand on glass",
+      "sand stop motion",
+      "light table",
+      "grain",
+      "finger marks",
+      "whale",
+      "fishing boat",
+      "amber"
+    ],
+    "signature": "Black grains pile into a solid contour while the narrow furrows between them let the amber table shine through.",
+    "form": "Loft a tapering body and split the tail into two twisted fins. Push adjacent channels into banks along the moving front.",
+    "surface": "Anchor three granular frequencies to local coordinates. Vary transmission with thickness and place separate clumps where loose sand spills off the moving silhouette.",
+    "optics": "Descend from 7.75 to 2.23 units above the aim point. Side light the thick banks and keep thin glass warm.",
+    "timing": "Hold poses for two frames. After frame 89 send a clearing front across the bed at 4.15 frames per unit and let the furrows refill.",
+    "frame": 72,
+    "check": "The back should stay dark but break into individual flecks below the raised tail. Filter the finest grains as the camera recedes.",
+    "bypass": "Continuous translucent resin",
+    "source": "shoal.hpp Tide::bed and light.hpp Stage::material"
+  },
+  "classic": {
+    "tradition": "Sand animation",
+    "category": "Animation",
+    "aliases": [
+      "sand art",
+      "sand on glass",
+      "sand stop motion"
+    ],
+    "direction": "Let the brightness show how much sand lies between the lamp and the viewer. Leave displaced grains at the edge of a cleared stroke."
+  },
+  "description": "A small fishing boat rests on the back of a grainy black whale above ripples of golden sand.",
+  "entry": {
+    "main": "studio.cpp:17",
+    "shared": "Keep fleece.hpp when isolating a shot or remove the call to Stage::fibres from lens.hpp, since Stage::resolve still references it even for other take IDs.",
+    "start": "shoal.hpp:175",
+    "keep": "Keep Tide::bed returning height and mass separately, feeding mass into the first colour channel that GRAIN reads for transmitted light.",
+    "change": "Replace whale and ship in shoal::expose and move the radial centre in Tide::bed to the new impact, since the clearing front starts at x = 2.797."
+  },
+  "visual": {
+    "hue": 37.63,
+    "colour": "Orange",
+    "brightness": 49.6,
+    "saturation": 30.9,
+    "palette": [
+      "#e4c57f",
+      "#311d1c",
+      "#daa44d",
+      "#a18357",
+      "#5e4131"
+    ],
+    "motion": 8.978,
+    "place": [
+      0.3182,
+      0.1818
+    ],
+    "path": 33,
+    "near": [
+      "38a",
+      "72d",
+      "46a",
+      "40a",
+      "71a",
+      "44c",
+      "09b",
+      "29c",
+      "41c",
+      "69c"
+    ]
+  },
+  "variant": {
+    "sha256": "c383589ccad125209476b8e3186556e7af6049894df6512a18e455c94ccb2936",
+    "label": "Continuous translucent resin"
+  },
+  "simple": true
+}

@@ -1,0 +1,88 @@
+{
+  "id": "124d",
+  "number": 472,
+  "style": "Shivering colonnades",
+  "title": "Cold Feet at the Palace",
+  "action": "A draught stirs two great doors and the palace draws its columns together, shivers and settles under its dome.",
+  "mechanism": "Flex nested rings of stone drums under the descending cornice. Offset the tremors by shaft and release the dome into a six-frame recoil that sheds settled snow.",
+  "risk": "Check the inner bends for daylight between drums and the fittings for detachment when the palace compresses.",
+  "poster": 81,
+  "control": "STUDY_CONTROL=1 lets the snow and doors move while the columns and dome stay rigid.",
+  "transfer": "A high railway viaduct tucks its frozen piers together when the first train arrives.",
+  "sha256": "9c9020320546c856d489c52547f1968fcb6fd8da8ccf11fa501951ac6b833c74",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Dreamlike",
+    "scale": "Monumental",
+    "camera": "Pull back",
+    "movement": "Balance",
+    "light": "Daylight",
+    "tags": [
+      "marble",
+      "snow",
+      "columns",
+      "dome",
+      "palace",
+      "winter",
+      "shiver",
+      "gilt",
+      "architecture",
+      "cold",
+      "fluting"
+    ],
+    "signature": "A ring of fluted legs bows out while their bases creep in and the ribbed roof nestles over them.",
+    "form": "Build near shafts from 13 drums and distant ones from eight. Stagger tremors by 1.124 frames within each quintet, adding 0.52 frames per horizontal unit.",
+    "surface": "Carry fluting per drum and extend each end by 0.019 units. Cover the moving junctions with wider marble and gilt collars.",
+    "optics": "Pull back from frost growing across the doors. Set the pale fluted shafts against blue stone galleries to expose their staggered bends.",
+    "timing": "Compress at frame 80 and recoil by 86. Rebound at 92, 102, 112 and 127 before settling 1.002 units lower at frame 143.",
+    "frame": 81,
+    "check": "Follow the six frames after compression. The outer shafts should spring outward at their feet in sequence while their capitals remain under the moving ring.",
+    "bypass": "Rigid shafts and dome",
+    "source": "d.hpp FilmD::recoil, direct and shaft"
+  },
+  "description": "Curved white columns support a turquoise dome with gold ribs above a pair of dark doors in the snow.",
+  "entry": {
+    "main": "studio.cpp:11",
+    "shared": "Build the scene in direct and preserve the order in Stage::run because resolve invokes mist before lens blur and print invokes finish afterwards.",
+    "start": "d.hpp:276",
+    "keep": "Keep shaft orienting each drum between adjacent samples of axis and let shiver stagger the response to recoil around the ring.",
+    "change": "Rearrange columns and crown around the same cap height, keeping the shaft heads fixed to the ring while the feet move."
+  },
+  "visual": {
+    "hue": 211.46,
+    "colour": "Blue",
+    "brightness": 58.7,
+    "saturation": 15.4,
+    "palette": [
+      "#44607f",
+      "#8496a2",
+      "#dcdfe5",
+      "#c8ba99",
+      "#675e4c"
+    ],
+    "motion": 11.703,
+    "place": [
+      0.8636,
+      0.0
+    ],
+    "path": 100,
+    "near": [
+      "80a",
+      "120a",
+      "07b",
+      "122a",
+      "150a",
+      "133b",
+      "114a",
+      "01b",
+      "69d",
+      "106c"
+    ]
+  },
+  "variant": {
+    "sha256": "87962c358ac1fba38c3999553db92ecf686b4d22e603fe644e504dc79e15051d",
+    "label": "Rigid shafts and dome"
+  },
+  "simple": false
+}

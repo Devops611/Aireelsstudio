@@ -1,0 +1,90 @@
+{
+  "id": "147d",
+  "number": 588,
+  "style": "Hard sunlight still life",
+  "title": "Hard sunlight still life",
+  "action": "A strip of shadow swings out from red sunglasses and opens into a second pair of dark, tinted lenses.",
+  "mechanism": "A low, hard key projects a second silhouette onto a field of yellow. The transparent lenses colour the light inside the sharp shadow of the frame.",
+  "risk": "Look at each lower rim as the shadow turns. It should meet the rim on the table. The two coloured pools need to stay distinct from the surrounding dark projection.",
+  "poster": 113,
+  "transfer": "Replace the frame and lenses with another translucent product and adjust the supports until all contact points meet the sweep.",
+  "sha256": "e358b3e164c54ca19611d14aa2326054f14c135e3ddc965650a85097bce02f13",
+  "collection": "Cinematography",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Reveal",
+    "light": "Daylight",
+    "tags": [
+      "hard light",
+      "graphic shadows",
+      "summer",
+      "sunglasses",
+      "red acetate",
+      "eyewear",
+      "tinted lenses",
+      "yellow background",
+      "product photography"
+    ],
+    "signature": "A low, hard key projects a second silhouette onto a field of yellow. The transparent lenses colour the light inside the sharp shadow of the frame.",
+    "form": "Sweep an acetate section around two upswept rims, add curved temples and shape each lens as a shallow convex shell. Rest the lower rims and both tips on the same plane.",
+    "surface": "Use a glossy tomato red frame, polished metal pins and dark teal lenses. Let the temple arms show through the tinted surface.",
+    "optics": "Project opaque parts and light filters into separate depth maps. Move a narrow daylight source through an arc while keeping its elevation low enough to stretch the silhouette.",
+    "timing": "Start almost edge-on to the cast shadow. Bring the two pools into view through the middle of the move and ease into a three-quarter view with both fully open.",
+    "frame": 113,
+    "check": "Look at each lower rim as the shadow turns. It should meet the rim on the table. The two coloured pools need to stay distinct from the surrounding dark projection.",
+    "bypass": "Trade the direct sun for diffuse skylight",
+    "source": "main.cpp Summer::rim, Summer::eyelet, Summer::shadowing and Summer::material"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep a narrow source, saturated sweep and separate light transmission through coloured parts.",
+    "change": "Replace the frame and lenses with another translucent product and adjust the supports until all contact points meet the sweep.",
+    "shared": "The same product triangles generate the camera image, opaque shadow and coloured transmission map.",
+    "start": "main.cpp:18",
+    "main": "main.cpp:123"
+  },
+  "buildSha256": "f237a92be640a39d63dc07b9af0737dd094932d41b0ad03161cdba1ebd3555ba",
+  "description": "A strip of shadow swings out from red sunglasses and opens into a second pair of dark, tinted lenses.",
+  "visual": {
+    "hue": 45.01,
+    "colour": "Gold",
+    "brightness": 71.4,
+    "saturation": 52.5,
+    "palette": [
+      "#fdd866",
+      "#84753f",
+      "#702b2c",
+      "#163332",
+      "#b92a1e"
+    ],
+    "motion": 0.549,
+    "place": [
+      0.4,
+      0.08
+    ],
+    "path": 298,
+    "near": [
+      "155b",
+      "148a",
+      "156b",
+      "90a",
+      "143b",
+      "127b",
+      "126a",
+      "150b",
+      "155d",
+      "140a"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "hard sun photography",
+    "graphic product shadow",
+    "direct sun",
+    "summer fashion still life",
+    "colour blocking"
+  ]
+}

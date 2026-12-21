@@ -1,0 +1,89 @@
+{
+  "id": "83a",
+  "number": 142,
+  "style": "Diamond dust sundog",
+  "title": "The Other Dawn",
+  "action": "A gust tears snow from a polar ridge, lights a second sun and scatters it into a column of sparks.",
+  "mechanism": "Tabulate the deflection of a ray crossing two facets of an ice prism for three wavelengths. Accumulate that angular response through moving powder, broadening the vertical spread as the plates tumble.",
+  "risk": "Check that the second light stays level with the sun until it breaks up and that the final glints leave with the gust.",
+  "poster": 72,
+  "control": "STUDY_CONTROL=1 spreads the plate response across a broad range of directions while keeping the gust and ordinary sun.",
+  "transfer": "Frame a low winter sun and its companion between the masts of a fishing fleet.",
+  "sha256": "4ceacc40600359e59a825ed9b6f3282b4cc3bc95a0de665761c22ff991d1e88f",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Atmosphere",
+    "mood": "Awe",
+    "scale": "Landscape",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Backlit",
+    "tags": [
+      "fixed angular deviation",
+      "sundog",
+      "parhelion",
+      "diamond dust",
+      "ice prism",
+      "ice crystals",
+      "halo",
+      "arctic",
+      "snow",
+      "mountain",
+      "spindrift",
+      "sunrise"
+    ],
+    "signature": "An arc with a red inner edge catches fire only where suspended ice passes through the right line of sight.",
+    "form": "Raise a windward crest in front of a distant ridge. Carry a packet of ice over it and sample the packet at 22 depths.",
+    "surface": "Build a separate low plume from nine curtains tied to the local crest. Give its crystals short exposures along the wind.",
+    "optics": "Tabulate 312 incidence angles through a 60 degree prism at three indices near 1.31. Keep the narrow peak near 22 degrees.",
+    "timing": "Move the packet 17.49 units in six seconds. After 57 percent, broaden the vertical acceptance and let the narrow core die away.",
+    "check": "The red edge should hold its angle to the sun while gaps in the plume interrupt the light. If the whole arc follows the wind, anchor deviation to solar azimuth.",
+    "bypass": "Diffuse response from tumbling ice",
+    "source": "saddle.hpp Saddle::Prism and Saddle::volume",
+    "frame": 72
+  },
+  "description": "A rainbow arc and a second bright spot glow to the right of the sun above snowy peaks.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Run initNoise once before constructing the chosen Study and keep relief.hpp for the Relief terrain shared by the saddle and canyon.",
+    "start": "saddle.hpp:192",
+    "keep": "Keep Prism::sample tied to the view angle and gate it with the sunlit fraction accumulated by volume so only illuminated crystals contribute to the arc.",
+    "change": "Move the packet in Gust and reshape plume, keeping its depth inside the 22 slices sampled by volume and its crest aligned with brink."
+  },
+  "visual": {
+    "hue": 224.12,
+    "colour": "Blue",
+    "brightness": 44.9,
+    "saturation": 15.2,
+    "palette": [
+      "#3f4d70",
+      "#626075",
+      "#8d7578",
+      "#b19388",
+      "#ddc4a5"
+    ],
+    "motion": 1.105,
+    "place": [
+      0.6818,
+      0.2727
+    ],
+    "path": 90,
+    "near": [
+      "12a",
+      "83b",
+      "147c",
+      "83d",
+      "142c",
+      "83c",
+      "115c",
+      "89c",
+      "111c",
+      "94a"
+    ]
+  },
+  "variant": {
+    "sha256": "87bd72d1c8ee3e4e2f75adfa2839ced519834d6b712700611c5721639c63827c",
+    "label": "Diffuse response from tumbling ice"
+  },
+  "simple": false
+}

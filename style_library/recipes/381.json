@@ -1,0 +1,88 @@
+{
+  "id": "121c",
+  "number": 381,
+  "style": "Negative tailoring",
+  "title": "Black Tie Dessert",
+  "action": "An empty dinner suit strolls through a red jelly, straightens its bow and sits down hard enough to slump the pudding.",
+  "mechanism": "Rasterise the entry and exit of each closed garment into the jelly. Merge overlapping air intervals, subtract their lengths, then refract the dining room through each cut.",
+  "risk": "Check crossed sleeves for double subtraction and watch for a collar pinching through the top before the seat drops.",
+  "poster": 81,
+  "control": "STUDY_CONTROL=1 leaves the buttons and bow in a solid jelly with the same elastic collapse.",
+  "transfer": "A missing locomotive glides through a block of amber with a single whistle hanging in the air.",
+  "sha256": "6d4f808df7dca47317060be28ce9c1f380ac9b9bc4134d2d6890c483a7000d18",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Transformation",
+    "light": "Transmitted",
+    "tags": [
+      "jelly",
+      "air bubble",
+      "negative space",
+      "tuxedo",
+      "suit",
+      "bow tie",
+      "refraction",
+      "dessert",
+      "subtraction",
+      "glass",
+      "buttons"
+    ],
+    "signature": "A moving pocket of air has the cut of a dinner jacket, right down to its lapels.",
+    "form": "Close the jacket, shoes, sleeves and trousers separately. Keep up to four disjoint depth intervals per ray and merge them before subtraction.",
+    "surface": "Use an eighth-power rounded block. Attenuate red, green and blue by 0.173, 1.482 and 1.388 per remaining unit of jelly.",
+    "optics": "At four samples per pixel, refract through the red foreground at index 1.343. Use both cavity normals to bend the room behind it.",
+    "timing": "Begin sitting on frame 94. Delay the yielding surface until frame 99, then compress its centre from about 2.30 to 1.36 units.",
+    "frame": 81,
+    "check": "The lifted cuff should approach the floating bow. If the sleeve becomes opaque at the chest, merge overlapping depths before computing transmission.",
+    "bypass": "Solid jelly around the buttons",
+    "source": "cravat.h jacket and subtract, solid.h Cuts::carve"
+  },
+  "description": "An empty, translucent dinner suit with a blue bow tie stands inside a giant red jelly.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep mirror.h for Shape and Print and include solid.h through cravat.h when extracting the study that uses Negative for volume subtraction.",
+    "start": "cravat.h:383",
+    "keep": "Send each closed part in jacket separately to Negative::remove so Cuts::carve merges overlapping depth intervals before subtract.",
+    "change": "Replace jacket around Fitting and resize the Negative bounds in render to enclose every pose, allowing at most four separate intervals per ray."
+  },
+  "visual": {
+    "hue": 4.58,
+    "colour": "Red",
+    "brightness": 43.2,
+    "saturation": 55.4,
+    "palette": [
+      "#ec2217",
+      "#547562",
+      "#c24f3b",
+      "#e5d8b7",
+      "#d49a6a"
+    ],
+    "motion": 4.44,
+    "place": [
+      0.3636,
+      0.4091
+    ],
+    "path": 291,
+    "near": [
+      "90c",
+      "119b",
+      "54c",
+      "89a",
+      "63a",
+      "119a",
+      "36b",
+      "111b",
+      "66c",
+      "115d"
+    ]
+  },
+  "variant": {
+    "sha256": "42e7232a9f03f21129d924927725924183e59ca02322490c134f47619761014a",
+    "label": "Solid jelly around the buttons"
+  },
+  "simple": false
+}

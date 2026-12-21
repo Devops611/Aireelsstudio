@@ -1,0 +1,130 @@
+{
+  "automatic_result": {
+    "actual_durations": [
+      1.5666666666666667
+    ],
+    "actual_frames": 47,
+    "caption_mode": "off",
+    "container_duration": 1.566667,
+    "duration": 1.5666666666666667,
+    "fps": 30,
+    "music": false,
+    "narration_seconds": 1.0,
+    "scenes": [
+      "Automatic timing"
+    ],
+    "sfx": false,
+    "storyboard": [],
+    "style": "minimal",
+    "target_seconds": null,
+    "timing_mode": "auto"
+  },
+  "completed_checks": [
+    "actual_offline_voice_measured_before_one_second_target",
+    "all_narration_measured_first_and_every_pcm_sample_retained",
+    "captions_follow_frame_allocations_and_decoded_frame_count_is_authoritative",
+    "raw_video_closed_gop_at_most_two_seconds",
+    "fractional_auto_duration_preserves_audio_samples_with_high_resolution_movie_timescale",
+    "real_one_second_30_frame_short_word_render",
+    "measured_overrun_rejected_before_visual_render",
+    "real_1080p_multiscene_exact_150_frames_5_seconds"
+  ],
+  "ffmpeg_version": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "live_provider_calls": 0,
+  "offline_single_word": {
+    "fit": true,
+    "result": {
+      "actual_durations": [
+        1.0
+      ],
+      "actual_frames": 30,
+      "caption_mode": "off",
+      "container_duration": 1.0,
+      "duration": 1.0,
+      "fps": 30,
+      "music": false,
+      "narration_seconds": 0.529625,
+      "scenes": [
+        "Hi"
+      ],
+      "sfx": false,
+      "storyboard": [],
+      "style": "minimal",
+      "target_seconds": 1,
+      "timing_mode": "target",
+      "voice_provider": "offline"
+    }
+  },
+  "one_second_result": {
+    "actual_durations": [
+      1.0
+    ],
+    "actual_frames": 30,
+    "caption_mode": "plain",
+    "container_duration": 1.0,
+    "duration": 1.0,
+    "fps": 30,
+    "music": false,
+    "narration_seconds": 0.45,
+    "scenes": [
+      "Hi"
+    ],
+    "sfx": false,
+    "storyboard": [],
+    "style": "minimal",
+    "target_seconds": 1,
+    "timing_mode": "target"
+  },
+  "raw_keyframe_seconds": [
+    0.0,
+    1.533333,
+    3.533333,
+    3.866667
+  ],
+  "result": {
+    "actual_durations": [
+      1.5333333333333334,
+      2.3333333333333335,
+      1.1333333333333333
+    ],
+    "actual_frames": 150,
+    "caption_mode": "karaoke",
+    "container_duration": 5.0,
+    "duration": 5.0,
+    "fps": 30,
+    "language": "en",
+    "music": true,
+    "music_volume": 0.3,
+    "narration_seconds": 1.41,
+    "scenes": [
+      "First scene",
+      "Second scene",
+      "Final scene"
+    ],
+    "sfx": true,
+    "storyboard": [
+      {
+        "duration": 0,
+        "transition": "fade",
+        "visual": "orbit"
+      },
+      {
+        "duration": 0,
+        "transition": "slide",
+        "visual": "pulse"
+      },
+      {
+        "duration": 0,
+        "transition": "zoom",
+        "visual": "grid"
+      }
+    ],
+    "style": "minimal",
+    "target_seconds": 5,
+    "timing_mode": "target",
+    "voice_volume": 1
+  },
+  "scope": "Real 1080x1920 five-second multiscene render using generated local PCM voices; no network",
+  "successful": true,
+  "validated_at": "2026-12-14T18:07:41.542998+00:00"
+}

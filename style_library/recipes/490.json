@@ -1,0 +1,88 @@
+{
+  "id": "110c",
+  "number": 490,
+  "style": "Blind cane terrain",
+  "title": "Mind the Step",
+  "action": "A six-legged surveyor loses the stair beneath its feeler and finds a sliver of tread by reaching sideways.",
+  "mechanism": "Record the first contact in each coarse height cell and build the visible surface from those cells alone. Search the sampled strip for two stable front footholds and solve each knee from its planted toe.",
+  "risk": "An overhead view can hide the planted feet. Look for both toes gripping the narrow strip when the lens returns to the front.",
+  "poster": 51,
+  "control": "STUDY_CONTROL=1 lights the entire physical staircase and keeps the same probes and foot targets.",
+  "transfer": "Trace an unseen wreck with the jointed feelers of a miniature salvage sub.",
+  "sha256": "535e525320dd982fe60282b15f1937479fe994d9819be2f3a3d801ac327e8818",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Tender",
+    "scale": "Intimate",
+    "camera": "Follow",
+    "movement": "Balance",
+    "light": "Emissive",
+    "tags": [
+      "tactile map",
+      "robot",
+      "hexapod",
+      "inverse kinematics",
+      "blind cane",
+      "spring",
+      "staircase",
+      "terrain scanning",
+      "height field",
+      "brass",
+      "foot placement"
+    ],
+    "signature": "The staircase exists in luminous fragments exactly as far as the machine has touched.",
+    "form": "Space spring contacts 0.17 units apart. Give every struck cell two triangles and drop a tapered skirt along each unsampled boundary.",
+    "surface": "Store the first touch frame with the height. Fade the turquoise flash exponentially over 12.5 frames and warm the cells under each foot.",
+    "optics": "Shoot the fully extended coil in profile. Rise and move around the front to expose the lateral reach and the open space beneath it.",
+    "timing": "Let the central probe fall 1.403 units. Before the next stride, search only contacted cells for two footholds separated by at least 0.65.",
+    "frame": 51,
+    "check": "The red tip should hang in open air. Compare the full stair and check that even the intact far ledge stays hidden until first contact.",
+    "bypass": "Complete staircase in continuous light",
+    "source": "c.hpp cane, Field::Field and Stepper::tactile"
+  },
+  "description": "A six-legged metal robot extends a dangling probe beyond the last glowing green step.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Build a fresh Stage per frame and leave the static caches in place so the sensing passes can reuse their measurements across the shot.",
+    "start": "c.hpp:356",
+    "keep": "Retain the earliest touch time in each Cell so tactile reveals ground only when cane makes contact.",
+    "change": "Reshape intact and retime cane so Field finds two contacts on step 1 by frame 75, at least 0.65 apart along z, for toe."
+  },
+  "visual": {
+    "hue": 184.17,
+    "colour": "Teal",
+    "brightness": 14.9,
+    "saturation": 11.0,
+    "palette": [
+      "#091518",
+      "#337a6d",
+      "#5e553f",
+      "#d1a35a",
+      "#9b3e2c"
+    ],
+    "motion": 4.885,
+    "place": [
+      0.6818,
+      0.9091
+    ],
+    "path": 455,
+    "near": [
+      "139b",
+      "142a",
+      "18c",
+      "110d",
+      "128d",
+      "110b",
+      "107c",
+      "141a",
+      "105b",
+      "07d"
+    ]
+  },
+  "variant": {
+    "sha256": "4333f752090f0e491b5e7a06596bb96e07b3cd9eb4b8c499513464cd17e8499b",
+    "label": "Complete staircase in continuous light"
+  },
+  "simple": false
+}

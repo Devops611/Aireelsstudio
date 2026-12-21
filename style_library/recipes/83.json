@@ -1,0 +1,86 @@
+{
+  "id": "36a",
+  "number": 83,
+  "style": "Scrapyard shadow puppetry",
+  "title": "A Hair’s Breadth",
+  "action": "A workshop mouse jumps clear as a wolf made of scrap shadows snaps at its whiskers.",
+  "mechanism": "Back-project a wolf’s profile into bevelled steel blades on separate spindles along a point lamp’s rays. Pivot the lower rack of teeth and cast both racks onto chipped brick.",
+  "risk": "Watch for a lost eye or a fang joining the ear before the mouse takes off.",
+  "poster": 73,
+  "control": "STUDY_CONTROL=1 keeps the lamp and the mouse shadow while taking the steel assembly out of the shadow pass.",
+  "transfer": "Align the ribs of a shipwreck into a whale beneath a lighthouse beam.",
+  "sha256": "380844ed9e1ffebf0d033c30f0a32c40021c3b3a02a16b517e6956f3502e40b7",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Puppetry",
+    "mood": "Tense",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Impact",
+    "light": "Chiaroscuro",
+    "tags": [
+      "shadow puppet",
+      "foundry",
+      "scrap metal",
+      "wolf",
+      "mouse",
+      "gear",
+      "brick",
+      "anamorphosis",
+      "projected light"
+    ],
+    "signature": "A swaying heap of rusty machinery comes into register for a single bite.",
+    "form": "Start with the outline on the receiving wall. Place bevelled offcuts 35–59% along the rays from the lamp, on separate shafts.",
+    "surface": "Carry rust pits and chisel glints on the blades’ own coordinates. Preserve open space between the two pieces forming the eye.",
+    "optics": "Cast a 1640 pixel shadow map through the aligned assembly and soften with five taps over roughly two texels.",
+    "timing": "Hold registration through the recoil. The prey takes off at frame 81, the jaws close by 90 and the assembly twists away after 93.",
+    "frame": 73,
+    "check": "The catchlight inside the silhouette must survive the mortar lines. Enlarge the cut between the plates before sharpening the shadow.",
+    "bypass": "Steel casts no shadow",
+    "source": "wolf.hpp Scrap::mount and Scrap::ironwork"
+  },
+  "description": "A huge wolf’s shadow opens its jaws beside a small mouse perched on a metal pipe.",
+  "entry": {
+    "main": "main.cpp:8",
+    "shared": "Construct Stage with the integer frame and two samples per axis, then apply finish after any extra light pass so glow and focus include its contribution.",
+    "start": "wolf.hpp:201",
+    "keep": "Keep Scrap::mount mapping wall coordinates out along rays from the same lamp that projects the shadows.",
+    "change": "Redesign the pieces in Scrap::ironwork and the encounter in mouse, checking the combined silhouette with turn at zero."
+  },
+  "visual": {
+    "hue": 21.81,
+    "colour": "Orange",
+    "brightness": 31.4,
+    "saturation": 25.3,
+    "palette": [
+      "#1c1a21",
+      "#7b4431",
+      "#b76c43",
+      "#4d3e33",
+      "#eaa85a"
+    ],
+    "motion": 3.681,
+    "place": [
+      0.0,
+      0.9091
+    ],
+    "path": 321,
+    "near": [
+      "46c",
+      "04c",
+      "04b",
+      "133d",
+      "39a",
+      "04d",
+      "03d",
+      "67a",
+      "10c",
+      "39b"
+    ]
+  },
+  "variant": {
+    "sha256": "d21e32c37f4fe41abbfca6fcec0523c7598962c112efad884d1cefaec270612a",
+    "label": "Steel casts no shadow"
+  },
+  "simple": false
+}

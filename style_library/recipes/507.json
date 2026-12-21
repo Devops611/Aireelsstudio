@@ -1,0 +1,96 @@
+{
+  "id": "127c",
+  "number": 507,
+  "style": "Black-on-black rim lighting",
+  "title": "Black-on-black rim lighting",
+  "action": "Two headphone cups swivel in turn as the band opens, drawing a silver line around the cushions.",
+  "mechanism": "A thin cool reflection sweeps over piano black shells. A softer broken edge picks out the padded leather against the same black field.",
+  "risk": "At the front view, check that both ear pads stay distinct from the void. Pull the strip wider if a cushion disappears, and compress its peak if the hinge goes white.",
+  "poster": 138,
+  "transfer": "Rebuild the arch and shells in Product, and move the pivot and local surface coordinates together in Rig.",
+  "sha256": "562ede145fa6ee237b98a989f1e8a0fe5d96d17697981e641a5c2fdebf83ef8a",
+  "collection": "Cinematography",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Elegant",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Unfold",
+    "light": "Studio",
+    "tags": [
+      "black on black",
+      "low key",
+      "strip lighting",
+      "rim light",
+      "headphones",
+      "consumer electronics",
+      "product reveal",
+      "dark studio",
+      "black leather",
+      "polished metal"
+    ],
+    "signature": "A thin cool reflection sweeps over piano black shells. A softer broken edge picks out the padded leather against the same black field.",
+    "form": "Sweep a sprung arch over two telescoping pivots. Turn the nested oval shells and pleated cushions around their respective stems.",
+    "surface": "Keep the dark diffuse base consistent. Sharpen the reflection on rolled metal, spread it over leather and damp the grille perforations as the plate turns away.",
+    "optics": "Use two narrow vertical strip lights and a high cross strip. Move one reflection through the near flank and keep the background almost black right to the edge of the model.",
+    "timing": "Give the second pivot a 23-frame delay. Let both stems extend during the second turn and continue around to see the speaker inside the far cushion.",
+    "frame": 138,
+    "check": "At the front view, check that both ear pads stay distinct from the void. Pull the strip wider if a cushion disappears, and compress its peak if the hinge goes white.",
+    "bypass": "Uniform fill instead of grazing strip lights",
+    "source": "main.cpp builds Product::arch and Product::can, then Light::shade places each reflection."
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Preserve the different reflection widths for soft and hard surfaces and expose for the glint across the most convex edge.",
+    "change": "Rebuild the arch and shells in Product, and move the pivot and local surface coordinates together in Rig.",
+    "shared": "Stage in studio.hpp interpolates normals for the strip reflections and resolves nine depth samples per pixel.",
+    "start": "main.cpp:42",
+    "main": "main.cpp:193"
+  },
+  "buildSha256": "0df21071da46a18092fd9c8b419c9181912b2eaf28249ac994f02ca495dd1771",
+  "description": "Two headphone cups swivel in turn as the band opens, drawing a silver line around the cushions.",
+  "visual": {
+    "hue": 360.79,
+    "colour": "Neutral",
+    "brightness": 3.3,
+    "saturation": 0.7,
+    "palette": [
+      "#010202",
+      "#151617",
+      "#2d3033",
+      "#4b4f53",
+      "#8a9096"
+    ],
+    "motion": 0.981,
+    "place": [
+      0.64,
+      0.88
+    ],
+    "path": 454,
+    "near": [
+      "154a",
+      "148b",
+      "153c",
+      "146d",
+      "142d",
+      "58a",
+      "143c",
+      "146c",
+      "133c",
+      "126c"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "black background",
+    "dark product photography",
+    "dark studio",
+    "black on black photography",
+    "black studio",
+    "black product reveal",
+    "black studio lighting",
+    "black background edge lighting",
+    "low key headphones",
+    "dark luxury product lighting"
+  ]
+}

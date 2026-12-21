@@ -1,0 +1,87 @@
+{
+  "id": "109d",
+  "number": 469,
+  "style": "Soap-film saddle",
+  "title": "Between Two Hoops",
+  "action": "Two copper hoops stretch a soap film to breaking point. The waist snaps and the two mirrors recoil into their frames.",
+  "mechanism": "Relax a catenoid against surface area, pinch the thinning waist and separate it into two membranes with pinned boundaries. Light each face through a draining film at six wavelengths.",
+  "risk": "A sudden texture jump can make the two discs look like replacements. Carry the colour field with the retracting surface.",
+  "poster": 85,
+  "control": "STUDY_CONTROL=1 keeps a cylindrical sleeve between the same moving hoops until the three frames before rupture.",
+  "transfer": "Stretch a transparent resin skin between two separating stamps.",
+  "sha256": "b9066255cc45df802fe5508101c288783969b1027155f4b99ecc3966cf35674b",
+  "collection": "Science",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Elegant",
+    "scale": "Macro",
+    "camera": "Orbit",
+    "movement": "Rupture",
+    "light": "Reflected",
+    "tags": [
+      "soap bubbles",
+      "catenoid",
+      "minimal surface",
+      "thin film",
+      "interference",
+      "iridescent",
+      "rainbow",
+      "copper",
+      "surface tension",
+      "soap film"
+    ],
+    "signature": "A rainbow catches in a shrinking waist and flies apart into two rippling mirrors.",
+    "form": "Join two hoops with 96 stations per half. Relax the meridian against frustum areas for 260 iterations with the rim and waist pinned.",
+    "surface": "Carry a swirling thickness field with the material. Compute the double pass at refractive index 1.334 and mix two wavelengths per colour channel.",
+    "optics": "Shade the rear face first and catch a strip light in the front. Swing off axis after rupture to reveal both discs.",
+    "timing": "Close the waist from frames 72 to 99. Give each released centre 11 frames to cross its hoop and ring down.",
+    "frame": 86,
+    "check": "The dark wedges above and below the waist should grow together. A straight tube here suggests the middle stations still follow the rim.",
+    "bypass": "Straight sleeve until the break",
+    "source": "d.hpp Neck, Lab::skin and Lab::rainbowLayer"
+  },
+  "description": "A shimmering film of soap narrows between two copper hoops, its surface striped with rainbow colours.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include liquid.hpp after optics.hpp when extracting b or d because both use Plate and normally receive its definition through a.hpp.",
+    "start": "d.hpp:201",
+    "keep": "Keep both passes in render and the side sign in skin so front and back films contribute separately through rainbowLayer.",
+    "change": "Retune hoops and the span in Lab together, sharing radius with Neck so the film stays pinned when the centre releases."
+  },
+  "visual": {
+    "hue": 201.23,
+    "colour": "Blue",
+    "brightness": 18.1,
+    "saturation": 10.8,
+    "palette": [
+      "#131e24",
+      "#998569",
+      "#4b7d5e",
+      "#485678",
+      "#763d77"
+    ],
+    "motion": 2.921,
+    "place": [
+      0.8636,
+      0.9091
+    ],
+    "path": 461,
+    "near": [
+      "103b",
+      "110a",
+      "77d",
+      "108b",
+      "96b",
+      "36d",
+      "19c",
+      "74d",
+      "108d",
+      "89b"
+    ]
+  },
+  "variant": {
+    "sha256": "dde77f65e8ffe84012eb62c48ef6b238c2c9fefe475180f75dfdf2486a880dc0",
+    "label": "Straight sleeve until the break"
+  },
+  "simple": true
+}

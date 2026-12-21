@@ -1,0 +1,76 @@
+{
+  "release": "2.1.0",
+  "backup": {
+    "ok": true,
+    "operation": "backup",
+    "backend": "sqlite",
+    "encrypted": true,
+    "files": 5,
+    "directories": 3,
+    "state_bytes": 2260524,
+    "archive_bytes": 3017574,
+    "archive_sha256": "223c400490edbc37c7ebf5f499d254d7c88e08be1b6a356f0adfc4cc8d8bf8fd",
+    "created_at": "2026-12-14T16:44:04.698582+00:00",
+    "secrets_included": true,
+    "source_files_unchanged": true,
+    "sqlite": {
+      "integrity": "ok",
+      "application_tables": 36
+    },
+    "consistency": "operator-confirmed stopped application; before/after file identity and SHA-256 checks"
+  },
+  "verify": {
+    "ok": true,
+    "operation": "verify",
+    "backend": "sqlite",
+    "encrypted": true,
+    "files": 5,
+    "state_bytes": 2260524,
+    "manifest_verified": true,
+    "archive_sha256": "223c400490edbc37c7ebf5f499d254d7c88e08be1b6a356f0adfc4cc8d8bf8fd",
+    "created_at": "2026-12-14T16:44:04.698582+00:00",
+    "secrets_included": true,
+    "sqlite": {
+      "integrity": "ok",
+      "application_tables": 36
+    },
+    "services_started": false,
+    "external_calls": false
+  },
+  "restore": {
+    "ok": true,
+    "operation": "restore",
+    "backend": "sqlite",
+    "files": 5,
+    "state_bytes": 2260524,
+    "manifest_verified": true,
+    "archive_sha256": "223c400490edbc37c7ebf5f499d254d7c88e08be1b6a356f0adfc4cc8d8bf8fd",
+    "created_at": "2026-12-14T16:44:04.698582+00:00",
+    "secrets_restored": true,
+    "sqlite": {
+      "integrity": "ok",
+      "application_tables": 36
+    },
+    "services_started": false,
+    "external_calls": false,
+    "destination_mode": "0700",
+    "file_modes": "0600"
+  },
+  "rehearsal": {
+    "full_application_schema": true,
+    "restored_gateway_http_started": true,
+    "original_password_login": true,
+    "verified_email_state": true,
+    "workspace_selection_and_membership": true,
+    "credit_balance_and_reservation": true,
+    "real_mp4_range_download": true,
+    "restored_queue_visible": true,
+    "cancellation_refunds_restored_reservation": true,
+    "original_source_unchanged": true,
+    "render_workers_started": false,
+    "mail_workers_started": false,
+    "publishing_workers_started": false,
+    "external_provider_calls": false
+  },
+  "scope": "Actual stopped SQLite/state/secret backup and isolated local HTTP recovery; hosted PostgreSQL restore and Docker/Caddy/TLS runtime not exercised."
+}

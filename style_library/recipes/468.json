@@ -1,0 +1,86 @@
+{
+  "id": "49d",
+  "number": 468,
+  "style": "Hinged looking-glass chorus",
+  "title": "The Last Pair of Clogs",
+  "action": "One clog dancer fills a mirrored booth with partners until her heel releases the catch and folds the company away.",
+  "mechanism": "Intersect each reflected ray with both finite mirror rims, the dancer and the stage in distance order. Swing the leaves wide from a shared hinge as her heel lands.",
+  "risk": "Watch for feet floating in the reflections or an extra dancer remaining behind the soloist at the final stop.",
+  "poster": 68,
+  "control": "STUDY_CONTROL=1 stops after the first reflection, leaving the two immediate partners.",
+  "transfer": "Multiply a single acrobat into a trapeze troupe that vanishes when the ropes draw apart.",
+  "sha256": "43cc79a12b6dc30a56c99fb171adc7e5004322d52bde60d760c2fda4f95e6919",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Playful",
+    "scale": "Room",
+    "camera": "Push in",
+    "movement": "Release",
+    "light": "Reflected",
+    "tags": [
+      "mirror",
+      "kaleidoscope",
+      "clog dance",
+      "reflections",
+      "puppet",
+      "wood",
+      "spring",
+      "multiple reflections",
+      "theatre"
+    ],
+    "signature": "A whole chorus keeps step with a single pair of wooden shoes as two mirrors close.",
+    "form": "Hinge two 3.53 by 3.31 mirrors at the stage centre. Put the moving performer and brass release in the same ray intersection tree.",
+    "surface": "Return the same floor seams and shoe shadows on every bounce. Multiply red, green and blue by 0.939, 0.968 and 0.982 per reflection.",
+    "optics": "Follow up to 12 bounces, testing the next finite leaf against the floor and performer. Take two diagonal samples inside the glass.",
+    "timing": "Close each leaf to 0.37 radians off centre by frame 68. Open on the heel strike at 96 and overshoot the stop at 128.",
+    "frame": 68,
+    "check": "The back row should face away, filling the gap between the nearest partners. If it vanishes, check clipping on the second leaf.",
+    "bypass": "One reflection per mirror",
+    "source": "booth.hpp path and perform"
+  },
+  "description": "Mirrors repeat the raised arms and flared red skirt of a dancer in yellow clogs.",
+  "entry": {
+    "main": "studio.cpp:21",
+    "shared": "Keep ray.hpp, booth.hpp and cabinet.hpp together because Stage::mirror and light.hpp reference both scenes and fair.hpp borrows cabinet::silver.",
+    "start": "booth.hpp:213",
+    "keep": "Keep the nearest-hit tests in booth::path and reuse panel and normal so a reflection stops at the actual edge of each leaf.",
+    "change": "Replace puppet before player.make in booth::perform and add room afterwards so the ray tree contains only objects repeated in the mirrors."
+  },
+  "visual": {
+    "hue": 19.31,
+    "colour": "Orange",
+    "brightness": 33.9,
+    "saturation": 27.9,
+    "palette": [
+      "#173945",
+      "#744931",
+      "#b67e46",
+      "#c53335",
+      "#c2b9a4"
+    ],
+    "motion": 12.545,
+    "place": [
+      0.2727,
+      0.5455
+    ],
+    "path": 286,
+    "near": [
+      "119b",
+      "111b",
+      "42d",
+      "51a",
+      "09a",
+      "54b",
+      "64a",
+      "119c",
+      "77d",
+      "103b"
+    ]
+  },
+  "variant": {
+    "sha256": "7307cbbb25d78b865dcc15639508c0cbe106abb65701784aa91493ad53f1e481",
+    "label": "One reflection per mirror"
+  },
+  "simple": false
+}

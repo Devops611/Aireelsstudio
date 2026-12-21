@@ -1,0 +1,89 @@
+{
+  "id": "80b",
+  "number": 484,
+  "style": "Peeling blacklight tape",
+  "title": "Outside Edge",
+  "action": "A skater hooks the glowing boundary of the rink and lifts it into a long green wave.",
+  "mechanism": "Join the tape to the heel clasp and unseat it along the skating line. Carry twist between adjacent sections and sample the same ultraviolet fields in the reflected pass.",
+  "risk": "Follow the crest at the heel turn. A sudden inversion of the stripe suggests the local frame has flipped.",
+  "poster": 93,
+  "control": "STUDY_CONTROL=1 runs a uniformly self-lit cord down the same moving centreline.",
+  "transfer": "Pull a fluorescent lane divider out of a swimming pool.",
+  "sha256": "8c1af4d8cfcedb554efa8d686063e4eebaa357b0f20748911abe6e2673dc75a2",
+  "collection": "Design",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Elegant",
+    "scale": "Room",
+    "camera": "Follow",
+    "movement": "Pursuit",
+    "light": "Emissive",
+    "tags": [
+      "blacklight",
+      "ultraviolet",
+      "fluorescence",
+      "ribbon",
+      "neon",
+      "tape",
+      "rink markings",
+      "peeling floor tape",
+      "ice",
+      "figure skating",
+      "reflection",
+      "twisted strip"
+    ],
+    "signature": "A painted line looks flat until it lifts and twists, catching invisible pools of ultraviolet light.",
+    "form": "Sweep a 204 mm strip along the contact path. Narrow it at the clasp, then widen it to 296 mm as it lifts free.",
+    "surface": "Project the previous width vector onto each normal plane before applying accumulated twist. Print two dark pinstripes just inside the edges.",
+    "optics": "Evaluate the fluorescent dye inside overlapping light bands. Reflect the mesh below the ice and distort its blurred image with long, fine scratches.",
+    "timing": "The heel turns through 90 degrees in 38 frames. Release the first span at frame 37, delaying each subsequent metre by roughly ten frames.",
+    "frame": 93,
+    "check": "Trace the tape from its fixed end across the arch. A narrow waist should open back into a broad green face. Check the transported width axis if it stays round.",
+    "bypass": "Uniformly lit round cord",
+    "source": "b.hpp tape, reactive and run"
+  },
+  "description": "A skater in purple balances on one blade as a glowing green ribbon curves up from the ice.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include tailoring.hpp for clothes and venue::Set, create a fresh Stage for each frame number and call emit after the chosen run.",
+    "start": "b.hpp:219",
+    "keep": "Resample earlier heel poses in tape and shade the LINE material with reactive in both the direct and mirrored passes.",
+    "change": "Reshape dancer and the route in heel, allowing negative sample times because the trailing ribbon reaches back 145 frames."
+  },
+  "visual": {
+    "hue": 243.11,
+    "colour": "Blue",
+    "brightness": 14.0,
+    "saturation": 17.3,
+    "palette": [
+      "#0c0a23",
+      "#2a2a64",
+      "#5af472",
+      "#39a061",
+      "#456a6a"
+    ],
+    "motion": 4.681,
+    "place": [
+      0.9091,
+      0.7727
+    ],
+    "path": 495,
+    "near": [
+      "72c",
+      "125d",
+      "96b",
+      "73d",
+      "97c",
+      "01c",
+      "110a",
+      "36d",
+      "131d",
+      "74d"
+    ]
+  },
+  "variant": {
+    "sha256": "641520b957081e03aa14df31860fe87a17c69553b8b6af8eb5bda8bbcb1c9755",
+    "label": "Uniformly lit round cord"
+  },
+  "simple": true
+}

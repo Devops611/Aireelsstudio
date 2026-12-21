@@ -1,0 +1,103 @@
+{
+  "id": "09a",
+  "number": 9,
+  "style": "Cathedral flash glass",
+  "title": "A Vacancy in the West Window",
+  "action": "A moth prises its wings from the window, scatters the glass and leaves a second moth made of sunlight.",
+  "mechanism": "Bend the patterned panes around the wing roots, carrying the raised lead seams with them. Sample the moving window through the glass and scatter the light from the vacated aperture through the room.",
+  "risk": "In the first downstroke, watch the lower wing tips clear the mountain view behind them.",
+  "poster": 76,
+  "control": "STUDY_CONTROL=1 keeps the pigment and removes the changing transmission, reflection, focus pull and scattering.",
+  "transfer": "A royal procession on a long staircase, seen through the figures in a shifting heraldic screen.",
+  "sha256": "e2eb3217f67ad200499ffdea3ca8f047ee06d79abf9d7c056caf80e373b323ec",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Awe",
+    "scale": "Room",
+    "camera": "Follow",
+    "movement": "Flight",
+    "light": "Transmitted",
+    "tags": [
+      "stained glass",
+      "moth",
+      "window",
+      "cathedral",
+      "lead",
+      "refraction",
+      "coloured glass",
+      "painted light",
+      "backlit window",
+      "light through glass"
+    ],
+    "signature": "The same pattern reads as architecture and then as a living wing.",
+    "form": "Bend panes and raised leading together around paired hinges while leaving their silhouette open in the background.",
+    "surface": "Refract the window through marbled panes. Compare the nearest glass and window depths with the final visible surface so raised lead and bronze interrupt the scattered light.",
+    "optics": "Increase background blur to 0.275% of image width as the wings clear the opening.",
+    "timing": "Release at 33–46% of the shot and begin banking at 46% to separate detachment from flight.",
+    "frame": 72,
+    "check": "Follow the left wing root across the sun at frames 60–64 and the lower panes at 78–90. Keep the warm transmitted flare inside the dark metal ribs.",
+    "bypass": "Pigment alone with fixed focus",
+    "source": "a.hpp Rose and shoot"
+  },
+  "description": "A moth spreads orange wings with blue eyespots in front of a gap in a stained glass window.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep Pic from atelier.hpp for camera projection, drawing and print, treating positive depth in buf as inverse distance when compositing new layers.",
+    "start": "a.hpp:304",
+    "keep": "Keep the snapshot of ground between the two foil calls and the signed depths in transmitted so opaque leading blocks the shafts.",
+    "change": "Restage the launch in Rose and replace anatomy after the window pass, retaining release as the gate for the transmitted buffer."
+  },
+  "visual": {
+    "hue": 24.99,
+    "colour": "Orange",
+    "brightness": 17.7,
+    "saturation": 9.4,
+    "palette": [
+      "#11151c",
+      "#433f39",
+      "#c1ddd5",
+      "#9b4334",
+      "#ba9959"
+    ],
+    "motion": 8.76,
+    "place": [
+      0.9091,
+      0.9091
+    ],
+    "path": 485,
+    "near": [
+      "108b",
+      "36d",
+      "81a",
+      "125d",
+      "77d",
+      "49d",
+      "110a",
+      "72c",
+      "111b",
+      "75a"
+    ]
+  },
+  "variant": {
+    "sha256": "49514f17a6f4421d5d7e4c50a98187cc431a4eae5bf51a7bb4e02db604025e6b",
+    "label": "Pigment alone with fixed focus"
+  },
+  "other": {
+    "title": "A clockwork hummingbird",
+    "note": "The dial moves. Projected colour bends to the gears it passes over.",
+    "file": "examples/09a.mp4",
+    "sha256": "fb6f82b22034f6eaa7a3d5908e821a50a066084d832b0bc6d7e87598ccc558dc",
+    "frames": 144,
+    "terms": [
+      "clockwork hummingbird",
+      "hummingbird",
+      "mechanical bird"
+    ],
+    "tile": "examples/09a-44.webp",
+    "poster": 44,
+    "code": "examples/09a.zip",
+    "sourceSha256": "d070fb63a2da099a3ce6fc4949153e1da8da697fca4e46ce26b43d2548bbc1dc"
+  },
+  "simple": false
+}

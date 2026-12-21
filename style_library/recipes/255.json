@@ -1,0 +1,86 @@
+{
+  "id": "117a",
+  "number": 255,
+  "style": "Box-shaped pressure waves",
+  "title": "One Beat to Closing",
+  "action": "A drum turns the awnings inside out, shuts the market and sends the prize melon tumbling onto the stones.",
+  "mechanism": "Intersect the camera rays with six expanding rounded squares in the street. Bend the sampled masonry along each steep rim and send the same arrival time through the canvas, brass hinges and airborne fruit.",
+  "risk": "Check that the shutters have time to close before the solo melon leaves its stand and splits on impact.",
+  "poster": 58,
+  "control": "STUDY_CONTROL=1 removes the refracting air and its light on the stones while preserving the impacts.",
+  "transfer": "A low foghorn shakes the moorings along a flooded canal.",
+  "sha256": "4182665b47ecee4174494eac0c30f0e9eed8a1e1a4a0850e1501f39d8f5a1f2a",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Kinetic",
+    "scale": "Street",
+    "camera": "Track",
+    "movement": "Impact",
+    "light": "Daylight",
+    "tags": [
+      "refraction",
+      "sound waves",
+      "pressure",
+      "shockwave",
+      "market",
+      "bass drum",
+      "striped awnings",
+      "watermelon",
+      "marching band"
+    ],
+    "signature": "A tunnel of warped sunlight sends the canopies flying one bay at a time.",
+    "form": "Launch six rounded sections at 6.68 frame intervals. Open the first half-width from 0.59 to 2.2 over 21 frames.",
+    "surface": "Evaluate signed distance to each crest in its tilted local plane. Separate the red and blue sampling offsets by factors of 1.16 and 0.88.",
+    "optics": "Reject intersections behind foreground geometry and scale the bend by focal length over depth. Keep a clean view straight through the centre.",
+    "timing": "Advance the front 0.144 units per frame after frame 19. Stagger each fruit by distance and hold one hero until the shutters meet at frame 115.",
+    "frame": 58,
+    "check": "At frame 58 the paving should refract under the lowest crest while the nearer fruit remains sharp. Check depth rejection at stall edges.",
+    "bypass": "Impacts in clear air",
+    "source": "market.h optics, stall and lastFruit"
+  },
+  "description": "Rippling bands of blue light frame a painted drum between two market stalls lined with yellow fruit.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Build geometry on Loom and keep the Print pass order in each render function, since the study returns a finished Frame for the caller to output.",
+    "start": "market.h:370",
+    "keep": "Keep optics after soften and derive the travelling ridges from front so their distortion follows the delay used by the canvas.",
+    "change": "Replace the cargo in stall and lastFruit, updating the end test if the closing action moves from side one, bay four."
+  },
+  "visual": {
+    "hue": 35.11,
+    "colour": "Orange",
+    "brightness": 44.7,
+    "saturation": 26.7,
+    "palette": [
+      "#1f3338",
+      "#b29c7e",
+      "#76422c",
+      "#78b4b8",
+      "#bc8c26"
+    ],
+    "motion": 19.852,
+    "place": [
+      0.2727,
+      0.5
+    ],
+    "path": 289,
+    "near": [
+      "111b",
+      "54c",
+      "119b",
+      "57d",
+      "63a",
+      "64a",
+      "49d",
+      "113c",
+      "91a",
+      "65c"
+    ]
+  },
+  "variant": {
+    "sha256": "240d1bd956af3b2f063be4f625144c5fa634ebf55a12ea266c2bea7abebfe376",
+    "label": "Impacts in clear air"
+  },
+  "simple": false
+}

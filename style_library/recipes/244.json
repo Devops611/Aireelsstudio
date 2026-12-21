@@ -1,0 +1,87 @@
+{
+  "id": "41d",
+  "number": 244,
+  "style": "Combed slipware breakers",
+  "title": "High Tide on a Saucer",
+  "action": "A comb catches on a clay headland and draws a striped breaker right over a beach hut.",
+  "mechanism": "Pull alternating slip colours into cusps between the teeth. Loft two matched surfaces past vertical and carry the combed pattern around the inside of the curl.",
+  "risk": "Watch the free edge as it clears the roof and the stripes where the crest folds back on itself.",
+  "poster": 114,
+  "control": "STUDY_CONTROL=1 fixes the slip colours to the platter coordinates, retaining the comb, displaced surface, wave and spray.",
+  "transfer": "A striped ribbon of custard loops through a pastry arcade.",
+  "sha256": "c8f108444d77ed27b8abb1a049253e6ddac6c7eab7efe0db00324a49cafaafec",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Playful",
+    "scale": "Macro",
+    "camera": "Track",
+    "movement": "Flow",
+    "light": "Studio",
+    "tags": [
+      "slipware",
+      "feathered slip",
+      "combing",
+      "ceramics",
+      "wave",
+      "beach hut",
+      "marbling",
+      "glaze",
+      "pottery",
+      "surf"
+    ],
+    "signature": "A comb pulls stripes into feathered points that stay attached as the wet surface rolls past vertical.",
+    "form": "Pair the rising face with a return curve under the crest. Sample each on a 244 by 164 grid and squeeze both into a shared rounded edge.",
+    "surface": "Space nine teeth 0.362 units apart. Pull the stripe coordinates towards each groove with a cosine and its fourth power, keeping the original coordinates per vertex.",
+    "optics": "Track the comb from above, then lower the eye to see through the curl. Keep the jars soft and put narrow window reflections across the glaze.",
+    "timing": "Start lifting at frame 51 and delay forward travel by ten frames. Raise the lip first to leave a clear passage beneath it.",
+    "frame": 114,
+    "check": "Look for a cream chevron bending under the crest. Straight stripes at the top of the arch indicate that the pigment is still projected from the platter.",
+    "bypass": "Stripes fixed to the platter",
+    "source": "d.hpp Crest::panel and lip, pigment.hpp AQUA"
+  },
+  "description": "A marbled wave of turquoise, white and navy curls over a tiny beach hut with a yellow roof.",
+  "entry": {
+    "main": "studio.cpp:12",
+    "shared": "Keep the selected material cases in pigment.hpp inside Stage::material and let Stage::run clear the geometry before rebuilding each requested frame.",
+    "start": "d.hpp:269",
+    "keep": "Preserve the original stripe coordinates and tool coverage in Crest::panel so the AQUA pattern stays attached as the surface turns over.",
+    "change": "Edit Crest::profile to change the curl and sample panel for the edge in lip, keeping the return surface joined at the same parameter."
+  },
+  "visual": {
+    "hue": 34.42,
+    "colour": "Orange",
+    "brightness": 64.0,
+    "saturation": 28.5,
+    "palette": [
+      "#c99e6d",
+      "#dee0c4",
+      "#4b8483",
+      "#6cccd3",
+      "#1e5162"
+    ],
+    "motion": 9.289,
+    "place": [
+      0.5,
+      0.0909
+    ],
+    "path": 171,
+    "near": [
+      "62b",
+      "09c",
+      "05c",
+      "77a",
+      "09d",
+      "102c",
+      "24c",
+      "74a",
+      "41a",
+      "157c"
+    ]
+  },
+  "variant": {
+    "sha256": "ad135ec25dce1fd33bbe68acd61ef8dcb970b58c71a353143e5c8849caf95693",
+    "label": "Stripes fixed to the platter"
+  },
+  "simple": false
+}

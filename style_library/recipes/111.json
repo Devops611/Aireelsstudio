@@ -1,0 +1,86 @@
+{
+  "id": "37a",
+  "number": 111,
+  "style": "Sheared velvet downhill",
+  "title": "The Crevasse in the Sofa",
+  "action": "A miniature skier leaves two silver tracks in blue velvet and jumps the gap between cushions.",
+  "mechanism": "Plant clipped tufts in cloth coordinates and bend the nap along two swept ski edges. Aim a narrow lobe along those fibres so each turn leaves a silver memory.",
+  "risk": "Check pile chatter in the near field and whether a ski buries its toe on landing.",
+  "poster": 15,
+  "control": "STUDY_CONTROL=1 locks every tuft and its sheen to the untouched velvet.",
+  "transfer": "A cat on a green opera seat gets up and leaves a perfect silhouette.",
+  "sha256": "716f98e9659df31f9d819913d7756d71e52bc025a18af89b8ad8419c42696550",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Textile",
+    "mood": "Kinetic",
+    "scale": "Intimate",
+    "camera": "Follow",
+    "movement": "Flight",
+    "light": "Studio",
+    "tags": [
+      "velvet",
+      "pile",
+      "nap",
+      "fibres",
+      "tracks",
+      "skiing",
+      "upholstery",
+      "anisotropic reflection",
+      "miniature"
+    ],
+    "signature": "Clipped velvet turns silver where the moving edge combs against the nap.",
+    "form": "Scatter tufts on a fixed 0.023 grid. Lower the substrate inside each stroke and raise the outside fibres at the moving pressure front.",
+    "surface": "Recompute the nap at each root from the path and current ski position. Divide lateral error by the path tangent length to recover stroke width.",
+    "optics": "Square the half vector’s projection onto the fibre, subtract from one and raise to the eighth power. A grazing view separates the ridges.",
+    "timing": "Leave the centre combed and concentrate the standing wave 0.68 units behind the contact. Stop stamping when the load lifts.",
+    "frame": 15,
+    "check": "Both silver trails should turn smoothly beneath the tails. In the fixed nap control the same edges should pass without a wake.",
+    "bypass": "Fixed nap and reflection",
+    "source": "a.hpp shear and cushion, pigment.hpp PILE"
+  },
+  "description": "A tiny skier in a knitted red jumper leaves twin pale tracks across a blue velvet cushion.",
+  "entry": {
+    "main": "studio.cpp:12",
+    "shared": "Keep theatre.hpp before lens.hpp and let Stage::material include pigment.hpp inside its body, since the fabric shaders use its local lighting variables.",
+    "start": "a.hpp:152",
+    "keep": "Pass the shear result in the third texture coordinate of PILE vertices so the track changes both the cushion height and the nap reflection.",
+    "change": "Swap skier in A::shoot and update path and its derivative slope together so the two tracks stay the same distance apart through turns."
+  },
+  "visual": {
+    "hue": 212.83,
+    "colour": "Blue",
+    "brightness": 37.9,
+    "saturation": 35.6,
+    "palette": [
+      "#31598b",
+      "#907767",
+      "#e4be66",
+      "#99c4e2",
+      "#c94128"
+    ],
+    "motion": 9.666,
+    "place": [
+      0.9091,
+      0.5455
+    ],
+    "path": 148,
+    "near": [
+      "10a",
+      "42a",
+      "42c",
+      "76b",
+      "140d",
+      "22b",
+      "10b",
+      "68c",
+      "39d",
+      "76c"
+    ]
+  },
+  "variant": {
+    "sha256": "afeb638cfc22f174ce671391c51769fa351b46aacf1d54cde7e8c0d44ec3205a",
+    "label": "Fixed nap and reflection"
+  },
+  "simple": true
+}

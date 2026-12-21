@@ -1,0 +1,101 @@
+{
+  "id": "130c",
+  "number": 519,
+  "style": "Golden age animal cel animation",
+  "title": "Golden age animal cel animation",
+  "action": "A dormouse lands under a maple leaf and takes a bow. The next gust whisks it straight back up.",
+  "mechanism": "A clean ink contour swells under the jaw and thins over the brow. A springy silhouette with two tones of paint plays against soft woodland brushwork.",
+  "risk": "Watch the wrist, nose and far eye as the head tips up. Avoid an empty eye, a loose stalk or an outline that fattens in beads along the leaf edge.",
+  "poster": 37,
+  "transfer": "Reshape the muzzle and ear cups in Flight::skull and change the canopy and shared grip together for another prop.",
+  "sha256": "193cf52d4ad903d46b21926c806a3a2c3da153c703ac0446543b795f224222b4",
+  "collection": "Painting",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Follow",
+    "movement": "Flight",
+    "light": "Daylight",
+    "tags": [
+      "coloured outlines",
+      "cel shading",
+      "gouache",
+      "multiplane",
+      "squash and stretch",
+      "tail",
+      "gesture",
+      "autumn",
+      "mouse",
+      "character acting",
+      "maple leaf",
+      "forest"
+    ],
+    "signature": "A clean ink contour swells under the jaw and thins over the brow. A springy silhouette with two tones of paint plays against soft woodland brushwork.",
+    "form": "Shape the snout and cheek pads on one curved head and give the eyes real depth. Compress the torso over the planted toes, keeping the wrist on the shaft through each changing pose.",
+    "surface": "Detect occlusions on the supersampled cel and use neighbouring depths to turn the nib around the silhouette. Reserve brighter ink for the tail and veins, with separate tapered strokes for the brows and whiskers.",
+    "optics": "Follow with a long lens and let painted trunks, flower heads and distant foliage shift in depth. The paws and canopy share a pool of ground shadow.",
+    "timing": "Float in on alternating kicks, strike a low squash and let the tail settle late. Hold the formal bow until the scattered leaves lift and the eyes dart back up.",
+    "frame": 37,
+    "check": "Watch the wrist, nose and far eye as the head tips up. Avoid an empty eye, a loose stalk or an outline that fattens in beads along the leaf edge.",
+    "bypass": "A single thin ink width on every occlusion",
+    "source": "actor.hpp Flight::skull, Flight::arms and Flight::sail stage the action. grove.hpp grove and plate.hpp cel separate paint and pen in main.cpp shot."
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Preserve the fall, compression and rebound as three distinct poses with an independently trailing silhouette.",
+    "change": "Reshape the muzzle and ear cups in Flight::skull and change the canopy and shared grip together for another prop.",
+    "shared": "The camera projects both the painted grove and the actor while cel applies pen pressure only to visible contours on the moving layer.",
+    "start": "actor.hpp:3",
+    "main": "main.cpp:23"
+  },
+  "buildSha256": "6e114e77a83452e7e0f4d57e8ddd895c199b1d05886f50836c4002bd3bccac0a",
+  "description": "A dormouse lands under a maple leaf and takes a bow. The next gust whisks it straight back up.",
+  "visual": {
+    "hue": 30.55,
+    "colour": "Orange",
+    "brightness": 48.3,
+    "saturation": 25.1,
+    "palette": [
+      "#8f8863",
+      "#614a3f",
+      "#caa76a",
+      "#596e5a",
+      "#cd5936"
+    ],
+    "motion": 5.303,
+    "place": [
+      0.04,
+      0.08
+    ],
+    "path": 9,
+    "near": [
+      "30c",
+      "27c",
+      "08a",
+      "30a",
+      "138b",
+      "50a",
+      "152d",
+      "35b",
+      "32c",
+      "50b"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "Disney",
+    "classic Disney",
+    "Disney style animation",
+    "Disney style",
+    "hand drawn animation",
+    "golden age Disney animation",
+    "classic cel animation",
+    "hand inked cels",
+    "classic theatrical animation",
+    "squash and stretch",
+    "storybook animal cartoon",
+    "painted background",
+    "dormouse"
+  ]
+}

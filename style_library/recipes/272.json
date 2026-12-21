@@ -1,0 +1,87 @@
+{
+  "id": "42d",
+  "number": 272,
+  "style": "Bugle bead rain",
+  "title": "An Unscheduled Glissando",
+  "action": "A shy bassist catches the glass curtain on his scroll and pours five strands of blue beads into his open case.",
+  "mechanism": "Sample each hanging line at equal arclength, then release the hollow tubes from the stopper upwards. Reflect a strip light across eight facets and shade the bore separately.",
+  "risk": "The cords can cut through the scroll while the hook is turning, and the first beads must clear the case rim.",
+  "poster": 94,
+  "control": "STUDY_CONTROL=1 replaces the hollow glass with solid opaque rods in the same colours.",
+  "transfer": "A gust tears a beaded chandelier over a crowded banquet table.",
+  "sha256": "3314c3a846cf9e5301908e2ff28cec8b63d9fc93954f4903a26d7700f741240a",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Release",
+    "light": "Reflected",
+    "tags": [
+      "bugle beads",
+      "glass beads",
+      "beaded curtain",
+      "double bass",
+      "jazz",
+      "cobalt",
+      "hollow glass",
+      "string",
+      "cascade",
+      "reflections"
+    ],
+    "signature": "Changing the angle of a hollow bead turns a bright blue dash into a ring with a dark centre.",
+    "form": "Extrude an eight-sided tube with a bore 42 percent of its outer radius. Walk the curved cord every 0.177 units to seat the next bead.",
+    "surface": "Cut the end bevel at 92 percent of the half-length and reduce light inside the bore. Rotate each bead separately during the drop.",
+    "optics": "Sweep a vertical strip reflection across the facets. Let adjacent projected colour influence the lit glass and reserve clear highlights for the ends.",
+    "timing": "Release one bead every 1.257 frames from each broken strand. Compute the fall duration from its current height and let it bounce for 8.4 frames.",
+    "frame": 94,
+    "check": "Read several dark bores inside the falling stream. If every end is a solid dot, widen the inner wall and darken its reflection.",
+    "bypass": "Opaque rods without bores",
+    "source": "cascade.hpp route, rain and tubeGlass, lights.hpp Stage::material"
+  },
+  "description": "Blue glass beads fall into an open purple case beside a musician bowing a double bass.",
+  "entry": {
+    "main": "studio.cpp:17",
+    "shared": "Keep camera.hpp, craft.hpp, lights.hpp and people.hpp with the selected shot and build all strands before Stage::run rasterises shadows and camera hits.",
+    "start": "cascade.hpp:235",
+    "keep": "Model both sides of the bore with the closed profile in tubeGlass and keep the JEWEL material so a turning bead reveals a dark centre.",
+    "change": "Rework Phrase and route for the new catch and update the slot range in rain, which samples each broken strand again at its release frame."
+  },
+  "visual": {
+    "hue": 24.39,
+    "colour": "Orange",
+    "brightness": 27.4,
+    "saturation": 21.2,
+    "palette": [
+      "#39223e",
+      "#3f587b",
+      "#81323b",
+      "#c0a77b",
+      "#b56433"
+    ],
+    "motion": 7.937,
+    "place": [
+      0.3182,
+      0.6364
+    ],
+    "path": 381,
+    "near": [
+      "49d",
+      "52b",
+      "78d",
+      "01a",
+      "15a",
+      "105d",
+      "07a",
+      "11b",
+      "77b",
+      "36c"
+    ]
+  },
+  "variant": {
+    "sha256": "cb3e98da1c60b42fa8530bfcbe85d2e114462c1ccf822a1c02f2fd5a71af4076",
+    "label": "Opaque rods without bores"
+  },
+  "simple": false
+}

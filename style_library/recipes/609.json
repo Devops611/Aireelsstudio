@@ -1,0 +1,93 @@
+{
+  "id": "153a",
+  "number": 609,
+  "style": "Ayacucho retablo",
+  "title": "Ayacucho retablo",
+  "action": "Painted doors swing open on a dancer, a drummer and a string player. Two alpacas nod above them as the dancer sends her skirt spinning.",
+  "mechanism": "A pair of flowered shutters frames a crowded little world in two registers. Bright bands of colour recur on the shelf edges, the skirts and the animals’ blankets.",
+  "risk": "Watch a painted flower as the door passes edge-on. Its reverse should give way to a different flower while the hinge stays fixed.",
+  "poster": 126,
+  "transfer": "Replace the cast in dance and musician, then let the upper register respond to the new action.",
+  "sha256": "2f5757df7e802bfa2e73e77a8684500256c7280b2ceb1cec0c45f61a029efacd",
+  "collection": "Sculpture",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Unfold",
+    "light": "Daylight",
+    "tags": [
+      "Ayacucho",
+      "Peru",
+      "retablo",
+      "Andes",
+      "paste figures",
+      "painted wood",
+      "box",
+      "miniature",
+      "alpacas",
+      "dance",
+      "musicians",
+      "floral doors"
+    ],
+    "signature": "A pair of flowered shutters frames a crowded little world in two registers. Bright bands of colour recur on the shelf edges, the skirts and the animals’ blankets.",
+    "form": "Build a deep wooden box under a scalloped gable. Set moulded figures on the lower shelf and give the animals a shallower register above.",
+    "surface": "Model the figures in irregular painted paste. Leave fine wood grain in the panels and apply small daubs of colour to both sides of each door.",
+    "optics": "Let the light reach further into the box as the shutters open. Keep enough light in the recesses to hold the features of the tiny faces.",
+    "timing": "Open the doors a little out of step. As the drummer strikes, flare the pleated skirt through a full turn and let the two animals answer in succession.",
+    "frame": 126,
+    "check": "Watch a painted flower as the door passes edge-on. Its reverse should give way to a different flower while the hinge stays fixed.",
+    "bypass": "Remove the hinged box and the stacked registers",
+    "source": "main.cpp Festival::casework, Festival::alpaca and Festival::dance"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the floral painted doors, the intimate scale of the figures and the two simultaneous scenes.",
+    "change": "Replace the cast in dance and musician, then let the upper register respond to the new action.",
+    "shared": "The lower stage, upper shelf and hinge pins share a fixed wooden frame that catches moving shadows.",
+    "start": "main.cpp:71",
+    "main": "main.cpp:330"
+  },
+  "buildSha256": "77eb6bdced6da0f5db4fa908345385eb87513aa93aa60fde0eeb3bc73ed7b919",
+  "description": "Painted doors swing open on a dancer, a drummer and a string player. Two alpacas nod above them as the dancer sends her skirt spinning.",
+  "visual": {
+    "hue": 14.04,
+    "colour": "Red",
+    "brightness": 37.0,
+    "saturation": 30.9,
+    "palette": [
+      "#173e40",
+      "#c7c492",
+      "#ce3b2c",
+      "#693443",
+      "#cb8a34"
+    ],
+    "motion": 2.925,
+    "place": [
+      0.2,
+      0.4
+    ],
+    "path": 199,
+    "near": [
+      "74b",
+      "49b",
+      "09b",
+      "69c",
+      "116a",
+      "129b",
+      "16c",
+      "41c",
+      "151c",
+      "38a"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "Peruvian retablo",
+    "retablo ayacuchano",
+    "Andean retablo",
+    "Peruvian folk art",
+    "painted diorama"
+  ]
+}

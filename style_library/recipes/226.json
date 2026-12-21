@@ -1,0 +1,87 @@
+{
+  "id": "86a",
+  "number": 226,
+  "style": "Tendril springs",
+  "title": "One Good Hook",
+  "action": "A vine feels for a thorn, curls its tip round the point and winds both halves of its stem to pull a leaf through the light.",
+  "mechanism": "Pin the tendril to the thorn, introduce opposite turns on either side of the midpoint, then solve for span at constant centreline length. Transport a ribbed cross-section through the turns.",
+  "risk": "The direction change is hardest to see from directly across the spring. Watch for the orbit that separates the turns.",
+  "poster": 131,
+  "control": "STUDY_CONTROL=1 preserves the wrapping tip and suppresses the paired coils and their pull.",
+  "transfer": "Wind a telephone cord in opposite directions to drag its handset across a desk.",
+  "sha256": "c7b5f07f89eaa640f9071e21aa87a1fee0d000d4484dc03aa358d365e8baf217",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Elegant",
+    "scale": "Macro",
+    "camera": "Orbit",
+    "movement": "Growth",
+    "light": "Backlit",
+    "tags": [
+      "vine",
+      "spring",
+      "tendril",
+      "helix",
+      "perversion",
+      "botanical",
+      "dew",
+      "thorn",
+      "coiling",
+      "time lapse"
+    ],
+    "signature": "A hook gains purchase and two opposing spirals turn a long strand into a short load-bearing spring.",
+    "form": "Keep the first contact pinned. Reverse angular travel smoothly at the midpoint and ease the radius back to zero at both ends.",
+    "surface": "Transport the section along 317 intervals. Run eleven ridges around it and give each hair and droplet a fixed local address.",
+    "optics": "Move towards the stem axis late in the shot to separate the overlapping loops against dark foliage.",
+    "timing": "Use 13 bisection steps to recover a 4.389-unit centreline at each frame. Let the load hang from the resulting free endpoint.",
+    "frame": 131,
+    "check": "Find the small reversal between the two sets of turns. If the spring looks painted onto a sine curve, move closer to its axis.",
+    "bypass": "Tip attached without coils",
+    "source": "sceneA.hpp Windlass::Spring and Windlass::winding"
+  },
+  "description": "A hairy green tendril coils around a thorn on a red stem beside a leaf dotted with water.",
+  "entry": {
+    "main": "studio.cpp:15",
+    "shared": "Build geometry with Stage in frame units and keep light.hpp for resolve, setting the scene’s paint and env callbacks before rendering.",
+    "start": "sceneA.hpp:127",
+    "keep": "Retain the bisection over Spring::axis so increasing coil radius shortens the span without stretching the centreline.",
+    "change": "Reposition the contact in thorn and Spring::winding together, since the probe’s anchor and the wrapping spiral use the same 0.79 station and radius offset."
+  },
+  "visual": {
+    "hue": 89.15,
+    "colour": "Green",
+    "brightness": 22.8,
+    "saturation": 22.2,
+    "palette": [
+      "#0d302b",
+      "#659c1b",
+      "#386e28",
+      "#5a1e22",
+      "#a6302a"
+    ],
+    "motion": 2.319,
+    "place": [
+      0.6818,
+      0.4545
+    ],
+    "path": 217,
+    "near": [
+      "88a",
+      "18a",
+      "94c",
+      "82b",
+      "95c",
+      "93c",
+      "85d",
+      "86c",
+      "94d",
+      "89b"
+    ]
+  },
+  "variant": {
+    "sha256": "630fcbb89f3c137a334def5abb799a45eaf7547ba4b9ebd896a58572a6d933dd",
+    "label": "Tip attached without coils"
+  },
+  "simple": false
+}

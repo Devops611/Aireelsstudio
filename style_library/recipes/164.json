@@ -1,0 +1,86 @@
+{
+  "id": "113d",
+  "number": 164,
+  "style": "Faceted gravity wells",
+  "title": "Pay dirt",
+  "action": "A gloved hand tips a miner’s helmet and the crystals take every white stone, leaving a single black nugget to tip the balance.",
+  "mechanism": "Choose a crystal face from two flight forecasts and keep the first choice through small reversals. Land each chip along the chosen normal, bounce it and build a pile in face coordinates.",
+  "risk": "Check the underside of the upper crystal and keep the black nugget legible against the scale as the stream thins.",
+  "poster": 76,
+  "control": "STUDY_CONTROL=1 sends every stone into the pan under ordinary gravity and advances the tipping response.",
+  "transfer": "A spilled box of screws separates into piles on the sides and underside of a satellite.",
+  "sha256": "da35d219ca40d749beb1309f76b6b0f8490aad3abb0bf319678a7dc3ea184b5c",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Surrealism",
+    "mood": "Awe",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Flow",
+    "light": "Chiaroscuro",
+    "tags": [
+      "gemstones",
+      "gravity",
+      "gravel",
+      "crystals",
+      "mine",
+      "helmet",
+      "scales",
+      "amethyst",
+      "nugget"
+    ],
+    "signature": "A falling stream divides into three local falls and makes little screes on the undersides of crystals.",
+    "form": "Orient each landing frame by its facet normal. Use a spiral of 63 positions per layer, rising 14 units for each additional layer.",
+    "surface": "Keep the pale chips angular and the host faces broad. Streak the long facets along their growth direction and brighten their bevels.",
+    "optics": "Give the polished scale warm highlights against violet crystals. Hold the white chips below clipping to keep the little facets visible.",
+    "timing": "Compare projected positions at eight and sixteen frames. Give the previous choice a 36-unit advantage, then bounce along its local normal.",
+    "frame": 76,
+    "check": "Three streams should separate while the pan stays empty. If one face gets everything, widen the spread of projected launch velocities.",
+    "bypass": "Everything falls into the pan",
+    "source": "d.hpp Lode::capture, Lode::pebbles and Lode::prism"
+  },
+  "description": "A red glove tips a gold helmet as white stones scatter between huge violet crystals above brass scales.",
+  "entry": {
+    "main": "main.cpp:11",
+    "shared": "Reuse Film::expose with a twofold Stage scale because it reads four hits per output pixel, then call soft and finish before emit.",
+    "start": "d.hpp:272",
+    "keep": "Preserve the two forecasts in capture and the facet normal in pebbles so the final bounce follows the selected landing surface.",
+    "change": "Change stones and prism together, updating the three slots in pebbles and the loop in capture if you add another target."
+  },
+  "visual": {
+    "hue": 260.23,
+    "colour": "Violet",
+    "brightness": 26.3,
+    "saturation": 28.3,
+    "palette": [
+      "#372256",
+      "#5e41a9",
+      "#74383a",
+      "#d08d48",
+      "#ac9ebc"
+    ],
+    "motion": 3.299,
+    "place": [
+      0.8182,
+      0.6364
+    ],
+    "path": 154,
+    "near": [
+      "20c",
+      "113b",
+      "122b",
+      "16d",
+      "13c",
+      "117c",
+      "133c",
+      "111d",
+      "111c",
+      "120d"
+    ]
+  },
+  "variant": {
+    "sha256": "54d5da93fcdb2c5496d6cc8af33a563df90cda80cb79612fb30f54a5b88a9394",
+    "label": "Everything falls into the pan"
+  },
+  "simple": false
+}

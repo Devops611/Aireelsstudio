@@ -1,0 +1,84 @@
+{
+  "id": "07c",
+  "number": 34,
+  "style": "Salt mirror",
+  "title": "After the Measured Mile",
+  "action": "A twin-finned streamliner throws a red drag chute into the slipstream and slows as the canopy fills.",
+  "mechanism": "Track the chassis and render the car and inflating gores again from beneath the salt. Break this reflected view along wet striations and integrate the moving course markers and tyre spray across the exposure.",
+  "risk": "Watch for the thin bridle disappearing against the sunset and for shimmer under the rear wheels.",
+  "poster": 104,
+  "control": "STUDY_CONTROL=1 removes the reflected car, tyre spray and long exposure streaks, keeping the same trajectory and parachute.",
+  "transfer": "Skaters on a flooded city square send reflected shop signs rippling towards the lens.",
+  "sha256": "224d46678339f2214cc6eac41a06b17317c5b93229c612a7860bb50aeba30580",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Kinetic",
+    "scale": "Landscape",
+    "camera": "Track",
+    "movement": "Release",
+    "light": "Sunset",
+    "tags": [
+      "salt flats",
+      "car",
+      "parachute",
+      "reflection",
+      "speed",
+      "chrome",
+      "racing"
+    ],
+    "signature": "A mirror surface doubles the abrupt expansion of a drag chute.",
+    "form": "Skin the low body around separate wheels. Run a short riser from the tail ferrule to 18 suspension lines of two gauges. Pitch the taut bridle upward as the gores inflate so the hem clears the salt.",
+    "surface": "Darken the lower cords against brine and catch the sunset along the upper ones. Stretch scratch noise along travelled distance and break up the reflection with tyre spray.",
+    "optics": "Track low beside the car and scale blur by speed times 0.00538.",
+    "timing": "Fill from 50.8% to 66.4% and start braking at 60.8% so the load visibly precedes deceleration.",
+    "frame": 96,
+    "check": "Check the open stripes repeat under the road line. Confine heavy reflection breakup to the tyre wake.",
+    "bypass": "No mirror, spray or extended marker streaks",
+    "source": "velocity.hpp Time and parachute"
+  },
+  "description": "A red and white parachute billows behind a sleek racing car reflected on a pink plain.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Use Scene and Screen from studio.hpp for geometry and depth, and keep Image::down after each render has combined its own shading passes.",
+    "start": "velocity.hpp:197",
+    "keep": "Reuse the inverted camera in render and feed its shaded mirror image to course so surface scratches can break up the reflection.",
+    "change": "Reshape the canopy in parachute or retime fill in Time, keeping radius within the deployed bridle length when computing reach."
+  },
+  "visual": {
+    "hue": 5.97,
+    "colour": "Red",
+    "brightness": 45.9,
+    "saturation": 22.7,
+    "palette": [
+      "#886272",
+      "#d9a391",
+      "#4f4169",
+      "#a24041",
+      "#db3e33"
+    ],
+    "motion": 4.911,
+    "place": [
+      0.4091,
+      0.2273
+    ],
+    "path": 189,
+    "near": [
+      "19d",
+      "118b",
+      "51c",
+      "58b",
+      "51b",
+      "50b",
+      "09d",
+      "133a",
+      "58c",
+      "19b"
+    ]
+  },
+  "variant": {
+    "sha256": "6ff813ac12903433fd4a030937df0157339d2f2782e286cc366639e327e071e2",
+    "label": "No mirror, spray or extended marker streaks"
+  },
+  "simple": false
+}

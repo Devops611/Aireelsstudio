@@ -1,0 +1,86 @@
+{
+  "id": "111d",
+  "number": 108,
+  "style": "Liquid mirror harvest",
+  "title": "The evening round",
+  "action": "A cleaner pushes a reflected city into a drain and the grates along the palace terrace light up.",
+  "mechanism": "Render the inverted city from the terrace camera and sample that view with the original coordinates of a deforming floor mesh. Compress it against the blade in bright pleats, then wind it under the drain.",
+  "risk": "Watch the shrinking edge at the drain for stripes where successive folds cross the tile surface.",
+  "poster": 42,
+  "control": "STUDY_CONTROL=1 leaves the reflected city on the floor throughout the sweep and keeps the grates dark.",
+  "transfer": "A printmaker rolls up the reflection of a passing train on a steel table.",
+  "sha256": "86b83827e2b49f2ab2d9d9ce27600ef1ea78155791e54fdea36e14b5e7f3979d",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Surrealism",
+    "mood": "Dreamlike",
+    "scale": "Street",
+    "camera": "Track",
+    "movement": "Flow",
+    "light": "Reflected",
+    "tags": [
+      "reflection",
+      "mirror",
+      "city",
+      "palace",
+      "water",
+      "squeegee",
+      "drain",
+      "sunset",
+      "pleats"
+    ],
+    "signature": "The image in a wet floor piles up like liquid gold while the real tiles stay put.",
+    "form": "Move a 316 by 143 patch mesh with the blade. Compress the swept material into a 114-unit strip and displace its crests.",
+    "surface": "Keep the original floor coordinates at each vertex. Reproject them into a reflected skyline, disturbing the lookup with travelling ripples.",
+    "optics": "Use the identical lens for the inverted buildings. Light the ridges at grazing angles and keep the tile pattern in world coordinates.",
+    "timing": "Sweep 525 units from frames 5 to 97. Begin a delayed spiral at frame 72 so the sheet starts draining before the blade stops.",
+    "frame": 42,
+    "check": "The sun and towers should remain legible beyond the ridge. If they follow the blade, restore the original material coordinates outside the gathered strip.",
+    "bypass": "Reflection pinned to the floor",
+    "source": "d.hpp Harvest::city, Harvest::pool and Harvest::reflection"
+  },
+  "description": "A cleaner pushes a wide squeegee through a glowing sunset reflected on a tiled terrace with round brass drains.",
+  "entry": {
+    "main": "main.cpp:11",
+    "shared": "Use a sample scale of two in Stage because Film and the additional passes read a block of four hits for every output pixel.",
+    "start": "d.hpp:271",
+    "keep": "Render city into mirror first and keep the original coordinates on each pool vertex so reflection moves with the swept material.",
+    "change": "Replace cleaner and the sweep in Harvest, driving both tool and water from blade and placing the outlet at drain."
+  },
+  "visual": {
+    "hue": 24.27,
+    "colour": "Orange",
+    "brightness": 28.2,
+    "saturation": 22.8,
+    "palette": [
+      "#252f38",
+      "#7a5435",
+      "#7f2b42",
+      "#d67a41",
+      "#f6f1d8"
+    ],
+    "motion": 3.418,
+    "place": [
+      0.3182,
+      0.9545
+    ],
+    "path": 416,
+    "near": [
+      "119c",
+      "120d",
+      "19c",
+      "113a",
+      "114d",
+      "113b",
+      "117c",
+      "113c",
+      "125a",
+      "118c"
+    ]
+  },
+  "variant": {
+    "sha256": "8926ac95a22e8eb87e1357c376a226eb13002ca436dc6001e29628150c4a6b34",
+    "label": "Reflection pinned to the floor"
+  },
+  "simple": false
+}

@@ -1,0 +1,87 @@
+{
+  "id": "59b",
+  "number": 313,
+  "style": "Arena snow",
+  "title": "Stop on Blue",
+  "action": "A hockey player turns both runners across the ice and sends up a comb of shavings that leaves two broken reflections behind.",
+  "mechanism": "Render the rink again from below the surface. Invert the path of each blade, scatter the reflected light in the cut and push curled ice chips out to its lips.",
+  "risk": "Check where each cut meets the blade and watch for chips growing into bright squares close to the lens.",
+  "poster": 103,
+  "control": "STUDY_CONTROL=1 preserves the moving skates and chips while keeping the reflected ice intact.",
+  "transfer": "Two wet windscreen wipers divide a reflected neon sign into trembling bands.",
+  "sha256": "60bb63577f710d9adfaf7007cd8c2452931c8231c35a818d59140a7e9528e08c",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Kinetic",
+    "scale": "Intimate",
+    "camera": "Follow",
+    "movement": "Impact",
+    "light": "Reflected",
+    "tags": [
+      "hockey",
+      "ice",
+      "arena",
+      "reflections",
+      "ice skates",
+      "chipped ice",
+      "shavings",
+      "sports",
+      "mirror camera",
+      "skid"
+    ],
+    "signature": "Two blades turn and the rink mirror breaks into dark tracks fringed by pale curls of ice.",
+    "form": "Give each runner a rockered steel edge, then invert the travel curve at each surface point to recover its cut and bank.",
+    "surface": "Widen each half track from 4 to 81 mm through the turn. Roughen the lips at two frequencies and tumble tapered slivers into the banks.",
+    "optics": "Reflect the camera and aim point below the ice. Flip that pass vertically, displace it across the cuts and retain stronger reflections at grazing angles.",
+    "timing": "Turn the blades first, then brake quadratically to frame 105. Send shavings out between frames 27 and 99 and allow one smaller bounce.",
+    "frame": 134,
+    "check": "The far stripes stay continuous between the tracks but fracture within them. If the channels glow like rails, roughen the edges and reduce their gain.",
+    "bypass": "Uncut ice beneath the shavings",
+    "source": "rink.hpp Trajectory::cut, flakes and act"
+  },
+  "description": "A hockey player in striped socks sprays ice shavings across the reflections of two black skates.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Feed Film normalised time and include pit.hpp intact for the foam study because it pulls grip.hpp, arms.hpp and schedule.hpp into namespace pit in dependency order.",
+    "start": "rink.hpp:177",
+    "keep": "Keep the reflected pass ahead of flakes and the ice grid, flipping its rows when Trajectory::cut distorts the returned image.",
+    "change": "Restage striker through Trajectory::skate and update Trajectory::at to invert any new z motion so each track follows its own blade."
+  },
+  "visual": {
+    "hue": 211.57,
+    "colour": "Blue",
+    "brightness": 34.7,
+    "saturation": 21.9,
+    "palette": [
+      "#728ca5",
+      "#3a4d63",
+      "#091e43",
+      "#6f202b",
+      "#7c6622"
+    ],
+    "motion": 12.735,
+    "place": [
+      0.9091,
+      0.5
+    ],
+    "path": 132,
+    "near": [
+      "13d",
+      "59c",
+      "64c",
+      "56b",
+      "152c",
+      "42d",
+      "76b",
+      "45b",
+      "76a",
+      "108a"
+    ]
+  },
+  "variant": {
+    "sha256": "238ce8c24ef4e67cd6c632f1cbeb52988e77bc8b19138d3986ca623b0d3b531f",
+    "label": "Uncut ice beneath the shavings"
+  },
+  "simple": false
+}

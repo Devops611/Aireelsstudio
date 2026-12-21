@@ -1,0 +1,88 @@
+{
+  "id": "91b",
+  "number": 373,
+  "style": "A hillside turns silver",
+  "title": "Two Arms of the Wind",
+  "action": "A silver gust parts around a stand of firs and closes over the valley beyond.",
+  "mechanism": "Bend the crown, then turn each folded leaf about its stalk as a wind front passes. Route the front around a sheltered pocket and preserve the fraction of pale undersides in distant branches.",
+  "risk": "Newly visible branches can flicker. Lock the random stream to each branch and the density to a fixed viewpoint.",
+  "poster": 81,
+  "control": "STUDY_CONTROL=1 keeps the wind in the branches and removes the large turn of the leaf stalks.",
+  "transfer": "Send a banked turn through a shoal of bream weaving between pilings.",
+  "sha256": "a912bfadcdb98481a91ea46e43ba867eaf328d8f2d7415bf3c1be232a47d8487",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Awe",
+    "scale": "Landscape",
+    "camera": "Track",
+    "movement": "Flow",
+    "light": "Daylight",
+    "tags": [
+      "aspens",
+      "forest",
+      "wind",
+      "silver",
+      "foliage",
+      "wave",
+      "gust",
+      "fir trees",
+      "mountains",
+      "petiole",
+      "autumn"
+    ],
+    "signature": "Hundreds of pale leaf backs turn together and make the path of the wind visible.",
+    "form": "Give every branch its own seed. Fold four or six facets over a midrib raised by 0.158 of the half length.",
+    "surface": "Shade the pale and green faces separately. Between 17 and 34 units away, blend towards the local proportion of turned leaves.",
+    "optics": "Sample twice along each image axis. Use sunlit crown envelopes for branch shadows and cool the distant foliage with mist.",
+    "timing": "Advance a front by 41.83 units in six seconds. Delay it by up to 5.43 near the obstruction and turn stalks through 2.891 radians.",
+    "frame": 81,
+    "check": "Look for silver on both sides of a dark island. If the change looks painted on, check for narrow edge views during the turn.",
+    "bypass": "Branch sway without stalk twist",
+    "source": "silver.hpp Silver::aspen, plant and rush"
+  },
+  "description": "A swathe of silver leaves parts around a cluster of dark blue firs in a green forest.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Start each Study after initNoise and keep Silver’s own projection and triangle routines when isolating b, since it bypasses the Stage rasteriser.",
+    "start": "silver.hpp:257",
+    "keep": "Reuse each stand’s key in aspen and apply rush to the same leaves every frame so the wind reveals pale undersides without random flicker.",
+    "change": "Move the obstacle in plant and update its detour and wake terms together, since rush subtracts a stored delay from the advancing front."
+  },
+  "visual": {
+    "hue": 186.02,
+    "colour": "Teal",
+    "brightness": 44.8,
+    "saturation": 13.9,
+    "palette": [
+      "#a0b6b8",
+      "#2f4c33",
+      "#59713e",
+      "#5e7a6e",
+      "#234c53"
+    ],
+    "motion": 8.383,
+    "place": [
+      0.7273,
+      0.3636
+    ],
+    "path": 254,
+    "near": [
+      "88b",
+      "95c",
+      "87c",
+      "92c",
+      "100a",
+      "06a",
+      "95a",
+      "85a",
+      "85c",
+      "125c"
+    ]
+  },
+  "variant": {
+    "sha256": "2edc66d8077c507ecceeca631025b10e346156eca165b455fac1cabcc77525a3",
+    "label": "Branch sway without stalk twist"
+  },
+  "simple": false
+}

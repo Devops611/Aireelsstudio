@@ -1,0 +1,85 @@
+{
+  "id": "13a",
+  "number": 13,
+  "style": "Pelagic silver",
+  "title": "The Opening",
+  "action": "A sailfish raises its fin, cleaves a ball of sardines and leaves two streams curling back together.",
+  "mechanism": "Roll each fish along a curved path and catch the sun on its turning flank. Bend the predator along a travelling wave, spreading its dorsal ribs as the nearest fish veer away.",
+  "risk": "The sardines crossing the lens at four seconds can hide the tip of the bill.",
+  "poster": 80,
+  "control": "STUDY_CONTROL=1 removes the directional flash from the sardines while preserving their paths.",
+  "transfer": "Turn a formation of polished aircraft into the sun above a dark estuary.",
+  "sha256": "e789f33322473a490267164f1884cd4a910904a08039090ff4e91f0bd769d79a",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Kinetic",
+    "scale": "Landscape",
+    "camera": "Track",
+    "movement": "Pursuit",
+    "light": "Underwater",
+    "tags": [
+      "banking silver shoal",
+      "sailfish",
+      "sardines",
+      "bait ball",
+      "school",
+      "ocean",
+      "underwater",
+      "glints"
+    ],
+    "signature": "Rolling flanks light up a corridor as thousands of fish bank. The flash travels with the school itself.",
+    "form": "Sweep rings along a bending hunter spine and fan dorsal ribs above it. Give each smaller swimmer a curved path.",
+    "surface": "Bind stripes to body coordinates and roll each silver flank with its path tangent.",
+    "optics": "Raise the clamped normal to light dot product to power 16 and add a secondary glint near normal height 0.75. Catch the grazing light across the bill as it pitches up.",
+    "timing": "Open the sail from 19 percent to full between 21 and 47.5 percent of the shot. Return the sardines towards their original spiral as the tail leaves frame.",
+    "frame": 48,
+    "check": "Find isolated bright fish along the lower stream. A uniformly dark school needs the directional flank term.",
+    "bypass": "Sardines without flank flashes",
+    "source": "shoal.h hunter and shoal.h shoal"
+  },
+  "description": "A striped sailfish with a tall blue fin swims between two shoals of sardines in shafts of sunlight.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Film from ocean.h and preserve each render loop’s paired jitter offsets and read weights, which accumulate the exposures before glow and print.",
+    "start": "shoal.h:211",
+    "keep": "Keep the two position samples and local roll in shoal so each swimmer banks around its own direction of travel.",
+    "change": "Rekey nose in hunter and update the hit estimate in shoal because the escape wave uses a separate formula based on each swimmer’s x position."
+  },
+  "visual": {
+    "hue": 197.09,
+    "colour": "Blue",
+    "brightness": 38.2,
+    "saturation": 45.5,
+    "palette": [
+      "#0a3351",
+      "#0e5780",
+      "#167eac",
+      "#34a5c6",
+      "#65dee8"
+    ],
+    "motion": 6.222,
+    "place": [
+      0.8182,
+      0.3636
+    ],
+    "path": 222,
+    "near": [
+      "11d",
+      "85c",
+      "20d",
+      "119d",
+      "85a",
+      "92b",
+      "91b",
+      "95a",
+      "87c",
+      "88b"
+    ]
+  },
+  "variant": {
+    "sha256": "ed320afa8b27688578b0257de9714fd517c66744457679d5e0910754519b8b32",
+    "label": "Sardines without flank flashes"
+  },
+  "simple": false
+}

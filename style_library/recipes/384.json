@@ -1,0 +1,96 @@
+{
+  "id": "46d",
+  "number": 384,
+  "style": "Replacement animation",
+  "title": "Reply Paid",
+  "action": "A railway clerk smiles into a brass speaking tube until the answer blows his cheeks back and flings his spectacles into the ink.",
+  "mechanism": "Seat each carved jaw on a stepped rebate beneath the eye block. Register successive plates on the same two slotted pins and change the mouth, folds and outer bevel in one exposure.",
+  "risk": "The glasses can obscure the first exchange if their bridge hangs over the changing mouth.",
+  "poster": 60,
+  "control": "STUDY_CONTROL=1 bends a single continuous skin through the same action without the registration hardware or fresh cuts.",
+  "transfer": "Change a row of gargoyles from a whisper to a sneeze during a thunderstorm.",
+  "sha256": "4cbce6885c1bab7223580cd0de2b6ab59daf4fb36a8b943a5ff69be1ccda02f6",
+  "collection": "Animation",
+  "recipe": {
+    "family": "Puppetry",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Gesture",
+    "light": "Daylight",
+    "tags": [
+      "replacement stop motion",
+      "face replacement",
+      "substitution animation",
+      "registration pins",
+      "carved faces",
+      "railway clerk",
+      "spectacles",
+      "speaking tube",
+      "ink"
+    ],
+    "signature": "The eyes stay still as a sequence of whole jaw plates changes the silhouette of the head in emphatic jumps.",
+    "form": "Cut matching steps into the eye block and the top of each jaw plate. Lock the first 6.2 percent of every jaw profile to this seat.",
+    "surface": "Recess the joint 0.069 units and catch light on both bevels. Hold two brass pins at fixed angles while changing each cheek’s chisel planes.",
+    "optics": "Arc past the mouthpiece towards a raking view of the cheek. Keep the metal rim and the moving mouth within the sharp depth band.",
+    "timing": "Swap the inflating plates at frames 44, 50 and 60. Hold the largest cut for 16 frames as the rest of the head recoils.",
+    "frame": 50,
+    "check": "Find the dark step just above the bright screw. If the cheek looks elastic, keep that ledge rigid and cut the next jaw wider in one frame.",
+    "bypass": "Continuous flexible face",
+    "source": "dispatcher.hpp Blast and exchangePlate"
+  },
+  "classic": {
+    "tradition": "Replacement animation",
+    "category": "Animation",
+    "aliases": [
+      "replacement stop motion",
+      "face replacement",
+      "substitution animation"
+    ],
+    "direction": "Register the head and eyes precisely. Switch between a small library of distinctly modelled expressions, preserving the visible change of fit."
+  },
+  "description": "A railway clerk’s cheek stretches sideways and his round spectacles fly askew beside a brass speaking tube.",
+  "entry": {
+    "main": "studio.cpp:20",
+    "shared": "Keep the frame cache in Stage::run to hold poses for two exposures, including its exception for take c in control mode.",
+    "start": "dispatcher.hpp:274",
+    "keep": "Keep the common stepped seat in exchangePlate and map each replacement through Blast::at so the jaw stays fitted under the moving eyes.",
+    "change": "Rewrite the plates table in Blast using the first column for exposure starts, updating both fixed bounds if you change the 15-row count."
+  },
+  "visual": {
+    "hue": 35.49,
+    "colour": "Orange",
+    "brightness": 43.9,
+    "saturation": 22.9,
+    "palette": [
+      "#2a414b",
+      "#e6d390",
+      "#ac8961",
+      "#72402d",
+      "#9bd5dc"
+    ],
+    "motion": 4.751,
+    "place": [
+      0.1818,
+      0.1818
+    ],
+    "path": 51,
+    "near": [
+      "39a",
+      "46b",
+      "46c",
+      "04a",
+      "03d",
+      "50a",
+      "39b",
+      "04d",
+      "48c",
+      "04b"
+    ]
+  },
+  "variant": {
+    "sha256": "4a86714f38a2b9f84e9ddc7786ccd5329ca29d26de4beb2eaeb1f6d2d771e4f0",
+    "label": "Continuous flexible face"
+  },
+  "simple": false
+}

@@ -1,0 +1,84 @@
+{
+  "id": "03c",
+  "number": 35,
+  "style": "Cane and candlelight",
+  "title": "One Light to Spare",
+  "action": "A glowing fish lantern touches a dark one nose to nose, and light travels through the little school over a canal.",
+  "mechanism": "Stretch patterned tissue over a flexing frame of cane hoops. A pulse passes from hoop to hoop, dimming where the paper overlaps, and a second camera below the water sees the same changing lanterns.",
+  "risk": "The charging wave must read from nose to tail before the next lantern wakes. Check the two dark fish against the roofs.",
+  "poster": 119,
+  "control": "STUDY_CONTROL=1 lights each entire fish at once, preserving contact and the order in which they wake.",
+  "transfer": "Light a tent city from the inside as a night train passes the camp.",
+  "sha256": "f0244391fc692ace08684ba34c59635980ebbd5b6ea3e78c43f719f3ed2d3dab",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Paper",
+    "mood": "Tender",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Flow",
+    "light": "Night",
+    "tags": [
+      "lantern",
+      "fish",
+      "tissue",
+      "cane",
+      "water",
+      "reflection",
+      "glow"
+    ],
+    "signature": "Light runs under ribbed tissue from a kiss to the tail.",
+    "form": "Build a flexible cage of hoops and align the two leading noses to a shared point.",
+    "surface": "Keep the tissue pattern attached to the cage and darken the overlaps around the ribs.",
+    "optics": "Mirror the illuminated school below the water and break its reflection into short horizontal ripples.",
+    "timing": "Ignite the nose at 40 percent. Delay each follower by 10.4 percent of the shot and subtract 0.70 times axial position from its charge.",
+    "frame": 72,
+    "check": "The second face should warm before its tail. If the fish flashes whole, restore axial delay in the light function.",
+    "bypass": "Each fish lights all at once",
+    "source": "ember.h School and ember.h paint"
+  },
+  "description": "Four orange fish lanterns hang over a dark canal, casting rippled reflections on the water.",
+  "entry": {
+    "main": "film.cpp:6",
+    "shared": "Use Workshop from atelier.h for geometry, shadows and print, and set focus after camera because it resets the focal distance to the target.",
+    "start": "ember.h:143",
+    "keep": "Preserve Fish::light and the PAPER branch of paint so the glow travels along the same coordinates as the ink.",
+    "change": "Repose the fish in School around shared and reuse the same show in both draw calls so the canal reflection follows contact."
+  },
+  "visual": {
+    "hue": 20.56,
+    "colour": "Orange",
+    "brightness": 22.2,
+    "saturation": 19.8,
+    "palette": [
+      "#1a2134",
+      "#553a37",
+      "#935d41",
+      "#e0532a",
+      "#e5a954"
+    ],
+    "motion": 3.792,
+    "place": [
+      0.3636,
+      0.9091
+    ],
+    "path": 351,
+    "near": [
+      "43d",
+      "64b",
+      "36c",
+      "05b",
+      "144a",
+      "113b",
+      "53c",
+      "03a",
+      "03b",
+      "36b"
+    ]
+  },
+  "variant": {
+    "sha256": "5b1a3d4d1c0f1448bef58229bf0976c30576bd10188a76065526054cef21f0ca",
+    "label": "Each fish lights all at once"
+  },
+  "simple": false
+}

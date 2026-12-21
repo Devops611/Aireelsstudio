@@ -1,0 +1,99 @@
+{
+  "id": "79a",
+  "number": 449,
+  "style": "Editorial halftone",
+  "title": "Counsel for the Defence",
+  "action": "A girl tips back an umbrella and steers her father from his shoulders.",
+  "mechanism": "Give ten bowed gores a continuous screen. Shrink its ink dots with the light and composite the exposed depth samples over finer impressions of the figures and courthouse.",
+  "risk": "A checker pattern that holds for too long can bury the fingers on the shaft.",
+  "poster": 111,
+  "control": "STUDY_CONTROL=1 uses continuous tone on the pair and the canopy with its local mean opacity.",
+  "transfer": "Reveal a falcon through the veil of a beekeeper.",
+  "sha256": "fda9b9f26d889a6a713d72f8941ca6f571680ce467b752b88144a2beed3309c7",
+  "collection": "Design",
+  "recipe": {
+    "family": "Print",
+    "mood": "Playful",
+    "scale": "Street",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Daylight",
+    "tags": [
+      "editorial",
+      "halftone",
+      "umbrella",
+      "screen dots",
+      "ink",
+      "courthouse",
+      "father",
+      "daughter",
+      "vermilion",
+      "newspaper",
+      "illustration"
+    ],
+    "signature": "A coarse screen opens a view through a canopy onto finer dots describing two faces.",
+    "form": "Bend ten panels between radial ribs. Store the canopy in a second depth buffer so each hole can uncover a moving detail.",
+    "surface": "Carry a 14 mm rotated grid across panel seams. Vary positive and reverse dot area with local incidence and the tilt cue.",
+    "optics": "Use a 3.19 pixel screen on faces. Average foreshortened cells towards their coverage before the four-sample resolve.",
+    "timing": "Begin opening the screen at frame 12. Uncurl the lower fingers in three-frame succession under the last opaque fold.",
+    "frame": 51,
+    "check": "Watch the fingers to the left of the shaft between dark dots. If they disappear, advance the coverage change ahead of the lift.",
+    "bypass": "Continuous tone and mean opacity",
+    "source": "a.hpp gore and run, craft.hpp dots"
+  },
+  "classic": {
+    "tradition": "Editorial halftone",
+    "category": "Design",
+    "aliases": [
+      "Halftone illustration",
+      "Newspaper halftone",
+      "Halftone screen",
+      "Screened photograph"
+    ],
+    "direction": "Vary the area of each printed dot to build tone. Set the screen size deliberately for the distance at which each subject should resolve."
+  },
+  "description": "A girl in a red beret holds an umbrella and points right from her father's shoulders.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Stage for the supersampled depth passes and include costumes.hpp directly for c or d, since both use actors through a.hpp.",
+    "start": "a.hpp:106",
+    "keep": "Save the first pass in base and depth before resetGeometry so each hole in the second dots screen reveals the correct surface behind it.",
+    "change": "Replace family or reshape gore, keeping wires and the canopy under the same nested root and grip transforms."
+  },
+  "visual": {
+    "hue": 44.97,
+    "colour": "Gold",
+    "brightness": 78.3,
+    "saturation": 9.8,
+    "palette": [
+      "#eeeadb",
+      "#9d9a97",
+      "#323642",
+      "#903934",
+      "#e0402e"
+    ],
+    "motion": 11.287,
+    "place": [
+      0.7273,
+      0.0455
+    ],
+    "path": 114,
+    "near": [
+      "128c",
+      "26c",
+      "28b",
+      "28d",
+      "80a",
+      "21d",
+      "67c",
+      "52d",
+      "67d",
+      "26d"
+    ]
+  },
+  "variant": {
+    "sha256": "251cfd057676fc561df2854a67ad6c6bf6a5330569910922bcd3e808317abc25",
+    "label": "Continuous tone and mean opacity"
+  },
+  "simple": true
+}

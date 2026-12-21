@@ -1,0 +1,99 @@
+{
+  "id": "133c",
+  "number": 531,
+  "style": "Romantic fairy-tale CGI",
+  "title": "Romantic fairy-tale CGI",
+  "action": "A princess offers a fingertip to a golden butterfly, smiles as it settles and raises her hand to send it on its way.",
+  "mechanism": "Carry the glow from a tiny visitor across satin, skin and the eyes. Let a long turn through the wrist and neck end in a delicate contact, then hold for the expression.",
+  "risk": "Cover the sparks and trace the last fingertip through the dip. The glowing body must ride the same arc and both pupils must follow it as it lifts.",
+  "poster": 82,
+  "transfer": "Replace the butterfly with another small source of light and shape a new folded costume around the gesture.",
+  "sha256": "102346b37a07916aa917e84788b678570e2db8d8bce70a0fe866539fce40a925",
+  "collection": "Cinematography",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Tender",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Gesture",
+    "light": "Emissive",
+    "tags": [
+      "fairy tale",
+      "feature animation",
+      "butterfly",
+      "gaze",
+      "finger",
+      "royal portrait",
+      "garden",
+      "satin",
+      "tiara",
+      "magic",
+      "moonlight",
+      "smile"
+    ],
+    "signature": "Carry the glow from a tiny visitor across satin, skin and the eyes. Let a long turn through the wrist and neck end in a delicate contact, then hold for the expression.",
+    "form": "Turn a continuous cheek, nose and chin surface around two curved eye openings. Solve the forearm back from a posed hand and use the last joint of the extended finger as the visitor’s perch.",
+    "surface": "Wrap a warm key under the skin shadows and give the ringlets broad broken highlights. Let the fine gold ribs pick up a much sharper reflection than the gathered sleeves.",
+    "optics": "Keep both the eyelashes and the landing point inside the sharp range. Push past the roses towards a pool of amber light against a soft blue castle.",
+    "timing": "Guide the eyes up before the wrist opens. Settle at frame 65, dip the hand over four frames and let the smile continue through the blink before the release at 102.",
+    "frame": 82,
+    "check": "Cover the sparks and trace the last fingertip through the dip. The glowing body must ride the same arc and both pupils must follow it as it lifts.",
+    "bypass": "Fixed gaze and uniform studio fill",
+    "source": "dancer.hpp pose, Portrait::eye, hand and butterfly, main.cpp Stage::material and Stage::run"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Preserve the common gaze and contact target, the travelling light and the delay between the hand settling and the smile.",
+    "change": "Replace the butterfly with another small source of light and shape a new folded costume around the gesture.",
+    "shared": "The fingertip drives the flight path, eye direction, emissive bounce and the trail of suspended motes.",
+    "start": "dancer.hpp:17",
+    "main": "main.cpp:115"
+  },
+  "buildSha256": "9010d10878fdb9ef828f251c681bc1128d785e5e520459a11f1eb27fe2b1a0a7",
+  "description": "A princess offers a fingertip to a golden butterfly, smiles as it settles and raises her hand to send it on its way.",
+  "visual": {
+    "hue": 222.86,
+    "colour": "Blue",
+    "brightness": 22.0,
+    "saturation": 21.7,
+    "palette": [
+      "#162546",
+      "#454e7e",
+      "#502b36",
+      "#d57c61",
+      "#e7bc83"
+    ],
+    "motion": 2.126,
+    "place": [
+      0.72,
+      0.76
+    ],
+    "path": 435,
+    "near": [
+      "148b",
+      "142c",
+      "146d",
+      "15c",
+      "143a",
+      "126c",
+      "127c",
+      "154a",
+      "143c",
+      "65b"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "Disney",
+    "Disney style",
+    "Disney style animation",
+    "Disney princess style",
+    "animated fairy tale",
+    "Disney Pixar",
+    "fairy tale feature animation",
+    "storybook princess",
+    "romantic 3D animation",
+    "enchanted garden",
+    "luminous insect"
+  ]
+}

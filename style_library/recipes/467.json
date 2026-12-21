@@ -1,0 +1,88 @@
+{
+  "id": "64d",
+  "number": 467,
+  "style": "Quick change",
+  "title": "On the High Note",
+  "action": "Three dressers peel a black gown away as the singer turns, letting a scarlet skirt fly out and settle on the last note.",
+  "mechanism": "Pin each bias-cut panel between one dresser’s grip and a row of releasing waist snaps. Simulate the falling cloth over a rotating accordion of scarlet satin whose hem opens after the final release.",
+  "risk": "Watch the dressers’ hands and the pivot foot through the turn. A shifting grip or a foot that clears the stage breaks the illusion.",
+  "poster": 116,
+  "control": "STUDY_CONTROL=1 holds all 48 red pleats shut during the costume change.",
+  "transfer": "A narrow rescue canopy sheds its sheath and fills with air above a falling capsule.",
+  "sha256": "43e2969e1a8bf282ade55e162bc026f1b66e5d709d3e9ac95d2a6e472063ecf2",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Textile",
+    "mood": "Elegant",
+    "scale": "Room",
+    "camera": "Pull back",
+    "movement": "Transformation",
+    "light": "Studio",
+    "tags": [
+      "quick change",
+      "stage magic",
+      "costume change",
+      "accordion pleats",
+      "scarlet satin",
+      "cloth simulation",
+      "opera",
+      "singer",
+      "overskirt",
+      "theatre",
+      "dressers"
+    ],
+    "signature": "Three loose panels crumple in the dressers’ hands while the singer’s turn opens a wheel of red satin.",
+    "form": "Tie each of three 37 by 31 cloth grids to a moving grip and ten snaps. Build the underskirt with eight divisions per pleat.",
+    "surface": "Run gold trim along 48 ridges. Vary the brightness of adjoining satin faces with their normals and carry the border around every fold.",
+    "optics": "Light the folds from above and left. Reflect the entire company from a second camera below the polished floor.",
+    "timing": "Start unfastening at frames 36, 42 and 48. Release each row over 13 frames and let the hem lag the waist as it opens.",
+    "frame": 105,
+    "check": "Look for a low spiral on one side and the pivot foot through the raised hem. Compare the same turn with the pleats held together.",
+    "bypass": "Bind the red pleats shut",
+    "source": "production.cpp Train::Train and Performance::skirt"
+  },
+  "description": "A singer raises both arms beneath arches of golden bulbs, her red skirt spread in sharp pleats.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep Stage::t in frames from 0 to 143 and compile each take separately, removing the unused calls in main.cpp before linking a single renderer.",
+    "start": "production.cpp:35",
+    "keep": "Keep catchAt shared by the grip in Train and the hands in dresser so the cloth stays attached while snap frees the waist.",
+    "change": "Reshape silk in Performance::skirt and retime spin, matching minR in Train to the new opening so the outer panels clear the hem."
+  },
+  "visual": {
+    "hue": 356.75,
+    "colour": "Red",
+    "brightness": 24.3,
+    "saturation": 20.4,
+    "palette": [
+      "#2a2939",
+      "#3f5d8e",
+      "#7f6c52",
+      "#cf2c34",
+      "#74242c"
+    ],
+    "motion": 5.935,
+    "place": [
+      0.0455,
+      0.8182
+    ],
+    "path": 330,
+    "near": [
+      "10b",
+      "115b",
+      "37b",
+      "67a",
+      "48a",
+      "115d",
+      "70b",
+      "42a",
+      "47d",
+      "123c"
+    ]
+  },
+  "variant": {
+    "sha256": "1a4489bed59645f57a80c922a72ca195b123b4c8d51bd779c3f99d97bf872335",
+    "label": "Bind the red pleats shut"
+  },
+  "simple": false
+}

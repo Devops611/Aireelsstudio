@@ -1,0 +1,88 @@
+{
+  "id": "44c",
+  "number": 321,
+  "style": "Soapstone captive links",
+  "title": "A Single Piece",
+  "action": "A falling bucket draws a carved green chain from a slab until the last uncut link wrenches the crane along the rails.",
+  "mechanism": "Cut alternating oval bores and preserve an octagonal tool section around each link. Step fixed chords over a sheave, limiting the bend with the available inner clearance.",
+  "risk": "A loose chord around the wheel opens a gap between links, and sliding veins break the impression of a single carving.",
+  "poster": 54,
+  "control": "STUDY_CONTROL=1 polishes the links into smooth round sections of equal gauge and leaves the carved block in the cutter.",
+  "transfer": "A drawbridge rises on two alabaster chains carved from its own towers.",
+  "sha256": "9a266475f8d7630b4b01652591d581a852b6f65addfb3770122a1147e0dfd509",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Tense",
+    "scale": "Street",
+    "camera": "Track",
+    "movement": "Release",
+    "light": "Sunset",
+    "tags": [
+      "soapstone",
+      "steatite",
+      "stone carving",
+      "chain",
+      "links",
+      "lapidary",
+      "pulley",
+      "quarry",
+      "crane",
+      "bucket",
+      "veins"
+    ],
+    "signature": "Pale veins and the flat marks of a cutter survive the bend where a solid blank becomes a loose chain.",
+    "form": "Sweep an eight-sided section of radius 0.104 around an oval with radii 0.481 and 0.347. Turn the next bore through a right angle.",
+    "surface": "Offset each link by its original pitch before sampling the veins. Carry this coordinate through the turn to keep each cut and inclusion attached.",
+    "optics": "Track close along the outer flats. Let a warm side light glance over the bevels while cooler skylight reaches the bores.",
+    "timing": "Advance 0.754 units per chord. Limit the half bend by the spare bore width, then rock the loaded frame about its wheels at frame 111.",
+    "frame": 76,
+    "check": "Read a separate flat on the inside of the nearest loop. If a highlight glides continuously around it, sharpen the section normals.",
+    "bypass": "Round polished sections",
+    "source": "chain.hpp Carrier::link and Carrier::feedChain, lights.hpp Stage::material"
+  },
+  "description": "A chain of mottled green stone loops over the brass rim of a wooden crane wheel.",
+  "entry": {
+    "main": "studio.cpp:17",
+    "shared": "Include lights.hpp before the scene header because it defines Stage::material and the four pawShadow positions that the terrier writes during construction.",
+    "start": "chain.hpp:300",
+    "keep": "Keep the original bar coordinates in Carrier::link for the SOAP veining and retain the fixed chord lengths and bend limit in feedChain.",
+    "change": "Reshape Carrier::cable and retime descent, hanging the new load at the endpoint returned by feedChain so it follows the constrained links."
+  },
+  "visual": {
+    "hue": 20.18,
+    "colour": "Orange",
+    "brightness": 37.9,
+    "saturation": 30.6,
+    "palette": [
+      "#7e4d33",
+      "#9b3b1b",
+      "#4d6556",
+      "#789d79",
+      "#bf8b4c"
+    ],
+    "motion": 12.623,
+    "place": [
+      0.2727,
+      0.2273
+    ],
+    "path": 32,
+    "near": [
+      "38a",
+      "40a",
+      "72d",
+      "40c",
+      "42b",
+      "29c",
+      "41c",
+      "49b",
+      "71a",
+      "09b"
+    ]
+  },
+  "variant": {
+    "sha256": "33e1a7138d97c846a31914e41fce898d8d9c947351c811a0db265ae36ae1eff7",
+    "label": "Round polished sections"
+  },
+  "simple": false
+}

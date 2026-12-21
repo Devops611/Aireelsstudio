@@ -1,0 +1,88 @@
+{
+  "id": "140a",
+  "number": 557,
+  "style": "Editorial duotone",
+  "title": "Editorial duotone",
+  "action": "A chameleon turns one eye towards a fly, flicks out its tongue and swallows.",
+  "mechanism": "Violet shadows and acid yellow light describe the entire photograph. The middle values carry fine relief right through the striped skin.",
+  "risk": "Look at the stripes in the half-light. The scales should still turn away in relief and the darkest shadows should contain only the violet ink.",
+  "poster": 73,
+  "transfer": "Change the anatomy, perch and behaviour, then adjust the two ink colours to retain detail in the darker half.",
+  "sha256": "845c010b0f3ef6f9bc75a6fcf117435f58243657f578493000f4d446f32c0e0d",
+  "collection": "Print",
+  "recipe": {
+    "family": "Print",
+    "mood": "Playful",
+    "scale": "Macro",
+    "camera": "Orbit",
+    "movement": "Pursuit",
+    "light": "Studio",
+    "tags": [
+      "duotone",
+      "two inks",
+      "continuous tone",
+      "editorial illustration",
+      "colour separation",
+      "chameleon",
+      "wildlife portrait",
+      "macro photography"
+    ],
+    "signature": "Violet shadows and acid yellow light describe the entire photograph. The middle values carry fine relief right through the striped skin.",
+    "form": "Give the animal a clear profile, one dark perch and empty space for the strike. Let the curl of the tail balance the length of the tongue.",
+    "surface": "Set the exposure in monochrome. Use fine, uneven scales on the body and a much smoother reflective highlight on the eye before mapping every value between the two inks.",
+    "optics": "Light from high camera left and keep the cast shadows on the body. Orbit just far enough to separate the paired feet and show the eye turning.",
+    "timing": "Track the insect with the eye first. Send the tongue along the open mouth, hold for the catch and draw it back before the throat swells.",
+    "frame": 73,
+    "check": "Look at the stripes in the half-light. The scales should still turn away in relief and the darkest shadows should contain only the violet ink.",
+    "bypass": "Full-colour wildlife photograph",
+    "source": "main.cpp uses Pose::curve for the strike, Lizard::build for the meshes, portrait for illumination and duotone for the final ink mix."
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep a single high-contrast subject and put both the stage and the subject through one continuous ink mix.",
+    "change": "Change the anatomy, perch and behaviour, then adjust the two ink colours to retain detail in the darker half.",
+    "shared": "The view camera and key light share the same mesh and depth renderer in studio.hpp.",
+    "start": "main.cpp:36",
+    "main": "main.cpp:296"
+  },
+  "buildSha256": "326cf9d64049502607e14b21cf3cf786d009d4a53bb46be2ed2c7a555ac1709b",
+  "description": "A chameleon turns one eye towards a fly, flicks out its tongue and swallows.",
+  "visual": {
+    "hue": 58.62,
+    "colour": "Gold",
+    "brightness": 74.1,
+    "saturation": 54.6,
+    "palette": [
+      "#f3f045",
+      "#847c4c",
+      "#261a51",
+      "#52474f",
+      "#b8b349"
+    ],
+    "motion": 0.933,
+    "place": [
+      0.32,
+      0.0
+    ],
+    "path": 177,
+    "near": [
+      "149b",
+      "145d",
+      "26c",
+      "128c",
+      "149c",
+      "130a",
+      "155b",
+      "147d",
+      "150b",
+      "155d"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "duotone photography",
+    "two colour portrait",
+    "two ink illustration",
+    "pop editorial"
+  ]
+}

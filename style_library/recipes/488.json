@@ -1,0 +1,96 @@
+{
+  "id": "65c",
+  "number": 488,
+  "style": "Swing-lens panoramic photography",
+  "title": "The Seventh Cook",
+  "action": "A cook ducks behind five colleagues during the lens sweep and appears at both ends of the print with the same copper pot.",
+  "mechanism": "Stage the brigade in an arc around the lens pivot. Give each narrow vertical frustum a successive exposure time and composite the moving cook against cylindrical depth before unfurling the photograph.",
+  "risk": "The cook must keep the pot below the standing row during the dash or a third patch of copper may appear.",
+  "poster": 130,
+  "control": "STUDY_CONTROL=1 exposes all 68 slits at frame 8, leaving only the first pot in the photograph.",
+  "transfer": "A cyclist passes behind a parade while a railway survey camera scans the length of the station.",
+  "sha256": "24921140cfb3748ff84078f36b2222d3f10d5c8c6407540848e77d376f5cc9f6",
+  "collection": "Cinema",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Pan",
+    "movement": "Reveal",
+    "light": "Daylight",
+    "tags": [
+      "rotating lens panorama",
+      "panoramic group portrait",
+      "slit-scan panorama",
+      "swing lens",
+      "kitchen brigade",
+      "stockpot",
+      "panoramic camera",
+      "cooks",
+      "curling photograph"
+    ],
+    "signature": "A curved group photograph opens to reveal the same cook holding the same copper pot at both ends.",
+    "form": "Arrange a stationary row on a shallow arc. Give one distinctive person enough space to leave the row and return at the opposite end.",
+    "surface": "Map the cylindrical image inside a narrow print margin. Decrease the half-angle of the curl from 1.84 to 0.21 radians under the thumbs.",
+    "optics": "Trace 68 rotating frusta of 20 columns each. Convert the stationary row to radial depth before testing occlusion against each new pose.",
+    "timing": "Expose frames 5–73 in order. Begin the dash after frame 20 and finish by frame 60 to leave time for both poses.",
+    "frame": 130,
+    "check": "The pot should bookend an unbroken line of five colleagues. Compare the right edge with the simultaneous exposure to verify the second pose.",
+    "bypass": "One time for every slit",
+    "source": "sweep.cpp Sweep::Sweep and brigade::open"
+  },
+  "classic": {
+    "tradition": "Swing-lens panoramic photography",
+    "category": "Cinematography",
+    "aliases": [
+      "rotating lens panorama",
+      "panoramic group portrait",
+      "slit-scan panorama"
+    ],
+    "direction": "Expose the frame one narrow strip at a time. Let a moving figure overtake the turning lens so the panorama contains more than one moment."
+  },
+  "description": "In a wide group photograph, the same smiling cook holds a copper pot at both ends of the row.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep studio.hpp for cast and lighting and remove unused calls in main.cpp before linking a single scene because each has its own object file.",
+    "start": "sweep.cpp:175",
+    "keep": "Preserve the rotating strip views and the cosine correction to the still depth in Sweep so each slit occludes against the same cylindrical image.",
+    "change": "Replace chef in both live and Sweep, reserving index 5 for the moving subject and timing its crossing to the advancing slit."
+  },
+  "visual": {
+    "hue": 30.0,
+    "colour": "Orange",
+    "brightness": 42.9,
+    "saturation": 20.7,
+    "palette": [
+      "#32382d",
+      "#b6733e",
+      "#e5d5ac",
+      "#64432f",
+      "#a48c6b"
+    ],
+    "motion": 5.743,
+    "place": [
+      0.4545,
+      0.4091
+    ],
+    "path": 295,
+    "near": [
+      "65a",
+      "63a",
+      "57d",
+      "91a",
+      "54b",
+      "61c",
+      "09b",
+      "66c",
+      "49a",
+      "119b"
+    ]
+  },
+  "variant": {
+    "sha256": "bbeb464516597cf2d380ca8decda0788fb75298243aceb39d1fd0194bb75035d",
+    "label": "One time for every slit"
+  },
+  "simple": false
+}

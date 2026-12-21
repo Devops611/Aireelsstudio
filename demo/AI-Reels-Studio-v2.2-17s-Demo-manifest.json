@@ -1,0 +1,24 @@
+{
+  "schema": "ai-reels-studio.scene-manifest.v2.2",
+  "integration_status": "Internal interchange; native HyperFrames execution pending",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "max_duration_seconds": 240,
+  "target_seconds": 17,
+  "style": "cinematic",
+  "transition": "fade",
+  "scenes": [
+    {
+      "duration": 17.0,
+      "transition": "fade",
+      "visual": "orbit",
+      "text": "Choose the length your story needs. Write one complete script, prepare the scenes, and render a video that keeps every spoken word.",
+      "start_frame": 0,
+      "end_frame": 510,
+      "frames": 510
+    }
+  ],
+  "actual_frames": 510,
+  "duration": 17.0
+}

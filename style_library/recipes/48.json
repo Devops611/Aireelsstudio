@@ -1,0 +1,84 @@
+{
+  "id": "13c",
+  "number": 48,
+  "style": "Ember stipple",
+  "title": "One Flick",
+  "action": "A shrimp follows the lure, folds its tail to dodge the anglerfish’s teeth and slips beneath its chin.",
+  "mechanism": "Seed the flexing skin and fin rays with thousands of tiny lights. Modulate their intensity by the angle to a moving lure and send a pulse along the flank when the jaws snap shut.",
+  "risk": "A fine feeler brushes the upper jaw on approach. Check the space around both claws at frame 93 and the feelers under the chin at 125.",
+  "poster": 82,
+  "control": "STUDY_CONTROL=1 removes the points from both animals while keeping the lure and solid surfaces.",
+  "transfer": "Put two dancers in beaded costumes and let the light of a passing train pick out their turns.",
+  "sha256": "63c1b8c14880ec336664575d4f0e3f6fee64fb4cdb34011d6b5a38c19c17969d",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Surrealism",
+    "mood": "Tense",
+    "scale": "Intimate",
+    "camera": "Follow",
+    "movement": "Pursuit",
+    "light": "Emissive",
+    "tags": [
+      "anglerfish",
+      "shrimp",
+      "lure",
+      "bioluminescence",
+      "deep sea",
+      "points",
+      "teeth"
+    ],
+    "signature": "A constellation of ember points holds the shape of a predator beside a cyan escape trail.",
+    "form": "Articulate jaws below a flexible lure and retain solid surfaces behind luminous skin points.",
+    "surface": "Seed points on moving skin and fin rays, letting pore and ridge masks cluster their intensities.",
+    "optics": "Modulate the grains by lure incidence and suppress bulb brightness by up to 80 percent after the snap.",
+    "timing": "Start the backward kick at 60.5 percent just before the jaws close at 62.2–69.2 percent. Dive after the kick starts. Lift the predator a little as the shrimp skirts its chin.",
+    "frame": 93,
+    "check": "Check the orange dots along the fin rays. A continuous red fan needs surface points restored over the solid mesh.",
+    "bypass": "Remove luminous skin and fin points",
+    "source": "lantern.h skin and lantern.h jaws"
+  },
+  "description": "A tiny blue shrimp faces the open jaws of an anglerfish beneath its glowing yellow lure.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Film from ocean.h and preserve each render loop’s paired jitter offsets and read weights, which accumulate the exposures before glow and print.",
+    "start": "lantern.h:10",
+    "keep": "Keep skin sampling hide for positions and normals, with the pore and ridge masks in the same surface coordinates as the grains.",
+    "change": "Repose the jaws and prey in Dive together, moving strike to drive both gape recovery and the escape flex in shrimp."
+  },
+  "visual": {
+    "hue": 9.14,
+    "colour": "Red",
+    "brightness": 9.4,
+    "saturation": 11.2,
+    "palette": [
+      "#0b0a1a",
+      "#441f23",
+      "#863f33",
+      "#589ba1",
+      "#e1a956"
+    ],
+    "motion": 3.86,
+    "place": [
+      0.5455,
+      0.9545
+    ],
+    "path": 156,
+    "near": [
+      "20c",
+      "134a",
+      "134d",
+      "129a",
+      "113b",
+      "110c",
+      "142a",
+      "110a",
+      "114d",
+      "05b"
+    ]
+  },
+  "variant": {
+    "sha256": "8b5225e68c5350715c911c024153145eb509a60d593b9cd54ebcb34a104ed082",
+    "label": "Remove luminous skin and fin points"
+  },
+  "simple": false
+}

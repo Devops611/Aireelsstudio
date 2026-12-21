@@ -1,0 +1,88 @@
+{
+  "id": "76a",
+  "number": 365,
+  "style": "Cellular running soles",
+  "title": "The Last Inch",
+  "action": "A runner catches the lip of a kerb on one heel and springs across the gap.",
+  "mechanism": "Pin the upper rail of two cellular walls to a knitted shoe. Relax the diagonal springs against both steps and bend each cut web by its compression.",
+  "risk": "Watch the first orange line for sliding tread or a crush that travels past the edge.",
+  "poster": 24,
+  "control": "STUDY_CONTROL=1 wraps the moving rails in an unbroken skin of fluorescent foam.",
+  "transfer": "Let the open ribs under a suspension bridge light up in turn as a freight train crosses.",
+  "sha256": "3205c4abdc118bf576a5ae276617c9101de351583858a933c6d1bd609ba88a9e",
+  "collection": "Design",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Kinetic",
+    "scale": "Intimate",
+    "camera": "Track",
+    "movement": "Impact",
+    "light": "Daylight",
+    "tags": [
+      "shoes",
+      "trainers",
+      "sneakers",
+      "running",
+      "sportswear",
+      "lattice",
+      "compression",
+      "springs",
+      "fluorescent",
+      "foam",
+      "rubber"
+    ],
+    "signature": "The road shows through open diamonds until the runner’s weight shuts the gaps.",
+    "form": "Span 30 bays with four courses of diagonal springs. Pin the top rail and run 14 relaxation sweeps against the ground each frame.",
+    "surface": "Sweep rounded rectangles along the buckling edges. Keep their outer lips acid yellow and darken the inner faces to show the thickness.",
+    "optics": "Track the heel with a grazing lens. Shrink the field from 4.51 to 2.47 units so the orange kerb divides the frame.",
+    "timing": "Load between frames 33 and 47, hold until 69, then recover over 16 frames. Pitch the toe down over the gap.",
+    "frame": 67,
+    "check": "The cells over solid ground should be nearly closed while the unsupported ones stay open. Check each node against its own ground height.",
+    "bypass": "Continuous foam wall",
+    "source": "a.hpp FilmA::solve and FilmA::lattice"
+  },
+  "description": "The heel of a purple trainer with a fluorescent yellow lattice sole rests on the edge of a kerb.",
+  "entry": {
+    "main": "film.cpp:25",
+    "shared": "Stage rasterises the mesh built in setup, but take d also needs releaseShutter in film.cpp to sample fractional poses during the turn.",
+    "start": "a.hpp:223",
+    "keep": "Keep solve before lattice so each spring bows according to its length relative to neutral and each row clears the ground.",
+    "change": "Restage the footfall in FilmA::setup and replace sneaker above the cells, matching the visible track steps to the heights returned by deck."
+  },
+  "visual": {
+    "hue": 65.91,
+    "colour": "Gold",
+    "brightness": 29.5,
+    "saturation": 22.2,
+    "palette": [
+      "#3d2f35",
+      "#984d3d",
+      "#332c52",
+      "#ccdf1f",
+      "#7a8822"
+    ],
+    "motion": 11.589,
+    "place": [
+      0.2273,
+      0.6364
+    ],
+    "path": 373,
+    "near": [
+      "44d",
+      "11c",
+      "77b",
+      "56a",
+      "07a",
+      "73c",
+      "91d",
+      "02a",
+      "73a",
+      "62c"
+    ]
+  },
+  "variant": {
+    "sha256": "8bb68bb96ab68984b33fda79a6e944fc401f8b2c88c68ab1c817534561e6205e",
+    "label": "Continuous foam wall"
+  },
+  "simple": true
+}

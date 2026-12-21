@@ -1,0 +1,87 @@
+{
+  "id": "87b",
+  "number": 261,
+  "style": "Two drums at dusk",
+  "title": "An Unscheduled Rest",
+  "action": "A frog bows a reed with one swelling cheek, loses the note on that side and gives the reed a long look.",
+  "mechanism": "Stretch branching capillaries on two wrinkled membranes and limit the right surface against the bending stem. Integrate the back wall before the front wall so the rushes survive at grazing light.",
+  "risk": "Watch the near cheek against the reed during the collapse. Both surfaces should spring free together.",
+  "poster": 81,
+  "control": "STUDY_CONTROL=1 skips absorption and trapped light on the rear membrane while preserving front detail.",
+  "transfer": "Film a pair of red paper lanterns knocking against a dark balustrade.",
+  "sha256": "ef22861bffa7321eff05a0ef15beb92ef18261bd3d9f59ff5feca6e6840111bc",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Pull back",
+    "movement": "Collision",
+    "light": "Transmitted",
+    "tags": [
+      "frog",
+      "marsh",
+      "vocal sac",
+      "membrane",
+      "backlight",
+      "translucency",
+      "veins",
+      "capillary",
+      "reeds",
+      "sunset"
+    ],
+    "signature": "Two membranes turn the sunset amber with branching red capillaries at the rims.",
+    "form": "Inflate a 128 by 70 mesh and fade folded displacement as the volume grows. Round the collision with a smooth minimum of radius 0.076.",
+    "surface": "Grow a recursive vessel map four generations deep. Carry it on the undeformed coordinates of each wall so the branches open under tension.",
+    "optics": "Integrate the rear wall first with RGB extinction coefficients 0.62, 1.92 and 3.19. Give only the front wall a sharp reflected highlight.",
+    "timing": "Rehearse with a smaller inflation, then release one side over eight frames. Couple the bend of the obstacle to the recoil.",
+    "frame": 81,
+    "check": "The reed should flatten the right contour. Compare the rushes inside both sacs with the bypass and reduce optical depth if their silhouettes vanish.",
+    "bypass": "Front membrane alone",
+    "source": "duet.hpp pouches and membrane"
+  },
+  "description": "A green frog sits in shallow water with two round, translucent orange sacs bulging from its cheeks.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Initialise noise before constructing a Study and keep marsh.hpp for the Stage depth passes in b through d, while Blackwater samples its own cached maps.",
+    "start": "duet.hpp:260",
+    "keep": "Preserve the rear then front membrane passes over the opaque depth buffer to show capillaries on both sides of the inflated mesh.",
+    "change": "Replace frog or move the obstacle in reedX, using that same curve in intruder and the collision clamp in pouches."
+  },
+  "visual": {
+    "hue": 30.1,
+    "colour": "Orange",
+    "brightness": 40.4,
+    "saturation": 29.9,
+    "palette": [
+      "#253830",
+      "#6a633f",
+      "#e07f2f",
+      "#e3d271",
+      "#7d9b3f"
+    ],
+    "motion": 3.198,
+    "place": [
+      0.3182,
+      0.8636
+    ],
+    "path": 366,
+    "near": [
+      "90c",
+      "41a",
+      "02c",
+      "99d",
+      "82b",
+      "62c",
+      "77a",
+      "91c",
+      "109c",
+      "05c"
+    ]
+  },
+  "variant": {
+    "sha256": "f40498de7ddb9297fc54e6ef8057ffc92bc26ff14273e7a9539784f1557306ec",
+    "label": "Front membrane alone"
+  },
+  "simple": true
+}

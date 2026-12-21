@@ -1,0 +1,84 @@
+{
+  "id": "17c",
+  "number": 73,
+  "style": "Rain lenses",
+  "title": "Two evensongs",
+  "action": "Two beads of rain join, bring an upside-down cathedral into focus and slide away to reveal it upright.",
+  "mechanism": "Let a liquid bridge grow between two deformed water caps on a pane. Bend the camera rays through their changing normals into a modelled square, then move focus from the glass to the lanterns and stonework.",
+  "risk": "Watch the little third image that forms in the bridge and the brief loss of detail as focus passes through the rain.",
+  "poster": 83,
+  "control": "STUDY_CONTROL=1 sends straight rays through the beads while retaining surface reflections and the focus pull.",
+  "transfer": "Follow dancers reflected and inverted in the glass prisms of a swaying chandelier.",
+  "sha256": "5f9953927e039b066de8c0c89ae1b9a62270ff297886128234f4c431ac678af3",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Dreamlike",
+    "scale": "Macro",
+    "camera": "Change focus",
+    "movement": "Flow",
+    "light": "Night",
+    "tags": [
+      "rain",
+      "water",
+      "droplets",
+      "refraction",
+      "cathedral",
+      "bokeh",
+      "focus pull"
+    ],
+    "signature": "Inverted architecture joins inside sliding rain before the upright building comes into focus.",
+    "form": "Join two deforming caps on a pane with a bridge growing from 0.002 to 0.188 units. Smooth its curvature into each cap to keep the repeated window continuous through the saddle.",
+    "surface": "Refract the modelled façade through changing cap normals, with the height field extending beyond the frame so the image never folds at the bottom edge. Retain a bright reflection near the rim.",
+    "optics": "Keep warm street lights far out of focus behind the sharp water and centre the distinctive window in both views.",
+    "timing": "Stretch the lower lip from 50.2% while the top stays pinned. Start the slide at 61.2% and move focus from 69.6% to 87.7% as the bead clears.",
+    "frame": 33,
+    "check": "Find the repeated window bending through the neck. Recompute the local normal if the image cuts straight across it.",
+    "bypass": "Distant view without drop lenses",
+    "source": "c.hpp Pane::rain and frame"
+  },
+  "description": "A large raindrop shows an upside-down cathedral with a glowing rose window against a blue evening sky.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep bench.hpp and its lens.hpp dependency for Shop geometry, Raster depth and Img optics, with each take’s additional headers for its optical effect.",
+    "start": "c.hpp:103",
+    "keep": "Retain the extra margin around Pane and the repeated height lookup in frame so rays crossing the image boundary still find a surface normal.",
+    "change": "Change rain to choreograph the drops or replace the Facade in cathedral.hpp, coordinating rack in frame with the final descent."
+  },
+  "visual": {
+    "hue": 213.71,
+    "colour": "Blue",
+    "brightness": 36.2,
+    "saturation": 23.9,
+    "palette": [
+      "#3c618f",
+      "#3f303c",
+      "#7d5248",
+      "#6e6988",
+      "#b67d50"
+    ],
+    "motion": 3.228,
+    "place": [
+      1.0,
+      0.8636
+    ],
+    "path": 465,
+    "near": [
+      "94a",
+      "90b",
+      "88d",
+      "94b",
+      "12b",
+      "125b",
+      "74d",
+      "109d",
+      "73b",
+      "89b"
+    ]
+  },
+  "variant": {
+    "sha256": "84d9e4c3e9d231e1612bfa9e2e7eb0ae70d558c366f4e3b2b4b91453cadba7d7",
+    "label": "Distant view without drop lenses"
+  },
+  "simple": false
+}

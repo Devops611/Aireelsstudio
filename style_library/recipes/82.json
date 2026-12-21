@@ -1,0 +1,87 @@
+{
+  "id": "51a",
+  "number": 82,
+  "style": "Raked glass apparition",
+  "title": "Until the Lamp Goes",
+  "action": "A cleaner leans his broom against the trolley, lifts a giant ballerina and bows alone when the work light goes out.",
+  "mechanism": "Reflect a side performer through slanted glass in front of a deep velvet stage. Register her skirt to two raised palms and let both surfaces of the glass catch the hem.",
+  "risk": "The reflected skirt can swallow his face in the deepest dip.",
+  "poster": 76,
+  "control": "STUDY_CONTROL=1 removes the plate reflection and retains the changing practical light.",
+  "transfer": "A diver in a dry museum reaches through the bones of a swimming whale.",
+  "sha256": "50967c5fd27fc7aa6c6bff03f3d724cc73f9897a7a76f8b35636730f58e3f7a9",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Tender",
+    "scale": "Room",
+    "camera": "Push in",
+    "movement": "Gesture",
+    "light": "Reflected",
+    "tags": [
+      "Pepper's ghost",
+      "theatre",
+      "ballet",
+      "dance",
+      "stage magic",
+      "reflection",
+      "apparition",
+      "glass",
+      "velvet",
+      "cleaner"
+    ],
+    "signature": "The stage remains visible through a dancing body whose hem rests on a far smaller pair of hands.",
+    "form": "Build separate three-dimensional sets. Reflect the side rig across a near-vertical pane and place its virtual waist 44% along the ray to the partner.",
+    "surface": "Give the moving hem three layers of corrugation. A dim second reflection displaced 0.46% of image width picks up its edge.",
+    "optics": "Shade each set under its own key. Add reflected radiance with an angular gain starting at 0.57 and interrupt it at the plate joint.",
+    "timing": "Drive both hands from the same projected waist as the skirt. Dip around frame 51, lift by 74 and cut the practical at 99.",
+    "frame": 76,
+    "check": "Look for the red curtain through the supporting leg and both palms under the hem. Reduce reflection gain if the costume whites merge.",
+    "bypass": "Clear glass without reflection",
+    "source": "plate.hpp shot, Cue and dancer"
+  },
+  "description": "A cleaner in blue dungarees lifts a giant ballerina in a pale tutu on a curtained stage.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Include people.hpp before the shot headers to bring in theatre.hpp and keep Stage at 2× sampling because the floor reflection indexes half-resolution pixels.",
+    "start": "plate.hpp:168",
+    "keep": "Preserve the second Stage with its copied camera, reflected Frame and additive glow so the set stays visible through the visitor.",
+    "change": "Rework dancer and cleaner around the same Cue::waist, keeping virtualHip on the ray from eye to the point of contact."
+  },
+  "visual": {
+    "hue": 10.5,
+    "colour": "Red",
+    "brightness": 16.6,
+    "saturation": 16.4,
+    "palette": [
+      "#210e10",
+      "#3b1314",
+      "#683623",
+      "#a66a3f",
+      "#9f9ba0"
+    ],
+    "motion": 3.24,
+    "place": [
+      0.4091,
+      0.5455
+    ],
+    "path": 280,
+    "near": [
+      "19c",
+      "77d",
+      "127a",
+      "54a",
+      "49d",
+      "55c",
+      "54b",
+      "73d",
+      "87a",
+      "96b"
+    ]
+  },
+  "variant": {
+    "sha256": "adb1d9e30da039dacd39b0b23b780590957bb77ff7a0e926a07bef7c8adfd33e",
+    "label": "Clear glass without reflection"
+  },
+  "simple": false
+}

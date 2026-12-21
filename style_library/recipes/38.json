@@ -1,0 +1,84 @@
+{
+  "id": "06c",
+  "number": 38,
+  "style": "Airbrushed railway poster",
+  "title": "The Valley Overhead",
+  "action": "Two expresses pass on a viaduct as the station roof gives way to farmland curving overhead.",
+  "mechanism": "Wrap fields, villages and rails around the inside of one cylinder. Project the shadows before bending the land, then spray a warm haze over the distant end of the drum and keep both streamlined trains sharp against it.",
+  "risk": "Check whether the yellow train still reads clearly in the instant before it rushes past the camera.",
+  "poster": 101,
+  "control": "STUDY_CONTROL=1 unrolls the terrain, architecture and railway into a flat valley.",
+  "transfer": "Follow a mountain rescue aircraft along the inside wall of a caldera.",
+  "sha256": "13ce787cd2b78260609ced12ee4ba3bea2bb8fa2a5edb38112ba86547cfcc7a7",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Awe",
+    "scale": "Landscape",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Backlit",
+    "tags": [
+      "cylinder",
+      "habitat",
+      "train",
+      "viaduct",
+      "forest",
+      "miniature",
+      "railway"
+    ],
+    "signature": "A familiar railway opens onto fields that climb the inside of a drum.",
+    "form": "Lay track and buildings in flat coordinates and bend every vertex onto the inside of a radius 194 cylinder.",
+    "surface": "Vary ridge pitch, tile colour and hipped ends between neighbouring cottages. Project roof and tree shadows before wrapping.",
+    "optics": "Haze the farms toward a bright spoked opening. Drift inward over the near rail as the trains meet and ease back out as the yellow coaches pass.",
+    "timing": "Run the opposing nose from 343 to 101 along the track to bring the eye back from the vanishing point.",
+    "frame": 108,
+    "check": "Follow the village uphill to the left. If houses stay vertical, apply the bend to their roof vertices too.",
+    "bypass": "Flat valley and straight horizon",
+    "source": "habitat.hpp land and habitat.hpp expose"
+  },
+  "description": "Fields and villages curve overhead as red and yellow trains meet on a viaduct beside a blue river.",
+  "entry": {
+    "main": "movie.cpp:6",
+    "shared": "Keep common.hpp for Camera, Image and print, passing an integer frame to each run so its own exposure and time conversion remain intact.",
+    "start": "habitat.hpp:522",
+    "keep": "Keep the shadow coordinates in tex on the flat set and let draw apply bend at projection so shadows wrap with the landscape.",
+    "change": "Stage new moving geometry in expose using rail coordinates, leaving only fixed scenery in land because run caches World."
+  },
+  "visual": {
+    "hue": 49.9,
+    "colour": "Gold",
+    "brightness": 58.5,
+    "saturation": 20.4,
+    "palette": [
+      "#789d8e",
+      "#4b736d",
+      "#7ca065",
+      "#c1caa6",
+      "#d7b559"
+    ],
+    "motion": 10.269,
+    "place": [
+      0.0455,
+      0.1818
+    ],
+    "path": 61,
+    "near": [
+      "75d",
+      "100c",
+      "45a",
+      "44a",
+      "107a",
+      "80d",
+      "75b",
+      "69d",
+      "30d",
+      "149d"
+    ]
+  },
+  "variant": {
+    "sha256": "5eb06f1a2a9d9c85e8605794c0618bd5fdbe5970c71e35602ff016b9252c9f92",
+    "label": "Flat valley and straight horizon"
+  },
+  "simple": false
+}

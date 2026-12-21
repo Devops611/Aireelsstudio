@@ -1,0 +1,85 @@
+{
+  "id": "41a",
+  "number": 223,
+  "style": "Eccentric wheel throwing",
+  "title": "A Mouthful of Slip",
+  "action": "A thumb steadies a wobbling pot and the new spout spits a dollop of slip past the lens.",
+  "mechanism": "Track tool contact on a polar grid that rotates with the foot and lags at the rim. Press a furrow between two displaced shoulders and keep the beads attached to the turning wall.",
+  "risk": "Check that the nail stays behind the pad and the squeezed clay follows the pot through the slowdown.",
+  "poster": 68,
+  "control": "STUDY_CONTROL=1 smooths the spiral ridges and omits the squeezed beads while preserving the lean, hand, wheel and spout.",
+  "transfer": "A potter draws a row of uneven bells from a single turning cone.",
+  "sha256": "69d6fd629737fb60212403b775aa038a296af8d7840f51c1b67cd134dd536256",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Transformation",
+    "light": "Studio",
+    "tags": [
+      "wet clay",
+      "pottery",
+      "throwing wheel",
+      "finger ridges",
+      "ceramic slip",
+      "potter",
+      "thumb",
+      "spout"
+    ],
+    "signature": "Soft window reflections break into bright stair steps around the grooves left by a moving pad.",
+    "form": "Use 152 angular divisions and 182 intervals from foot to lip. Build an inner wall 0.081 units back and join the edges with a rounded roll.",
+    "surface": "Accumulate a narrow subtraction and two positive shoulders in rotating coordinates. Retain the pressure history as the wheel slows.",
+    "optics": "Shape the reflection with a broken window and a narrow vertical strip. Let the raised edges interrupt both.",
+    "timing": "Lag the rim by 0.378 radians, ease out of the spin over 45 frames and delay the spray until the opening faces us.",
+    "frame": 68,
+    "check": "Look below the thumb for broken reflections and little beads. In the smooth control the same light should flow uninterrupted past the waist.",
+    "bypass": "Smooth wall without tool marks",
+    "source": "a.hpp Wheel::history and Wheel::surface, pigment.hpp WET"
+  },
+  "description": "A potter presses a thumb against the ridged neck of a shiny terracotta pot.",
+  "entry": {
+    "main": "studio.cpp:12",
+    "shared": "Keep the selected material cases in pigment.hpp inside Stage::material and let Stage::run clear the geometry before rebuilding each requested frame.",
+    "start": "a.hpp:189",
+    "keep": "Keep Wheel::history in material coordinates and let Wheel::surface apply its stored grooves before the WET reflection is shaded.",
+    "change": "Reshape Wheel::profile and choreograph position with pressure, extending the frame range in history if the tool touches outside frames 17–103."
+  },
+  "visual": {
+    "hue": 21.62,
+    "colour": "Orange",
+    "brightness": 34.4,
+    "saturation": 24.3,
+    "palette": [
+      "#1f3234",
+      "#d88456",
+      "#342722",
+      "#8d573a",
+      "#f4d19c"
+    ],
+    "motion": 4.388,
+    "place": [
+      0.2273,
+      0.8636
+    ],
+    "path": 357,
+    "near": [
+      "118d",
+      "109c",
+      "99d",
+      "78d",
+      "02d",
+      "36c",
+      "87b",
+      "17d",
+      "105d",
+      "08b"
+    ]
+  },
+  "variant": {
+    "sha256": "4a62dac38ca6f7665562ae2953ad619577f2fb496f00d253db1183b619207050",
+    "label": "Smooth wall without tool marks"
+  },
+  "simple": true
+}

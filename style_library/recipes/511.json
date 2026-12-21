@@ -1,0 +1,101 @@
+{
+  "id": "128c",
+  "number": 511,
+  "style": "Black ink stippling",
+  "title": "Black ink stippling",
+  "action": "A sleepy hedgehog noses a pear off balance and bristles when it rocks back.",
+  "mechanism": "Small black dots scatter across the lit skin and crowd into the turning edge. White paper shines between the quills.",
+  "risk": "Freeze on the push. Look for paper between the dots on the pear and a single point of contact at the nose. Step forward and watch for dots slipping across the cheek.",
+  "poster": 78,
+  "transfer": "Replace the subjects in Plate::draw and vary the local darkness at each vertex, keeping the brightest surfaces sparsely marked.",
+  "sha256": "32cdd9c4daa2a09ca755b8169b8dded808a7f288a09af0901b6d83ae395ef5ea",
+  "collection": "Print",
+  "recipe": {
+    "family": "Print",
+    "mood": "Tender",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Gesture",
+    "light": "Studio",
+    "tags": [
+      "ink stipple",
+      "pen and ink",
+      "black and white",
+      "dots",
+      "scientific illustration",
+      "hedgehog",
+      "pear",
+      "natural history",
+      "white paper",
+      "monochrome"
+    ],
+    "signature": "Small black dots scatter across the lit skin and crowd into the turning edge. White paper shines between the quills.",
+    "form": "Build tapered spines in rows on a rounded back. Reserve a clear patch for each ear and solve the pear’s lowest point at every tilt before placing the nose.",
+    "surface": "Seed ranks inside each triangle so the same dot rides a moving cheek. Raise the proportion of marks on the dark side, allowing a little more ink to collect at each point.",
+    "optics": "Use a separate depth pass to reject hidden marks. Thin the supply on surfaces seen edge on, preserving a denser outer rim around a pale face.",
+    "timing": "Lift the nose out of sleep and sniff twice. Settle into a push, recoil as the pear rights itself and let the quills stand up in a quick wave.",
+    "frame": 78,
+    "check": "Freeze on the push. Look for paper between the dots on the pear and a single point of contact at the nose. Step forward and watch for dots slipping across the cheek.",
+    "bypass": "Solid grey shading without individual ink dots",
+    "source": "main.cpp Plate::coat, Plate::pear and Plate::face with Engraving::print in nib.hpp"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Preserve the triangle order from pose to pose so Engraving::print can reuse each mark’s rank and position.",
+    "change": "Replace the subjects in Plate::draw and vary the local darkness at each vertex, keeping the brightest surfaces sparsely marked.",
+    "shared": "film.hpp resolves depth and the camera while nib.hpp samples the visible faces and lays ink onto white paper.",
+    "start": "main.cpp:194",
+    "main": "main.cpp:200"
+  },
+  "buildSha256": "6837a8caa17341bda3bdd72d5ce632a6c7d25a3c58bdc5d8801718b0079eab47",
+  "description": "A sleepy hedgehog noses a pear off balance and bristles when it rocks back.",
+  "visual": {
+    "hue": 380.21,
+    "colour": "Neutral",
+    "brightness": 84.2,
+    "saturation": 0.0,
+    "palette": [
+      "#fefefe",
+      "#8f8f8f",
+      "#646464",
+      "#c4c4c4",
+      "#363636"
+    ],
+    "motion": 3.962,
+    "place": [
+      0.76,
+      0.08
+    ],
+    "path": 620,
+    "near": [
+      "28b",
+      "26c",
+      "79a",
+      "132a",
+      "79d",
+      "127b",
+      "132d",
+      "155a",
+      "149b",
+      "140a"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "dots",
+    "dot art",
+    "everything made out of dots",
+    "made of dots",
+    "ink dots",
+    "stipple",
+    "stippling",
+    "point drawing",
+    "black and white drawing",
+    "dotwork",
+    "black ink dots",
+    "stippled linework",
+    "pen stippling",
+    "black and white dot drawing",
+    "dot shading"
+  ]
+}

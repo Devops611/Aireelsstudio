@@ -1,0 +1,87 @@
+{
+  "id": "55b",
+  "number": 201,
+  "style": "Ring flash rodeo",
+  "title": "Over the Rail",
+  "action": "A bronc bucks its rider’s hat high enough for a spectator to catch it with both hands.",
+  "mechanism": "Hold the spinning hat in a series of strobes fired round the ring. Depth test the brim against the raised fingers, then let the earlier exposures fall away.",
+  "risk": "Check the apex for brims merging into one amber streak or into the floodlights.",
+  "poster": 110,
+  "control": "STUDY_CONTROL=1 fires only the live exposure on the flying hat.",
+  "transfer": "Follow a diver’s loose fin from the springboard to a swimmer below.",
+  "sha256": "5790b9c079d5222518aa7561fede83267cdd06bbdba975ea50042ec68c956d69",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Playful",
+    "scale": "Room",
+    "camera": "Follow",
+    "movement": "Flight",
+    "light": "Night",
+    "tags": [
+      "stroboscope",
+      "multiple exposure",
+      "chronophotography",
+      "horse",
+      "cowgirl",
+      "rodeo",
+      "hat",
+      "catch",
+      "flash photography",
+      "spin"
+    ],
+    "signature": "A curved chain of brim silhouettes makes the spin visible along the throw.",
+    "form": "Build the brim as a radial grid. Roll the sides up quadratically and turn the front lip down to identify the spin from underneath.",
+    "surface": "Expose the same moving mesh under a key rotating 0.784 radians between flashes. Give the piping its own highlight to separate neighbouring silhouettes.",
+    "optics": "Reproject each past pose through the current lens. Compare depth against the live subject and the receiver at each late flash.",
+    "timing": "Space six flashes 12 frames apart along a 72-frame throw. Fade the stored poses over frames 112 to 121 as the hands close.",
+    "frame": 110,
+    "check": "Six brims should lead to a seventh above the fingers. If the two highest disappear, move the floodlight bank off the flight path.",
+    "bypass": "Live exposure only",
+    "source": "rodeo.hpp flight, stetson and shot"
+  },
+  "description": "Seven views of a flying cowboy hat trace an arc from a rider towards a spectator’s outstretched hands.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include people.hpp first and keep the 2× Stage from main, allowing fractional frames in motion functions for the exposure samples.",
+    "start": "rodeo.hpp:251",
+    "keep": "Copy the live camera into history and retain the depth comparisons against both the scene and the late finger masks before adding each flash.",
+    "change": "Rebuild stetson around flight and keep the exposure index in the u field of every prop vertex because slot selects the light and hand mask."
+  },
+  "visual": {
+    "hue": 28.65,
+    "colour": "Orange",
+    "brightness": 17.1,
+    "saturation": 13.0,
+    "palette": [
+      "#0c141b",
+      "#462822",
+      "#77573c",
+      "#d1a060",
+      "#a45536"
+    ],
+    "motion": 3.714,
+    "place": [
+      0.6818,
+      0.5909
+    ],
+    "path": 394,
+    "near": [
+      "55d",
+      "97b",
+      "146d",
+      "63d",
+      "137c",
+      "142b",
+      "09a",
+      "58a",
+      "126c",
+      "143c"
+    ]
+  },
+  "variant": {
+    "sha256": "9120a2a03a50c5827d44f3b77b4eb5ee27d64fbb731a3935a4095c9e8681c7a7",
+    "label": "Live exposure only"
+  },
+  "simple": false
+}

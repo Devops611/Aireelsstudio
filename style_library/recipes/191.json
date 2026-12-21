@@ -1,0 +1,87 @@
+{
+  "id": "84d",
+  "number": 191,
+  "style": "Low tide semaphore",
+  "title": "A Word in Front",
+  "action": "A tiny fiddler crab scuttles into the front row and hides the leading dancer with a single enormous wave.",
+  "mechanism": "Turn a flattened, toothed pincer edge-on between arm lifts. Reflect the entire colony with a camera mirrored across the waterline and show the reflection through the low spots in a mud mesh.",
+  "risk": "The arriving claw briefly crosses the larger pincer before covering its owner.",
+  "poster": 21,
+  "control": "STUDY_CONTROL=1 fixes every palm broadside throughout the same arm movement.",
+  "transfer": "Wave white fans in a ballroom with a broken mirror floor.",
+  "sha256": "fa955f606d31c626fb2dfc7eb582e375855927d20ac3449874bab43a6c795ddf",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Track",
+    "movement": "Gesture",
+    "light": "Sunset",
+    "tags": [
+      "fiddler crab",
+      "claw",
+      "courtship",
+      "mudflat",
+      "semaphore",
+      "reflection",
+      "water",
+      "sunset",
+      "crustaceans",
+      "crowd"
+    ],
+    "signature": "A field of slim coral edges opens into ivory fans and repeats in the channels between mud banks.",
+    "form": "Give the palm a flattened section and sweep two separate curved pincers with opposing teeth. Build the arm and wrist as separate joints.",
+    "surface": "Graduate the palm from coral to ivory. Warm the thinner ends by transmitting the low sun through their edges.",
+    "optics": "Mirror the camera about the water plane and distort that view slightly along the ripples. Hide it where mud breaks the surface.",
+    "timing": "Twist the wrist through 1.42 radians between beats. Let the smaller dancer take 19 steps and delay its lift until frame 105.",
+    "frame": 41,
+    "check": "The leading claw and its neighbours should look like narrow leaves. Lock the wrist to expose the broad white palm throughout the beat.",
+    "bypass": "Palms fixed broadside",
+    "source": "sceneD.hpp Fiddlers::crab and Fiddlers::mirror"
+  },
+  "description": "A fiddler crab raises one huge pale claw above a crowd of orange crabs on wet sand.",
+  "entry": {
+    "main": "studio.cpp:15",
+    "shared": "When extracting Stage::run, keep Fiddlers::mirror between raster passes for d and Pharos::scatter between resolve and print for b.",
+    "start": "sceneD.hpp:217",
+    "keep": "Reflect the camera about Y zero in mirror and temporarily trim the face list at solids so the water never reflects itself.",
+    "change": "Replace crab and its placements in sceneD before the solids cutoff, sampling bed for each foot so steps stay above the mud."
+  },
+  "visual": {
+    "hue": 19.97,
+    "colour": "Orange",
+    "brightness": 55.5,
+    "saturation": 27.7,
+    "palette": [
+      "#c49583",
+      "#7d626e",
+      "#f5d5a2",
+      "#8c483e",
+      "#cc6e3d"
+    ],
+    "motion": 4.126,
+    "place": [
+      0.3636,
+      0.2727
+    ],
+    "path": 262,
+    "near": [
+      "93a",
+      "130b",
+      "95b",
+      "130d",
+      "92c",
+      "151a",
+      "85b",
+      "13b",
+      "82c",
+      "40d"
+    ]
+  },
+  "variant": {
+    "sha256": "a6b38cb1b6d76c66c9f47279205c71884840a87f2994b5f4e0ba292f44c25c54",
+    "label": "Palms fixed broadside"
+  },
+  "simple": false
+}

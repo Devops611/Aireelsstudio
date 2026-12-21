@@ -1,0 +1,97 @@
+{
+  "id": "29d",
+  "number": 326,
+  "style": "Brazilian cordel woodcut",
+  "title": "A Whole Fair on Its Feet",
+  "action": "A wiry wrestler hauls the favourite over his shoulder, opening an arch for the referee’s astonished face.",
+  "mechanism": "Wrap scoop cuts along tapered muscle surfaces and bite deeper where the ring lights catch. Keep ink over the shadow planes and leave paper beside the foreground figures.",
+  "risk": "Check that the referee appears between the planted leg and airborne boot before the two bodies separate.",
+  "poster": 77,
+  "control": "STUDY_CONTROL=1 inks the same pose in uninterrupted tonal values without carved reserves.",
+  "transfer": "A baker raising a loaded paddle above a crowded market.",
+  "sha256": "50f5d619f326795aab52da5912ce75f485a4b82bfbec6a63e112e6f1e9097f44",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Print",
+    "mood": "Kinetic",
+    "scale": "Street",
+    "camera": "Orbit",
+    "movement": "Release",
+    "light": "Night",
+    "tags": [
+      "Brazilian cordel woodcut",
+      "xilogravura de cordel",
+      "Brazilian woodcut",
+      "cordel printmaking",
+      "gouge",
+      "wrestling",
+      "throw",
+      "fairground",
+      "referee",
+      "pennants"
+    ],
+    "signature": "A dense block of ink opens at the hip, revealing the referee between broad white gouges and the arc of a boot.",
+    "form": "Build a separate chart for each muscle, running the long axis from joint to joint. Anchor the grasp to the other fighter’s belt.",
+    "surface": "Carve eight or nine tapering scoops around each limb. Widen the white bite on lit surfaces, protecting a rim of solid ink at grazing angles.",
+    "optics": "Turn below the shoulders to look through the lift. Clear about seven pixels of paper at 1024 wide wherever the audience crowds the silhouette.",
+    "timing": "The referee crouches before the rear foot rises. Separate the ankles during rotation and tuck the head before the shoulder rolls onto the mat.",
+    "frame": 77,
+    "check": "The referee’s spectacles and open mouth should read inside the arch. If the faces merge with the crowd, clear more paper around the fighters.",
+    "bypass": "Uncut continuous ink tones",
+    "source": "d.hpp Champion::muscle and Press::cut, pull"
+  },
+  "classic": {
+    "tradition": "Brazilian cordel woodcut",
+    "category": "World traditions",
+    "aliases": [
+      "Xilogravura de cordel",
+      "Cordel printmaking",
+      "Brazilian woodcut"
+    ],
+    "direction": "Cut hard, irregular white marks into a block of black. Make the gesture instantly legible through the shape of the remaining ink."
+  },
+  "description": "Two wrestlers in stripes grapple above a wide-eyed referee, all in black and cream.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Use figure.hpp with the local Stage at normalised time and preserve each namespace’s material IDs, since their values control the print or carving pass.",
+    "start": "d.hpp:479",
+    "keep": "Keep the wrapped coordinates from Champion::muscle and the material tests in Press::cut so Press::pull leaves white cuts across the turning limbs.",
+    "change": "Reblock the pair in Throw and retarget the camera in folheto::run, checking the shoulder correction separately because it uses frame numbers."
+  },
+  "visual": {
+    "hue": 42.54,
+    "colour": "Gold",
+    "brightness": 54.9,
+    "saturation": 17.7,
+    "palette": [
+      "#f3dea8",
+      "#1b1618",
+      "#bfaf88",
+      "#4d453a",
+      "#897c63"
+    ],
+    "motion": 31.808,
+    "place": [
+      0.3182,
+      0.0
+    ],
+    "path": 10,
+    "near": [
+      "24b",
+      "26b",
+      "26d",
+      "28d",
+      "26c",
+      "50d",
+      "52d",
+      "67c",
+      "28c",
+      "26a"
+    ]
+  },
+  "variant": {
+    "sha256": "b03f207734a3af1aef084a0c6fd7082ddddeb9ac9d99470d59e3d0967b8d3da9",
+    "label": "Uncut continuous ink tones"
+  },
+  "simple": false
+}

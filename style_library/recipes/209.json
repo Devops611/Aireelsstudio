@@ -1,0 +1,86 @@
+{
+  "id": "40c",
+  "number": 209,
+  "style": "Greenwood ribbon carving",
+  "title": "Whisker Thief",
+  "action": "When a gouge tugs a wooden dragon off balance, it narrows its eye and reels the tool into its jaws on a single shaving.",
+  "mechanism": "Carry the cheek’s grain onto a ribbon coiling around the gouge. Unwind it under tension, let the head follow on its spring, then pull the tool back into closing teeth.",
+  "risk": "Check the pause with the shaving taut. The handle must reverse across the frame before the jaw clamps down, then settle against the teeth.",
+  "poster": 72,
+  "control": "STUDY_CONTROL=1 removes the growth bands from the sculpture and the ribbon while keeping the same fibres, motion and lighting.",
+  "transfer": "Peel a matching pair of unfurling wings from a carved walnut seed.",
+  "sha256": "2e06f8fa4d62e1ffdf1c184e7d4b45a6c2a26704d9bbcb77e32ad04ed807069e",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Track",
+    "movement": "Transformation",
+    "light": "Chiaroscuro",
+    "tags": [
+      "greenwood",
+      "woodcarving",
+      "shaving",
+      "wood grain",
+      "growth rings",
+      "dragon",
+      "figurehead",
+      "gouge",
+      "spiral"
+    ],
+    "signature": "The same growth bands run through the cheek and its shaving as the curl unwinds into a taut strap and snaps back.",
+    "form": "Lift a 62 mm strip from a parabolic cut 9.1 mm deep. Open the first turn under tension while the last grips the handle.",
+    "surface": "Invert a 560-step arc length table for the shaving. Sample growth bands at 0.047 cycles per millimetre in the moving head’s local coordinates.",
+    "optics": "Pull back to show the spring mount and lock the camera at frame 65. Silhouette the roll against the dark mouth.",
+    "timing": "Delay the head seven frames. Hold the 305 mm pull through the squint, add 40 mm, then recover all 345 over frames 112–118.",
+    "frame": 72,
+    "check": "Trace the gold band behind the silver blade. If it disappears, deepen the mouth cavity so the back of the loop clears the cheek.",
+    "bypass": "Fine fibres without growth rings",
+    "source": "gouge.hpp Cut::Cut and Cut::shaving, figurehead.hpp Leviathan::timber and Leviathan::mouth"
+  },
+  "description": "A shaving curls around a chisel between the pointed teeth of a wooden dragon with a green eye.",
+  "entry": {
+    "main": "main.cpp:8",
+    "shared": "Keep studio.hpp before the selected scene header because its nested headers build the moving subject with Stage and Frame in scope.",
+    "start": "figurehead.hpp:215",
+    "keep": "Preserve the original wood position in the WAX colour field of Cut::shaving so Leviathan::timber can continue the grain across the cut.",
+    "change": "Reshape the carving in Leviathan::take using Cut::point as the shaving’s origin, and renormalise the stretch if you change the 345-unit pull."
+  },
+  "visual": {
+    "hue": 26.06,
+    "colour": "Orange",
+    "brightness": 27.1,
+    "saturation": 26.1,
+    "palette": [
+      "#202c2b",
+      "#5e3419",
+      "#b45a20",
+      "#1b5259",
+      "#dda653"
+    ],
+    "motion": 11.739,
+    "place": [
+      0.0,
+      0.4545
+    ],
+    "path": 19,
+    "near": [
+      "47b",
+      "49b",
+      "29c",
+      "40a",
+      "111a",
+      "44c",
+      "72d",
+      "08b",
+      "38c",
+      "38a"
+    ]
+  },
+  "variant": {
+    "sha256": "ac708fa27a7dc8b9bb60b55d3465e91cfe8fb0b6d38c65dc910b72e9ea757318",
+    "label": "Fine fibres without growth rings"
+  },
+  "simple": false
+}

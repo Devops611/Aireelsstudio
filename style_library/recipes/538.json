@@ -1,0 +1,93 @@
+{
+  "id": "135b",
+  "number": 538,
+  "style": "Frosted glass interface",
+  "title": "Frosted glass interface",
+  "action": "A clear sliding lens samples three fruits, doubles back and clicks into place over a pair of cherries.",
+  "mechanism": "A clear lens travelling across a frosted pill brings each choice into focus. The lens casts a short shadow and the outer glass carries a longer one.",
+  "risk": "At the first pause the two stems should be clean through the window. During travel, details should vanish exactly behind the frosted rim.",
+  "poster": 139,
+  "transfer": "Replace the three bodies in fruit with another trio of distinctive silhouettes and fit each within the clear radius.",
+  "sha256": "bafef88d86f37c96dd8580df7cc5509caf329ced9daada855f77359094ccb824",
+  "collection": "Optics",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Playful",
+    "scale": "Macro",
+    "camera": "Locked",
+    "movement": "Reveal",
+    "light": "Transmitted",
+    "tags": [
+      "frosted glass",
+      "selector",
+      "user interface",
+      "magnification",
+      "cherries",
+      "fruit",
+      "refraction",
+      "optical blur",
+      "microinteraction",
+      "check mark"
+    ],
+    "signature": "A clear lens travelling across a frosted pill brings each choice into focus. The lens casts a short shadow and the outer glass carries a longer one.",
+    "form": "Set three modelled objects on 257-unit centres under a capsule with 144-unit ends. Leave enough room inside the 122-unit window for each enlarged silhouette.",
+    "surface": "Diffuse the lit objects through three passes of a box filter. Keep a sharp copy for the curved window and let narrow reflections travel around both bevels.",
+    "optics": "Deflect the sampled image at the lip of each optic. Increase magnification when the lens slows over a choice, keeping the rim sharp throughout.",
+    "timing": "Pause over the middle choice, inspect the far end and glide back. Spring the small check into the lower rim at frame 122.",
+    "frame": 139,
+    "check": "At the first pause the two stems should be clean through the window. During travel, details should vanish exactly behind the frosted rim.",
+    "bypass": "Replace the tray with clear, plane glass",
+    "source": "main.cpp Selector::fruit, Selector::expose, Selector::compose and Selector::confirm"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Retain the two optical paths, the changing magnification and the separation between the two shadows.",
+    "change": "Replace the three bodies in fruit with another trio of distinctive silhouettes and fit each within the clear radius.",
+    "shared": "The same plate coordinates position the meshes, frosted tray, spring detent and travelling lens.",
+    "start": "main.cpp:31",
+    "main": "main.cpp:191"
+  },
+  "buildSha256": "9bdbf1a23dbba2d74d7c3cb6df3b353148c6937f99a587e8b5cdb0cf05191f25",
+  "description": "A clear sliding lens samples three fruits, doubles back and clicks into place over a pair of cherries.",
+  "visual": {
+    "hue": 231.55,
+    "colour": "Blue",
+    "brightness": 67.8,
+    "saturation": 29.0,
+    "palette": [
+      "#aab0e9",
+      "#7780dd",
+      "#c1d1e4",
+      "#d7bd83",
+      "#d43043"
+    ],
+    "motion": 0.734,
+    "place": [
+      1.0,
+      0.12
+    ],
+    "path": 135,
+    "near": [
+      "58d",
+      "147b",
+      "151d",
+      "135a",
+      "138c",
+      "131c",
+      "157d",
+      "114a",
+      "06d",
+      "96a"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "glassmorphism",
+    "liquid glass",
+    "frosted glass",
+    "glass UI",
+    "frosted picker",
+    "translucent interface",
+    "segmented control"
+  ]
+}

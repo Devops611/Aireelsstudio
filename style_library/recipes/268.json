@@ -1,0 +1,87 @@
+{
+  "id": "87c",
+  "number": 268,
+  "style": "A moustache on the seabed",
+  "title": "A Comb for the Tide",
+  "action": "A walrus feels out a buried scallop, levers it free and drops it in a puff of sand.",
+  "mechanism": "Plant two fans of tapered vibrissae and project their shafts out of a moving shell hull and a displaced seabed. Use nearby depths to darken pinched fibres and stamp narrow grooves at the tips.",
+  "risk": "Watch the hinge as it leaves the seabed. A gap beneath the shell makes it appear to float unassisted.",
+  "poster": 103,
+  "control": "STUDY_CONTROL=1 keeps the shell and snout motion and removes bristle deflection and tip furrows.",
+  "transfer": "Pull an antique wire brush across the teeth of a brass lock.",
+  "sha256": "a8d66334bb65a91b5bfc53d370bd8e21816a9b0aa8253472b9750aa0e4dc3882",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Underwater",
+    "tags": [
+      "walrus",
+      "whiskers",
+      "vibrissae",
+      "bristles",
+      "scallop",
+      "shell",
+      "sand",
+      "collision",
+      "seabed",
+      "caustics"
+    ],
+    "signature": "Individual ivory hairs turn into two dark folds as they wrap around the shell.",
+    "form": "Use 23 roots across each of nine staggered rows per side. Taper each shaft along 20 segments and leave a little curl at the tip.",
+    "surface": "Project strands clear of a rounded hull and bed, then smooth four times. Replay compressed tips into a height mask with a dark centre and pale shoulder.",
+    "optics": "Gather 16 nearby depths with the local normal to shade narrow gaps. Keep the hair tips in focus as caustics run over the head.",
+    "timing": "Guide a few stronger hairs around the load in local coordinates. Delay release until frame 119 and give the payload a small sag first.",
+    "frame": 114,
+    "check": "Trace both groups below the shell hinge. The bypass leaves it unsupported, so keep the hooked tips in front of the lower ribs through the lift.",
+    "bypass": "Free bristles without collisions",
+    "source": "tide.hpp hair, whiskers and grooves"
+  },
+  "description": "A walrus’s long white whiskers curl around a striped scallop shell between its tusks above the sandy seabed.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Initialise noise before constructing a Study and keep marsh.hpp for the Stage depth passes in b through d, while Blackwater samples its own cached maps.",
+    "start": "tide.hpp:356",
+    "keep": "Keep hair as the shared path for whiskers and grooves so marks in the bed follow the actual tip positions.",
+    "change": "Change the payload in clamshell and its path in Pose, adapting the contact surface in hair between the local and clam transforms."
+  },
+  "visual": {
+    "hue": 188.3,
+    "colour": "Teal",
+    "brightness": 37.5,
+    "saturation": 19.3,
+    "palette": [
+      "#1d4c53",
+      "#a26e4e",
+      "#2e2d2a",
+      "#d5d3b7",
+      "#8b9783"
+    ],
+    "motion": 5.939,
+    "place": [
+      0.8636,
+      0.3636
+    ],
+    "path": 248,
+    "near": [
+      "82a",
+      "92b",
+      "91b",
+      "18a",
+      "88a",
+      "82b",
+      "92d",
+      "130b",
+      "88d",
+      "11d"
+    ]
+  },
+  "variant": {
+    "sha256": "60c1648998b24bbb1fcc58bafd69aae1f3acc271b271311cb2d4bc7e8305ede3",
+    "label": "Free bristles without collisions"
+  },
+  "simple": false
+}

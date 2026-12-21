@@ -1,0 +1,86 @@
+{
+  "id": "55d",
+  "number": 215,
+  "style": "Whip blades",
+  "title": "The Reply",
+  "action": "Two fencers’ foils bend into double curves, straighten for the beat and curl again on the reply.",
+  "mechanism": "Give every row its own time in a travelling shutter. Interpolate both athletes, the camera and the piste before testing the triangles against that row.",
+  "risk": "The returning tip can overtake the scan and form a detached streak. Check the last turn before each beat.",
+  "poster": 111,
+  "control": "STUDY_CONTROL=1 opens every row together on the same straight steel.",
+  "transfer": "Follow the rigid ribs of a folding parasol as a gust reverses its spin.",
+  "sha256": "6675dbaa6c3d39dd741e690ff44ca698ccd730fb91260980194b39cdcd79899e",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Kinetic",
+    "scale": "Room",
+    "camera": "Follow",
+    "movement": "Gesture",
+    "light": "Daylight",
+    "tags": [
+      "rolling shutter",
+      "travelling shutter",
+      "fencing",
+      "foil",
+      "piste",
+      "sword",
+      "motion distortion",
+      "parry",
+      "mask"
+    ],
+    "signature": "A single pass of the shutter records two reversals in one rigid length of steel.",
+    "form": "Keep each foil straight from bell to button. Rotate the hilt in the glove and solve both elbows again as the blades meet.",
+    "surface": "Bind the wire lattice to the mask and the piping to the breeches. Moving trim makes the time shift visible across the entire athlete.",
+    "optics": "Bracket a 16.24-frame readout with 57 pose intervals. Interpolate projected vertices at every row before depth testing, including the camera motion.",
+    "timing": "Swing the left weapon through 0.405 radians either side of centre at 0.694 radians of phase per frame. Ease into a held crossing.",
+    "frame": 111,
+    "check": "Two hooks should nearly touch above the masks. Count the continuous spans of each foil per frame and slow the descent if a tip separates.",
+    "bypass": "All rows exposed together",
+    "source": "foil.hpp Guard, Readout::rows and Readout::expose"
+  },
+  "description": "Two masked fencers lean apart as their foils bend into tall opposing curves.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include people.hpp first and keep the 2× Stage from main, allowing fractional frames in motion functions for the exposure samples.",
+    "start": "foil.hpp:285",
+    "keep": "Keep Readout::expose bracketing each band with two timed cameras and let rows interpolate the projected mesh before depth testing.",
+    "change": "Replace the fencer calls in Readout::key and keep triangle and vertex order identical between samples so each row blends corresponding points."
+  },
+  "visual": {
+    "hue": 29.81,
+    "colour": "Orange",
+    "brightness": 25.5,
+    "saturation": 9.7,
+    "palette": [
+      "#13201c",
+      "#3c3525",
+      "#5c625b",
+      "#b0ae98",
+      "#9b643f"
+    ],
+    "motion": 9.228,
+    "place": [
+      0.6364,
+      0.5909
+    ],
+    "path": 393,
+    "near": [
+      "55b",
+      "60c",
+      "144b",
+      "143c",
+      "63d",
+      "65b",
+      "19d",
+      "15b",
+      "106d",
+      "97b"
+    ]
+  },
+  "variant": {
+    "sha256": "a11b5afaad491c2301d99444d9fcf81334acdb6c51b5a628123f0eac0e277e09",
+    "label": "All rows exposed together"
+  },
+  "simple": false
+}

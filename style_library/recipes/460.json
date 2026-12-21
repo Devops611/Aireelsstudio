@@ -1,0 +1,88 @@
+{
+  "id": "64c",
+  "number": 460,
+  "style": "Spalling pier",
+  "title": "Nine Blows",
+  "action": "A pneumatic chisel opens a pinhole in a flyover pier before the concrete drops in slabs, exposing a rusted cage against the traffic.",
+  "mechanism": "Cut a concrete shell into irregular solid cells and measure the area of contact between clusters. Erode those bonds with each stroke, freeing whole clusters while keeping the steel reinforcement continuous.",
+  "risk": "An even release reads as a single trapdoor. Vary the contact area and preserve at least one visible cluster as the others fall.",
+  "poster": 95,
+  "control": "STUDY_CONTROL=1 drops every vulnerable cell independently at the first blow.",
+  "transfer": "A glacier calves above a harbour while fine cracks fuse into a single falling face.",
+  "sha256": "fd016bd170bfa872a9b89710a56f45b06f699cd9efaadb3a29cb1ae64606825f",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Tense",
+    "scale": "Street",
+    "camera": "Pull back",
+    "movement": "Rupture",
+    "light": "Night",
+    "tags": [
+      "spalling",
+      "concrete",
+      "reinforced concrete",
+      "fracture",
+      "Voronoi cells",
+      "pneumatic chisel",
+      "rebar",
+      "demolition",
+      "flyover",
+      "aggregate",
+      "traffic"
+    ],
+    "signature": "A small pit spreads into a falling mass with pale aggregate along its edges and rusted reinforcement behind it.",
+    "form": "Clip Voronoi cells around a denser impact zone. Divide them into ten clusters and measure the length of every shared boundary.",
+    "surface": "Keep the hazard stripe in the original surface coordinates. Expose larger flecks of aggregate on the cuts and model helical ribs on the steel.",
+    "optics": "Rake the face with cool light and let headlights pass behind the cage. Pull back and rise as the cover slips.",
+    "timing": "Strike every seven frames from 20 to 76. Free each cluster when its remaining contact falls below roughly 15 to 24 percent.",
+    "frame": 95,
+    "check": "Trace the yellow stripe across the falling pieces. If the opening has already cleared, check for individual cells released on the first impact.",
+    "bypass": "Drop each cell on the first blow",
+    "source": "pier.cpp Panel::connect and Work::cell"
+  },
+  "description": "A yellow power chisel breaks away chunks of grey concrete, exposing a grid of rusty steel bars.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep Stage::t in frames from 0 to 143 and compile each take separately, removing the unused calls in main.cpp before linking a single renderer.",
+    "start": "pier.cpp:74",
+    "keep": "Run split on every cell before connect so the bond area accounts for shared edges and the weakening around rods.",
+    "change": "Redistribute seed calls and centre in Panel, reserving group zero for the first blow and negative group values for fixed concrete."
+  },
+  "visual": {
+    "hue": 206.52,
+    "colour": "Blue",
+    "brightness": 37.7,
+    "saturation": 14.9,
+    "palette": [
+      "#5e778c",
+      "#2d3339",
+      "#919d9b",
+      "#967d40",
+      "#c0712f"
+    ],
+    "motion": 11.587,
+    "place": [
+      0.9091,
+      0.4091
+    ],
+    "path": 135,
+    "near": [
+      "56a",
+      "25b",
+      "102d",
+      "59b",
+      "56d",
+      "59c",
+      "56c",
+      "45b",
+      "77b",
+      "19b"
+    ]
+  },
+  "variant": {
+    "sha256": "4b90623a1ab0fcb3a74cb6bf1f7c50907c8c85d248b2470bc0fbcec6d506f745",
+    "label": "Drop each cell on the first blow"
+  },
+  "simple": false
+}

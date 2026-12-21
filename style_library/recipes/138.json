@@ -1,0 +1,86 @@
+{
+  "id": "53a",
+  "number": 138,
+  "style": "Tin concertina",
+  "title": "Closing Time on the Prairie",
+  "action": "The silo inhales, folds down ring by ring and gently closes its inspection hatch.",
+  "mechanism": "Compress nine separate ribbed bands in sequence. Stagger the depth and position of each crease around the circumference and throw the reflected horizon across the resulting folds.",
+  "risk": "Watch for the ladder peeling away from a moving hinge and aliasing along the tightly packed seams.",
+  "poster": 76,
+  "control": "STUDY_CONTROL=1 lowers each band by the same amount while preserving circular cross sections.",
+  "transfer": "A chrome luggage case swallows a pile of clothes one corner at a time.",
+  "sha256": "0f9abb50dfcd2342152ea287145a84236b0e1263473fa4a8c11a8ab9037578e2",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Mischievous",
+    "scale": "Landscape",
+    "camera": "Push in",
+    "movement": "Rupture",
+    "light": "Daylight",
+    "tags": [
+      "corrugated metal",
+      "buckling",
+      "concertina",
+      "collapse",
+      "silo",
+      "steel",
+      "folding",
+      "farm",
+      "mirror"
+    ],
+    "signature": "Alternating bands of reflected sky and soil break into crooked glints as the shell crushes from the top.",
+    "form": "Divide the shell into nine corrugated courses. Shift the crease within each course by 0.18 of its height around a six-lobed wave.",
+    "surface": "Anchor seams and ladder rails to the same displaced coordinates. Darken inward grooves and shadow the neighbouring fold at contact.",
+    "optics": "Trace a reflected view ray to the barn’s gable plane, then use separate ground and sky returns for rays that miss.",
+    "timing": "Start adjacent collapses 7.15 frames apart and take 26 frames per course. Let the smaller hinged part settle after the shell.",
+    "frame": 76,
+    "check": "Look for crumpled reflections above still-circular ribs. If both halves look telescopic, increase the radial fold before shortening the travel.",
+    "bypass": "Circular sections through the descent",
+    "source": "tin.hpp Bellows::at, Bellows::silo and yardReflection"
+  },
+  "description": "The upper rings of a silver grain silo buckle into waves between a red barn and a windmill.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use the local theatre.hpp via people.hpp because Stage::raster accumulates absorption at cloth crossings before it discards hidden fragments.",
+    "start": "tin.hpp:36",
+    "keep": "Use Bellows::at for both the skin and the seams so every crease carries its fittings through the changing bands from yardReflection.",
+    "change": "Reshape Bellows::silo and retime fall in the constructor, keeping the last entry of H aligned with the moving top."
+  },
+  "visual": {
+    "hue": 32.05,
+    "colour": "Orange",
+    "brightness": 48.6,
+    "saturation": 16.8,
+    "palette": [
+      "#352a24",
+      "#7c989d",
+      "#babeb0",
+      "#8c6e52",
+      "#c68f49"
+    ],
+    "motion": 3.387,
+    "place": [
+      0.5,
+      0.1818
+    ],
+    "path": 185,
+    "near": [
+      "93d",
+      "02b",
+      "62b",
+      "88c",
+      "56a",
+      "02c",
+      "07a",
+      "59a",
+      "62d",
+      "52b"
+    ]
+  },
+  "variant": {
+    "sha256": "594470f59b2bfb4779c38526c7c45e8528308e1925b9db8dab069436f89c5b67",
+    "label": "Circular sections through the descent"
+  },
+  "simple": false
+}

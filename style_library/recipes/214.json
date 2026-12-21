@@ -1,0 +1,88 @@
+{
+  "id": "25d",
+  "number": 214,
+  "style": "Chisel charcoal",
+  "title": "A Mouthful of Hill",
+  "action": "Seven steel teeth bite into a chalk bank and a black shovel rears out of the dust, blotting out the sun.",
+  "mechanism": "Drag two sizes of square charcoal stamp along each face. Break the bank into shared wedges and carry the loosened stones in the curling bucket.",
+  "risk": "Track the tooth line through the first crack, then watch the heel of the scoop as it passes the sun.",
+  "poster": 63,
+  "control": "STUDY_CONTROL=1 replaces each set of compressed strokes with a smooth fill at the same underlying value.",
+  "transfer": "An icebreaker entering a field of pack ice.",
+  "sha256": "5c495c20040624cd135797d49e19908136a035db673562578fe5ca4e53264049",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Awe",
+    "scale": "Monumental",
+    "camera": "Tilt",
+    "movement": "Rupture",
+    "light": "Backlit",
+    "tags": [
+      "charcoal",
+      "chisel",
+      "drawing",
+      "chalk",
+      "mining",
+      "quarry",
+      "excavator",
+      "shovel",
+      "earth",
+      "dust",
+      "monochrome"
+    ],
+    "signature": "A compressed square edge and a powdery tail give each dark plane the weight of a dragged charcoal stick.",
+    "form": "Join neighbouring facets along shared vertices. At contact, release wedges from that mesh and transfer them to the moving tool.",
+    "surface": "Compress the first 11% of each drag, then skip over the grain in the final third. Cross it with marks about 3.8 times shorter.",
+    "optics": "Correct each face’s stroke coordinates for perspective. Start low with a 44° vertical field and tilt into the backlight as the load rises.",
+    "timing": "Strike at frame 48. Delay each successive fracture by about 3.7 frames and begin lifting at 87, after the last row has loosened.",
+    "frame": 63,
+    "check": "Look for broad strokes across the sky and short strokes on the teeth. If the marks swim, anchor their axes to each moving face.",
+    "bypass": "Smooth face values",
+    "source": "bucket.hpp Bucket::square, Bucket::face and Bucket::pit"
+  },
+  "description": "A black excavator digs into pale chalk with the white sun behind its jointed arm.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep pigment.hpp for Paint and the Canvas stroke helpers, passing normalised time to each constructor before its animation runs in frames.",
+    "start": "bucket.hpp:292",
+    "keep": "Keep face correcting the interpolated coordinates by depth before rub layers two lengths of square strokes over the tooth.",
+    "change": "Rekey shovel in set and match the late motion in lifting because spill samples two earlier wrist poses to launch each fragment."
+  },
+  "visual": {
+    "hue": 373.48,
+    "colour": "Neutral",
+    "brightness": 56.2,
+    "saturation": 6.0,
+    "palette": [
+      "#dad5c5",
+      "#908a80",
+      "#b5b0a2",
+      "#292729",
+      "#5c5754"
+    ],
+    "motion": 7.044,
+    "place": [
+      0.6818,
+      0.1364
+    ],
+    "path": 93,
+    "near": [
+      "30d",
+      "22a",
+      "27a",
+      "30c",
+      "18d",
+      "30a",
+      "145a",
+      "35a",
+      "25a",
+      "21a"
+    ]
+  },
+  "variant": {
+    "sha256": "708153380657076c1773d95d9a38e768fa3c999b2d6c4f6a91e514613dcaeed0",
+    "label": "Smooth face values"
+  },
+  "simple": true
+}

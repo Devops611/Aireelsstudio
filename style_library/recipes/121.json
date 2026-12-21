@@ -1,0 +1,87 @@
+{
+  "id": "82b",
+  "number": 121,
+  "style": "Transmitted venation",
+  "title": "Lunch Has Left",
+  "action": "A striped caterpillar nibbles a scallop out of one leaf and watches the next climb away on six legs.",
+  "mechanism": "Drive the ridges of a leaf and two folding wing covers from the same branching field. Thicken each medium at the ribs and transmit the dappled light through the intervening cells.",
+  "risk": "Watch the contact between the small feet and the twig when alternate tripods advance.",
+  "poster": 79,
+  "control": "STUDY_CONTROL=1 flattens the branching network and removes its attenuation in both species.",
+  "transfer": "Unfurl a silk parasol and expose a hidden pattern of ribs in the backlight.",
+  "sha256": "35a91ba488fbad2ef2e2586662f2fd59f5d57d2dcdea7bd516638c3309d7ded8",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Playful",
+    "scale": "Macro",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Transmitted",
+    "tags": [
+      "leaf insect",
+      "phyllium",
+      "caterpillar",
+      "veins",
+      "botanical",
+      "mimicry",
+      "translucency",
+      "backlight",
+      "leaf litter",
+      "camouflage"
+    ],
+    "signature": "Related ribs and cell walls pass the same light through a leaf and its living double.",
+    "form": "Measure distance to the midrib and nine curved side branches in local coordinates. Set their peak relief to 0.044 and 0.019 respectively.",
+    "surface": "Fit smaller cross veins between the branches. Repeat that field on each wing cover, decoupling the brown stains and serrations.",
+    "optics": "Read the shadow map toward the backlight and subtract 0.29 from transmission along the smallest ridges.",
+    "timing": "Deepen the bite twice by frame 36. Stagger leg extension by six frames per pair, then alternate planted tripods.",
+    "frame": 79,
+    "check": "Look for a luminous spine on each wing and the bitten leaf. If the pattern disappears in shadow, preserve a small transmitted floor.",
+    "bypass": "Flat wings and leaf",
+    "source": "sceneB.hpp Doppel::phloem and Doppel::coat"
+  },
+  "description": "A striped caterpillar arches over a chewed leaf beside a green insect shaped like another leaf.",
+  "entry": {
+    "main": "studio.cpp:15",
+    "shared": "Retain stage.hpp and light.hpp for the Stage::paint callback and include fleece.hpp explicitly for d, which gets Pelage through sceneC.hpp.",
+    "start": "sceneB.hpp:312",
+    "keep": "Reuse phloem for both displacement and Doppel::coat so ribs catch light where the vein pattern is drawn.",
+    "change": "Rebuild trueLeaf and the wing in insect, preserving the wing’s reversed U and signed V in both the relief call and the BLADE vertices."
+  },
+  "visual": {
+    "hue": 84.74,
+    "colour": "Green",
+    "brightness": 48.2,
+    "saturation": 30.5,
+    "palette": [
+      "#588f5f",
+      "#779a3f",
+      "#2e5944",
+      "#8bbb35",
+      "#6f5021"
+    ],
+    "motion": 3.85,
+    "place": [
+      0.5909,
+      0.4091
+    ],
+    "path": 202,
+    "near": [
+      "92d",
+      "84a",
+      "86b",
+      "86a",
+      "87b",
+      "87c",
+      "86c",
+      "89a",
+      "82c",
+      "91b"
+    ]
+  },
+  "variant": {
+    "sha256": "1ac7a56887c32a789f0801df309f45c7b4a62a142f8087829d851677cfce78bf",
+    "label": "Flat wings and leaf"
+  },
+  "simple": false
+}

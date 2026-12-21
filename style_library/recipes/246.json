@@ -1,0 +1,99 @@
+{
+  "id": "71d",
+  "number": 246,
+  "style": "Memphis design",
+  "title": "A Second Bulb",
+  "action": "A floor lamp bows to catch a falling tangerine in its crescent shade and lights both globes as it stands up.",
+  "mechanism": "Fold offset steel bars between three mismatched hubs. Swing a striped cone from the elbow and run a black squiggle pattern around the counter edge, reversed on the foot.",
+  "risk": "Watch the seven frames from the counter edge to the scoop. The fruit should bounce once inside the shade as the weight swings past.",
+  "poster": 96,
+  "control": "STUDY_CONTROL=1 straightens the lamp links and replaces the patterned foot, striped cone and crescent with plain fittings.",
+  "transfer": "A striped umbrella carrier bows to accept a wet parasol at a hotel entrance.",
+  "sha256": "65e9b793a15664e8cf0241fb681bdd7e62b979113823d6af07432ba7fe654d8e",
+  "collection": "Design",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Balance",
+    "light": "Studio",
+    "tags": [
+      "Memphis design",
+      "Memphis Milano",
+      "Italian postmodern design",
+      "1980s",
+      "laminate",
+      "terrazzo",
+      "zigzag",
+      "squiggles",
+      "counterweight",
+      "floor lamp",
+      "tangerine"
+    ],
+    "signature": "An improbable stack of lilac steel, stripes and printed laminate visibly regains its balance under the weight of a fruit.",
+    "form": "Solve links 0.731 and 0.761 units long from foot to shade. Give both a 0.119 lateral step and extend a striped cone past the elbow.",
+    "surface": "Turn small angular strokes inside staggered cells. Wrap their coordinates around the cylinder, reverse the colours across the counter and set terrazzo against stripes.",
+    "optics": "Follow the rolling fruit, pull wide before the fold and move close as the opal bulb warms the rind. Keep the room legible at dusk.",
+    "timing": "Leave the edge on frame 43 at 1.075 units per second. Solve the catch seven frames later under gravity and let the loaded stem dip.",
+    "frame": 96,
+    "check": "Read the crescent, two angular links and cone separately. If the counterweight disappears behind the stem, extend it beyond the elbow before colouring.",
+    "bypass": "Straight links and a plain bowl",
+    "source": "scoop.hpp Lamp::dynamics, Lamp::angleLink and Lamp::pattern"
+  },
+  "classic": {
+    "tradition": "Memphis design",
+    "category": "Design",
+    "aliases": [
+      "Memphis Group",
+      "Memphis Milano",
+      "Memphis style",
+      "Italian postmodern design"
+    ],
+    "direction": "Balance an improbable stack of strong shapes. Let a printed pattern turn a corner, and use a small physical load to reveal the construction."
+  },
+  "description": "A tangerine rests beside a glowing bulb in the curved shade of a purple jointed lamp.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Keep forms.hpp and studio.h together and use each scene’s print method for the finishing pass after develop.",
+    "start": "scoop.hpp:22",
+    "keep": "Preserve the hinge solve in dynamics and the stepped angleLink geometry so the patterned shade can dip without breaking the support.",
+    "change": "Replace orange and retime edgeTime and hitTime, matching the arrival offset to surfaceY so the drop joins the holder at contact."
+  },
+  "visual": {
+    "hue": 211.61,
+    "colour": "Blue",
+    "brightness": 49.6,
+    "saturation": 23.1,
+    "palette": [
+      "#a17389",
+      "#5773ac",
+      "#b1a6b6",
+      "#ae9461",
+      "#3e394c"
+    ],
+    "motion": 9.615,
+    "place": [
+      0.8182,
+      0.2273
+    ],
+    "path": 179,
+    "near": [
+      "121a",
+      "77c",
+      "150b",
+      "72d",
+      "126b",
+      "15d",
+      "137a",
+      "74c",
+      "39d",
+      "37a"
+    ]
+  },
+  "variant": {
+    "sha256": "44a4ba3e13fd97634343f0ebc9b326d0930356c10b005c047a447e0959ac994d",
+    "label": "Straight links and a plain bowl"
+  },
+  "simple": false
+}

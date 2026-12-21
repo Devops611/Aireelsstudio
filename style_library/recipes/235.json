@@ -1,0 +1,87 @@
+{
+  "id": "26c",
+  "number": 235,
+  "style": "Open bite etching",
+  "title": "Two Big Mouths",
+  "action": "The plug comes out and a stranded pocket hippo answers the drain with a tremendous yawn.",
+  "mechanism": "Expose broad areas of the plate from lit relief and broken ground. Measure inwards from the edge of each bite, letting the wipe clear the middle and leave a ragged ink reservoir along the perimeter.",
+  "risk": "Stipple across the whole bath can overwhelm the animal. Keep the enamel pale and save the deepest pools for its hide, the tide line and the drain.",
+  "poster": 101,
+  "control": "STUDY_CONTROL=1 retains the same masks, moving water and jaw timing while filling each bite evenly from edge to edge.",
+  "transfer": "Etch a basalt shoreline, pooling ink along cracks in the wet rock as the tide recedes.",
+  "sha256": "ca3048f7ebd06dea3093b14e616faa7522a657d58ea9ec1967f0f2e35468d555",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Print",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Reveal",
+    "light": "Studio",
+    "tags": [
+      "etching",
+      "open bite",
+      "intaglio",
+      "plate tone",
+      "aquatint",
+      "hippo",
+      "bath",
+      "drain",
+      "water",
+      "yawn"
+    ],
+    "signature": "A pale wipe opens the centre of each acid bite and leaves broken banks of blue ink round its edges.",
+    "form": "Keep the upper and lower jaws on a common pivot. Stretch a soft palate between them so the widest opening still has depth.",
+    "surface": "Break a relief field with two scales of grain. Threshold at 0.31 and 0.71, then sweep in both directions to measure distance from each boundary.",
+    "optics": "Use high left light to expose broad shapes. Taper the ink across roughly five supersamples at each bitten edge and leave the enamel pale.",
+    "timing": "Lower the water 62.7 units over frames 5–101. Start the yawn at 73 as the last ring of water pulls away.",
+    "frame": 101,
+    "check": "Compare the pale tongue and flank with their dark, ragged rims. If either looks uniformly dark, increase the wipe inside each bite.",
+    "bypass": "Uniformly filled bites",
+    "source": "bite.hpp etch and bite.hpp Tide::water"
+  },
+  "description": "A tiny blue hippo yawns beside a brass plughole, showing curved white tusks and a pink tongue.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Reuse Stage from stage.hpp and the helpers in atelier.hpp, and pass frame numbers to each pose constructor by multiplying normalised time by 143.",
+    "start": "bite.hpp:281",
+    "keep": "Preserve both distance sweeps in etch so changes of depth or Ground zone leave a dark rim around a lighter centre.",
+    "change": "Swap pool and beast in draw and reset the camera aim if you drop Tide::yawn, which also lifts the framing."
+  },
+  "visual": {
+    "hue": 54.23,
+    "colour": "Gold",
+    "brightness": 73.7,
+    "saturation": 14.3,
+    "palette": [
+      "#ece9c4",
+      "#94a595",
+      "#5c6d69",
+      "#223844",
+      "#a57f57"
+    ],
+    "motion": 10.615,
+    "place": [
+      0.4091,
+      0.0
+    ],
+    "path": 12,
+    "near": [
+      "24b",
+      "128c",
+      "26b",
+      "28d",
+      "28b",
+      "52d",
+      "79a",
+      "29d",
+      "26d",
+      "140a"
+    ]
+  },
+  "variant": {
+    "sha256": "6951a1994600ce6095e8c07cc58da366a103390c94b2a980ac834c5c493ec54e",
+    "label": "Uniformly filled bites"
+  },
+  "simple": false
+}

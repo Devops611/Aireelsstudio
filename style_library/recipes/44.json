@@ -1,0 +1,85 @@
+{
+  "id": "10c",
+  "number": 44,
+  "style": "Velvet weather",
+  "title": "House Seats",
+  "action": "A beaded stage cyclone tears out the fence, spins the mill off its hill and hoists the farmhouse by the roots.",
+  "mechanism": "Twist a pleated velvet tube above a quilted stage and wind pearl cords along its folds. Pull the fence apart rail by rail into the spiral, then fly the buildings on crossing arcs at different depths.",
+  "risk": "The mill passes close behind the chimney before the house tears free, so check their separation during the flash.",
+  "poster": 127,
+  "control": "STUDY_CONTROL=1 smooths the funnel and removes its spiral strings of pearls.",
+  "transfer": "A waterfall made of gathered velvet drops through a cathedral and turns a waterwheel.",
+  "sha256": "524b37ef9b7335122f15c75fa97d3d1c66dbcd04f87c502f7bf17c8bf6f695f0",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Puppetry",
+    "mood": "Kinetic",
+    "scale": "Room",
+    "camera": "Push in",
+    "movement": "Flight",
+    "light": "Night",
+    "tags": [
+      "theatre",
+      "tornado",
+      "velvet",
+      "windmill",
+      "miniatures",
+      "puppets",
+      "curtains",
+      "pearls"
+    ],
+    "signature": "A stage storm twists the theatre’s own fabric into a funnel.",
+    "form": "Vary radius along a bent tube and spiral the pleats with height while carrying debris on separate orbits.",
+    "surface": "Seat pearl strings on the displaced velvet so folds and ornament twist together.",
+    "optics": "Retain the footlights and side curtains during the push to hold the scale of the miniature.",
+    "timing": "Open curtains through 31.5% and delay the house lift until 66.7% so smaller debris establishes the wind first.",
+    "frame": 82,
+    "check": "Look for a bright string winding behind a dark fold. If it floats, evaluate beads on the displaced radius.",
+    "bypass": "Plain funnel without pearl strings",
+    "source": "gale.hpp Gale::whirl and gale.hpp Gale::cyclone"
+  },
+  "description": "A blue tornado lifts a red farmhouse and a windmill above a miniature stage framed by velvet curtains.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Studio from atelier.hpp for setup, shade, lens and bloom, passing the study’s material IDs and local coordinates through Point into Hit.",
+    "start": "gale.hpp:316",
+    "keep": "Sample whirl for the FUNNEL grid and every attached cord, using its add parameter to stand the pearls off the folds.",
+    "change": "Restage cyclone by changing centre and rad, checking plan for travel and opening because they also move the camera in shoot."
+  },
+  "visual": {
+    "hue": 15.93,
+    "colour": "Orange",
+    "brightness": 28.9,
+    "saturation": 20.2,
+    "palette": [
+      "#5e534c",
+      "#2e3151",
+      "#4f1c1a",
+      "#af6035",
+      "#a9a464"
+    ],
+    "motion": 6.425,
+    "place": [
+      0.0455,
+      0.8636
+    ],
+    "path": 315,
+    "near": [
+      "46c",
+      "133d",
+      "122d",
+      "51d",
+      "107d",
+      "36a",
+      "67a",
+      "114d",
+      "04d",
+      "04c"
+    ]
+  },
+  "variant": {
+    "sha256": "8d7eaf51f04261d81c7e39c1dc84b65999807a0ba096d1caa00423145abcb39a",
+    "label": "Plain funnel without pearl strings"
+  },
+  "simple": false
+}

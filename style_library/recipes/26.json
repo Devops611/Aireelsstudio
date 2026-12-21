@@ -1,0 +1,84 @@
+{
+  "id": "09b",
+  "number": 26,
+  "style": "Marble tesserae",
+  "title": "Beware of the Cat",
+  "action": "A tabby wakes a watchdog, vaults over its snapping jaws and sits down on the safe side of the chain.",
+  "mechanism": "Fit rows of chipped marble blocks to the moving contours of a high relief. Give each stone its own bevel and colour, then project the shadows of the figures and the linked chain onto the pavement.",
+  "risk": "The two silhouettes briefly meet when the cat grazes the dog’s brow. Watch the forepaws through the leap.",
+  "poster": 84,
+  "control": "STUDY_CONTROL=1 fills the sockets with continuous faces and removes the chipped bevels and stone variation.",
+  "transfer": "A busy bathhouse drain catches a ring as bathers empty their buckets.",
+  "sha256": "c2992b2ffed02c232d0bd65f33a241ea43d7e670ef53f8380eade4eb77ab7d30",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Overhead",
+    "movement": "Pursuit",
+    "light": "Daylight",
+    "tags": [
+      "mosaic",
+      "tesserae",
+      "marble",
+      "relief",
+      "dog",
+      "cat",
+      "chain"
+    ],
+    "signature": "A pavement picture lifts bodily from its own grout lines.",
+    "form": "Map rows of bevelled stones along each curved limb and give chain links separate silhouettes.",
+    "surface": "Vary colour and chip edges per block so the pattern travels with each limb.",
+    "optics": "Cast small relief shadows on a paler tiled ground and hold the border in view for depth reference.",
+    "timing": "Compress the cat from 32.2% and leap at 39.9% for a 34.4% arc. Drop the dog’s tail below the returning chain as the tabby sails across it and curls its own tail clear.",
+    "frame": 72,
+    "check": "Check for short staggered joints around the arched back. Restore bevels if the contour resembles a continuous cutout.",
+    "bypass": "Continuous faces without stone joints",
+    "source": "b.hpp tess and cat"
+  },
+  "description": "A ginger tabby and a chained black dog run in opposite directions across a patterned mosaic.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep Pic from atelier.hpp for camera projection, drawing and print, treating positive depth in buf as inverse distance when compositing new layers.",
+    "start": "b.hpp:360",
+    "keep": "Feed a new surface and colour function to tess, which perturbs the grid and passes each seeded quadrilateral to stone.",
+    "change": "Replace dog and cat between field and shadow in shoot, keeping tess calls in a consistent order because uid advances with each patch."
+  },
+  "visual": {
+    "hue": 30.95,
+    "colour": "Orange",
+    "brightness": 44.3,
+    "saturation": 20.2,
+    "palette": [
+      "#c4a67f",
+      "#322c29",
+      "#7f6d56",
+      "#642c1f",
+      "#994b28"
+    ],
+    "motion": 7.943,
+    "place": [
+      0.0909,
+      0.4545
+    ],
+    "path": 15,
+    "near": [
+      "40a",
+      "29c",
+      "01d",
+      "65c",
+      "41c",
+      "153a",
+      "44c",
+      "116a",
+      "49b",
+      "31a"
+    ]
+  },
+  "variant": {
+    "sha256": "b458b0449eb2cd959bbd58ecc861ee77e7cc7afd0a787eb21249d8bad0a368df",
+    "label": "Continuous faces without stone joints"
+  },
+  "simple": false
+}

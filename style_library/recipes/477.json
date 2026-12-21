@@ -1,0 +1,87 @@
+{
+  "id": "80a",
+  "number": 477,
+  "style": "Stadium seat choreography",
+  "title": "One Last Seat",
+  "action": "A tide of red sweeps the terraces and curls into a spiral while one spectator wrestles with the last white seat.",
+  "mechanism": "Project each chair from a curved bank into a common sightline. Fire a travelling wave through the hinges and hold the pans that fall on the spiral.",
+  "risk": "At the second pull, check that the near glove follows the pan lip and the far one braces the fixed back.",
+  "poster": 72,
+  "control": "STUDY_CONTROL=1 lights stationary backrests in the same sequence.",
+  "transfer": "Arrange hinged shutters on a sunlit tower to open a giant blinking eye.",
+  "sha256": "ce44395a3cf00b2ea252637b4fcbe96cb06404d5a387ec055ba99be5541ccdcf",
+  "collection": "Design",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Playful",
+    "scale": "Monumental",
+    "camera": "Push in",
+    "movement": "Reveal",
+    "light": "Daylight",
+    "tags": [
+      "stadium",
+      "crowd",
+      "choreography",
+      "spiral",
+      "seats",
+      "red",
+      "mosaic",
+      "wave",
+      "stadium design",
+      "spectator"
+    ],
+    "signature": "A field of white shells flips to scarlet and leaves a spiral with one conspicuous gap.",
+    "form": "Curve successive banks around a 54.1 m radius, adding 776 mm in depth and 341 mm in height per row. Give every pan a rear hinge.",
+    "surface": "Put the colour on the ribbed underside. Keep the top pale so the edge of each wave turns dark before it flashes red.",
+    "optics": "Project the pan centres through the wide camera when designing the pattern. This compensates for steep terraces and foreshortening close to the lens.",
+    "timing": "Turn each pan 81 degrees in eight frames. Hold the pattern through a camera dive and save one hinge for the close view.",
+    "frame": 126,
+    "check": "Look for the curved red edge under the hand. If the white top stays horizontal, check the hinge transform is applied to both skins.",
+    "bypass": "Illuminated fixed backrests",
+    "source": "a.hpp fold, panAt and chair"
+  },
+  "description": "Red stadium seats form a spiral around a lone spectator among rows of white seats.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include tailoring.hpp for clothes and venue::Set, create a fresh Stage for each frame number and call emit after the chosen run.",
+    "start": "a.hpp:151",
+    "keep": "Keep bank shared by chair and the projection in fold, and rotate the moving seat around its local panAt hinge.",
+    "change": "Redraw the pattern in fold, matching its fixed camera basis and distance to the wide view in a::run and reserving the centre seat for the close cue."
+  },
+  "visual": {
+    "hue": 357.37,
+    "colour": "Red",
+    "brightness": 61.5,
+    "saturation": 10.9,
+    "palette": [
+      "#dbd9d0",
+      "#a1a3a3",
+      "#3e4c5e",
+      "#92434a",
+      "#c12a2e"
+    ],
+    "motion": 21.005,
+    "place": [
+      0.8182,
+      0.0455
+    ],
+    "path": 99,
+    "near": [
+      "124d",
+      "69d",
+      "80d",
+      "122a",
+      "79a",
+      "49c",
+      "07b",
+      "75b",
+      "67b",
+      "67d"
+    ]
+  },
+  "variant": {
+    "sha256": "f8e135844bf0d44eac3bf1390f8d996b0500a54da8b9664d376b89db689d1092",
+    "label": "Illuminated fixed backrests"
+  },
+  "simple": true
+}

@@ -1,0 +1,86 @@
+{
+  "id": "107b",
+  "number": 399,
+  "style": "Braided sorting machine",
+  "title": "Return to Sender",
+  "action": "Three sorting belts swell with striped parcels until a crane plucks out a pink exception and carries it back over the crossing.",
+  "mechanism": "Extrude moving ribbons through separate elevations and drive their local widths from trailing parcel counts. Sample the same route frames to seat the boxes and their retaining cleats.",
+  "risk": "Watch the pink box clear the red bridge as the trolley takes it back.",
+  "poster": 78,
+  "control": "STUDY_CONTROL=1 holds the three paths at a common width without changing the dispatch list or the overhead pickup.",
+  "transfer": "Render daily water allocations as interwoven aqueducts across a hillside.",
+  "sha256": "9d1273f6cd0d25c878ae5881eaf4f4fce51e167ec11d56e68c6604119c74c7d5",
+  "collection": "Science",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Follow",
+    "movement": "Flow",
+    "light": "Studio",
+    "tags": [
+      "Sankey diagram",
+      "moving window",
+      "parcel sorting",
+      "flow diagram",
+      "conveyor belts",
+      "stripes",
+      "gantry",
+      "logistics",
+      "data visualisation"
+    ],
+    "signature": "A flow diagram becomes a working interchange where a burst of parcels physically widens its route.",
+    "form": "Run three parametric belts through a common fork. Separate their heights at the crossing and carry the local frame into each parcel’s mounting cleat.",
+    "surface": "Give the rubber slats and the boxes the same longitudinal speed of 0.111 per frame. Continue a pale pinstripe around each widening edge.",
+    "optics": "Open with the whole braid from above and lower the camera to leave room over the upper belt for an airborne exception.",
+    "timing": "Count each route’s arrivals in 32 frames. Add 0.091 units of width per parcel to a base of 0.222 and propagate the sample downstream.",
+    "frame": 44,
+    "check": "The loaded red belt should spread across the upper bridge. A uniform ribbon in both views means the rolling count missed the geometry.",
+    "bypass": "Equal belt widths",
+    "source": "b.hpp Sorter::breadth and Sorter::route"
+  },
+  "description": "A bright pink parcel stands out among brown boxes on three interwoven red, yellow and turquoise conveyor belts.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Pass with photometry.hpp and keep plumage.hpp and stage.hpp in their original order inside namespace d, where both depend on Show.",
+    "start": "b.hpp:85",
+    "keep": "Preserve the delayed counts in breadth and derive the frame in Sorter from route so belt widths and parcel mounts follow the same traffic.",
+    "change": "Edit the dispatch order in lane and replace parcel, keeping the separate pickup for stray in sync with its assigned belt."
+  },
+  "visual": {
+    "hue": 204.49,
+    "colour": "Blue",
+    "brightness": 27.5,
+    "saturation": 21.4,
+    "palette": [
+      "#203445",
+      "#42aa9e",
+      "#816854",
+      "#d55e47",
+      "#e2b64e"
+    ],
+    "motion": 9.778,
+    "place": [
+      0.7727,
+      0.7273
+    ],
+    "path": 144,
+    "near": [
+      "105a",
+      "100b",
+      "76b",
+      "141d",
+      "140d",
+      "128b",
+      "15c",
+      "22b",
+      "14d",
+      "71c"
+    ]
+  },
+  "variant": {
+    "sha256": "210d2d7aeb44482b20420bee1fde4a50ff8e147478b3e901cd5032f0615e5dd3",
+    "label": "Equal belt widths"
+  },
+  "simple": false
+}

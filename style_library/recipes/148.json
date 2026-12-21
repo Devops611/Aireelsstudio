@@ -1,0 +1,87 @@
+{
+  "id": "68b",
+  "number": 148,
+  "style": "Vacuum-formed theatre",
+  "title": "The Loose Set",
+  "action": "A windup jaw chatters under its fitted shell until the bubble peels back and the teeth clack down the aisle.",
+  "mechanism": "Draw the blister over the two gum arches and key, pin a return flange to the card and let a travelling bend lift it. Invert the dome as the toy clears the adhesive.",
+  "risk": "A broad reflection across the incisors can hide the first tiny jaw openings.",
+  "poster": 67,
+  "control": "STUDY_CONTROL=1 pulls a clear rectangular hood off every card.",
+  "transfer": "A vacuum-packed model city begins to breathe as its skyline peels away.",
+  "sha256": "5b6104f29f274dd86ea3abba457b9026ba89730fbc0d62dc7d6891bc923ce53e",
+  "collection": "Design",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Follow",
+    "movement": "Release",
+    "light": "Studio",
+    "tags": [
+      "blister pack",
+      "clear plastic",
+      "vacuum forming",
+      "windup toy",
+      "clockwork",
+      "dentures",
+      "teeth",
+      "checkerboard",
+      "packaging",
+      "refraction"
+    ],
+    "signature": "A bright streak runs around the exact outline of a trapped toy and snaps backwards when the mould inverts.",
+    "form": "Use an elliptical cover with an extra 0.517 units over the key. Ease that lobe into the dome and pinch the wall at the hinge.",
+    "surface": "Keep a second depth pass beneath the transparent shell. Sample it along the projected surface normal and sharpen both edges of the flange.",
+    "optics": "Break two strip lights across the mould. Shift transmitted rays by 0.22 percent of the image width, adding 0.39 percent at grazing angles.",
+    "timing": "Peel over frames 23–76 and invert the crown over 52–73. Start the 16.8-frame hops at 59 while the seal is still lifting.",
+    "frame": 12,
+    "check": "Look for a separate blister bulge over the brass key. If the key reads outside the shell, delay the lobe taper.",
+    "bypass": "Rectangular clear hood",
+    "source": "snap.hpp bubble, packet, behind and motion"
+  },
+  "description": "A set of wind-up teeth with glossy red gums and a gold key sits open on a turquoise card.",
+  "entry": {
+    "main": "main.cpp:23",
+    "shared": "Load kit.hpp first for Local transforms and keep the same id in Stage::run and Stage::material when extracting one scene.",
+    "start": "snap.hpp:140",
+    "keep": "Keep clearcoat set to COVER so the raster saves under before the shell is drawn and behind can shade the displaced sample.",
+    "change": "Replace dentures inside packet and fit bubble to the new silhouette, using motion for both the peel and the object’s escape."
+  },
+  "visual": {
+    "hue": 170.98,
+    "colour": "Teal",
+    "brightness": 60.1,
+    "saturation": 31.2,
+    "palette": [
+      "#49bead",
+      "#d5cebd",
+      "#df324a",
+      "#974d5d",
+      "#3c343c"
+    ],
+    "motion": 18.309,
+    "place": [
+      0.8636,
+      0.2273
+    ],
+    "path": 177,
+    "near": [
+      "45b",
+      "68a",
+      "77c",
+      "73c",
+      "38b",
+      "78c",
+      "77a",
+      "99d",
+      "78d",
+      "09c"
+    ]
+  },
+  "variant": {
+    "sha256": "e9ce00bdfbeba6d14f1b5de74ffb8e8c1620f15dc1a8cc6f6a7a1a498842d9f2",
+    "label": "Rectangular clear hood"
+  },
+  "simple": false
+}

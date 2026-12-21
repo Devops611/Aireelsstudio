@@ -1,0 +1,86 @@
+{
+  "id": "23a",
+  "number": 137,
+  "style": "Hinged profile portrait",
+  "title": "Five Aces",
+  "action": "A card player peers over the ace of hearts and spots its twin slipping out at his elbow.",
+  "mechanism": "Turn one side of a faceted skull about the far socket and close the opened seam with wedges of warm paint. Let the eyes spot the second card before the whole head turns.",
+  "risk": "The long edge of the nose can swallow the far pupil during the startled turn.",
+  "poster": 93,
+  "control": "STUDY_CONTROL=1 closes the face seam and aligns the two views of the skull.",
+  "transfer": "A conductor trying to watch two soloists who keep losing the beat.",
+  "sha256": "35d9d20d1cec127e124ef355d53b24e2edac5595035bd4889cb20ac3b7758aaf",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Reveal",
+    "light": "Studio",
+    "tags": [
+      "cubism",
+      "painted portrait",
+      "dual perspective",
+      "angular face",
+      "card player",
+      "cheating",
+      "casino",
+      "ace of hearts",
+      "geometric"
+    ],
+    "signature": "A cool frontal gaze and a warm profile meet at one suspicious eye.",
+    "form": "Build chin, jaw, cheek and brow sections. Rotate the far side 1.137 radians about its socket, translating it by (0.269, 0.017, −0.061) as it turns. Taper the shift into the crown.",
+    "surface": "Span the seam with paired triangles in ochre and orange. Keep the cool side darker and vary pigment across each plane.",
+    "optics": "Use a 30.49 degree vertical field. Move the near eye surface forward until the nose stays clear of the pupil on the turn.",
+    "timing": "Raise the duplicate over frames 69–94. Overshoot 4.6% at frame 95. Let the glance lead the answering movement by seven frames.",
+    "frame": 93,
+    "check": "Both eyes must stay visible while the nose already reads in profile. Check the far eyelid for intersections before adding paint.",
+    "bypass": "Unsplit head",
+    "source": "ace.hpp Ace::head and Ace::portrait"
+  },
+  "description": "A card player with an angular face holds the ace of hearts, with another beside his elbow.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Reuse Paint from pigment.hpp and call reset on each frame to clear alternate before installing any scene-specific projection.",
+    "start": "ace.hpp:42",
+    "keep": "Keep head applying a second rotation around the local pivot and route coloured triangles through cut for the facet shading.",
+    "change": "Reshape axis, mid and out in portrait, keeping seven points in each array for the six intervals coloured by warm and cool."
+  },
+  "visual": {
+    "hue": 179.2,
+    "colour": "Teal",
+    "brightness": 32.8,
+    "saturation": 28.9,
+    "palette": [
+      "#13554d",
+      "#17354e",
+      "#c9bd9b",
+      "#dc9535",
+      "#bf4b32"
+    ],
+    "motion": 1.602,
+    "place": [
+      0.7273,
+      0.1818
+    ],
+    "path": 122,
+    "near": [
+      "23d",
+      "32d",
+      "25a",
+      "38b",
+      "34a",
+      "138b",
+      "27b",
+      "34b",
+      "31a",
+      "137b"
+    ]
+  },
+  "variant": {
+    "sha256": "b534ce1f3efab2109c3446c3f00ee17090ba3ead597f5338593e542004169233",
+    "label": "Unsplit head"
+  },
+  "simple": false
+}

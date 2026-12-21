@@ -1,0 +1,87 @@
+{
+  "id": "82d",
+  "number": 135,
+  "style": "The comb of winter",
+  "title": "The Willow’s New Coat",
+  "action": "A musk ox calf rubs its flank along a willow, leaving the springing forks wrapped in wool.",
+  "mechanism": "Comb long dark locks over a second layer of pale curls. Find the closest approach of each fork to the flank and stretch captured curls until they slip free of the animal.",
+  "risk": "Fine curls under the belly may merge into the darker guards when viewed small.",
+  "poster": 89,
+  "control": "STUDY_CONTROL=1 removes the curly undercoat and all the caught bundles while the guard hairs and branches keep moving.",
+  "transfer": "Snag the fluffy backing of a velvet wedding train on a turning carriage wheel.",
+  "sha256": "d69d2a380f3fe1bbb554e9c3af59ddd62840c1d28e013cc81b2cd3ba91aa5534",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Textile",
+    "mood": "Tender",
+    "scale": "Intimate",
+    "camera": "Track",
+    "movement": "Release",
+    "light": "Daylight",
+    "tags": [
+      "musk ox",
+      "calf",
+      "qiviut",
+      "wool",
+      "shaggy",
+      "guard hair",
+      "fleece",
+      "willow",
+      "snow",
+      "curly fur"
+    ],
+    "signature": "Pale loops stretch against straight dark locks and inherit the recoil of a second moving surface.",
+    "form": "Build straight gravity-combed locks over a second layer of 16-segment curls. Sample the nearest approach of each fork in body coordinates.",
+    "surface": "Group the caught curls into 34 bundles with independent phases. Leave some of the darker guard hair over each root.",
+    "optics": "Use warm low side light against blue snow. Let the fine rim of each pale loop carry a grazing highlight.",
+    "timing": "Stagger the releases across frames 83 to 98. Return the free ends to the fork over eight frames as the wood springs back.",
+    "frame": 101,
+    "check": "Several pale fibres should span the receding gap while earlier bundles hang free. Check that only the curly layer leaves the animal.",
+    "bypass": "Guard hairs alone",
+    "source": "sceneD.hpp Thaw::locate and Thaw::qiviut"
+  },
+  "description": "Pale curls of wool cling to bare twigs against the shaggy brown coat of a musk ox calf.",
+  "entry": {
+    "main": "studio.cpp:15",
+    "shared": "Retain stage.hpp and light.hpp for the Stage::paint callback and include fleece.hpp explicitly for d, which gets Pelage through sceneC.hpp.",
+    "start": "sceneD.hpp:291",
+    "keep": "Keep locate searching in body space and qiviut recovering each saved point in world space so a fibre stretches between two independently moving surfaces.",
+    "change": "Change Calf and forkPos together, adjusting the search over frames 19 to 81 and the later releases before qiviut caches the hooks."
+  },
+  "visual": {
+    "hue": 206.59,
+    "colour": "Blue",
+    "brightness": 64.7,
+    "saturation": 16.9,
+    "palette": [
+      "#c6dbe8",
+      "#7489a1",
+      "#56382d",
+      "#f6e8c6",
+      "#ac8d72"
+    ],
+    "motion": 5.821,
+    "place": [
+      0.8636,
+      0.1364
+    ],
+    "path": 238,
+    "near": [
+      "76c",
+      "10a",
+      "66b",
+      "47c",
+      "67d",
+      "10d",
+      "59d",
+      "145b",
+      "85a",
+      "47a"
+    ]
+  },
+  "variant": {
+    "sha256": "edcf72566f9c35f71e5eec30ed833e5b1f85db29b35ed6e5da89d2aa9cd31524",
+    "label": "Guard hairs alone"
+  },
+  "simple": false
+}

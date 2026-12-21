@@ -1,0 +1,87 @@
+{
+  "id": "77c",
+  "number": 407,
+  "style": "Soft key monolith",
+  "title": "Wrong Number",
+  "action": "Pressing five on a rubber telephone folds the whole row inwards. Six springs back so hard that it flicks another finger away.",
+  "mechanism": "A continuous silicone surface buckles past three different thresholds. The fingertip stays on the rising key until inertia separates them.",
+  "risk": "The numbers can merge in projection when six reaches the top of its travel.",
+  "poster": 84,
+  "control": "STUDY_CONTROL=1 uncouples the row and substitutes independent square plungers in a rigid deck.",
+  "transfer": "Send a mole underneath a white rubber picnic cloth and let its travelling bulge tip over a cup.",
+  "sha256": "66ea58f3156492c1d094d1cc78c88ee74af2addf9ac7895ac4eab14612fa11e5",
+  "collection": "Design",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Mischievous",
+    "scale": "Macro",
+    "camera": "Orbit",
+    "movement": "Impact",
+    "light": "Studio",
+    "tags": [
+      "silicone",
+      "telephone",
+      "rubber membrane",
+      "keypad",
+      "snap through",
+      "pressure",
+      "finger",
+      "stretch",
+      "soft touch",
+      "moulding"
+    ],
+    "signature": "The rim of a soft key rolls outwards and lends its neighbours the force to throw a finger into the air.",
+    "form": "Sample one sheet on a 228 by 324 grid. Use fourth powers in the distance field to round the corners of each key.",
+    "surface": "Lay the strokes directly on the moving height field. Sink a 0.039 deep contact patch beneath the leading finger as it rolls forward.",
+    "optics": "Lower the lens across the row and keep the raised numeral clear of the row behind. Blue fill preserves the folds in white silicone.",
+    "timing": "Invert the three collars over frames 60–67, 63–72 and 66–74. Give the last dome seven frames to rise and let the finger coast free.",
+    "frame": 84,
+    "check": "Look for daylight beneath the second finger and a green rolled lip beneath the first. If the finger sticks, separate its trajectory after peak compression.",
+    "bypass": "Independent square plungers",
+    "source": "c.hpp Rubber::height, Rubber::kinetics and Rubber::touchKeys"
+  },
+  "description": "A finger with a purple nail presses deep into a white telephone keypad beside a bulging number six.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Include optics.hpp and hand.hpp before the chosen scene so its Actor inherits the mesh tools, then pass shot a frame index divided by 143.",
+    "start": "c.hpp:11",
+    "keep": "Keep Rubber::height as the single source for the collapsing sheet and for both fingertip heights in touchKeys.",
+    "change": "Edit kinetics and elevation together when moving a press, since height assigns the snap and rebound to fixed indices 3, 4 and 5."
+  },
+  "visual": {
+    "hue": 223.81,
+    "colour": "Blue",
+    "brightness": 58.4,
+    "saturation": 18.3,
+    "palette": [
+      "#c9d3e4",
+      "#435686",
+      "#382f2a",
+      "#9c593e",
+      "#8f54ad"
+    ],
+    "motion": 6.971,
+    "place": [
+      0.7727,
+      0.1364
+    ],
+    "path": 176,
+    "near": [
+      "74c",
+      "77b",
+      "152c",
+      "59c",
+      "78c",
+      "74a",
+      "68b",
+      "59b",
+      "41d",
+      "78a"
+    ]
+  },
+  "variant": {
+    "sha256": "cad4cc7950033c15f257d7fc4bc0a61e29276a49b8a4a5c68c071fdf879875b6",
+    "label": "Independent square plungers"
+  },
+  "simple": true
+}

@@ -1,0 +1,98 @@
+{
+  "id": "35a",
+  "number": 473,
+  "style": "Chinese ink wash painting",
+  "title": "White on the Line",
+  "action": "A plunge beside a cataract finds two launderers tugging a windblown sheet above the gorge.",
+  "mechanism": "Split tapering fibres across sculpted ridges and let drifting spray erase entire crags. Keep two free corners and draw dilute pleat shadows diagonally from each grip.",
+  "risk": "Long stretches of empty paper can look like a cut. Hold a pine or a strip of cliff in the margin as the cloud closes.",
+  "poster": 108,
+  "control": "STUDY_CONTROL=1 replaces broken ink with continuous rock shading and ordinary grey fog.",
+  "transfer": "Frame a crossing ferry between dark split reeds and disappear its hull in a band of untouched paper.",
+  "sha256": "d13d69c561bf1fab7225273bd38be014fd3c5c05894ba2f2996599e323d662b0",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Dreamlike",
+    "scale": "Landscape",
+    "camera": "Tilt",
+    "movement": "Reveal",
+    "light": "Overcast",
+    "tags": [
+      "Shuimo",
+      "shanshui",
+      "Chinese brush painting",
+      "ink wash",
+      "dry brush",
+      "waterfall",
+      "negative space",
+      "laundry",
+      "pine",
+      "fog"
+    ],
+    "signature": "Dark fibres split over the cliffs and vanish into blank paper, leaving a single quivering hem to measure the wind.",
+    "form": "Layer broken rock lofts and bent pines. Pull two corners of a 92 by 63 cloth grid taut and deepen diagonal pleats from each grip.",
+    "surface": "Lay 216 groups of bristles per near cliff in its own surface coordinates. Swell each stroke through the middle and split off finer grey fibres.",
+    "optics": "Drop 6.13 units beside the falls. Drive mist with drifting spatial noise and restore bare paper between densities 0.27 and 0.646.",
+    "timing": "Build spray from 17.7% of the shot and clear it by 68.3%. Stagger the two bodies’ responses to the pull of the wet cloth.",
+    "frame": 108,
+    "check": "Two free corners should still read against the bare paper, with diagonal folds leading to both hands. Reinforce the double hem if the sheet disappears.",
+    "bypass": "Continuous rock tone and grey fog",
+    "source": "mist.hpp Cliff::build, pleat, sheet and run"
+  },
+  "classic": {
+    "tradition": "Chinese ink wash painting",
+    "category": "World traditions",
+    "aliases": [
+      "Shuimo",
+      "Shui mo hua",
+      "Chinese brush painting",
+      "Shanshui landscape"
+    ],
+    "direction": "Let mist erase whole planes of the landscape down to bare paper. Vary the water in the brush with distance and keep one dry, sharp detail across the gap."
+  },
+  "description": "Two figures hold a billowing white sheet on a wooden platform beside a waterfall between grey cliffs.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep the local Stage::warp hook even when changing the camera, since the room and dock projections bend screen positions while retaining camera depth.",
+    "start": "mist.hpp:196",
+    "keep": "Feed pleat the same coordinates in sheet and the SILK shader so the washes deepen precisely where the cloth folds.",
+    "change": "Replace the worker calls and the two grip targets in sheet together, keeping the hem near z = 1.8 where the mist starts to spare the foreground."
+  },
+  "visual": {
+    "hue": 377.01,
+    "colour": "Neutral",
+    "brightness": 70.9,
+    "saturation": 6.5,
+    "palette": [
+      "#ece8d6",
+      "#a8a89c",
+      "#cfcdbd",
+      "#797a6f",
+      "#444a43"
+    ],
+    "motion": 7.09,
+    "place": [
+      0.6818,
+      0.0
+    ],
+    "path": 96,
+    "near": [
+      "21a",
+      "112a",
+      "27a",
+      "30c",
+      "145a",
+      "08d",
+      "22a",
+      "25d",
+      "30d",
+      "30a"
+    ]
+  },
+  "variant": {
+    "sha256": "a3ccb5ad0228306ecd64a89f3a5953e3c2cb9eef808f5370af4c6fcc9582ef36",
+    "label": "Continuous rock tone and grey fog"
+  },
+  "simple": false
+}

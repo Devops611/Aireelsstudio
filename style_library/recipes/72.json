@@ -1,0 +1,84 @@
+{
+  "id": "19b",
+  "number": 72,
+  "style": "Floodlit high speed",
+  "title": "A Glove Short",
+  "action": "A wet ball clears the diving keeper’s fingertips, drags the net towards the lens and bounces in the goalmouth.",
+  "mechanism": "Hang a wide lens just behind the cords and slow the shutter clock as the shot arrives. Solve tension between knots and test each cord against the spinning leather, throwing water off the surface into the stadium lights.",
+  "risk": "Check that the thin cords still read against the lights when the ball pulls the net tight.",
+  "poster": 67,
+  "control": "STUDY_CONTROL=1 disables contact between ball and cords while preserving the flight, spin and spray.",
+  "transfer": "Watch the mesh of a landing net close around a leaping trout.",
+  "sha256": "4ed52311b6ca5121bf46370ff05fb02c29fc29eba9f07cab165174096659b81a",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Tense",
+    "scale": "Intimate",
+    "camera": "Follow",
+    "movement": "Impact",
+    "light": "Night",
+    "tags": [
+      "football",
+      "soccer",
+      "goalkeeper",
+      "net",
+      "rain",
+      "slow motion",
+      "ball"
+    ],
+    "signature": "A wet net brings a long shot right up against the lens.",
+    "form": "Suspend a 61 by 21 knot grid with pinned boundaries and test cord segments against a ball of radius 0.111.",
+    "surface": "Spin panel seams with the sphere and release droplets from the struck surface into the lights.",
+    "optics": "Open one net square onto the keeper’s fingertips. Slide sideways behind the cords to catch the ball driving the mesh towards the lens.",
+    "timing": "Centre contact on frame 48 and slow the clock around it so the displaced knots remain legible.",
+    "frame": 78,
+    "check": "Look for a pocket following the ball. Check segment contacts and four constraint iterations if the mesh stays flat.",
+    "bypass": "Cord contact disabled",
+    "source": "goal.hpp Net and splash"
+  },
+  "description": "A wet football stretches the goal net as a goalkeeper in orange dives beneath it.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep film.hpp for Frame depth and Buffer filtering, passing integer frame numbers to draw so each scene can derive its own time scale.",
+    "start": "goal.hpp:6",
+    "keep": "Keep Net::step sampling sphere through clock and feed the resulting net positions to goalframe and shower for contact and spray.",
+    "change": "Change the strike in sphere and retime splash separately because it anchors one burst at a fixed point and another at time 0.1969."
+  },
+  "visual": {
+    "hue": 368.43,
+    "colour": "Neutral",
+    "brightness": 35.1,
+    "saturation": 8.4,
+    "palette": [
+      "#50494f",
+      "#657683",
+      "#191e22",
+      "#405747",
+      "#d6dddf"
+    ],
+    "motion": 13.862,
+    "place": [
+      0.6818,
+      0.6818
+    ],
+    "path": 402,
+    "near": [
+      "57a",
+      "143c",
+      "19d",
+      "15b",
+      "143a",
+      "144b",
+      "11a",
+      "65d",
+      "106d",
+      "63d"
+    ]
+  },
+  "variant": {
+    "sha256": "ed99adb473b0387cb4c8de050948888803409adf052fe8bb4b88b1a9c5165f31",
+    "label": "Cord contact disabled"
+  },
+  "simple": false
+}

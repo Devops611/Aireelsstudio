@@ -1,0 +1,87 @@
+{
+  "id": "111c",
+  "number": 101,
+  "style": "Two-colour shadow volumes",
+  "title": "Company on platform nine",
+  "action": "A railway guard lifts two discs into his signal lamps and the dog in their shadows rolls over for him.",
+  "mechanism": "Trace each light through its own turning disc at the floor and along a separate fur shell. Tint the smoke at grazing angles and lower its density where either lamp reaches it.",
+  "risk": "Watch for the far lamp clipping the muzzle or the rolling ear vanishing into the pavement.",
+  "poster": 63,
+  "control": "STUDY_CONTROL=1 keeps the coloured floor shadows, paddles and guard without condensing the smoke into a dog.",
+  "transfer": "Two hands at a campfire trap a flying owl between their shadows.",
+  "sha256": "461397d67bbea8bbf8439ce2153097ceeff52f0aac333a03c21293f138d3aa98",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Atmosphere",
+    "mood": "Tender",
+    "scale": "Street",
+    "camera": "Push in",
+    "movement": "Reveal",
+    "light": "Night",
+    "tags": [
+      "shadow",
+      "dog",
+      "fur",
+      "mist",
+      "signal",
+      "station",
+      "red",
+      "blue",
+      "coloured lights",
+      "silhouette"
+    ],
+    "signature": "A smoky animal takes shape where two differently coloured lamps lose sight of the same point.",
+    "form": "Rig the silhouette and extremities on a rolling frame. Keep the head separately steerable and plant all four paws before the roll.",
+    "surface": "Comb tapered fibres along the coat, then blend their normals towards the underlying shape. Vary shell opacity around 0.88 with drifting noise.",
+    "optics": "Intersect both lamp rays with their discs, soften each edge from 94 to 108 units and multiply the occlusions before compositing.",
+    "timing": "Delay the second paddle by eight frames and roll the torso through 2.94 radians from frames 66 to 108.",
+    "frame": 63,
+    "check": "Look for four paws inside one dark pool. If the muzzle disappears, bring the paddles closer to their lamps and recalculate the overlap.",
+    "bypass": "Two floor shadows alone",
+    "source": "c.hpp Watch::shade, Watch::hound and Watch::print"
+  },
+  "description": "A kneeling railway guard holds red and blue discs beside a shaggy dog lit in pink and violet.",
+  "entry": {
+    "main": "main.cpp:11",
+    "shared": "Use a sample scale of two in Stage because Film and the additional passes read a block of four hits for every output pixel.",
+    "start": "c.hpp:250",
+    "keep": "Keep the two shade tests multiplied in print and depth test the smoke against the saved station hits.",
+    "change": "Replace hound inside its separate raster pass, staging the subject where both discs block their lamps and keeping HAIR for the coloured rim."
+  },
+  "visual": {
+    "hue": 240.73,
+    "colour": "Blue",
+    "brightness": 21.1,
+    "saturation": 16.1,
+    "palette": [
+      "#1e182d",
+      "#73374a",
+      "#4f4f8a",
+      "#a78269",
+      "#b07ac4"
+    ],
+    "motion": 3.981,
+    "place": [
+      0.8636,
+      0.6818
+    ],
+    "path": 467,
+    "near": [
+      "87d",
+      "125b",
+      "137d",
+      "148b",
+      "144a",
+      "143a",
+      "122b",
+      "83a",
+      "133c",
+      "63d"
+    ]
+  },
+  "variant": {
+    "sha256": "4f50a81e3ef6343cbe47b31e820f50905971a48404b6f660353e7169923e2d6f",
+    "label": "Two floor shadows alone"
+  },
+  "simple": false
+}

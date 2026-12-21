@@ -1,0 +1,99 @@
+{
+  "id": "57b",
+  "number": 257,
+  "style": "Golden Age Hollywood musical",
+  "title": "A Bar Too Soon",
+  "action": "One page turns early and an entire chorus opens its scores before the soloist can close hers.",
+  "mechanism": "Crane past a startled singer into two rising spirals of 54 singers each. Let a page curl pass around both rows above a burgundy floor and amber footlights.",
+  "risk": "The first startled look needs to land before the crane rises past her eyes.",
+  "poster": 111,
+  "control": "STUDY_CONTROL=1 distributes the performers along six straight risers under the same crane.",
+  "transfer": "Pastry cooks raise silver lids one after another from a banquet laid around the conductor.",
+  "sha256": "dbd1e9cb01e01af6f8402843f040847e82c5e7c7824179d5554d3689acb01f30",
+  "collection": "Cinema",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Playful",
+    "scale": "Room",
+    "camera": "Pull back",
+    "movement": "Unfold",
+    "light": "Studio",
+    "tags": [
+      "overhead chorus geometry",
+      "Golden Age Hollywood musical",
+      "geometric dance number",
+      "overhead choreography",
+      "crane shot",
+      "spiral",
+      "score",
+      "chorus",
+      "Art Deco",
+      "footlights",
+      "rosette"
+    ],
+    "signature": "A soloist starts a wave of opening books and a crane turns the chorus into two scrolls of ivory.",
+    "form": "Wind two risers around the same axis at 342 mm of radial growth per radian. Space 54 singers along each by interpolating squared radius.",
+    "surface": "Build the score leaves on a stitched spine. Add a travelling curl to a free sheet, warm piping on the velvet and bulbs on each rail.",
+    "optics": "Lift the lens inside the inner rail first. Turn the camera to vertical while retreating to 20.95 m, keeping the soloist on axis.",
+    "timing": "Turn the first page in frames 7–20. Delay the gallery response by distance along each spiral, spreading the cue over 56 frames.",
+    "frame": 111,
+    "check": "Two white scrolls should curl around the red dress. If the inner books overlap, distribute by arc length and check their width against hand spacing.",
+    "bypass": "Six straight chorus lines",
+    "source": "chorus.hpp house, score and act"
+  },
+  "classic": {
+    "tradition": "Golden Age Hollywood musical",
+    "category": "Cinematography",
+    "aliases": [
+      "backstage musical",
+      "overhead choreography",
+      "geometric dance number",
+      "studio musical"
+    ],
+    "direction": "Let us recognise one prop in profile. Rise to an overhead view where the chorus has turned hundreds of copies into one moving pattern."
+  },
+  "description": "Seen from above, a choir’s open white music books form rings around a soloist in red.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Set up Film from theatre.hpp with millimetre coordinates and time divided by 143, keeping expose ahead of the contact and lens passes that read depth.",
+    "start": "chorus.hpp:129",
+    "keep": "Preserve the squared-radius spacing in house and feed the same fraction into delay so the response travels evenly around each spiral.",
+    "change": "Replace singer and prima or reshape path, updating the camera-space culling bounds near seat if the new figures are taller."
+  },
+  "visual": {
+    "hue": 19.66,
+    "colour": "Orange",
+    "brightness": 34.1,
+    "saturation": 15.8,
+    "palette": [
+      "#835a42",
+      "#312131",
+      "#60323d",
+      "#ede4d9",
+      "#9d8888"
+    ],
+    "motion": 22.106,
+    "place": [
+      0.5909,
+      0.6364
+    ],
+    "path": 391,
+    "near": [
+      "65d",
+      "57c",
+      "60a",
+      "58b",
+      "49d",
+      "50b",
+      "60c",
+      "65b",
+      "14c",
+      "26a"
+    ]
+  },
+  "variant": {
+    "sha256": "5d78bc0a0b5568b30585b9d37b0575165b716f1a78716e171977a62995486d07",
+    "label": "Six straight chorus lines"
+  },
+  "simple": false
+}

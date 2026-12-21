@@ -1,0 +1,44 @@
+{
+  "live_provider_calls": 0,
+  "local_meta_preflight_passed": {
+    "facebook": true,
+    "instagram": true
+  },
+  "normalized": {
+    "audio_bit_rate": 192055,
+    "audio_channels": 2,
+    "audio_codec": "aac",
+    "audio_profile": "LC",
+    "audio_sample_rate": 48000,
+    "duration": 7.943,
+    "field_order": "progressive",
+    "format": "mp4",
+    "fps": 30.0,
+    "height": 1920,
+    "pixel_format": "yuv420p",
+    "size": 655151,
+    "video_codec": "h264",
+    "width": 1080
+  },
+  "normalized_sha256": "9b697ec2bb6b233d6a6f3342421ffa23b60555fa813b2f65c92bf4e80cc417c2",
+  "scope": "Real v2.1 demo normalized locally using production publishing.optimize; no provider request",
+  "source": {
+    "audio_bit_rate": 70075,
+    "audio_channels": 1,
+    "audio_codec": "aac",
+    "audio_profile": "LC",
+    "audio_sample_rate": 44100,
+    "duration": 7.942993,
+    "field_order": "progressive",
+    "format": "mp4",
+    "fps": 30.0,
+    "height": 1920,
+    "pixel_format": "yuv420p",
+    "size": 1854656,
+    "video_codec": "h264",
+    "width": 1080
+  },
+  "source_preserved": true,
+  "source_sha256": "b885d855f3a62e1bad54ff4de6a8205490142d7bda40c24686a28f86d576fea2",
+  "validated_at": "2026-12-14T16:54:33.558295+00:00"
+}

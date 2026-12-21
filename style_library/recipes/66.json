@@ -1,0 +1,84 @@
+{
+  "id": "06d",
+  "number": 66,
+  "style": "Occultation plate",
+  "title": "One Telescope, Twice",
+  "action": "A second image of a passing observatory appears upside down and the two golden mirrors stretch into a ring.",
+  "mechanism": "Bend sightlines at a point lens before testing them against the mirror segments, aerials and hinged solar panels. Split the colours slightly at the edge of the photographic plate after the rays meet the scene.",
+  "risk": "The inverted image is tiny on arrival, so watch for its blue solar wing peeling away from the right edge of the disc.",
+  "poster": 35,
+  "control": "STUDY_CONTROL=1 lets straight rays pass the same opaque disc and keeps the plate optics.",
+  "transfer": "Watch a school of fish split and reunite through a bubble trapped in river ice.",
+  "sha256": "c31a732d038cef5fcf064207cf86661ff69b86f6f6684837dce07f85b623bcac",
+  "collection": "Science",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Eerie",
+    "scale": "Cosmic",
+    "camera": "Pan",
+    "movement": "Transformation",
+    "light": "Backlit",
+    "tags": [
+      "gravity",
+      "lensing",
+      "satellite",
+      "telescope",
+      "Einstein ring",
+      "solar panels",
+      "space"
+    ],
+    "signature": "A segmented mirror briefly encircles the dark centre of a gravitational lens.",
+    "form": "Build a triangulated telescope with thin spars and hinged panels so bent rays can hit separate parts.",
+    "surface": "Give each hexagon its own optical normal. Set a burnished inner facet beside a darker bronze outer one to trace both images through alignment.",
+    "optics": "Scale the ray coordinates by one minus 0.09 divided by squared radius before intersection, then separate colours near the plate edges.",
+    "timing": "Weight linear and cubic lateral terms by 0.37 and 0.164 to slow the crossing. Finish straightening the array hinges by 95% of the shot.",
+    "frame": 72,
+    "check": "Check for matching blue grids beside the gold ring. If one disappears, trace the inner branch through the same mesh.",
+    "bypass": "Straight rays around the opaque disc",
+    "source": "lens.hpp sample and lens.hpp Telescope::build"
+  },
+  "description": "Two golden telescope mirrors and long blue solar panels curve around a black circle against swirling clouds.",
+  "entry": {
+    "main": "movie.cpp:6",
+    "shared": "Keep common.hpp for Camera, Image and print, passing an integer frame to each run so its own exposure and time conversion remain intact.",
+    "start": "lens.hpp:95",
+    "keep": "Keep the deflected rays in sample and the facet normals consumed by reflected so both lensed images carry the same material detail.",
+    "change": "Replace the mesh in Telescope::build using local points, since tri applies world before the constructor partitions the finished mesh with split."
+  },
+  "visual": {
+    "hue": 190.8,
+    "colour": "Teal",
+    "brightness": 66.9,
+    "saturation": 15.5,
+    "palette": [
+      "#dcd8b8",
+      "#adc0b1",
+      "#72a1a7",
+      "#3a6279",
+      "#171d27"
+    ],
+    "motion": 3.909,
+    "place": [
+      0.9545,
+      0.1818
+    ],
+    "path": 243,
+    "near": [
+      "96a",
+      "58d",
+      "81b",
+      "81d",
+      "114a",
+      "65a",
+      "20d",
+      "103a",
+      "104a",
+      "12b"
+    ]
+  },
+  "variant": {
+    "sha256": "9ad45d16f70efedc52f7eaa1715332835ed96a091dd1792635c718bffb323ed5",
+    "label": "Straight rays around the opaque disc"
+  },
+  "simple": false
+}

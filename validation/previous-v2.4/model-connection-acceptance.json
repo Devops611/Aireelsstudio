@@ -1,0 +1,110 @@
+{
+  "release": "2.4.0",
+  "result": "passed",
+  "scope": "controlled local inference plus actual media",
+  "real_gpu_inference": false,
+  "live_provider_api": false,
+  "live_publication": false,
+  "inference_fixture": "deterministic JSON storyboard from loopback HTTP",
+  "renders": [
+    {
+      "transport": "direct",
+      "adapter": "openai",
+      "pacing_mode": "exact",
+      "target_seconds": 17,
+      "actual_seconds": 17.0,
+      "probe": {
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "video_frames": 510,
+        "video_packets": 510,
+        "video_duration": 17.0,
+        "container_duration": 17.0,
+        "audio_duration": 17.0,
+        "audio_channels": 2,
+        "audio_sample_rate": 48000,
+        "keyframe_count": 10,
+        "max_keyframe_gap_seconds": 2.0,
+        "bytes": 2475950,
+        "sha256": "18de6225b180f859fa9ae1794a7006333a9378585150ebc06105042e276c1b6c"
+      },
+      "complete_narration_preserved": true,
+      "model_source_preserved": true,
+      "files": {
+        "AI-Reels-Studio-v2.4-Direct-Demo-manifest.json": {
+          "bytes": 1114,
+          "sha256": "c64ebbd7b85928d045184aec8926d637f769fafb05eeeedd58dc671ca59f8e19"
+        },
+        "AI-Reels-Studio-v2.4-Direct-Demo.mp4": {
+          "bytes": 2475950,
+          "sha256": "18de6225b180f859fa9ae1794a7006333a9378585150ebc06105042e276c1b6c"
+        },
+        "AI-Reels-Studio-v2.4-Direct-Demo-project.json": {
+          "bytes": 1819,
+          "sha256": "06f65c3346c29a1caac684432aa6a6d4ac4d48935ae5bf158d31ecbeab86fb4d"
+        },
+        "AI-Reels-Studio-v2.4-Direct-Demo.srt": {
+          "bytes": 709,
+          "sha256": "953932c239990cb3d55b2d19d734a2474fd06f17dbe362efd8d9a2b7fc28b8bb"
+        }
+      }
+    },
+    {
+      "transport": "bridge",
+      "adapter": "ollama",
+      "pacing_mode": "natural",
+      "target_seconds": 17,
+      "actual_seconds": 7.766667,
+      "probe": {
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "video_frames": 233,
+        "video_packets": 233,
+        "video_duration": 7.766667,
+        "container_duration": 7.766667,
+        "audio_duration": 7.766667,
+        "audio_channels": 2,
+        "audio_sample_rate": 48000,
+        "keyframe_count": 5,
+        "max_keyframe_gap_seconds": 2.0,
+        "bytes": 1953888,
+        "sha256": "999fae04c20e1d1c4fdc24514e780f7360cc0aa1f3d47990159f56e753c350ca"
+      },
+      "complete_narration_preserved": true,
+      "model_source_preserved": true,
+      "files": {
+        "AI-Reels-Studio-v2.4-Bridge-Demo-project.json": {
+          "bytes": 1915,
+          "sha256": "19f69656523cdfd4d79fe368e17b5f19f5ace7a07b5d033500a95dab754d3853"
+        },
+        "AI-Reels-Studio-v2.4-Bridge-Demo.srt": {
+          "bytes": 709,
+          "sha256": "9dab41a65ec6c0f41580dce1583eb9a0c6265ae55173e71b92c952a53ee7c286"
+        },
+        "AI-Reels-Studio-v2.4-Bridge-Demo-manifest.json": {
+          "bytes": 1177,
+          "sha256": "27468a2cc4c88dcddbb0b3df1ea42429fadb50595efb8dbb4093e6f0034a8ae1"
+        },
+        "AI-Reels-Studio-v2.4-Bridge-Demo.mp4": {
+          "bytes": 1953888,
+          "sha256": "999fae04c20e1d1c4fdc24514e780f7360cc0aa1f3d47990159f56e753c350ca"
+        }
+      }
+    }
+  ],
+  "duration_seconds": 25.242,
+  "provider_requests": 2,
+  "billing": {
+    "used": 4,
+    "reserved": 0
+  },
+  "bridge_revocation_verified": true,
+  "max_video_seconds": 240,
+  "frozen_source_snapshot_sha256": "0abaa3667cce792df8af4857152f206b9d94023d75a3b240c93ebd53c28cf775"
+}

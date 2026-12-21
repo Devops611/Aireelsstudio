@@ -1,0 +1,119 @@
+{
+  "id": "67d",
+  "number": 134,
+  "style": "Swiss International Typographic Style",
+  "title": "The Left Margin",
+  "action": "A red express runs out of the counter of a huge black six and dips to a stop across the red platform rule.",
+  "mechanism": "Cut the counters through deep grotesque numerals and share one baseline and horizontal module with the station. Pull back until the train completes the left margin of the grid.",
+  "risk": "Check the six at roof height and watch the pantograph clear the upper curve before the brake dip.",
+  "poster": 128,
+  "control": "STUDY_CONTROL=1 reduces the numerals to small plates above conventional arch portals.",
+  "transfer": "An airport baggage hall where silhouettes of giant gate numbers frame the conveyor returns.",
+  "sha256": "b4e17de2d933dcd2b0919f42f2a057274532f4bffff1471ca74922dcef1b367a",
+  "collection": "Design",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Elegant",
+    "scale": "Monumental",
+    "camera": "Pull back",
+    "movement": "Reveal",
+    "light": "Daylight",
+    "tags": [
+      "Swiss Style",
+      "International Typographic Style",
+      "grotesque numerals",
+      "baseline grid",
+      "typography",
+      "negative space",
+      "express train",
+      "railway clock",
+      "snow",
+      "red and black",
+      "typography in motion",
+      "kinetic typography"
+    ],
+    "signature": "The train emerges through a counter and finishes a red rule in an asymmetric grid of black figures.",
+    "form": "Draw closed Bézier bowls with a 48 mm baseline overshoot on 6.3 m figures. Pair crossings at every vertex height before extruding the contours 1.31 m.",
+    "surface": "Use near-black faces with softer graphite returns. Reserve a single signal red for rolling stock, stop lines, buffer bars and the second hand.",
+    "optics": "Start 44 degrees off axis and pull to a frontal view. Let winter sun throw the deep bowls onto the white recess.",
+    "timing": "Ease the train over 10.352 m to a stop at frame 101. Pitch its shell 0.084 radians on the bogie five frames earlier.",
+    "frame": 128,
+    "check": "Trace the left edge of the six down to the red nose. Adjust stopping distance if perspective carries the train outside that margin.",
+    "bypass": "Arched tunnels with number plates",
+    "source": "counter.hpp Station::printType, Station::gate and Station::express"
+  },
+  "classic": {
+    "tradition": "Swiss International Typographic Style",
+    "category": "Design",
+    "aliases": [
+      "Swiss Style",
+      "International Typographic Style",
+      "Swiss typography",
+      "Swiss graphic design"
+    ],
+    "direction": "Lay out a hierarchy on a strict asymmetric grid. Use the open spaces inside and between letterforms to route the action."
+  },
+  "description": "A red train emerges from a giant black six beside an eight and a nine on a white platform.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Pass the frame number to each Atelier subclass and call its own print so the finish after develop is preserved.",
+    "start": "counter.hpp:88",
+    "keep": "Keep printType pairing contour crossings between adjacent heights and extruding side faces so enclosed holes stay open.",
+    "change": "Replace six and eight in gate and realign mouthpiece with the new openings, keeping the express bogie centred under the first one."
+  },
+  "visual": {
+    "hue": 375.97,
+    "colour": "Neutral",
+    "brightness": 66.5,
+    "saturation": 5.0,
+    "palette": [
+      "#d9e0e2",
+      "#101418",
+      "#f7fefe",
+      "#676b6d",
+      "#cd2d28"
+    ],
+    "motion": 6.628,
+    "place": [
+      0.7727,
+      0.0
+    ],
+    "path": 112,
+    "near": [
+      "131b",
+      "66b",
+      "154d",
+      "157d",
+      "132a",
+      "21d",
+      "135d",
+      "139a",
+      "72b",
+      "128a"
+    ]
+  },
+  "variant": {
+    "sha256": "ed44bdb95ef9b140f3fe88322a238feea1ee405d562e453bd7cd4a5fe6cf640d",
+    "label": "Arched tunnels with number plates"
+  },
+  "other": {
+    "title": "The gate change",
+    "note": "The arrow flips. Watch the last traveller in red take a moment to spot the new gate.",
+    "file": "examples/67d.mp4",
+    "sha256": "2a4c6ec7e28576132646deb4faf6de392c7586af173a5028185be4c73fe3cc7f",
+    "frames": 144,
+    "terms": [
+      "airport",
+      "flight gate",
+      "wayfinding",
+      "gate change",
+      "passengers",
+      "departure board"
+    ],
+    "tile": "examples/67d-55.webp",
+    "poster": 55,
+    "code": "examples/67d.zip",
+    "sourceSha256": "7b03af151aaed2f23076f9a77e84de9923e68c7aa6c539ea013e8d93635be5cb"
+  },
+  "simple": true
+}

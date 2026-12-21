@@ -1,0 +1,87 @@
+{
+  "id": "102d",
+  "number": 273,
+  "style": "Laminated failure",
+  "title": "Breaking Strain",
+  "action": "A taut sling peels a springboard apart, slips off its lip and lets the two plies clap together in a burst of chips.",
+  "mechanism": "Integrate two clamped beams with a retreating line of bonds. Draw interlocking wedges along the grain and part their bridging fibres at individual openings.",
+  "risk": "Watch for a fringe of identical brush hairs. Check the length of each splinter against the dark gap it leaves behind.",
+  "poster": 72,
+  "control": "STUDY_CONTROL=1 keeps both bending strips and the release while removing the bright tear, bridging fibres and loose chips.",
+  "transfer": "Follow the seams of a failing wooden aircraft propeller during a load test.",
+  "sha256": "388b55d26f97ecde76ccf64e7724f1cf2013211a1c1e970531d29100ef6d537f",
+  "collection": "Science",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Tense",
+    "scale": "Macro",
+    "camera": "Pull back",
+    "movement": "Rupture",
+    "light": "Chiaroscuro",
+    "tags": [
+      "delamination",
+      "wood",
+      "fibres",
+      "splinters",
+      "rupture",
+      "springboard",
+      "rope",
+      "mechanics",
+      "fracture",
+      "beam"
+    ],
+    "signature": "Dark varnish parts to expose a pale advancing wedge of grain, hanging strands and torn veneer.",
+    "form": "Couple two 55-node cantilevers with separable springs. Retain compression contact after peeling so the two leaves can collide again.",
+    "surface": "Cut 14 paired wedges with matching ragged edges. Vary their widths from 0.087 to 0.254 units and taper each to 8.4% of its base.",
+    "optics": "Follow the chalky grain against a defocused dark wall. Keep the grain fixed to the rest coordinates as the board flexes.",
+    "timing": "Integrate four times per frame. Accelerate the fracture towards the clamp, unload at frames 87–89 and let the leaves collide around frame 95.",
+    "frame": 72,
+    "check": "Look for three scales of debris in silhouette. Leave dark gaps between wide splinters and group the surviving bridges into two narrow bunches.",
+    "bypass": "Smooth unlined split",
+    "source": "bending.hpp Bend::advance and split.hpp ply::fracture"
+  },
+  "description": "A rope pulls the lower layer of a wooden springboard down, exposing pale splinters between the layers.",
+  "entry": {
+    "main": "film.cpp:30",
+    "shared": "Use Rig to place parts on Stage and call pane before adding a transparent front, since it resolves the background and sets later for the final raster pass.",
+    "start": "split.hpp:289",
+    "keep": "Keep Wood::pt for both timber and fracture so the veneer and torn edges follow the same bending solution.",
+    "change": "Retiming cable in split also requires moving the pull cutoff in Bend::advance so the load ends when the sling slips."
+  },
+  "visual": {
+    "hue": 21.45,
+    "colour": "Orange",
+    "brightness": 22.5,
+    "saturation": 15.7,
+    "palette": [
+      "#212f37",
+      "#59331e",
+      "#9f4b22",
+      "#c6aa7e",
+      "#5d5649"
+    ],
+    "motion": 3.099,
+    "place": [
+      0.4091,
+      0.8182
+    ],
+    "path": 363,
+    "near": [
+      "02a",
+      "62c",
+      "78d",
+      "91d",
+      "11b",
+      "17d",
+      "105d",
+      "62a",
+      "103d",
+      "109c"
+    ]
+  },
+  "variant": {
+    "sha256": "946cff9863fdcfda000b0aee69998d958b3d931de300e7bc205f8675b185fdb8",
+    "label": "Smooth unlined split"
+  },
+  "simple": false
+}

@@ -1,0 +1,87 @@
+{
+  "id": "49b",
+  "number": 454,
+  "style": "Two-way louvre carving",
+  "title": "Open Wide, Your Majesty",
+  "action": "A laughing wooden king gapes in fright as a tiny dentist rounds the fence with his forceps.",
+  "mechanism": "Solve two carved reliefs together on opposing sides of every wooden wedge. A sideways camera move hides one set of cuts and brings the other into view.",
+  "risk": "The eyes deliberately break up near the middle. Check that both expressions resolve at the ends of the move.",
+  "poster": 135,
+  "control": "STUDY_CONTROL=1 returns each side of the wedge to its base plane while keeping its painted features.",
+  "transfer": "Set a lush garden and a winter orchard on opposite facets of the same shop shutters.",
+  "sha256": "f547a1ff4d850946852522643a2f0f78224390527dbf46e1b6e41a9a6ba8a3bc",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Mischievous",
+    "scale": "Street",
+    "camera": "Orbit",
+    "movement": "Transformation",
+    "light": "Daylight",
+    "tags": [
+      "lenticular",
+      "louvre",
+      "two-way picture",
+      "corrugated portrait",
+      "wood carving",
+      "dentist",
+      "king",
+      "giant",
+      "fairground",
+      "forceps"
+    ],
+    "signature": "The smile breaks into carved vertical slices before a second expression locks into place.",
+    "form": "Cut 21 wedges at 0.419 spacing. Solve the sum and difference of opposed relief heights for depth and lateral displacement on each panel.",
+    "surface": "Sample pigment in the carved position. Run narrow grain along the stock and expose bare wood in small chips across the paint.",
+    "optics": "Orbit from −0.841 to +0.840 radians with a long lens. Rake the cuts from above so each bevel carries its own shadow.",
+    "timing": "Begin the traverse on frame 18. Reveal a smaller moving figure in the gap when both expressions become visible together.",
+    "frame": 135,
+    "check": "Look for catches of light over the nose and dark cuts above the teeth. Flattening the relief should remove those shadows while preserving the fear.",
+    "bypass": "Painted wedges without carving",
+    "source": "fair.hpp fair::palings and fair::carve"
+  },
+  "description": "A tiny dentist holds a round mirror by the open mouth of a crowned face painted on wooden boards.",
+  "entry": {
+    "main": "studio.cpp:21",
+    "shared": "Keep ray.hpp, booth.hpp and cabinet.hpp together because Stage::mirror and light.hpp reference both scenes and fair.hpp borrows cabinet::silver.",
+    "start": "fair.hpp:208",
+    "keep": "Retain the two height projections in palings and sample carve again on the displaced surface to align the pigment with the relief.",
+    "change": "Redraw both sides of fair::carve and retime the traverse in display, preserving the end angles unless you also recalibrate the two projections."
+  },
+  "visual": {
+    "hue": 23.85,
+    "colour": "Orange",
+    "brightness": 35.0,
+    "saturation": 29.0,
+    "palette": [
+      "#1d4447",
+      "#b57137",
+      "#5c322a",
+      "#938763",
+      "#ae4038"
+    ],
+    "motion": 3.815,
+    "place": [
+      0.1818,
+      0.9545
+    ],
+    "path": 412,
+    "near": [
+      "40c",
+      "16c",
+      "20b",
+      "38d",
+      "38a",
+      "29c",
+      "44c",
+      "38c",
+      "47b",
+      "153a"
+    ]
+  },
+  "variant": {
+    "sha256": "e732dee31dca27c402c2d2b4a2edc67fd836099f788c8a93bb15e0096df771fa",
+    "label": "Painted wedges without carving"
+  },
+  "simple": false
+}

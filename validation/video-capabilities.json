@@ -1,0 +1,32 @@
+{
+  "max_duration_seconds": 240,
+  "min_duration_seconds": 1,
+  "max_script_characters": 12000,
+  "max_scenes": 40,
+  "max_scene_characters": 300,
+  "fps": 30,
+  "default_duration_seconds": 30,
+  "pacing_modes": [
+    "exact",
+    "natural"
+  ],
+  "default_pacing_mode": "natural",
+  "style_library": {
+    "recipe_count": 630,
+    "selection_modes": [
+      "reference",
+      "palette"
+    ],
+    "native_recipe_geometry": false
+  },
+  "studio": {
+    "drafts": true,
+    "media_upload": true,
+    "generative_video": false,
+    "aspect_ratios": [
+      "9:16"
+    ],
+    "independent_audio_clips": false,
+    "source_audio": "muted"
+  }
+}

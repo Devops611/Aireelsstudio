@@ -1,0 +1,108 @@
+{
+  "id": "72a",
+  "number": 253,
+  "style": "Zebra reflection studio",
+  "title": "A Break in the Ladder",
+  "action": "A black coupé brakes under a vault of lights, pitching its nose down as a wing rises from its tail.",
+  "mechanism": "Carry a continuous spline across the wheel cuts and intersect reflection vectors with a cylindrical light vault. Widen the stripe filter with curvature, path length and shutter travel.",
+  "risk": "Overly sharp arches break into dots at the shoulder and across the far edge of the roof.",
+  "poster": 93,
+  "control": "STUDY_CONTROL=1 merges the reflected arches into an even field at their mean brightness.",
+  "transfer": "Roll a saxophone bell through an arched station to check the seam between its bow and flare.",
+  "sha256": "76fa5fd8bc02f85d67bd2a132b02390d42e663d9a948300ad0943aba7338ce70",
+  "collection": "Design",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Kinetic",
+    "scale": "Street",
+    "camera": "Track",
+    "movement": "Unfold",
+    "light": "Reflected",
+    "tags": [
+      "automotive",
+      "zebra stripes",
+      "specular reflection",
+      "car design",
+      "air brake",
+      "sports car",
+      "tunnel",
+      "black paint",
+      "strip lights"
+    ],
+    "signature": "The car moves through a fixed ladder of light. White bands travel over the bodywork until the air brake lifts a whole rung away.",
+    "form": "Loft 13 transverse control points at each station. Carry the outer shoulder across the wheel cut and vary only the lower edge there.",
+    "surface": "Interpolate normals on one shell through the glazing and paint. Vary the reflection strength at the window seal in section coordinates.",
+    "optics": "Intersect each reflected ray with a vault of radius 4.3. Filter the bands using neighbouring normals to stabilise steep curves.",
+    "timing": "Drop road speed from 15.3 to 0.85 over frames 64–94. Pitch the body 0.072 radians and integrate wheel rotation at 17 shutter times.",
+    "frame": 41,
+    "check": "Watch the stripes sweep over the glazing and wing. Give the spokes 0.79 frames of exposure to keep them turning against the road.",
+    "bypass": "Uniform reflected vault",
+    "source": "a.hpp FilmA::body, FilmA::vault and FilmA::composite"
+  },
+  "description": "A glossy black sports car with a raised rear wing passes beneath arches of bright white lights.",
+  "entry": {
+    "main": "film.cpp:7",
+    "shared": "Include studio.hpp before the take, pass integer frames to Stage::run and keep composite after resolve so it can read the final scene depths.",
+    "start": "a.hpp:188",
+    "keep": "Keep the continuous body section and the filtered vault lookup in material so reflected bands bend smoothly through the paint and glazing.",
+    "change": "Change coachwork and retime braking in setup, matching spd to the derivative of distanceAt so lamp streaks and wheel motion agree."
+  },
+  "visual": {
+    "hue": 216.97,
+    "colour": "Blue",
+    "brightness": 32.1,
+    "saturation": 13.9,
+    "palette": [
+      "#384051",
+      "#231b21",
+      "#65738d",
+      "#bd4c50",
+      "#d9e1ec"
+    ],
+    "motion": 17.911,
+    "place": [
+      1.0,
+      0.7273
+    ],
+    "path": 499,
+    "near": [
+      "103a",
+      "72c",
+      "01c",
+      "97b",
+      "127a",
+      "125b",
+      "49a",
+      "90b",
+      "73d",
+      "77d"
+    ]
+  },
+  "variant": {
+    "sha256": "5f3ec47673faf4fb925aef6d8e5565b5e83af6fbb7e024714dfb06e4fc7a9f75",
+    "label": "Uniform reflected vault"
+  },
+  "other": {
+    "title": "A track bicycle",
+    "note": "Follow the white stripes bending around the polished hub as the camera pulls back to reveal the frame.",
+    "file": "examples/72a.mp4",
+    "sha256": "de5058a69aac95d75fca607ba8e828343665acdee65f6460efd1dcfbcc158d96",
+    "frames": 144,
+    "terms": [
+      "track bicycle",
+      "track bike",
+      "bicycle",
+      "racing bicycle",
+      "titanium bike",
+      "bike",
+      "wheel hub",
+      "machined hub",
+      "spokes"
+    ],
+    "tile": "examples/72a-88.webp",
+    "poster": 88,
+    "code": "examples/72a.zip",
+    "sourceSha256": "09498b85deea85b8437a7e19a45a0c3d386a4cf10da840a0202ecf29bcdcd9e8"
+  },
+  "simple": false
+}

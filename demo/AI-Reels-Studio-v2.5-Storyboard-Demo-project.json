@@ -1,0 +1,232 @@
+{
+  "id": "09a140b7727e41ef8f1cb23da0b37c0f",
+  "title": "v2.5 Storyboard-Demo",
+  "style": "cinematic",
+  "scenes": [
+    "Start with one clear idea and give your story a purpose.",
+    "Choose the model that fits your task and connect it to your studio.",
+    "Listen to the narration while the waveform follows the actual voice.",
+    "Review your video, then choose when to publish it."
+  ],
+  "storyboard": [
+    {
+      "duration": 0.0,
+      "transition": "fade",
+      "visual": "orbit",
+      "visual_kind": "idea",
+      "headline": "One idea. A clear story."
+    },
+    {
+      "duration": 0.0,
+      "transition": "fade",
+      "visual": "orbit",
+      "visual_kind": "model",
+      "headline": "Choose your model"
+    },
+    {
+      "duration": 0.0,
+      "transition": "fade",
+      "visual": "orbit",
+      "visual_kind": "voice",
+      "headline": "Let the voice lead"
+    },
+    {
+      "duration": 0.0,
+      "transition": "fade",
+      "visual": "orbit",
+      "visual_kind": "publishing",
+      "headline": "Review before publishing"
+    }
+  ],
+  "target_seconds": 30,
+  "pacing_mode": "natural",
+  "language": "en",
+  "transition": "fade",
+  "voice_provider": "offline",
+  "voice_gender": "female",
+  "alignment": "native",
+  "caption_mode": "karaoke",
+  "speed": 0,
+  "music": true,
+  "sfx": true,
+  "voice_volume": 1.0,
+  "music_volume": 1.0,
+  "reference_style": null,
+  "publishing": {},
+  "actual_durations": [
+    3.9,
+    4.633333333333334,
+    4.666666666666667,
+    3.5
+  ],
+  "duration": 16.7,
+  "actual_frames": 501,
+  "fps": 30,
+  "narration_seconds": 14.4145,
+  "timing_mode": "natural",
+  "container_duration": 16.7,
+  "added_hold_seconds": 2.2855,
+  "unused_target_seconds": 13.3,
+  "scene_timing": [
+    {
+      "scene": 1,
+      "frames": 117,
+      "duration": 3.9,
+      "narration_seconds": 3.331625,
+      "added_hold_seconds": 0.568375
+    },
+    {
+      "scene": 2,
+      "frames": 139,
+      "duration": 4.633333333333334,
+      "narration_seconds": 4.05325,
+      "added_hold_seconds": 0.5800833333333333
+    },
+    {
+      "scene": 3,
+      "frames": 140,
+      "duration": 4.666666666666667,
+      "narration_seconds": 4.094125,
+      "added_hold_seconds": 0.5725416666666666
+    },
+    {
+      "scene": 4,
+      "frames": 105,
+      "duration": 3.5,
+      "narration_seconds": 2.9355,
+      "added_hold_seconds": 0.5645
+    }
+  ],
+  "visual_sync": {
+    "schema": "ai-reels-studio.visual-sync.v1",
+    "fps": 30,
+    "scene_count": 4,
+    "hold_ratio": 0.136856,
+    "warnings": [
+      "Caption timing is estimated from text length, not measured word boundaries. Review the phrase timing.",
+      "Karaoke was changed to plain phrase captions because exact word timing is unavailable.",
+      "Some phrase times are estimated from narration duration. This render does not claim exact word alignment for those scenes."
+    ],
+    "scenes": [
+      {
+        "scene": 1,
+        "start_frame": 0,
+        "end_frame": 117,
+        "narration_start_frame": 0,
+        "narration_end_frame": 100,
+        "kind": "idea",
+        "headline": "One idea. A clear story.",
+        "source": "storyboard",
+        "needs_review": false,
+        "caption_mode": "plain",
+        "timing_source": "estimated_duration",
+        "timing_precision": "estimated",
+        "caption_segments": [
+          {
+            "start": 0.0,
+            "end": 1.738239,
+            "text": "Start with one clear idea and"
+          },
+          {
+            "start": 1.738239,
+            "end": 3.331625,
+            "text": "give your story a purpose."
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "start_frame": 117,
+        "end_frame": 256,
+        "narration_start_frame": 117,
+        "narration_end_frame": 239,
+        "kind": "model",
+        "headline": "Choose your model",
+        "source": "storyboard",
+        "needs_review": false,
+        "caption_mode": "plain",
+        "timing_source": "estimated_duration",
+        "timing_precision": "estimated",
+        "caption_segments": [
+          {
+            "start": 3.9,
+            "end": 5.816082,
+            "text": "Choose the model that fits your"
+          },
+          {
+            "start": 5.816082,
+            "end": 6.995209,
+            "text": "task and connect it"
+          },
+          {
+            "start": 6.995209,
+            "end": 7.95325,
+            "text": "to your studio."
+          }
+        ]
+      },
+      {
+        "scene": 3,
+        "start_frame": 256,
+        "end_frame": 396,
+        "narration_start_frame": 256,
+        "narration_end_frame": 379,
+        "kind": "voice",
+        "headline": "Let the voice lead",
+        "source": "storyboard",
+        "needs_review": false,
+        "caption_mode": "plain",
+        "timing_source": "estimated_duration",
+        "timing_precision": "estimated",
+        "caption_segments": [
+          {
+            "start": 8.533333,
+            "end": 10.509807,
+            "text": "Listen to the narration while the"
+          },
+          {
+            "start": 10.509807,
+            "end": 12.627458,
+            "text": "waveform follows the actual voice."
+          }
+        ]
+      },
+      {
+        "scene": 4,
+        "start_frame": 396,
+        "end_frame": 501,
+        "narration_start_frame": 396,
+        "narration_end_frame": 485,
+        "kind": "publishing",
+        "headline": "Review before publishing",
+        "source": "storyboard",
+        "needs_review": false,
+        "caption_mode": "plain",
+        "timing_source": "estimated_duration",
+        "timing_precision": "estimated",
+        "caption_segments": [
+          {
+            "start": 13.2,
+            "end": 15.296786,
+            "text": "Review your video, then choose when"
+          },
+          {
+            "start": 15.296786,
+            "end": 16.1355,
+            "text": "to publish it."
+          }
+        ]
+      }
+    ]
+  },
+  "output_resolution": "1080x1920",
+  "artifact_bytes": {
+    "video.mp4": 1359526,
+    "captions.srt": 541,
+    "scene-manifest.json": 5639
+  },
+  "status": "ready",
+  "progress": 100,
+  "credit_cost": 4,
+  "error": ""
+}

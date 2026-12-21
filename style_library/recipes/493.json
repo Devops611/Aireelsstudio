@@ -1,0 +1,89 @@
+{
+  "id": "125c",
+  "number": 493,
+  "style": "Imprints in living grass",
+  "title": "Wild Rose, Running",
+  "action": "Two hollow ears bound through a meadow until a rose hedge opens around a leaping hare and springs shut behind its heels.",
+  "mechanism": "Sweep the depth of a running rig through standing grass and hanging briars. Fold each leaf along its escape direction, then rebound through four delayed samples.",
+  "risk": "Check for stems stretched across the feet or pinched together between the ears near the apex.",
+  "poster": 82,
+  "control": "STUDY_CONTROL=1 leaves the grass and hedge moving under wind alone.",
+  "transfer": "A shoal of unseen fish parts a dense forest of swaying kelp.",
+  "sha256": "89900c9b7b06e3229a2b19a9e7e310c4a7c7d905c240dd0765f72716431ca2eb",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Dreamlike",
+    "scale": "Landscape",
+    "camera": "Follow",
+    "movement": "Flight",
+    "light": "Sunset",
+    "tags": [
+      "hare",
+      "rabbit",
+      "grass",
+      "rose",
+      "hedge",
+      "petals",
+      "sunset",
+      "invisibility",
+      "negative space",
+      "foliage",
+      "springback",
+      "silhouette"
+    ],
+    "signature": "A scrap of sunset takes the shape of a running animal wherever the stems bend aside.",
+    "form": "Sweep an articulated volume through 504 upright and hanging briars. Record front and back depths and find the nearest escape direction on a 362 by 362 grid.",
+    "surface": "Bend the stems first, then fold projecting leaf tips back to the contact surface. Let loose petals tumble forwards through the gap.",
+    "optics": "Track alongside the leap. Widen the view from 4.107 to 5.831 units, keeping the low sun behind the moving opening and the brambles in focus.",
+    "timing": "Lift the body 1.376 units at frame 78. After contact, combine deflections from 3, 7, 12 and 19 frames earlier, reversing the third for rebound.",
+    "frame": 82,
+    "check": "Check that all four feet open to sunlight. If twigs form bars across them, fold long triangles around their midpoints as well as their tips.",
+    "bypass": "Wind alone in the hedge",
+    "source": "c.hpp FilmC::field, bend and sweep"
+  },
+  "description": "Red petals scatter across a glowing opening shaped like a leaping hare in a flowering hedge.",
+  "entry": {
+    "main": "studio.cpp:12",
+    "shared": "Keep the hidden mesh out of the geometry that direct leaves for Stage::run to draw, since resolve calls mist with the visible depths already in place.",
+    "start": "c.hpp:393",
+    "keep": "Feed the current and four earlier poses from field to bend and run sweep after bank and fieldGrass to fold stray triangles out of the opening.",
+    "change": "Reshape hare and steer chest with it so the whole silhouette fits inside the 5.6-unit square sampled by field."
+  },
+  "visual": {
+    "hue": 40.53,
+    "colour": "Gold",
+    "brightness": 34.3,
+    "saturation": 18.1,
+    "palette": [
+      "#234232",
+      "#eee49c",
+      "#6e3c2b",
+      "#c98857",
+      "#fdfcf4"
+    ],
+    "motion": 14.0,
+    "place": [
+      0.5909,
+      0.5455
+    ],
+    "path": 208,
+    "near": [
+      "93c",
+      "82c",
+      "05a",
+      "91b",
+      "95c",
+      "87c",
+      "94d",
+      "92c",
+      "84c",
+      "40d"
+    ]
+  },
+  "variant": {
+    "sha256": "998cb51fafd5484d9b2076509058e9bc6bfeaf393cc98a67eb93c0e1e99d47a3",
+    "label": "Wind alone in the hedge"
+  },
+  "simple": true
+}

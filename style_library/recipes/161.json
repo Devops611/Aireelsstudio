@@ -1,0 +1,87 @@
+{
+  "id": "98d",
+  "number": 161,
+  "style": "Ultrasonic pulse echoes",
+  "title": "The Missing Return",
+  "action": "A pressure shoe bends a test rail and a spreading silver crack wipes a dark gap into the blue echo from below.",
+  "mechanism": "Steer neighbouring fans through the flexing web, weighting echoes by incidence. Accumulate their projected returns into a volume and reject the paths behind a rough slit.",
+  "risk": "If the thin rim shines as brightly as the echo, the gap under the slit is easy to miss.",
+  "poster": 93,
+  "control": "STUDY_CONTROL=1 admits bottom and scatter returns through the crack while preserving the slit and load.",
+  "transfer": "Reveal an air pocket inside a cracked ceramic bowl while the wheel turns.",
+  "sha256": "ac20212bdd30aa62439c5d327570da5d582b23a3940d6be180d6e27fd5e7a704",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Tense",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Rupture",
+    "light": "False colour",
+    "tags": [
+      "ultrasound",
+      "pulse echo",
+      "acoustic shadow",
+      "inspection",
+      "crack",
+      "fracture",
+      "steel rail",
+      "hydraulic press",
+      "sonogram",
+      "volume rendering"
+    ],
+    "signature": "A branching silver echo eats a black gap into the bright return from the bottom of a loaded beam.",
+    "form": "Use one quadratic bend for contact surfaces and echo positions. Keep the bearings at the two zeros of the bend.",
+    "surface": "Project 872 neighbouring fans with 81 depthwise paths each. Weight rough interfaces by incidence and suppress returns that cross the slit.",
+    "optics": "Accumulate echo energy through four neighbouring pixels, stop at opaque machinery and mix a small blur into the resolved volume.",
+    "timing": "Let the shoe settle over 15 frames. Grow the half span in three bursts, reaching 2.27 units before releasing the load.",
+    "frame": 93,
+    "check": "The bottom echo should vanish under the branch and stay bright on both sides. The control should restore a continuous lower band.",
+    "bypass": "Echoes pass through the flaw",
+    "source": "pulse.hpp Specimen::bend and Volume::image"
+  },
+  "description": "A metal press bends a blue rail above two rollers, exposing a jagged white crack.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use the Press mesh tools from bench.hpp and pass the frame first to take, preserving the separate Detector pass in baggage.hpp that sums all face crossings.",
+    "start": "pulse.hpp:163",
+    "keep": "Keep Specimen::spot mapping both machine geometry and Volume::image returns so the bottom echo bends with the visible beam.",
+    "change": "Edit the load and span ramps in Specimen, adjusting the bearing positions in machine if the zeros of bend move."
+  },
+  "visual": {
+    "hue": 204.32,
+    "colour": "Blue",
+    "brightness": 21.6,
+    "saturation": 14.0,
+    "palette": [
+      "#0b141d",
+      "#3f5e76",
+      "#663d2b",
+      "#b3b1a3",
+      "#6fb7d2"
+    ],
+    "motion": 3.349,
+    "place": [
+      0.7727,
+      0.9091
+    ],
+    "path": 458,
+    "near": [
+      "17b",
+      "110d",
+      "141b",
+      "110b",
+      "07d",
+      "128d",
+      "98a",
+      "98b",
+      "97c",
+      "110c"
+    ]
+  },
+  "variant": {
+    "sha256": "3cd7f06b6e8f57fde4bd7f29f58b9e3cf80e0f5ffcda565319c83abf588f9da2",
+    "label": "Echoes pass through the flaw"
+  },
+  "simple": false
+}

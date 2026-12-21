@@ -1,0 +1,87 @@
+{
+  "id": "109c",
+  "number": 462,
+  "style": "Viscous rope coiling",
+  "title": "The Last Loop",
+  "action": "A shrinking run of orange hairpins heaps into a tower as the conveyor slows, then the last loop tumbles over a passing cleat.",
+  "mechanism": "Freeze deposited material in belt coordinates and use a spatial hash to set the height of each new turn against earlier layers. Solve the remaining hanging curve and the deposited length against one fixed feed rate.",
+  "risk": "The hanging strand can clip the crest just as it spills over the divider.",
+  "poster": 116,
+  "control": "STUDY_CONTROL=1 removes strand contact while retaining the bed, the divider and the same material feed.",
+  "transfer": "Pile fresh lengths of glass rod into a slowly turning saucer.",
+  "sha256": "499ce75532d5f397478edd843f8d8639fcc9c31e84963273d9ed519f8e2f6a18",
+  "collection": "Science",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Playful",
+    "scale": "Macro",
+    "camera": "Tilt",
+    "movement": "Flow",
+    "light": "Studio",
+    "tags": [
+      "silicone",
+      "viscous rope",
+      "coiling",
+      "buckling",
+      "self contact",
+      "conveyor",
+      "extrusion",
+      "orange",
+      "spatial hash",
+      "liquid"
+    ],
+    "signature": "A fixed feed makes the ribbon of hairpins pile vertically when the belt slows and spill over its divider as it speeds up.",
+    "form": "Sweep a rod of radius 0.136. Hash earlier turns in cells one diameter wide and smooth the height subject to support beneath each bend.",
+    "surface": "Transport the section frame along the curve. Pin fine lengthwise grooves to material distance and flatten the cross section slightly at the belt.",
+    "optics": "Reflect a narrow strip along the hanging strand and a softer box across the coils. Lower the view as the pile gains height.",
+    "timing": "Feed 0.27765 units per frame. Drop the belt speed from 0.088 to 0.005 between frames 31 and 62 and accelerate again at 105.",
+    "frame": 116,
+    "check": "The top loop should lean over the divider with the earlier turns still touching. Disable self contact to see the pile collapse into intersecting loops.",
+    "bypass": "Strands pass through each other",
+    "source": "c.hpp Rod::solve, Rod::pendant and Extruder::strand"
+  },
+  "description": "A glossy orange strand coils beneath a nozzle and trails in loose waves along a green conveyor belt.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include liquid.hpp after optics.hpp when extracting b or d because both use Plate and normally receive its definition through a.hpp.",
+    "start": "c.hpp:208",
+    "keep": "Keep solve measuring the laid length plus pendant through paid so feed remains independent of belt speed.",
+    "change": "Retime the belt in advance or replace hardware, matching the outlet to the fixed tap in pendant and the divider to wall."
+  },
+  "visual": {
+    "hue": 24.64,
+    "colour": "Orange",
+    "brightness": 33.9,
+    "saturation": 26.9,
+    "palette": [
+      "#275153",
+      "#f7892c",
+      "#dc5716",
+      "#769891",
+      "#c29152"
+    ],
+    "motion": 5.159,
+    "place": [
+      0.2727,
+      0.8636
+    ],
+    "path": 365,
+    "near": [
+      "41a",
+      "99d",
+      "17d",
+      "56c",
+      "62c",
+      "105d",
+      "78a",
+      "62d",
+      "56b",
+      "78d"
+    ]
+  },
+  "variant": {
+    "sha256": "063c15017febf850819ea0b549339d08dbb7531727f3e980b60f292d08fc7390",
+    "label": "Strands pass through each other"
+  },
+  "simple": true
+}

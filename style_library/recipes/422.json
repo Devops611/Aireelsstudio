@@ -1,0 +1,86 @@
+{
+  "id": "93a",
+  "number": 422,
+  "style": "Sidewinder calligraphy",
+  "title": "The Root at Sundown",
+  "action": "A horned viper stops to taste a root as the dune fills in the strokes behind it.",
+  "mechanism": "Integrate an unbending belly span into a travelling wave and cut its stationary track into a height field. Relax the raised rims first under a low cross light.",
+  "risk": "Watch the diagonal furrows as the tongue reaches the wood. Sliding skin or tracks that fade uniformly break the illusion.",
+  "poster": 84,
+  "control": "STUDY_CONTROL=1 keeps every fresh furrow open.",
+  "transfer": "A tractor lifts its plough as wind closes furrows in dry peat.",
+  "sha256": "0db5ed6afe777605ae56c734c3c3a735d1277cb64625eb929aeed1b6b1336673",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Tense",
+    "scale": "Intimate",
+    "camera": "Track",
+    "movement": "Flow",
+    "light": "Sunset",
+    "tags": [
+      "sidewinding",
+      "viper",
+      "snake",
+      "sand",
+      "grazing light",
+      "imprints",
+      "height field",
+      "scales",
+      "dune"
+    ],
+    "signature": "Cool grooves stay behind the slowest parts of a body that seems to move all at once.",
+    "form": "Integrate a constant speed tangent over a 4.55 unit wave. Translate by its planted tangent so the loaded skin holds still.",
+    "surface": "Cut a hollow 0.075 units deep into the contact grid. Disturb each lip with local grain and let the downwind one slump faster.",
+    "optics": "Cross light the pits with a low sun at direction (−0.93, 0.36, −0.47). Sample height on both sides for the normals.",
+    "timing": "Ease the drive to zero by frame 103. Continue the wind clock after the performer stops so the evidence changes independently.",
+    "frame": 119,
+    "check": "Two narrow slashes should survive in the control and nearly close in the print. Keep fresh contact weighted until the belly lifts.",
+    "bypass": "Permanent furrows",
+    "source": "a.hpp Wave::q and Bed::imprint"
+  },
+  "description": "A brown and cream banded viper curves across rippled sand with its head near a forked root.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include lens.hpp and call the chosen shoot with both normalised time and the frame index, then send its returned Frame to output.",
+    "start": "a.hpp:163",
+    "keep": "Keep Wave::at driving both Asp and Bed::imprint so the translation cancels the travelling wave where a segment bears weight.",
+    "change": "Reshape bend and lift or retime the stop in A::shoot, holding the travel parameter fixed while time continues to drive erosion."
+  },
+  "visual": {
+    "hue": 29.26,
+    "colour": "Orange",
+    "brightness": 55.4,
+    "saturation": 38.1,
+    "palette": [
+      "#c48c5a",
+      "#d7a164",
+      "#7b5860",
+      "#502f2b",
+      "#8b5f49"
+    ],
+    "motion": 5.267,
+    "place": [
+      0.3636,
+      0.2273
+    ],
+    "path": 263,
+    "near": [
+      "85b",
+      "84d",
+      "84a",
+      "92c",
+      "40d",
+      "89d",
+      "13b",
+      "130d",
+      "130b",
+      "95b"
+    ]
+  },
+  "variant": {
+    "sha256": "d7b29c5964c27b77db261544a561bf8319044b43ad50ae09ceccbcee17b8d2ef",
+    "label": "Permanent furrows"
+  },
+  "simple": false
+}

@@ -1,0 +1,87 @@
+{
+  "id": "106d",
+  "number": 385,
+  "style": "Stroboscopic whirl",
+  "title": "One White Ring",
+  "action": "A striped shaft bows against a chalk collar as it spins through resonance, carrying away a white belt when the jaws part.",
+  "mechanism": "Drive the first bending mode with rotating eccentricity. Follow a phase crossing with a narrow shutter, accumulating chalk from contact pressure on the moving shaft.",
+  "risk": "A frontal view hides the strike. Check the upper arc through the opening and confirm the powder remains on the shaft as it straightens.",
+  "poster": 73,
+  "control": "STUDY_CONTROL=1 exposes the shaft continuously across one frame. Both versions use the same rotating force and chalk contact.",
+  "transfer": "Freeze the flexible tips of a helicopter rotor to show how the advancing and retreating blades bend.",
+  "sha256": "e38d4ed1df78460fcca5d075d9a098cdba26016b1642e929325db451d4cb5682",
+  "collection": "Science",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Kinetic",
+    "scale": "Room",
+    "camera": "Orbit",
+    "movement": "Turn",
+    "light": "Daylight",
+    "tags": [
+      "strobe",
+      "whirl",
+      "critical speed",
+      "bending",
+      "resonance",
+      "shaft",
+      "chalk",
+      "striped",
+      "bearing",
+      "slow motion"
+    ],
+    "signature": "A gauge needle climbs as crisp stripes appear to turn slowly on a shaft that bows through resonance.",
+    "form": "Represent both transverse deflections with a half cosine between fixed bearings. Use a radial contact spring when displacement exceeds 1.171 units inside the collar.",
+    "surface": "Wrap a diagonal helix in material angle. Integrate powder against contact load and roughen its edges with noise fixed to the rotating shaft.",
+    "optics": "Solve for the nearest phase crossing with three Newton steps. Expose seven samples across 0.096 radians and test each against the stationary machinery.",
+    "timing": "Advance the phase mark by 0.141 radians per simulation frame. Use 128 steps per frame to resolve contact as speed passes 8.617 radians per frame.",
+    "frame": 73,
+    "check": "The red helix should stay crisp where it brushes the top of the chalk. A full-frame exposure turns the same bend into a translucent spindle.",
+    "bypass": "Continuous shaft exposure",
+    "source": "whirl.hpp whirl::Study and shaft.hpp whirl::flash and strobe"
+  },
+  "description": "A red and white striped shaft bends upwards through a metal hoop between two green machines.",
+  "entry": {
+    "main": "film.cpp:30",
+    "shared": "Assign Stage::method before rasterisation and retain any expose callback in resolve, since it draws moving detail against the opaque depth buffer.",
+    "start": "shaft.hpp:263",
+    "keep": "Preserve the phase correction in Study::lock and the brief flash samples in strobe so the stripes stay readable at speed.",
+    "change": "Redesign shoe and pillow in shaft around the existing inner radius and freeEnd positions so the housing agrees with the contact model."
+  },
+  "visual": {
+    "hue": 165.08,
+    "colour": "Teal",
+    "brightness": 37.1,
+    "saturation": 12.2,
+    "palette": [
+      "#1d2f2c",
+      "#80a292",
+      "#47645a",
+      "#c8b994",
+      "#98512d"
+    ],
+    "motion": 5.695,
+    "place": [
+      0.7273,
+      0.6364
+    ],
+    "path": 397,
+    "near": [
+      "126c",
+      "55d",
+      "19b",
+      "112b",
+      "65b",
+      "51b",
+      "154c",
+      "143d",
+      "97b",
+      "143c"
+    ]
+  },
+  "variant": {
+    "sha256": "4026cb4ef7762153f5b2459e10c1a3ea3dec0b39b16df048aacb6518c6b702fe",
+    "label": "Continuous shaft exposure"
+  },
+  "simple": false
+}

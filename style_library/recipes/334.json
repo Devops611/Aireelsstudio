@@ -1,0 +1,99 @@
+{
+  "id": "60a",
+  "number": 334,
+  "style": "Hand-tinted silent comedy",
+  "title": "The Bottle Choir",
+  "action": "A guest lifts the middle decanter, catches the barman conducting twelve upside-down mouths with a corkscrew and joins in with a spoon.",
+  "mechanism": "Photograph the bar frontally on a silver negative. Invert the performance through convex glass and brush two pigments over the projected mouths, ties, cuffs and lapels with imperfect registration.",
+  "risk": "Check that the tiny carmine mouths still open together as the large bowl leaves the frame.",
+  "poster": 4,
+  "control": "STUDY_CONTROL=1 lifts off both hand-applied pigment layers and their moving brush edges to expose the silver print.",
+  "transfer": "A row of undertakers catches a runaway bouquet at a wedding.",
+  "sha256": "c3c5d593d4fb32316cc96b232ee82fbc20f7314f5d69879aa5001a4c5d13b8c3",
+  "collection": "Cinema",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Locked",
+    "movement": "Reveal",
+    "light": "Studio",
+    "tags": [
+      "hand-coloured film",
+      "silent comedy",
+      "early cinema",
+      "hand-painted",
+      "slapstick",
+      "bar",
+      "decanter",
+      "corkscrew",
+      "bow tie",
+      "carmine",
+      "emerald"
+    ],
+    "signature": "Every inverted face sings from the same silver print while red lips and green cuffs stray a fraction beyond their outlines.",
+    "form": "Stage the business between two three-tier shelves. Give every round vessel a different chief ray and increase distortion towards the rim.",
+    "surface": "Refract silver density and two pigment masks together. Offset the masks by about two pixels and gather broken brush edges along a diagonal.",
+    "optics": "Use a frontal 36.8 mm lens. Let the glass turn each face upside down, keeping an untinted reflection along the curved rim.",
+    "timing": "Sample the actors at 16 poses per second. Hold the double take across a beat before both arms follow the same 21-frame cycle.",
+    "frame": 4,
+    "check": "Watch the bottom row as the lips open. Red should wander slightly on still cheeks and disappear entirely in the control.",
+    "bypass": "Silver print before hand colouring",
+    "source": "chorus.hpp Chorus::refraction, Chorus::dye and Chorus::barman"
+  },
+  "classic": {
+    "tradition": "Hand-tinted silent comedy",
+    "category": "Cinematography",
+    "aliases": [
+      "hand-coloured film",
+      "early silent comedy",
+      "hand-painted cinema",
+      "silent slapstick"
+    ],
+    "direction": "Let timing and silhouette carry the gag. Tint a few details by hand and keep the imperfect fit of each tint legible in motion."
+  },
+  "description": "A round glass decanter shows an upside-down face with red lips, repeated in twelve smaller bottles.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use the local optics.hpp for Lens::shoot and focusPull because the split-focus pass supplies its own blur discs and the colour masks need a custom finish.",
+    "start": "chorus.hpp:201",
+    "keep": "Keep shade packing silver and two pigment masks into one buffer so refraction bends all three before dye shifts the colours.",
+    "change": "Restage barman and guest on the stepped Chorus clock, updating the projected skull point in refraction if another subject should fill the bottles."
+  },
+  "visual": {
+    "hue": 44.45,
+    "colour": "Gold",
+    "brightness": 49.3,
+    "saturation": 9.4,
+    "palette": [
+      "#aba694",
+      "#545148",
+      "#769d7d",
+      "#47ba7b",
+      "#c13e43"
+    ],
+    "motion": 7.872,
+    "place": [
+      0.4545,
+      0.3636
+    ],
+    "path": 193,
+    "near": [
+      "63d",
+      "60d",
+      "65d",
+      "57c",
+      "57b",
+      "65c",
+      "90d",
+      "58b",
+      "15b",
+      "137c"
+    ]
+  },
+  "variant": {
+    "sha256": "792fafe12989507660d1d6c015dbc5483c32c021e1fddbdb467d23af88a97185",
+    "label": "Silver print before hand colouring"
+  },
+  "simple": false
+}

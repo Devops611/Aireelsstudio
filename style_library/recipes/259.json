@@ -1,0 +1,86 @@
+{
+  "id": "102b",
+  "number": 259,
+  "style": "Granular force chains",
+  "title": "The Last Pebble",
+  "action": "One pebble drops, a glowing arch jams the hopper and a spring tap releases enough grit to overflow a jar.",
+  "mechanism": "Project frictional contacts between eccentric stones in a shallow cell. Thicken the incandescent struts with the filtered normal impulse and seat their ends on the stones.",
+  "risk": "Weak contacts can blink across gaps as the gates open. Watch the lowest two nodes during the tap.",
+  "poster": 47,
+  "control": "STUDY_CONTROL=1 keeps the collisions and removes the load network and its local glow.",
+  "transfer": "Expose a chain of bruising pressure in a crate of plums as one corner hits the dock.",
+  "sha256": "dd7d169f8374de5eaa2a949c5430cbe398532e89e62a8f99e356ef5208409a91",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Tense",
+    "scale": "Macro",
+    "camera": "Push in",
+    "movement": "Release",
+    "light": "False colour",
+    "tags": [
+      "granular flow",
+      "force chains",
+      "hopper",
+      "friction",
+      "jamming",
+      "avalanche",
+      "crushed stone",
+      "contact forces",
+      "glass jar"
+    ],
+    "signature": "Hot struts grow between the neighbouring grains that actually carry the load, then die as those contacts part.",
+    "form": "Confine convex grains to a shallow plane. Give each an angular support radius and resolve the sliding and spin of each touching pair.",
+    "surface": "Seat a waisted red strut just above each front face. Let radius rise with the square root of the filtered contact strength.",
+    "optics": "Use darker stone around hot contacts. Carry the red cores through two box blurs of radius 1.8% of frame width.",
+    "timing": "Project eight times per quarter frame, then mix 27.3% new impulse into each pair. Let one stone escape before the pile stalls.",
+    "frame": 47,
+    "check": "A bright path should span the outlet. If disconnected links hang in the air, reject pairs beyond 1.168 times their summed radii.",
+    "bypass": "Unlit stone contacts",
+    "source": "bed.hpp Cell::step and Cell::one, arch.hpp grain::make"
+  },
+  "description": "Glowing orange lines link dark pebbles wedged across the narrow opening of a metal hopper.",
+  "entry": {
+    "main": "film.cpp:30",
+    "shared": "Use Rig to place parts on Stage and call pane before adding a transparent front, since it resolves the background and sets later for the final raster pass.",
+    "start": "arch.hpp:154",
+    "keep": "Let Cell::one filter contact impulses into loads and preserve stone order when make indexes tips to draw the force paths.",
+    "change": "Reshape funnel in arch along with the collision planes in Cell::step so the visible gate and the particles respond to the same gap."
+  },
+  "visual": {
+    "hue": 20.46,
+    "colour": "Orange",
+    "brightness": 21.6,
+    "saturation": 15.6,
+    "palette": [
+      "#231f1f",
+      "#685641",
+      "#633321",
+      "#c34a21",
+      "#c29150"
+    ],
+    "motion": 11.098,
+    "place": [
+      0.6364,
+      0.9091
+    ],
+    "path": 453,
+    "near": [
+      "101c",
+      "103d",
+      "98a",
+      "18c",
+      "12c",
+      "103c",
+      "06b",
+      "96d",
+      "100d",
+      "141a"
+    ]
+  },
+  "variant": {
+    "sha256": "91e3b69a8a2296d0f00e8604b32b587be2f0da7e46d7a37b97a9d04b718d3135",
+    "label": "Unlit stone contacts"
+  },
+  "simple": false
+}

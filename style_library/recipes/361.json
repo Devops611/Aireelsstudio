@@ -1,0 +1,98 @@
+{
+  "id": "31a",
+  "number": 361,
+  "style": "Cubism",
+  "title": "The Third Side of a Waltz",
+  "action": "Two dancers squeeze a café musician’s accordion shut, then turn away and let its pleats split his astonished face.",
+  "mechanism": "Reproject the same posed room through three cameras. Anchor shared edges at the nose and the two endplates so each opening fold can carry a new view of the fingers into the forehead.",
+  "risk": "Watch the eyes at full extension and the keyboard as it leaves the dancers’ grip.",
+  "poster": 106,
+  "control": "STUDY_CONTROL=1 samples the frontal camera across every facet while preserving broken colour and the original performance.",
+  "transfer": "A jeweller turning a many-sided pendant between two lenses.",
+  "sha256": "5490381904929c196c9161ede76f803a66c138fd1b16b0628ecff7f2d23573a2",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Orbit",
+    "movement": "Unfold",
+    "light": "Daylight",
+    "tags": [
+      "Cubism",
+      "Analytic Cubism",
+      "Analytical Cubism",
+      "Cubist painting",
+      "multiple viewpoints",
+      "ochre",
+      "slate",
+      "accordion",
+      "café",
+      "dance"
+    ],
+    "signature": "A single moustache joins the frontal eye to a profile while the keys turn through the plane of the café floor.",
+    "form": "Pose the full room once. Project joint anchors through three lenses and offset each secondary view until a chosen anchor coincides with its frontal position.",
+    "surface": "Combine 63% facet normal with 37% smooth normal. Split local ochre and slate values along oblique planes that continue between objects.",
+    "optics": "Aim a side lens across the nose at about 69 degrees. Register a steep downward view to the keyboard end of the instrument.",
+    "timing": "Use the width between the moving endplates to open a fan of viewing angles. Close the profile wedge during the squeeze.",
+    "frame": 106,
+    "check": "Check for two distinct eye directions on either side of the nose. If the moustache splits in half, realign the side lens at the nose.",
+    "bypass": "One viewpoint across all planes",
+    "source": "a.hpp Collage::plane, Collage::assemble and bellows"
+  },
+  "classic": {
+    "tradition": "Cubism",
+    "category": "Painting",
+    "aliases": [
+      "Analytic Cubism",
+      "Analytical Cubism",
+      "Cubist painting",
+      "Cubist art"
+    ],
+    "direction": "Make several views of the subject coexist. Carry a recognisable feature across the junction where two viewpoints would otherwise split apart."
+  },
+  "description": "An accordion player’s moustached face splits into angular fragments above the orange and black bellows.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Each header pulls in figure.hpp and expects normalised Stage::t, so keep the selected namespace and its own final pass when trimming main.cpp.",
+    "start": "a.hpp:418",
+    "keep": "Keep Collage::plane and Collage::assemble together because the plane number modulo three picks the camera that supplies each fragment.",
+    "change": "Replace player and bellows in concertina::run and give Collage new nose and endplate anchors to register the three views."
+  },
+  "visual": {
+    "hue": 32.03,
+    "colour": "Orange",
+    "brightness": 43.3,
+    "saturation": 17.4,
+    "palette": [
+      "#3f403d",
+      "#7c7d6f",
+      "#7b5d42",
+      "#b39e73",
+      "#bd844e"
+    ],
+    "motion": 15.519,
+    "place": [
+      0.0455,
+      0.0455
+    ],
+    "path": 54,
+    "near": [
+      "34b",
+      "50a",
+      "45c",
+      "35d",
+      "30a",
+      "35b",
+      "31d",
+      "32a",
+      "22d",
+      "27c"
+    ]
+  },
+  "variant": {
+    "sha256": "ce50a951df19fa4b55f23e54f5797301a4948c87f1c25280b77eb0c9fa5a4c94",
+    "label": "One viewpoint across all planes"
+  },
+  "simple": false
+}

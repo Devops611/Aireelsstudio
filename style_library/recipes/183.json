@@ -1,0 +1,98 @@
+{
+  "id": "69c",
+  "number": 183,
+  "style": "Mid-century modernism",
+  "title": "Short Legs, Long Odds",
+  "action": "A dachshund noses a wooden fish as the chair rocks up and watches the rest of the school swing out of reach.",
+  "mechanism": "Carry a compound curve through six plies, the turquoise cushion and its welt. Roll the chair on circular runners and pass the nose cue to three nested mobile arms.",
+  "risk": "Watch the gap at the nose and the tail against the upholstery when the dog crouches.",
+  "poster": 139,
+  "control": "STUDY_CONTROL=1 replaces the shell with a square seat and the tapered fish with block pendants on the same pivots.",
+  "transfer": "A waiting room fills with travellers and the flex of each seat sets a ceiling sculpture moving.",
+  "sha256": "01a029ee555dc202dad4ef09f589179dd07f92e8356044e3e1db7c1b98b1d463",
+  "collection": "Design",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Playful",
+    "scale": "Room",
+    "camera": "Pull back",
+    "movement": "Balance",
+    "light": "Daylight",
+    "tags": [
+      "Mid-century modern",
+      "Atomic Age",
+      "bent plywood",
+      "walnut",
+      "teak",
+      "turquoise upholstery",
+      "rocker",
+      "dachshund",
+      "kinetic mobile",
+      "sunburst clock"
+    ],
+    "signature": "A turquoise shell rolls beneath a long dog and a school of tapered wooden shapes swings out of reach.",
+    "form": "Sweep the same cambered section through the laminate and piping. Splay thin steel ties to circular wooden runners of radius 1.039 m.",
+    "surface": "Expose six alternating 9 mm layers at the lip. Carry walnut grain in chair coordinates and shorten the texture scale on the woven seat.",
+    "optics": "Keep the side view low enough to separate both runners. Arc 19 degrees towards broadside as a diagonal window shadow divides the room.",
+    "timing": "Locate the lowest pendant from the nose on frame 51. Drive three pivots from that touch and roll the seat back with a damped cosine.",
+    "frame": 139,
+    "check": "Read six exposed bands at the shell edge and three independently turned arms above. If the assembly appears rigid, offset their yaw rates.",
+    "bypass": "Squared seat and block pendants",
+    "source": "bent.hpp Room::contour, Room::acting and Room::mobile"
+  },
+  "classic": {
+    "tradition": "Mid-century modernism",
+    "category": "Design",
+    "aliases": [
+      "Mid-century modern",
+      "Midcentury modern",
+      "MCM",
+      "Atomic Age design"
+    ],
+    "direction": "Make the silhouette work in profile. Balance slim tapered supports against a generous curved shell and carry the same proportions into the set."
+  },
+  "description": "A brown dachshund stands on a turquoise rocking chair beneath a mobile of wooden fish.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Retain each print method because Mirror scenes call silver before adding the receiving surface and Lounge::Room uses Atelier directly.",
+    "start": "bent.hpp:257",
+    "keep": "Keep contour shared by the seat edges and layers and preserve the radius times angle translation in acting so the runners roll without slipping.",
+    "change": "Replace hound and retarget pivot from the new contact point in Room, changing the matching frame 51 trigger in mobile if the touch moves."
+  },
+  "visual": {
+    "hue": 27.27,
+    "colour": "Orange",
+    "brightness": 56.0,
+    "saturation": 34.0,
+    "palette": [
+      "#c59c6c",
+      "#815334",
+      "#d27a42",
+      "#f3f4e2",
+      "#2e7866"
+    ],
+    "motion": 2.206,
+    "place": [
+      0.2727,
+      0.1818
+    ],
+    "path": 35,
+    "near": [
+      "46a",
+      "145b",
+      "38a",
+      "71a",
+      "153a",
+      "40a",
+      "09b",
+      "03d",
+      "49b",
+      "48d"
+    ]
+  },
+  "variant": {
+    "sha256": "34bad91afb1030e4ee9347fa6f73152627c2728486e70092606ae3a36782c08a",
+    "label": "Squared seat and block pendants"
+  },
+  "simple": false
+}

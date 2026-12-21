@@ -1,0 +1,87 @@
+{
+  "id": "74a",
+  "number": 309,
+  "style": "Lipstick relief",
+  "title": "A Kiss to Keep",
+  "action": "Plum and rose lipsticks meet bevel to bevel, leaving an incised kiss and one curling shaving of plum wax.",
+  "mechanism": "Turn cylindrical barrels into angled ellipses through a rounded fillet. Displace a pair of opposing lip profiles under pressure and curl the outer crest back on the receiving bevel.",
+  "risk": "At separation a disconnected shaving or a lip print without visible relief would lose the tactile transfer.",
+  "poster": 117,
+  "control": "STUDY_CONTROL=1 transfers pigment onto the planar bevel without embossing it or lifting a shaving.",
+  "transfer": "Press a monogram from a hard soap bar into a fresh cake of coloured wax.",
+  "sha256": "f01e9825251215a66429801786bd1e72bbf4e869c970e4b656db580936ca3405",
+  "collection": "Design",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Tender",
+    "scale": "Macro",
+    "camera": "Push in",
+    "movement": "Impact",
+    "light": "Studio",
+    "tags": [
+      "lipstick",
+      "cosmetics",
+      "beauty",
+      "wax",
+      "embossing",
+      "kiss",
+      "lip print",
+      "bevel",
+      "product photography",
+      "plum"
+    ],
+    "signature": "A dark print becomes a shallow velvet cavity with a real upturned edge.",
+    "form": "Map a rectangular grid onto each oblique disk. Build a 0.122-high die with separate upper and lower lobes and a narrow untouched channel.",
+    "surface": "Blend the original die with a copy offset by 0.023 across the recipient. Carry fine grooves and plum colour into the impression.",
+    "optics": "Graze the touching bevels with a low lens. Then turn the receiver 0.813 radians towards the light to reveal the recessed walls.",
+    "timing": "Store the impression between frames 48 and 65. Release the shaving from its anchored root as the donor withdraws.",
+    "frame": 117,
+    "check": "Find the pale ridge between the lobes and the separate shadow under the curl. Reduce fill if either merges into the pigment.",
+    "bypass": "Flat colour transfer",
+    "source": "a.hpp FilmA::lips and FilmA::petal"
+  },
+  "description": "A thin shaving curls from a pair of lips carved into the tip of a pink lipstick.",
+  "entry": {
+    "main": "film.cpp:7",
+    "shared": "Include studio.hpp first and reuse Stage::run to reset geometry before setup and call composite after resolve, with t equal to frame divided by 143.",
+    "start": "a.hpp:38",
+    "keep": "Keep tip sampling the same lips relief for FORM and CUT, including the offset copy used by material to colour the transferred mark.",
+    "change": "Redraw lips and relocate the root in petal, keeping the shaving inside the receiver’s move range in setup so it lifts with the lower tip."
+  },
+  "visual": {
+    "hue": 346.3,
+    "colour": "Red",
+    "brightness": 69.9,
+    "saturation": 25.4,
+    "palette": [
+      "#f8f7f3",
+      "#f55f7f",
+      "#962c48",
+      "#ddbfa0",
+      "#735045"
+    ],
+    "motion": 2.555,
+    "place": [
+      0.5455,
+      0.0455
+    ],
+    "path": 175,
+    "near": [
+      "78c",
+      "62b",
+      "132d",
+      "102c",
+      "41d",
+      "02c",
+      "77c",
+      "156b",
+      "140c",
+      "28b"
+    ]
+  },
+  "variant": {
+    "sha256": "92b3bb7028a6c862312bb3c13bedf58aad951151f388dea83e347b8f58b67ac4",
+    "label": "Flat colour transfer"
+  },
+  "simple": true
+}

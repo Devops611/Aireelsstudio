@@ -1,0 +1,83 @@
+{
+  "id": "07d",
+  "number": 52,
+  "style": "Mineral radiography",
+  "title": "The Last Metre",
+  "action": "A tunnel cutter shows through a wall of crystal, splits it from the centre and pushes its brass shield into the cavern.",
+  "mechanism": "Sum signed distances to entry and exit faces of each fracture cell, stopping at the first metal surface. Use that thickness to attenuate the cutter and shift bands of colour under the rolling teeth as the cells break free.",
+  "risk": "The brightest pressure bands can briefly hide the direction of the turning head just before the centre gives way.",
+  "poster": 58,
+  "control": "STUDY_CONTROL=1 makes the mineral opaque and switches off the stress colours and edge light without changing any fractures.",
+  "transfer": "An acorn germinates under a translucent pavement and forces two slabs apart.",
+  "sha256": "a9511e569d220a59dcb91c794d545b81757f1b0ad864ac76af325362b6b1f27f",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Tense",
+    "scale": "Monumental",
+    "camera": "Track",
+    "movement": "Rupture",
+    "light": "Transmitted",
+    "tags": [
+      "crystal",
+      "tunnel",
+      "boring machine",
+      "fracture",
+      "radiography",
+      "brass"
+    ],
+    "signature": "A stress pulse reveals machinery through a mineral wall.",
+    "form": "Build a rotating cutter on concentric collars and fracture a polygonal wall around its axis.",
+    "surface": "Integrate the distance through closed fracture cells to the nearest metal. At the advancing hub, reduce facet glare with accumulated thickness to expose the rotating teeth.",
+    "optics": "Track to an oblique view of the brass shield, opening the vertical field from 36.61 to 38.8 degrees. Spread bright detail through two glow radii.",
+    "timing": "Build pressure with pulses centred at 31% and 46.1%. Release fragments from the centre out and give each a separate spin and bounce.",
+    "frame": 30,
+    "check": "Find the hub through the facets. Reduce edge intensity if the central circle is unreadable.",
+    "bypass": "Opaque mineral and plain metal",
+    "source": "mineral.hpp strata and drive"
+  },
+  "description": "A brass cutting wheel breaks through a wall of dark crystal, scattering sharp turquoise shards.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Use Scene and Screen from studio.hpp for geometry and depth, and keep Image::down after each render has combined its own shading passes.",
+    "start": "mineral.hpp:476",
+    "keep": "Set gem.stopping to the steel buffer before rasterising the wall so reveal measures the mineral in front of the metal.",
+    "change": "Replace drive in the machine scene and resize the opening in strata, which selects fracture cells by radius independently of the new head."
+  },
+  "visual": {
+    "hue": 190.86,
+    "colour": "Teal",
+    "brightness": 29.7,
+    "saturation": 17.6,
+    "palette": [
+      "#17333b",
+      "#3b6d77",
+      "#544964",
+      "#9d7865",
+      "#d0b089"
+    ],
+    "motion": 6.755,
+    "place": [
+      0.7727,
+      0.8636
+    ],
+    "path": 460,
+    "near": [
+      "17b",
+      "105a",
+      "97c",
+      "98d",
+      "110d",
+      "109b",
+      "141a",
+      "128d",
+      "110c",
+      "107c"
+    ]
+  },
+  "variant": {
+    "sha256": "1e909a5a6d46a8f09f0677a792a44650607de218f88a8e73b36df756318b8fcd",
+    "label": "Opaque mineral and plain metal"
+  },
+  "simple": false
+}

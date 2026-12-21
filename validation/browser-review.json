@@ -1,0 +1,19 @@
+{
+  "release": "2.7.0",
+  "actual_browser_review_completed": false,
+  "connected_browser_attempt": "Browser plugin initialization timed out (MCP -32603).",
+  "cloud_browser_attempt": "Browser initialized; no current Studio page or UI inspection was obtained before the temporary acceptance server closed.",
+  "controlled_client_scope": "Actual creator.js and workbench.js executed with a controlled DOM and network. Ten focused groups include scene/media binding, estimated/measured timing, save revisions, conflicts, in-flight saves, edit-copy isolation, draft replacement races, undo/redo, Viewer controls and stale-render seeking.",
+  "not_established": [
+    "Desktop/mobile pixel layout",
+    "Native drag/drop interaction and media playback in an actual browser",
+    "Screen-reader behavior and visual focus order",
+    "Cross-browser compatibility"
+  ],
+  "remaining_manual_checks": [
+    "Run Studio at the configured local origin.",
+    "Check desktop width 1440px and a narrow/mobile viewport.",
+    "Import an image and a short clip, bind/reorder scenes, save/open/copy drafts.",
+    "Render, play audio/video and export MP4/SRT/scene JSON."
+  ]
+}

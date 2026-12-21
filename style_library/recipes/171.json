@@ -1,0 +1,87 @@
+{
+  "id": "114a",
+  "number": 171,
+  "style": "Needle-eye landscapes",
+  "title": "A Mend at First Light",
+  "action": "A tailor takes up the slack in two red moorings and draws a pair of snowy villages across a fjord.",
+  "mechanism": "Clip the workshop meshes to the projected opening of a steel needle. Send a three-strand braid through its lower lip and solve the two sets with the same lens.",
+  "risk": "Inspect the lip as the moorings tighten. A cut strand or a corner of workshop beyond the steel breaks the join.",
+  "poster": 116,
+  "control": "STUDY_CONTROL=1 looks straight through the empty eye to the far shore and lets the rope tails hang behind it.",
+  "transfer": "A lock keeper reaches through a porthole to wind two canal gates shut.",
+  "sha256": "0eaca1e50d989659ec8f88f6a741dbfbf36914fcf56d66b7e085bada34456274",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Dreamlike",
+    "scale": "Landscape",
+    "camera": "Push in",
+    "movement": "Reveal",
+    "light": "Daylight",
+    "tags": [
+      "needle eye",
+      "portal",
+      "aperture",
+      "forced perspective",
+      "fjord",
+      "islands",
+      "rope",
+      "tailor",
+      "thread",
+      "miniatures"
+    ],
+    "signature": "The eye of a rising needle opens into a shop where the shoreline fits between two hands.",
+    "form": "Give the steel loop radii of 1.211 and 1.927 units. Place the second set in its moving frame and anchor each crossing strand just above the lip.",
+    "surface": "Wind three 0.043-unit fibres around a darker core. Move the twist as the tailor takes in slack and keep the highlights on the polished rim.",
+    "optics": "Project the loop in 108 segments and clip workshop triangles to its scanlines. Push in on the hands and pull back to recover both shores.",
+    "timing": "Take up slack on frames 51 to 72. Let the wrists pull before the villages begin crossing 2.82 units each at frame 81.",
+    "frame": 116,
+    "check": "Follow both red lines from the brass rings into the hands. If the table spills onto the peaks, clip the furniture in the needle’s frame.",
+    "bypass": "An open eye onto the far shore",
+    "source": "a.hpp seam::Loom::needle and seam::Loom::cord, loom.hpp Stage::apertureMask and Stage::raster"
+  },
+  "description": "A tailor in an oval frame grips two thick red ropes stretching towards snowy villages across a fjord.",
+  "entry": {
+    "main": "main.cpp:20",
+    "shared": "Keep each scene paired with its sky, shade and finish functions, since light.hpp dispatches by id and Stage::run calls the selected finish after resolve.",
+    "start": "a.hpp:348",
+    "keep": "Keep needle projecting apertureMask through Loom::P so the opening follows the steel loop as it rises and rolls.",
+    "change": "Rebuild tailor in the moving eye frame and route cord through the same local seam, keeping the outer hooks tied to dx."
+  },
+  "visual": {
+    "hue": 198.57,
+    "colour": "Blue",
+    "brightness": 61.7,
+    "saturation": 22.3,
+    "palette": [
+      "#abcace",
+      "#597a8c",
+      "#e0af65",
+      "#724e3f",
+      "#db4439"
+    ],
+    "motion": 12.445,
+    "place": [
+      1.0,
+      0.1364
+    ],
+    "path": 233,
+    "near": [
+      "10a",
+      "58d",
+      "120a",
+      "81d",
+      "14a",
+      "124d",
+      "116b",
+      "103a",
+      "06d",
+      "122c"
+    ]
+  },
+  "variant": {
+    "sha256": "a9f471a0b2e783f37e344e37ab6676e04cbb74cfe133677532cee435c167308d",
+    "label": "An open eye onto the far shore"
+  },
+  "simple": false
+}

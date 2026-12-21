@@ -1,0 +1,93 @@
+{
+  "id": "155d",
+  "number": 620,
+  "style": "Folding carton mock-up",
+  "title": "Folding carton mock-up",
+  "action": "A printed carton folds around a bar of citrus soap. The tab tucks in and an orange slice meets across the corner.",
+  "mechanism": "A printed net closes around its contents and a split citrus slice becomes one image across two faces.",
+  "risk": "Follow the rind across the right edge of the lid. Both segments should meet on closure and remain fixed to their own panels as the camera turns.",
+  "poster": 119,
+  "transfer": "Wrap the net around a small chocolate bar and replace the citrus slice with a cocoa pod spanning the lid and side.",
+  "sha256": "445556c79343426af2d51dc4b1d86bfb1e7aa721d623a5e25f59a8a84cb1aad3",
+  "collection": "Paper",
+  "recipe": {
+    "family": "Paper",
+    "mood": "Elegant",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Assembly",
+    "light": "Studio",
+    "tags": [
+      "packaging",
+      "folding carton",
+      "paperboard",
+      "box",
+      "dieline",
+      "soap",
+      "mockup",
+      "citrus",
+      "orange",
+      "product design",
+      "retail"
+    ],
+    "signature": "A printed net closes around its contents and a split citrus slice becomes one image across two faces.",
+    "form": "Hinge each panel along its score. Let the short side tabs turn inward, then fold the spine, cover and tapered tongue in sequence.",
+    "surface": "Separate the pale cut edges, printed liner and dark teal outer stock. Continue the fruit across the lid and side wall in their final coordinates.",
+    "optics": "Widen as the spine rises and arc towards the printed corner as the lid closes. Give the board enough thickness to cast a small shadow on each fold.",
+    "timing": "Bring up the walls in the first two seconds. Start the tongue before the cover lands, ease it inside the lip and hold the closed pack for the last second.",
+    "frame": 119,
+    "check": "Follow the rind across the right edge of the lid. Both segments should meet on closure and remain fixed to their own panels as the camera turns.",
+    "bypass": "Leave each panel with a separate centred print",
+    "source": "main.cpp Pack::carton, Pack::card and artwork"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the scores, board thickness and shared corner coordinates in the same folding chain.",
+    "change": "Wrap the net around a small chocolate bar and replace the citrus slice with a cocoa pod spanning the lid and side.",
+    "shared": "The same panel dimensions set the hinge positions, print registration and clearance for the closing tongue.",
+    "start": "main.cpp:126",
+    "main": "main.cpp:236"
+  },
+  "buildSha256": "b7125e4a133b807d2d6eedbdbd89f84b86745a8ea43984e9451e94462f7797d1",
+  "description": "A printed carton folds around a bar of citrus soap. The tab tucks in and an orange slice meets across the corner.",
+  "visual": {
+    "hue": 32.36,
+    "colour": "Orange",
+    "brightness": 70.0,
+    "saturation": 33.0,
+    "palette": [
+      "#f0cda2",
+      "#09584a",
+      "#ec9127",
+      "#7b8462",
+      "#6aa756"
+    ],
+    "motion": 1.572,
+    "place": [
+      0.36,
+      0.04
+    ],
+    "path": 183,
+    "near": [
+      "140c",
+      "145d",
+      "150b",
+      "136d",
+      "155b",
+      "48b",
+      "147d",
+      "149c",
+      "135d",
+      "156b"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "Packaging mockup",
+    "Carton animation",
+    "Box folding",
+    "Product packaging",
+    "Folding box",
+    "Packaging design"
+  ]
+}

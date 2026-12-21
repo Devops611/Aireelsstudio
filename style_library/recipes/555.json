@@ -1,0 +1,95 @@
+{
+  "id": "139c",
+  "number": 555,
+  "style": "Circuit board macro",
+  "title": "Circuit board macro",
+  "action": "A red switch clicks down. A pulse crosses a chip's silver feet and lights four amber indicators in turn.",
+  "mechanism": "A narrow plane of focus travels over green solder mask. Reflections slip around tiny bent pins while plated holes, component markings and gold bond wires give the board its scale.",
+  "risk": "Look through an unlit amber dome for the bond wire. Check that each pulse stays on its own track through both bends and reaches the correct lamp before the next one lights.",
+  "poster": 71,
+  "transfer": "Reposition the switch and load in Circuit::layout, then adjust the route points in Circuit::timings and the lens path to follow them.",
+  "sha256": "1c58279fd8cb33392164e73203e7eca7337d341a6151567a1c6967275df43c39",
+  "collection": "Cinematography",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Elegant",
+    "scale": "Macro",
+    "camera": "Track",
+    "movement": "Flow",
+    "light": "Studio",
+    "tags": [
+      "circuit board",
+      "PCB",
+      "macro cinematography",
+      "electronics",
+      "microchip",
+      "copper traces",
+      "silver solder",
+      "LEDs",
+      "shallow focus",
+      "product photography",
+      "signal flow"
+    ],
+    "signature": "A narrow plane of focus travels over green solder mask. Reflections slip around tiny bent pins while plated holes, component markings and gold bond wires give the board its scale.",
+    "form": "Stamp forty gull-wing leads around a moulded package. Sweep a concave solder fillet along each foot, drill the vias and fan out four raised tracks to individual lamp housings.",
+    "surface": "Give the plastic a fine grain and the metal broad strip reflections. Carry the moving glow down the centre of the exposed track and let it spill over the nearby metal.",
+    "optics": "Track at component height. Scatter defocused samples through a circular aperture, keeping foreground coverage separate so the nearest blurred parts can overlap sharp edges.",
+    "timing": "Sink the plunger before the first pulse leaves the switch. Chase the front pins, then stagger the four outputs by about nine frames and hold on the lit row.",
+    "frame": 71,
+    "check": "Look through an unlit amber dome for the bond wire. Check that each pulse stays on its own track through both bends and reaches the correct lamp before the next one lights.",
+    "bypass": "A uniformly sharp board with flat painted tracks",
+    "source": "main.cpp Circuit::timings, Circuit::route and Circuit::layout, parts.hpp Parts::pin and Parts::lenses, lens.hpp defocus"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the scale of the solder fillets, fine markings and aperture consistent with the width of a single lead.",
+    "change": "Reposition the switch and load in Circuit::layout, then adjust the route points in Circuit::timings and the lens path to follow them.",
+    "shared": "bench.hpp handles material reflections and contact shadows, parts.hpp builds the devices and lens.hpp resolves shallow focus from the depth buffer.",
+    "start": "main.cpp:161",
+    "main": "main.cpp:199"
+  },
+  "buildSha256": "c60e169bd6f44ca5c2ae64098907d86ce5496dd85c35589a5a5f8223332f1de5",
+  "description": "A red switch clicks down. A pulse crosses a chip's silver feet and lights four amber indicators in turn.",
+  "visual": {
+    "hue": 163.82,
+    "colour": "Teal",
+    "brightness": 19.8,
+    "saturation": 12.0,
+    "palette": [
+      "#0c372a",
+      "#171f20",
+      "#4a5759",
+      "#5d4224",
+      "#c9b69a"
+    ],
+    "motion": 12.568,
+    "place": [
+      0.6,
+      0.72
+    ],
+    "path": 431,
+    "near": [
+      "144b",
+      "65b",
+      "154a",
+      "143c",
+      "127c",
+      "148b",
+      "63d",
+      "55d",
+      "143d",
+      "57a"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "printed circuit board",
+    "PCB macro",
+    "macro electronics",
+    "circuitry",
+    "computer chip close up",
+    "motherboard",
+    "electrical pulse",
+    "semiconductor"
+  ]
+}

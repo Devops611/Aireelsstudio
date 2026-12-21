@@ -1,0 +1,119 @@
+{
+  "id": "58a",
+  "number": 278,
+  "style": "Chiaroscuro cinematography",
+  "title": "His Better Side",
+  "action": "An ageing comic catches the tear that splits his painted smile and pushes the corner back up.",
+  "mechanism": "Sweep a shielded amber key across a relief model of the face. Make the cheek dent and the painted corner travel with the fingertip as the shadow climbs into the light.",
+  "risk": "Watch the last few millimetres between the finger and the wet track as the comic shuts his eyes.",
+  "poster": 76,
+  "control": "STUDY_CONTROL=1 raises diffuse fill to the level of the key and leaves the gesture and camera intact.",
+  "transfer": "A watchmaker closes a pocket watch around a photograph.",
+  "sha256": "17a4bc8a6ef3589db82246f0443c701726e62776a763991b7e5d52345f73cb4e",
+  "collection": "Cinema",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Tender",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Gesture",
+    "light": "Chiaroscuro",
+    "tags": [
+      "moving cast-shadow portraiture",
+      "chiaroscuro",
+      "tenebrism",
+      "low-key portraiture",
+      "footlight",
+      "clown",
+      "theatre",
+      "tear",
+      "makeup",
+      "knuckles",
+      "velvet",
+      "face",
+      "side lighting",
+      "portrait",
+      "lit face"
+    ],
+    "signature": "The nose splits a bright mask from a dark cheek while a fingertip casts the first sign of its arrival.",
+    "form": "Loft the skull through 21 stations. Use one cheek function for the skin, the wet track and the fingertip target.",
+    "surface": "Break the rouge edge with two scales of noise in cheek coordinates. Cut a pale channel behind the moving bead.",
+    "optics": "Aim a 51.2 mm lens past the shadow cheek. Let a side light pick out the nose, with cool bounce near two per cent.",
+    "timing": "The tear takes 47 frames to cut the paint. Hold the eyelids shut for nine frames as the pad pushes the cheek up.",
+    "frame": 76,
+    "check": "Look for a separate finger shadow under the tear. If the opposite cheek reads as brightly as the nose, cut frontal fill.",
+    "bypass": "Fill raised to the key",
+    "source": "velvet.hpp Debut::develop and Debut::gesture, portrait.hpp Actor::relief"
+  },
+  "classic": {
+    "tradition": "Chiaroscuro cinematography",
+    "category": "Cinematography",
+    "aliases": [
+      "low-key portraiture",
+      "chiaroscuro lighting",
+      "Cinematic tenebrism"
+    ],
+    "direction": "Sculpt the face with a single restricted source. Let an approaching hand cast a shadow across the light before it reaches the skin."
+  },
+  "description": "A red-nosed clown touches a tear at the corner of his painted smile, half his face in shadow.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Lens::f for frame cues and Stage::t for normalised travel, setting any custom focus after Lens::camera because it resets focus to the aim distance.",
+    "start": "velvet.hpp:183",
+    "keep": "Keep Debut::develop under the low sky and bounce values in run so the nose shadow separates the lit cheek from the other profile.",
+    "change": "Rework the expression in Debut and the approach in gesture, keeping the contact target on Actor::front at tipX and tipY as the cheek deforms."
+  },
+  "visual": {
+    "hue": 25.63,
+    "colour": "Orange",
+    "brightness": 19.2,
+    "saturation": 16.5,
+    "palette": [
+      "#190806",
+      "#dfbc88",
+      "#532e19",
+      "#b85329",
+      "#8f724f"
+    ],
+    "motion": 1.965,
+    "place": [
+      0.4545,
+      0.9545
+    ],
+    "path": 420,
+    "near": [
+      "142d",
+      "127c",
+      "146d",
+      "30b",
+      "142b",
+      "143c",
+      "144a",
+      "146b",
+      "20a",
+      "154a"
+    ]
+  },
+  "variant": {
+    "sha256": "e1484ab0a1258f1832164b1d4d655d8fd43a91fe858f10297929cb3462002c25",
+    "label": "Fill raised to the key"
+  },
+  "other": {
+    "title": "Two sisters",
+    "note": "A sliver of light crosses two faces. A small change in the mouth gives away a suppressed laugh.",
+    "file": "examples/58a.mp4",
+    "sha256": "3a57e82c418cf684cd9661e5c9fe08325af2454e9180a1e13c5ac80a60af5c5c",
+    "frames": 144,
+    "terms": [
+      "sisters",
+      "church pew",
+      "suppressed laugh",
+      "stifled laughter"
+    ],
+    "tile": "examples/58a-82.webp",
+    "poster": 82,
+    "code": "examples/58a.zip",
+    "sourceSha256": "a4ad51f7028f258abbcbc476d4d6614353494524dd8cf2656d0b079857508023"
+  },
+  "simple": true
+}

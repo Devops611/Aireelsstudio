@@ -1,0 +1,85 @@
+{
+  "id": "10b",
+  "number": 22,
+  "style": "Silk on china",
+  "title": "The Last Stitch",
+  "action": "A needle clears the broken rim and dives through the other eyelet, pulling two halves of an embroidered swallow back together.",
+  "mechanism": "Lay thin bundles of satin stitch along a dished surface and break the threads at the edge of each shard. Thread a three-ply cord through the needle eye, then lower the slack loops in succession as the shards close.",
+  "risk": "Follow the needle into the last eyelet, then check that the freshly stitched rim meets before the far rim.",
+  "poster": 112,
+  "control": "STUDY_CONTROL=1 removes the raised silk work and leaves the glazed border and closing stitch.",
+  "transfer": "A blue garden grows across the cracked porcelain tiles of a station wall.",
+  "sha256": "f94ae80dc5e5d9acefa135ebddfedd1b159f178de1367d47ccb6a96fa8f07e90",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Textile",
+    "mood": "Elegant",
+    "scale": "Macro",
+    "camera": "Overhead",
+    "movement": "Assembly",
+    "light": "Studio",
+    "tags": [
+      "porcelain",
+      "plate",
+      "repair",
+      "satin stitch",
+      "gold thread",
+      "needle",
+      "embroidery",
+      "swallow"
+    ],
+    "signature": "A continuous stitch reunites a fractured embroidered picture.",
+    "form": "Cut a shallow dish in two. Raise brass lips around paired bores and leave a circle of unpainted glaze around the larger end pairs.",
+    "surface": "Lay fine bundles onto the curved glaze and terminate each satin stitch at the fracture so the design travels with its shard.",
+    "optics": "Crane from grazing incidence towards overhead as the cord descends to expose the restored image.",
+    "timing": "Take up the working thread at 61.8%. Close the newly stitched rim from 68.2% to 85.2% and let the far rim follow from 72.8% to 92.1%.",
+    "frame": 80,
+    "check": "Compare the blue feathers on both halves. If they bridge open air, clip the thread paths at the crack.",
+    "bypass": "Glaze without raised embroidery",
+    "source": "mend.hpp Mend::leaf and mend.hpp Mend::stitches"
+  },
+  "description": "Gold thread laces two halves of a blue and white china plate painted with a swallow.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Studio from atelier.hpp for setup, shade, lens and bloom, passing the study’s material IDs and local coordinates through Point into Hit.",
+    "start": "mend.hpp:30",
+    "keep": "Keep hole and at tied to the two shell transforms so the floss drawn by stitches stays threaded as the pieces turn.",
+    "change": "Replace decoration using leaf bundles or rekey the pulls in position, matching the slack ramp in stitches to the new closure."
+  },
+  "visual": {
+    "hue": 332.79,
+    "colour": "Pink",
+    "brightness": 26.7,
+    "saturation": 15.9,
+    "palette": [
+      "#391826",
+      "#365369",
+      "#865a33",
+      "#dfd1be",
+      "#7e878c"
+    ],
+    "motion": 6.547,
+    "place": [
+      0.0,
+      0.8182
+    ],
+    "path": 331,
+    "near": [
+      "37b",
+      "64d",
+      "16b",
+      "42a",
+      "47d",
+      "37d",
+      "48a",
+      "14c",
+      "70b",
+      "115b"
+    ]
+  },
+  "variant": {
+    "sha256": "7722851339be5a187cad0cec6cadb000958f2b41b55885aebcd6b87484f444e4",
+    "label": "Glaze without raised embroidery"
+  },
+  "simple": false
+}

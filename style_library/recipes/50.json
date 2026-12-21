@@ -1,0 +1,84 @@
+{
+  "id": "03d",
+  "number": 50,
+  "style": "Corrugated theatre",
+  "title": "His Packing Majesty",
+  "action": "A little dragon bursts through a carton gate, follows its flying crown with both eyes and flinches when it bounces on its head.",
+  "mechanism": "Fold a rippled core between two kraft liners at each exposed cut, from the towers to the dragon’s jaw. Hinge the doors around split pins, spring the torn seal back and give the crown its own flight between contacts.",
+  "risk": "Watch the eyelids as the crown bounces and check that the claws stop moving on the sill.",
+  "poster": 82,
+  "control": "STUDY_CONTROL=1 replaces the hollow cut sections with solid kraft faces.",
+  "transfer": "Build a cargo port where the exposed edges of the cartons become the teeth of working cranes.",
+  "sha256": "a46c140bc9d9f8f2bb723441cf301b00dc9b738eba66482c27a41cb3d1f1b1cf",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Puppetry",
+    "mood": "Playful",
+    "scale": "Room",
+    "camera": "Push in",
+    "movement": "Release",
+    "light": "Daylight",
+    "tags": [
+      "dragon",
+      "cardboard",
+      "castle",
+      "crown",
+      "corrugation",
+      "kraft",
+      "puppet"
+    ],
+    "signature": "The same hollow packaging board makes masonry and a snapping jaw.",
+    "form": "Hinge paired doors at their outer edges and assemble the muzzle from ten perimeter segments.",
+    "surface": "Sandwich a rippled web between kraft liners, using 0.066 units of thickness on the upper jaw.",
+    "optics": "Light from above and to one side so each flute holds a dark pocket under its lip.",
+    "timing": "Toss the crown at 42.2 percent. Aim both pupils at its front stud and blink on impact at 66.2 percent, then rebound as the head springs up.",
+    "frame": 84,
+    "check": "Inspect the near edges of both doors. Solid stripes mean the folded core needs exposing between the skins.",
+    "bypass": "Solid kraft edges",
+    "source": "parcel.h flute and parcel.h coronet"
+  },
+  "description": "A green dragon pokes its forked tongue through a cardboard castle gate and looks up at a golden crown.",
+  "entry": {
+    "main": "film.cpp:6",
+    "shared": "Use Workshop from atelier.h for geometry, shadows and print, and set focus after camera because it resets the focal distance to the target.",
+    "start": "parcel.h:497",
+    "keep": "Build new sheets with panel and flute, using mask bits to select exposed corrugations and t for half the board thickness.",
+    "change": "Replace castle and hatch in parcel, or restage halfGate around its outer pivot by changing opening for both signs."
+  },
+  "visual": {
+    "hue": 26.63,
+    "colour": "Orange",
+    "brightness": 46.4,
+    "saturation": 30.8,
+    "palette": [
+      "#915d38",
+      "#679fa1",
+      "#55432e",
+      "#cc8349",
+      "#9ea266"
+    ],
+    "motion": 3.78,
+    "place": [
+      0.2273,
+      0.1818
+    ],
+    "path": 49,
+    "near": [
+      "04a",
+      "39b",
+      "04d",
+      "46d",
+      "47a",
+      "39a",
+      "36a",
+      "04b",
+      "46c",
+      "69c"
+    ]
+  },
+  "variant": {
+    "sha256": "5b5156079bf7efd427b7277b1ec7734a016da00abde6e88e739157ab3c48b9f7",
+    "label": "Solid kraft edges"
+  },
+  "simple": false
+}

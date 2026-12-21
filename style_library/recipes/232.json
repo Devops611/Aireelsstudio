@@ -1,0 +1,100 @@
+{
+  "id": "71b",
+  "number": 232,
+  "style": "Vienna Secession",
+  "title": "An Hour of Its Own",
+  "action": "An owl unfolds gilded laurel around a rising moon, folds its wings and keeps one eye on the mantel.",
+  "mechanism": "Mount five branching plates on each shoulder axle. Pierce almond openings in the leaves and arrange enamel squares along the edges so they align with the case at full spread.",
+  "risk": "The square borders must separate as the wings rise and meet at full height. Check for light between the leaf edges and their raised veins.",
+  "poster": 83,
+  "control": "STUDY_CONTROL=1 exchanges pierced laurel for curved ivory feathers and removes the enamel checks and moon garland.",
+  "transfer": "Two garden gates unlace a canopy of gold leaves and black squares across a white courtyard.",
+  "sha256": "b9b13523b0ce4da78b77667284e46fe1be8e1272339fd5a3daa1426e3593d3e6",
+  "collection": "Design",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Elegant",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Unfold",
+    "light": "Studio",
+    "tags": [
+      "Vienna Secession",
+      "Wiener Secession",
+      "Jugendstil",
+      "gilded laurel",
+      "pierced gold",
+      "checkerboard",
+      "enamel",
+      "clockwork",
+      "owl",
+      "moon",
+      "milk glass",
+      "automaton"
+    ],
+    "signature": "Curving branches carry the clock’s checks into the air. A border of black and white squares closes around an openwork laurel canopy.",
+    "form": "Design the open silhouette on the case’s 0.12-unit grid. Divide it into five curved branches per wing, spaced 0.071 apart along a common axle.",
+    "surface": "Raise a crease along solid leaves. Cut almond openings through alternate leaves, modelling the return walls so they catch light as the plates turn.",
+    "optics": "Against a deep green recess, bring the camera from the left into symmetry. Let the milk glass shine through a second wreath on its bezel.",
+    "timing": "Delay successive branches by 1.72 frames. Seat their checks by frame 80, raise the moon fully on 81 and let the shutters close independently.",
+    "frame": 83,
+    "check": "Trace a checker border from the case towards each wingtip. If the ornament reads as rays, bend the stems and open more space between leaves.",
+    "bypass": "Ivory feathers and plain enamel",
+    "source": "striking.hpp Chime::bough, Chime::leaf and Chime::liftPhase"
+  },
+  "classic": {
+    "tradition": "Vienna Secession",
+    "category": "Design",
+    "aliases": [
+      "Wiener Secession",
+      "Viennese Secession",
+      "Secessionstil",
+      "Vienna Secession design"
+    ],
+    "direction": "Keep a strict square border as a foil to gilded, flattened plant forms. Carry a small geometric motif right to the tips of the foliage."
+  },
+  "description": "A golden owl with glossy black eyes spreads leafy wings above a clock in a chequered case.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Keep forms.hpp and studio.h together and use each scene’s print method for the finishing pass after develop.",
+    "start": "striking.hpp:92",
+    "keep": "Draw the open design in bough. Add each stem before its leaves so stalk can join the closest point, then tag the whole plate to carry its hammered finish.",
+    "change": "Replace the five branch contours and redistribute the checks across their edges. Adjust closed and liftPhase together so the borders meet at full spread."
+  },
+  "visual": {
+    "hue": 48.18,
+    "colour": "Gold",
+    "brightness": 35.8,
+    "saturation": 14.3,
+    "palette": [
+      "#0e2427",
+      "#5a5c4c",
+      "#857744",
+      "#c9cabe",
+      "#c3b05a"
+    ],
+    "motion": 11.247,
+    "place": [
+      0.5,
+      0.6364
+    ],
+    "path": 480,
+    "near": [
+      "72d",
+      "08b",
+      "14c",
+      "74b",
+      "111a",
+      "71a",
+      "16c",
+      "40c",
+      "38c",
+      "20b"
+    ]
+  },
+  "variant": {
+    "sha256": "6cc647e74caf1e6da0f2f9efcfdd42299286b71c64e94b454d15401f63985932",
+    "label": "Ivory feathers and plain enamel"
+  },
+  "simple": false
+}

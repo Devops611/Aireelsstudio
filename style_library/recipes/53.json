@@ -1,0 +1,85 @@
+{
+  "id": "05c",
+  "number": 53,
+  "style": "Chitin interference",
+  "title": "Over the Lip",
+  "action": "A scarab braces against a rollback and heaves a clump of pyrite over the ridge, where it slips from the insect’s feet.",
+  "mechanism": "Split the beetle’s wing cases into fluted rows of dimples. Two chitin layers select different wavelengths as the viewing angle changes, shifting the shell from violet to green against the angular flashes of the pyrite.",
+  "risk": "Watch for flicker along the narrow ribs, then check the two rear claws as the ball gets away.",
+  "poster": 87,
+  "control": "STUDY_CONTROL=1 smooths the wing cases and removes interference from the shell, leaving the pyrite, action and light intact.",
+  "transfer": "A racing bicycle turns under a long skylight, sending a wave of spectral colour along the frame.",
+  "sha256": "78f2b6e162afc16c52f529084c646135664fc2638778c3b42cc8bf4f1ba6f3ca",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Playful",
+    "scale": "Macro",
+    "camera": "Track",
+    "movement": "Release",
+    "light": "Daylight",
+    "tags": [
+      "scarab",
+      "beetle",
+      "pyrite",
+      "iridescence",
+      "chitin",
+      "thin film",
+      "crystals",
+      "desert"
+    ],
+    "signature": "The shell slides through spectral colours while the load flashes in discrete facets.",
+    "form": "Pair fluted wing cases with a rolling core studded with individually oriented box crystals.",
+    "surface": "Use two layer spacings and evaluate cosine interference at 632, 534 and 453 nm against the local shell angle.",
+    "optics": "Track low across the ridge so the curved shell and flat ore faces cross the same light.",
+    "timing": "Roll back 0.166 units before the second push. Drop the body at 83.3% and keep the near rear claw on the turning sphere through frame 124. Contact with individual crystals is approximate.",
+    "frame": 60,
+    "check": "Check that adjacent ridges carry different hues. If the shell looks dipped in one colour, restore the fluted normals before evaluating interference.",
+    "bypass": "Smooth shell without interference",
+    "source": "chitin.hpp film and c.hpp Relief::body"
+  },
+  "description": "A blue and green beetle pushes a ball of golden cubes uphill with its hind legs.",
+  "entry": {
+    "main": "main.cpp:12",
+    "shared": "Reuse field.hpp for Cam, Raster and Frame, keeping any nested includes in place because bcatch.hpp supplies methods inside Work and chitin.hpp sits inside agate.",
+    "start": "c.hpp:254",
+    "keep": "Retain gem and film with a world normal and a local texture point so interference changes with the view while the shell markings stay put.",
+    "change": "Reshape body in Stride coordinates and add parts through model so they appear in both the depth pass and the lit view."
+  },
+  "visual": {
+    "hue": 21.9,
+    "colour": "Orange",
+    "brightness": 38.2,
+    "saturation": 33.4,
+    "palette": [
+      "#b87248",
+      "#301d1b",
+      "#345a58",
+      "#58b178",
+      "#455fbc"
+    ],
+    "motion": 9.439,
+    "place": [
+      0.2273,
+      0.5909
+    ],
+    "path": 367,
+    "near": [
+      "44d",
+      "11c",
+      "47a",
+      "41d",
+      "59a",
+      "91d",
+      "87b",
+      "52b",
+      "62d",
+      "93d"
+    ]
+  },
+  "variant": {
+    "sha256": "907391b25fee2a39badce4d1a145fedebf1223fc5512979fdf86a33dde652361",
+    "label": "Smooth shell without interference"
+  },
+  "simple": false
+}

@@ -1,0 +1,87 @@
+{
+  "id": "64a",
+  "number": 446,
+  "style": "Laminated impact",
+  "title": "Still Holding",
+  "action": "A chunk of masonry spins out of a demolition site and hits the cab glass, leaving a pocket of clear glass around the driver’s reflected eye.",
+  "mechanism": "Bow the film at the point of impact and split two glass skins along staggered radial seams. Tilt each cell separately to displace the reflected driver and refract the falling debris.",
+  "risk": "A uniform fracture density can hide the eyelid as it opens. Leave an off-centre refuge for the eye.",
+  "poster": 96,
+  "control": "STUDY_CONTROL=1 welds the tilts while retaining the fracture seams and bowed film.",
+  "transfer": "A stray puck hits a rink barrier during a child’s first hockey match.",
+  "sha256": "28bc7e84aef83c1ffd136ea6a5139f7343a264d66df9d877fe7568e6a408354b",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Tense",
+    "scale": "Intimate",
+    "camera": "Change focus",
+    "movement": "Impact",
+    "light": "Reflected",
+    "tags": [
+      "safety glass",
+      "windscreen",
+      "laminated glass",
+      "fracture",
+      "shattered reflection",
+      "glass cracks",
+      "eye",
+      "demolition",
+      "spiderweb cracks",
+      "impact"
+    ],
+    "signature": "The impact splits a face into dozens of reflected angles while one clear island keeps an eye in focus.",
+    "form": "Stagger 54 and 37 irregular radial divisions across two layers. Lift their edges and expose 1.64 mm of sidewall in the seams.",
+    "surface": "Shade the new facets by their tilt and the orientation of each break. Thin the fractures around an off-centre elliptical refuge.",
+    "optics": "Render the yard and face through separate lenses. Offset the reflection by 62 times the near tilt and 15 times the far tilt.",
+    "timing": "Strike at frame 47. Drive the fracture out at roughly 8 mm per frame and bring the reflected eye back into focus by frame 88.",
+    "frame": 96,
+    "check": "The iris should stay whole while the broken brow jumps between facets. Compare the brow with both skins welded.",
+    "bypass": "Weld the glass cells",
+    "source": "impact.cpp Shot::skin and Shot::compose"
+  },
+  "description": "A turquoise eye stares through shattered glass, with cracks radiating from a bright white point to the left.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep Stage::t in frames from 0 to 143 and compile each take separately, removing the unused calls in main.cpp before linking a single renderer.",
+    "start": "impact.cpp:256",
+    "keep": "Keep Shot::skin packing tilt into x and y and cracks into z so compose can shift the reflected and transmitted views independently.",
+    "change": "Restage reflection and yard, moving island to protect the new focal detail in hold and core to position the strike."
+  },
+  "visual": {
+    "hue": 18.56,
+    "colour": "Orange",
+    "brightness": 54.6,
+    "saturation": 19.5,
+    "palette": [
+      "#d4c9bb",
+      "#8a7d78",
+      "#e1916e",
+      "#9e705a",
+      "#403d40"
+    ],
+    "motion": 10.264,
+    "place": [
+      0.3182,
+      0.5455
+    ],
+    "path": 285,
+    "near": [
+      "54b",
+      "66c",
+      "103b",
+      "49d",
+      "111b",
+      "117a",
+      "54c",
+      "54a",
+      "87a",
+      "57d"
+    ]
+  },
+  "variant": {
+    "sha256": "c2922473e3e8c02f1276ce67c5d2935693d0b33e707be49ee832c62d74d38a34",
+    "label": "Weld the glass cells"
+  },
+  "simple": false
+}

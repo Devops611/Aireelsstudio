@@ -1,0 +1,92 @@
+{
+  "id": "144a",
+  "number": 573,
+  "style": "Tungsten-balanced colour negative",
+  "title": "Tungsten-balanced colour negative",
+  "action": "A bakery shutter rises at blue hour. Two trays of bread and croissants slide out into the light.",
+  "mechanism": "Street light goes deep blue around an amber shop interior. Bulbs keep hot white centres with a thin copper fringe, while the bread holds its crust colour.",
+  "risk": "Compare the painted door and the golden trays at full opening. If the street warms with the whole frame or the bulb bloom erases the bread scores, check the lamp masking and shoulder.",
+  "poster": 117,
+  "transfer": "Replace the shopfront and trays with a different aperture revealing warm interior action to the blue street.",
+  "sha256": "0b19c75d2cfe88af73dda8efa6b8728591d1c58dd8f4b34203d5b3c0773b1cef",
+  "collection": "Cinematography",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Tender",
+    "scale": "Street",
+    "camera": "Push in",
+    "movement": "Reveal",
+    "light": "Night",
+    "tags": [
+      "tungsten",
+      "colour negative",
+      "blue hour",
+      "bakery",
+      "mixed light",
+      "halation",
+      "shopfront",
+      "pendant lamps",
+      "shutter",
+      "croissants",
+      "evening"
+    ],
+    "signature": "Street light goes deep blue around an amber shop interior. Bulbs keep hot white centres with a thin copper fringe, while the bread holds its crust colour.",
+    "form": "Recess the display behind a metal blind, with three pendant bulbs, deep shelves and sliding wooden trays. Build the pretzel from bent luminous tubing inside the side window.",
+    "surface": "Use one tungsten balance for cool skylight and warm local lamps. Scatter red light from the strongest highlights before rolling each dye layer into a broad shoulder.",
+    "optics": "Push in from an angle at counter height and hold the near trays in focus. Clip each lamp ray against the shutter edge so the warm patch grows across the pavement.",
+    "timing": "Hold the blind low for half a second. Let it lift past the lamps as the trays begin to move, then leave time to see the loaves arrive at the sill.",
+    "frame": 117,
+    "check": "Compare the painted door and the golden trays at full opening. If the street warms with the whole frame or the bulb bloom erases the bread scores, check the lamp masking and shoulder.",
+    "bypass": "Neutral white balance with clipped bare bulbs",
+    "source": "bakery.hpp racks, front and lampShade with Stage::material and Stage::run in main.cpp"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the locked tungsten balance, moving boundary between light sources and small red spill around bare bulbs.",
+    "change": "Replace the shopfront and trays with a different aperture revealing warm interior action to the blue street.",
+    "shared": "The opening function positions the blind and clips light travelling from each pendant to the exterior.",
+    "start": "bakery.hpp:109",
+    "main": "stage.hpp:314"
+  },
+  "buildSha256": "e874672a4b7ea0402249cfd6ca31458022032d1d5c6e6278b63d8c6e46f305b5",
+  "description": "A bakery shutter rises at blue hour. Two trays of bread and croissants slide out into the light.",
+  "visual": {
+    "hue": 25.44,
+    "colour": "Orange",
+    "brightness": 29.9,
+    "saturation": 19.3,
+    "palette": [
+      "#1f293b",
+      "#5e4e52",
+      "#86492e",
+      "#bd8445",
+      "#a58f79"
+    ],
+    "motion": 1.414,
+    "place": [
+      0.6,
+      0.84
+    ],
+    "path": 552,
+    "near": [
+      "142b",
+      "146b",
+      "153c",
+      "143a",
+      "142d",
+      "126c",
+      "146d",
+      "58a",
+      "146c",
+      "131d"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "tungsten film",
+    "colour negative",
+    "blue hour photography",
+    "evening exterior",
+    "mixed colour temperature"
+  ]
+}

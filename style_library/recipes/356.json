@@ -1,0 +1,96 @@
+{
+  "id": "45d",
+  "number": 356,
+  "style": "Filipino capiz shell windows",
+  "title": "Who Is There?",
+  "action": "A girl slides a shell window aside to meet the tiny chick casting a huge shadow behind it.",
+  "mechanism": "Bend each capiz square around a different growth axis. Vary the spacing of fine oyster ridges, scatter cool light through cloudy nacre and attenuate lamplight again where two timber grids overlap.",
+  "risk": "Check the darker overlap when the window opens and the clearance between beak and nose.",
+  "poster": 64,
+  "control": "STUDY_CONTROL=1 substitutes homogeneous frosted panes under the same moving shadow.",
+  "transfer": "Layer capiz screens around a harbour restaurant as fishing boats turn towards shore.",
+  "sha256": "62522267230732cb784206b5280dc21ad98d9bae8285fcd62b5a70bd3bf78bab",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Tender",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Transmitted",
+    "tags": [
+      "Filipino capiz",
+      "capiz shell",
+      "Philippine windows",
+      "oyster shell",
+      "nacre",
+      "sliding window",
+      "chick",
+      "shadow",
+      "lantern"
+    ],
+    "signature": "Each square of capiz carries its own fine oyster rings and cloudy pearl sheen. A moving shadow stays legible across the shifting lattice.",
+    "form": "Fit a 16 by 16 mesh inside each 0.571 unit square. Bend it slightly around its own shell axis and mount the panels on separate rails.",
+    "surface": "Vary the age, rotation and growth origin per valve. Modulate 10 to 31 ridges per pane width with cloudy crescents, fine rays and patches of nacre.",
+    "optics": "Set the rails at depths 0.602 and 0.771. Scatter cool skylight over warm transmitted lamplight, attenuating it again at the overlap.",
+    "timing": "Let the shadow travel before sliding the front window over frames 53 to 94. Move the subject towards the sill as the gap opens.",
+    "frame": 64,
+    "check": "Look for fine, irregular arcs crossing the silhouette and deeper amber at the overlap. Reduce radial streaks if they read as woven fibres.",
+    "bypass": "Uniform frosted panes",
+    "source": "capiz.hpp Valve::cut, Night::frame and Night::shell"
+  },
+  "classic": {
+    "tradition": "Filipino capiz shell windows",
+    "category": "World traditions",
+    "aliases": [
+      "Capiz windows",
+      "Capiz shell craft",
+      "Philippine shell windows"
+    ],
+    "direction": "Give each translucent shell its own growth pattern. Use overlapping frames to vary the light reaching a moving shadow."
+  },
+  "description": "A girl in blue grips a window handle as a chick’s enormous shadow fills the glowing panes.",
+  "entry": {
+    "main": "run.cpp:6",
+    "shared": "Keep Stage from loom.hpp in frame units and preserve the order of shadow setup, develop and any layers pass before the lens effects.",
+    "start": "capiz.hpp:276",
+    "keep": "Keep Valve::cut seeded per pane and decode the same identity in Night::shell so the rings and pearl sheen move with the window.",
+    "change": "Replace Night::girl and Night::chicken between the bulb and screen, keeping the code from Night::frame plus 22 within the 244-shell array."
+  },
+  "visual": {
+    "hue": 26.49,
+    "colour": "Orange",
+    "brightness": 37.1,
+    "saturation": 18.3,
+    "palette": [
+      "#2a1c18",
+      "#46494f",
+      "#be936f",
+      "#844e2f",
+      "#e0cd9d"
+    ],
+    "motion": 10.201,
+    "place": [
+      0.0455,
+      0.3182
+    ],
+    "path": 72,
+    "near": [
+      "49c",
+      "75c",
+      "75a",
+      "149d",
+      "80c",
+      "67b",
+      "44b",
+      "107d",
+      "104d",
+      "45a"
+    ]
+  },
+  "variant": {
+    "sha256": "153e7a0e80c8f1d831b2be2ebfbab4799bb2cd51f2d831876aeb25200dd70c32",
+    "label": "Uniform frosted panes"
+  },
+  "simple": false
+}

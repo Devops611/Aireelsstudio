@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f6f7f9">
+  <title>Studio · AI Reels Studio 2.7</title>
+  <link rel="stylesheet" href="/style-library.css">
+  <link rel="stylesheet" href="/workbench.css">
+  <script src="/video-duration.js" defer></script>
+  <script src="/model-route.js" defer></script>
+  <script src="/style-library-client.js" defer></script>
+  <script src="/creator.js" defer></script>
+  <script src="/workbench-model.js" defer></script>
+  <script src="/workbench.js" defer></script>
+</head>
+<body class="workbench">
+<a class="skip" href="#s">Skip to script</a>
+<svg class="wb-symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  <symbol id="i-library" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v10H3Z"/><path d="M12 16v-5m-2 2 2-2 2 2"/></symbol>
+  <symbol id="i-script" viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6Z"/><path d="M10 9h4M10 13h4M10 17h3"/></symbol>
+  <symbol id="i-scenes" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M8 5v5m8-5v5"/><path d="m10 13 4 2-4 2Z"/></symbol>
+  <symbol id="i-look" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1.5 1-2.5s0-2.5 1.5-2.5H17a4 4 0 0 0 4-4 9 9 0 0 0-9-9Z"/><path d="M7 11h.01M9 7h.01M14 7h.01M17 11h.01" stroke-width="3"/></symbol>
+  <symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 10v4m4-7v10m4-14v18m4-15v12m4-8v4"/></symbol>
+  <symbol id="i-captions" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9H7v6h3m7-6h-3v6h3"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 15v6h16v-6"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7Z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 2.4 6.6L21 12l-6.6 2.4L12 21l-2.4-6.6L3 12l6.6-2.4Z"/></symbol>
+  <symbol id="i-undo" viewBox="0 0 24 24"><path d="m8 5-5 5 5 5M3 10h11a6 6 0 0 1 6 6v3"/></symbol>
+  <symbol id="i-redo" viewBox="0 0 24 24"><path d="m16 5 5 5-5 5m5-5H10a6 6 0 0 0-6 6v3"/></symbol>
+  <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7m4-7v7"/></symbol>
+  <symbol id="i-settings" viewBox="0 0 24 24"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="3"/><circle cx="15" cy="17" r="3"/></symbol>
+  <symbol id="i-save" viewBox="0 0 24 24"><path d="M4 3h13l4 4v14H3V3Z"/><path d="M7 3v6h10V3M7 21v-8h10v8"/></symbol>
+</svg>
+
+<header class="wb-topbar">
+  <div class="wb-top-start">
+    <details class="wb-menu">
+      <summary class="wb-icon-button" aria-label="Open studio menu"><svg class="icon"><use href="#i-menu"/></svg></summary>
+      <nav class="wb-menu-items" aria-label="Studio tools">
+        <a href="/dashboard">Workspace dashboard</a><a href="/creator">Classic creator</a>
+        <a href="/models">Model connections</a><a href="/style-library">Style library</a>
+        <a href="/brand.html">Brand kits</a><a href="/production.html">Batch production</a>
+        <a href="/publish.html">Publishing</a><a href="/team.html">Team &amp; access</a>
+        <a href="/account.html">Account</a><button id="logout" type="button">Sign out</button>
+      </nav>
+    </details>
+    <a class="wb-wordmark" href="/studio" aria-label="AI Reels Studio home"><span class="wb-logo" aria-hidden="true">r</span><span>Studio</span></a>
+    <span class="wb-divider" aria-hidden="true">/</span>
+    <span id="wb-project-title" class="wb-project-title">My next story</span>
+    <span class="wb-version">2.7</span>
+  </div>
+  <div class="wb-top-actions">
+    <span id="wb-save-state" class="wb-save-state" role="status" aria-live="polite">Unsaved draft</span>
+    <button id="wb-save-draft" type="button" class="wb-quiet"><svg class="icon"><use href="#i-save"/></svg><span>Save draft</span></button>
+    <span class="wb-format" title="Full HD portrait export"><span class="wb-portrait-icon" aria-hidden="true"></span>9:16 <span class="wb-hd">1080p</span></span>
+    <button id="wb-export" class="primary" type="button">Export <svg class="icon"><use href="#i-arrow-right"/></svg></button>
+    <a class="wb-account" href="/account.html" aria-label="Account settings"><svg class="icon"><use href="#i-settings"/></svg></a>
+  </div>
+</header>
+
+<div class="wb-messages" aria-label="Studio messages">
+  <p id="status" class="status" role="status" aria-live="polite" tabindex="-1"></p>
+  <div id="reload-notice" class="notice" hidden>Workspace selection changed. <a href="/studio">Reload the studio</a> before continuing.</div>
+  <div id="legacy-note" class="notice legacy-note" hidden></div>
+  <p id="style-reset-note" class="notice" hidden>The full script changed. Edit individual scene narration to keep its style choices, or rebuild scenes to start a new timeline.</p>
+</div>
+
+<main class="wb-shell">
+<form id="creator-form" class="wb-layout" novalidate>
+  <nav class="wb-rail" aria-label="Studio panels">
+    <button type="button" data-panel="library" class="wb-rail-item active" aria-pressed="true" aria-controls="wb-panel-library"><svg class="icon"><use href="#i-library"/></svg><span>Library</span></button>
+    <button type="button" data-panel="script" class="wb-rail-item" aria-pressed="false" aria-controls="wb-panel-script"><svg class="icon"><use href="#i-script"/></svg><span>Script</span></button>
+    <button type="button" data-panel="scenes" class="wb-rail-item" aria-pressed="false" aria-controls="wb-panel-scenes"><svg class="icon"><use href="#i-scenes"/></svg><span>Scenes</span></button>
+    <button type="button" data-panel="look" class="wb-rail-item" aria-pressed="false" aria-controls="wb-panel-look"><svg class="icon"><use href="#i-look"/></svg><span>Look</span></button>
+    <button type="button" data-panel="sound" class="wb-rail-item" aria-pressed="false" aria-controls="wb-panel-sound"><svg class="icon"><use href="#i-sound"/></svg><span>Sound</span></button>
+    <button type="button" data-panel="captions" class="wb-rail-item" aria-pressed="false" aria-controls="wb-panel-captions"><svg class="icon"><use href="#i-captions"/></svg><span>Captions</span></button>
+    <a href="/brand.html" class="wb-rail-item wb-rail-bottom"><svg class="icon"><use href="#i-settings"/></svg><span>Brand kits</span></a>
+  </nav>
+
+  <aside id="wb-panel-library" class="wb-left-panel" aria-labelledby="wb-library-heading">
+    <div class="wb-panel-heading"><h1 id="wb-library-heading">Library</h1><button id="wb-import" type="button" class="wb-compact"><svg class="icon"><use href="#i-upload"/></svg>Import</button></div>
+    <input id="wb-upload" class="visually-hidden" type="file" accept="image/png,image/jpeg,video/mp4,video/quicktime,video/webm" aria-label="Choose an image or video file">
+    <div class="wb-subtabs" role="tablist" aria-label="Library views">
+      <button id="wb-assets-tab" type="button" data-library-tab="assets" role="tab" aria-selected="true" aria-controls="wb-library" class="active">Assets</button>
+      <button id="wb-projects-tab" type="button" data-library-tab="projects" role="tab" aria-selected="false" aria-controls="wb-projects">Renders</button>
+      <a href="/style-library">Style library <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="wb-panel-scroll">
+      <section id="wb-library" role="tabpanel" aria-labelledby="wb-assets-tab">
+        <div class="wb-library-tools"><label class="wb-search" for="wb-library-search"><svg class="icon"><use href="#i-search"/></svg><input id="wb-library-search" type="search" placeholder="Search your media…" maxlength="120"></label><label class="visually-hidden" for="wb-library-filter">Media type</label><select id="wb-library-filter"><option value="all">All media</option><option value="video">Video</option><option value="image">Image</option></select></div>
+        <p id="wb-assets-status" class="muted-note" role="status" aria-live="polite">Loading workspace media…</p>
+        <div id="wb-library-list" class="wb-asset-grid"><div class="wb-empty"><svg class="icon"><use href="#i-library"/></svg><h3>Your media, in one place.</h3><p>Import a clip or image, then assign it to a scene.</p></div></div>
+      </section>
+      <section id="wb-projects" role="tabpanel" aria-labelledby="wb-projects-tab" hidden>
+        <div class="row spread wb-section-head"><h2 id="projects-heading">Rendered versions</h2><button id="refresh-projects" type="button" class="wb-text-button">Refresh</button></div>
+        <p class="muted-note">Preview a completed version or edit a copy.</p>
+        <div id="list" class="project-list"><p class="scene-empty">Loading projects…</p></div>
+      </section>
+      <div class="wb-draft-switcher"><label for="wb-drafts">Saved drafts</label><select id="wb-drafts"><option value="">Choose a draft…</option></select><div class="row wb-draft-actions"><button id="wb-new-draft" type="button"><svg class="icon"><use href="#i-plus"/></svg>New draft</button><button id="wb-save-copy" type="button" hidden>Save a copy</button></div></div>
+      <div class="wb-workspace"><strong id="workspace-name">Loading workspace…</strong><span id="role-badge" class="badge">Loading</span><small id="role-note"></small></div>
+    </div>
+  </aside>
+
+  <fieldset id="editing-controls" class="wb-editing-controls" disabled>
+    <legend class="visually-hidden">Editable production settings</legend>
+    <section id="wb-panel-script" class="wb-left-panel" aria-labelledby="script-heading" hidden>
+      <div class="wb-panel-heading"><h2 id="script-heading">Script</h2><span class="wb-step">01 / STORY</span></div>
+      <div class="wb-panel-scroll">
+        <p class="wb-intro">One complete script. Every word stays with its scene.</p>
+        <div class="field"><label for="t">Project name</label><input id="t" value="My next story" maxlength="100" required></div>
+        <div class="fields"><div><label for="language">Language</label><select id="language"><option value="en">English</option><option value="bn">Bengali · experimental</option></select></div><div><label for="duration-preset">Video length</label><select id="duration-preset"><option value="15">15 seconds</option><option value="30" selected>30 seconds</option><option value="60">1 minute</option><option value="120">2 minutes</option><option value="180">3 minutes</option><option value="240">4 minutes</option><option value="custom">Custom</option></select></div></div>
+        <div class="field"><label for="pacing-mode">Narration pacing</label><select id="pacing-mode" aria-describedby="pacing-help"><option value="exact">Exact length</option><option value="natural">Natural narration · recommended</option></select><p id="pacing-help" class="muted-note"></p></div>
+        <div class="field"><label id="target-label" for="target-seconds">Exact video length · seconds</label><input id="target-seconds" type="number" min="1" max="240" step="1" value="30" inputmode="numeric" aria-describedby="duration-note" required><p id="duration-note" class="duration-note"><strong id="duration-label">30 sec</strong> · 4-minute maximum.</p></div>
+        <div class="script-label"><label for="s">Narration</label><span id="script-count" class="counter">0 / 12,000 characters</span></div>
+        <textarea id="s" rows="10" required aria-describedby="script-help" placeholder="Write the story you want to tell…">Every great idea starts with a question. Turn your ideas into stories. Create something worth sharing.</textarea>
+        <p id="script-help" class="muted-note">Up to 12,000 characters and 40 scenes. Your narration is never silently shortened.</p>
+        <div class="script-actions"><button id="prepare" type="button" class="primary">Prepare scenes &amp; quote</button><button id="clear-script" type="button" class="wb-text-button">Clear script</button></div>
+        <p class="wb-tip">Need a starting point? Use AI Director on the right to draft a storyboard.</p>
+      </div>
+    </section>
+
+    <section id="wb-panel-scenes" class="wb-left-panel" aria-labelledby="timeline-heading" hidden>
+      <div class="wb-panel-heading"><h2 id="timeline-heading">Scene direction</h2><span class="wb-step">02 / VISUALS</span></div>
+      <div class="wb-panel-scroll">
+        <span id="preparation-state" class="badge">Prepare your script</span>
+        <div class="measurements"><div class="measurement"><small id="target-summary-label">Exact video length</small><strong id="target-summary">30 sec</strong></div><div class="measurement"><small>Scenes</small><strong id="scene-count">0 / 40</strong></div><div class="measurement"><small>Narration estimate</small><strong id="speech-estimate">Not estimated</strong></div></div>
+        <p id="minimum-summary" class="muted-note">Scene minima: 0 seconds. Set 0 for automatic timing.</p>
+        <details class="wb-details"><summary>Timing &amp; visual guidance</summary><p class="muted-note">Automatic illustrations support a limited set of subjects. Review each visual against its narration, or assign your own media.</p><p class="muted-note">Style recipes guide the look. Only an explicitly selected palette changes the built-in illustration.</p><ul id="preparation-warnings" class="warnings"></ul></details>
+        <p id="scene-map-note" class="muted-note">Prepare the script to estimate scene timing.</p>
+        <div id="timeline-tracks" class="legacy-scene-map" hidden aria-label="Scene navigation map"></div>
+        <div id="timeline" class="scene-list"><p class="scene-empty">Prepare your script to review each scene.</p></div>
+        <div class="row script-actions"><button id="addscene" type="button" disabled><svg class="icon"><use href="#i-plus"/></svg>Add scene</button><button id="reprepare" type="button">Prepare updated script</button></div>
+        <p class="muted-note">Reorder a scene with its narration attached. Minimum duration extends its visual; it never cuts its voice.</p>
+      </div>
+    </section>
+
+    <section id="wb-panel-look" class="wb-left-panel" aria-labelledby="visual-heading" hidden>
+      <div class="wb-panel-heading"><h2 id="visual-heading">Look &amp; style</h2><span class="wb-step">03 / DESIGN</span></div>
+      <div class="wb-panel-scroll">
+        <p class="wb-intro">Set the visual language for your story.</p>
+        <div class="field"><label for="style">Built-in style</label><select id="style"><option value="cinematic">Dark cinematic</option><option value="minimal">Clean minimal</option><option value="neon">Neon technology</option><option value="bold">Bold typography</option></select></div>
+        <div class="field"><label for="transition">Default accent transition</label><select id="transition"><option value="fade">Fade</option><option value="slide">Slide</option><option value="zoom">Zoom</option></select></div>
+        <div class="field"><label for="refstyle">Saved reference style</label><select id="refstyle"><option value="">Built-in style</option></select><div id="palette" class="palette"></div><p class="muted-note">A reference supplies colors. Your chosen visual subject and narration stay attached to the scene.</p></div>
+        <a class="wb-feature-link" href="/style-library"><svg class="icon"><use href="#i-look"/></svg><span><strong>Explore 630 style recipes</strong><small>Browse directions, then apply a recipe per scene.</small></span><span aria-hidden="true">↗</span></a>
+        <details class="wb-details"><summary>Analyze a reference video</summary><div class="field"><label for="reference">Video · up to 100 MiB</label><input id="reference" type="file" accept="video/*"></div><div class="field"><label for="refname">Reference name</label><input id="refname" value="My reference style" maxlength="100"></div><button id="analyze" type="button">Analyze &amp; save style</button><p id="refstatus" class="muted-note" role="status" aria-live="polite"></p></details>
+      </div>
+    </section>
+
+    <section id="wb-panel-sound" class="wb-left-panel" aria-labelledby="voice-heading" hidden>
+      <div class="wb-panel-heading"><h2 id="voice-heading">Voice &amp; sound</h2><span class="wb-step">04 / AUDIO</span></div>
+      <div class="wb-panel-scroll">
+        <p class="wb-intro">Keep the narration clear. Set the atmosphere around it.</p>
+        <div class="field"><label for="voice_provider">Voice engine</label><select id="voice_provider"><option value="offline">Offline speech</option><option value="edge">Edge neural · optional</option></select></div>
+        <div class="fields"><div><label for="voice_gender">Voice</label><select id="voice_gender"><option value="female">Female</option><option value="male">Male</option></select></div><div><label for="speed">Speed · percent</label><input id="speed" type="number" min="-30" max="30" step="1" value="0"></div></div>
+        <div class="wb-mixer-control"><label for="voice_volume"><span>Narration</span><output id="voice-volume-label">1.0×</output></label><input id="voice_volume" type="range" min="0" max="2" step="0.1" value="1"></div>
+        <div class="wb-mixer-control"><label for="music_volume"><span>Music &amp; effects</span><output id="music-volume-label">1.0×</output></label><input id="music_volume" type="range" min="0" max="2" step="0.1" value="1"></div>
+        <label class="check-line"><input id="music" type="checkbox" checked><span><strong>Background music</strong><small>Generated instrumental bed</small></span></label>
+        <label class="check-line"><input id="sfx" type="checkbox" checked><span><strong>Scene sound effects</strong><small>Accents at scene changes</small></span></label>
+        <p class="wb-tip">The render measures the full voice before arranging the visuals. Listen to the completed preview before export.</p>
+      </div>
+    </section>
+
+    <section id="wb-panel-captions" class="wb-left-panel" aria-labelledby="wb-captions-heading" hidden>
+      <div class="wb-panel-heading"><h2 id="wb-captions-heading">Captions</h2><span class="wb-step">05 / WORDS</span></div>
+      <div class="wb-panel-scroll">
+        <p class="wb-intro">Your original wording, kept with the voice.</p>
+        <div class="field"><label for="caption_mode">Caption style</label><select id="caption_mode"><option value="karaoke">Karaoke · when timing is available</option><option value="plain">Plain phrases</option><option value="off">Off</option></select></div>
+        <div class="field"><label for="alignment">Caption timing</label><select id="alignment"><option value="native">Provider timing / offline estimate</option><option value="whisper">Whisper transcription · optional</option></select></div>
+        <div class="wb-caption-sample" aria-label="Caption style illustration"><span>Your story,</span><strong>one phrase at a time.</strong><small>Style illustration · not timed media</small></div>
+        <p class="muted-note">Offline speech uses estimated phrase timing. Karaoke falls back to plain captions until word timestamps are available.</p>
+        <p class="muted-note">Whisper provides transcription timing. The caption wording stays faithful to the script.</p>
+        <p class="wb-tip">Download the SRT file beside your completed video.</p>
+      </div>
+    </section>
+
+  </fieldset>
+
+    <aside id="wb-right-director" class="wb-right-panel" aria-labelledby="wb-director-heading">
+      <div class="wb-right-tabs" aria-label="Assistant and export panels"><button type="button" data-right-tab="director" class="active" aria-pressed="true">AI Director</button><button type="button" data-right-tab="review" aria-pressed="false">Review &amp; export</button><span class="wb-live-dot" title="Workspace tools" aria-hidden="true"></span></div>
+      <div class="wb-panel-scroll">
+        <div class="wb-director-welcome"><div class="wb-director-icon"><svg class="icon"><use href="#i-spark"/></svg></div><p class="eyebrow">YOUR CREATIVE WORKSPACE</p><h2 id="wb-director-heading">Give your story a direction.</h2><p id="wb-director-note">Describe the idea and audience. Director drafts scenes for your selected video length.</p></div>
+        <fieldset id="wb-director-controls" class="wb-director-controls" disabled><legend class="visually-hidden">Storyboard generator settings</legend>
+        <div class="field"><label for="topic">What are we creating?</label><input id="topic" value="Creative storytelling" maxlength="150" placeholder="A story, a product, an idea…"></div>
+        <div class="field"><label for="audience">Who is it for?</label><input id="audience" value="General audience" maxlength="100"></div>
+        <div class="field"><label for="provider">Director mode</label><select id="provider"><option value="template">Offline template</option><option value="connection" disabled>Workspace text model</option><option value="ai" disabled hidden>Server default AI</option></select></div>
+        <button id="generate" type="button" class="primary wb-full-button"><svg class="icon"><use href="#i-spark"/></svg>Generate storyboard</button>
+        <p id="planstatus" class="plan-summary" role="status" aria-live="polite"></p>
+        <details class="wb-details"><summary>Model connection</summary><p id="model-route-status" class="muted-note">Loading workspace text-model settings…</p><div class="row"><button id="refresh-models" type="button">Refresh</button><a href="/models">Manage connections ↗</a></div><p class="muted-note">Model usage is billed by your provider. A timeout is not retried automatically.</p></details>
+        </fieldset>
+        <div class="wb-section-head"><h3>Production activity</h3><span class="wb-section-caption">Live job status</span></div>
+        <div id="wb-activity" class="wb-activity" role="status" aria-live="polite"><p class="muted-note">Queued jobs and render progress appear here.</p></div>
+      </div>
+    </aside>
+
+  <section class="wb-preview" aria-labelledby="selected">
+    <header class="wb-preview-heading"><div><p class="eyebrow">COMPOSITION</p><h2 id="selected">Your story, in the frame.</h2></div><span class="wb-preview-spec">9:16 <span aria-hidden="true">·</span> 1080p</span></header>
+    <div class="wb-stage">
+      <div id="wb-preview-empty" class="wb-preview-empty"><div class="wb-empty-frame"><svg class="icon"><use href="#i-scenes"/></svg><span>PREVIEW</span></div><h3>Start with a story.</h3><p>Prepare a script, choose your visuals,<br>then render a preview with sound.</p><button type="button" data-panel="script" class="wb-stage-button">Open script <svg class="icon"><use href="#i-arrow-right"/></svg></button></div>
+      <video id="v" class="preview-video" controls playsinline preload="metadata" hidden></video>
+    </div>
+    <div class="wb-preview-footer"><p id="preview-state" class="preview-note">The completed video will appear here.</p><div class="row wb-downloads"><a id="download" class="btn" hidden download>MP4 <span aria-hidden="true">↓</span></a><a id="subs" class="btn" hidden download>SRT <span aria-hidden="true">↓</span></a><a id="scene-json" class="btn" hidden download="scene-manifest.json">Scene manifest <span aria-hidden="true">↓</span></a></div></div>
+    <p id="preview-binding" class="preview-binding" hidden></p>
+    <details class="wb-render-details"><summary>Rendered scene timing &amp; visual report</summary><div id="render-chapters" class="render-chapters" aria-label="Rendered scene navigation"></div><div id="measured-summary" class="pacing-panel" hidden></div><div id="visual-summary" class="pacing-panel" hidden></div></details>
+  </section>
+
+  <aside id="wb-right-review" class="wb-right-panel" aria-labelledby="studio-review-heading" hidden>
+    <div class="wb-right-tabs" aria-label="Assistant and export panels"><button type="button" data-right-tab="director" aria-pressed="false">AI Director</button><button type="button" data-right-tab="review" class="active" aria-pressed="true">Review &amp; export</button><span class="wb-live-dot" title="Workspace tools" aria-hidden="true"></span></div>
+    <div class="wb-panel-scroll">
+      <section id="studio-review" class="studio-review"><p class="eyebrow">PRODUCTION CHECKS</p><h2 id="studio-review-heading">Ready for the final frame?</h2><span id="studio-review-state" class="badge stale">Loading checks</span><ol id="studio-checks" class="studio-checks"></ol><p id="studio-review-note" class="footnote"></p></section>
+      <section class="wb-export-card" aria-labelledby="wb-export-heading"><h3 id="wb-export-heading">Render this version</h3><div class="render-specs"><span>1080 × 1920</span><span>30 FPS</span><span>Up to 4 min</span></div><div id="quote-cost" class="quote-cost">No quote yet</div><p id="quote-detail" class="quote-detail">Prepare your scenes for a render quote.</p><p id="balance" class="quote-detail"></p><div id="fit-summary" class="pacing-panel" role="status" aria-live="polite"></div><div class="render-actions"><button id="quote" type="button" disabled>Refresh quote</button><button id="render" type="submit" class="primary" disabled>Queue Full HD render</button></div><p id="render-gate" class="muted-note">Loading video capabilities…</p><p class="footnote">If the complete voice cannot fit, the render reports the issue so you can adjust the script or duration.</p></section>
+    </div>
+  </aside>
+
+  <section id="wb-timeline" class="wb-timeline" aria-labelledby="wb-timeline-heading">
+    <header class="wb-timeline-toolbar">
+      <div class="wb-timeline-title"><svg class="icon"><use href="#i-scenes"/></svg><h2 id="wb-timeline-heading">Composition</h2><span id="wb-timing-label" class="wb-timing-label">Prepare to plan timing</span></div>
+      <div class="wb-timeline-history"><button id="wb-undo" type="button" class="wb-icon-button" aria-label="Undo edit" title="Undo edit" disabled><svg class="icon"><use href="#i-undo"/></svg></button><button id="wb-redo" type="button" class="wb-icon-button" aria-label="Redo edit" title="Redo edit" disabled><svg class="icon"><use href="#i-redo"/></svg></button></div>
+      <div class="wb-transport"><button id="wb-play" type="button" class="wb-play" aria-label="Play rendered preview" disabled><svg class="icon"><use href="#i-play"/></svg></button><output id="wb-time" class="wb-time">0:00 / 0:00</output></div>
+      <div class="wb-zoom"><label for="wb-zoom">Zoom</label><span aria-hidden="true">−</span><input id="wb-zoom" type="range" min="1" max="4" step="0.25" value="1" aria-label="Timeline zoom"><span aria-hidden="true">+</span></div>
+    </header>
+    <div id="wb-timeline-scroll" class="wb-timeline-scroll" tabindex="0" aria-label="Scrollable composition timeline">
+      <div id="wb-timeline-content" class="wb-timeline-content"><div id="wb-ruler" class="wb-ruler" aria-label="Timeline time ruler"></div><div id="wb-tracks" class="wb-tracks"><div class="wb-timeline-empty"><span>V1</span><p>Prepare your script to build the scene timeline.</p></div><div class="wb-timeline-empty"><span>A1</span><p>Narration stays attached to each scene.</p></div><div class="wb-timeline-empty"><span>A2</span><p>Music and effects follow your sound settings.</p></div></div><div id="wb-playhead" class="wb-playhead" hidden aria-hidden="true"></div></div>
+    </div>
+    <footer class="wb-timeline-footer"><span id="wb-selected-scene">Select a scene to edit its direction.</span><div class="row"><button id="wb-move-left" type="button" class="wb-icon-button" title="Move selected scene earlier" aria-label="Move selected scene earlier" disabled><svg class="icon"><use href="#i-arrow-left"/></svg></button><button id="wb-move-right" type="button" class="wb-icon-button" title="Move selected scene later" aria-label="Move selected scene later" disabled><svg class="icon"><use href="#i-arrow-right"/></svg></button><button id="wb-remove-scene" type="button" class="wb-icon-button" title="Remove selected scene" aria-label="Remove selected scene" disabled><svg class="icon"><use href="#i-trash"/></svg></button><span class="wb-footer-limit">240 sec max</span></div></footer>
+  </section>
+</form>
+</main>
+</body>
+</html>

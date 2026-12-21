@@ -1,0 +1,19 @@
+{
+  "repository": "https://github.com/petergpt/cpp-3d-styles",
+  "revision": "839fc738a85513fc7bd14fb36076029e3d6ac89f",
+  "source_directory": "skills/code-to-video-cpp/library/recipes",
+  "license": "MIT",
+  "recipe_count": 630,
+  "type": "separately authored read-only reference skill",
+  "included": "Unmodified recipe JSON data, original MIT notice, a read-only lookup helper and a new instruction guide",
+  "not_included": [
+    "C++ source code",
+    "upstream build/render/extraction scripts",
+    "binary programs",
+    "SQLite databases",
+    "preview videos",
+    "finished-film review workflow"
+  ],
+  "network_access": false,
+  "process_execution_by_lookup_helper": false
+}

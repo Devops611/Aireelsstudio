@@ -1,0 +1,90 @@
+{
+  "id": "150c",
+  "number": 599,
+  "style": "Googie roadside architecture",
+  "title": "Googie roadside architecture",
+  "action": "The EAT sign lights one letter at a time and a turquoise coupé follows the chasing bulbs to the diner.",
+  "mechanism": "A butterfly roof and raked supports turn the building itself into a roadside sign. The smaller fins on the approaching car pick up the same angle.",
+  "risk": "Cover the neon sign. The high roof tips, diagonal props and window wall should still identify the period at a glance.",
+  "poster": 136,
+  "transfer": "Redesign the roadside business, its lettering and the entering vehicle around a new roof profile.",
+  "sha256": "72f0dd843d1363dbc608ac61991f216b34ed712744b08f5dd3a406b5001ea3c4",
+  "collection": "Architecture",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Playful",
+    "scale": "Street",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Emissive",
+    "tags": [
+      "Googie architecture",
+      "roadside futurism",
+      "Space Age",
+      "diner",
+      "butterfly roof",
+      "neon sign",
+      "starburst",
+      "tail fins",
+      "drive-in",
+      "1950s"
+    ],
+    "signature": "A butterfly roof and raked supports turn the building itself into a roadside sign. The smaller fins on the approaching car pick up the same angle.",
+    "form": "Balance the lifted roof against a narrow sign tower with a rotating starburst. Keep the counter low and leave a clear lane between the front row of stools and the camera.",
+    "surface": "Edge the teal fascia with hot pink and cool cyan tubes. Repeat the enamel on the car and let the lamps pick up in its chrome and on the road.",
+    "optics": "Track at headlight height through dusk. Hold the lamps against the deepest sky and leave enough detail in the amber window bays to see each pendant.",
+    "timing": "Strike the letters in order, chase the bulbs towards the counter and roll the car to a stop. Let its sprung body settle above the wheels.",
+    "frame": 136,
+    "check": "Cover the neon sign. The high roof tips, diagonal props and window wall should still identify the period at a glance.",
+    "bypass": "An ordinary low roadside café",
+    "source": "main.cpp uses Roadside::awning, Roadside::pylon and Roadside::coupe to stage the arrival, then Twilight::print exposes the lamps."
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the uplifted roof, the leaning structural members and the separate vertical sign.",
+    "change": "Redesign the roadside business, its lettering and the entering vehicle around a new roof profile.",
+    "shared": "The mesh primitives in space.hpp give the architecture, lettering and car a common world scale and depth buffer.",
+    "start": "main.cpp:72",
+    "main": "main.cpp:358"
+  },
+  "buildSha256": "c2858536e371310024969c32bd902a21d5ed191e7e04d164b2395b8cb9f675b8",
+  "description": "The EAT sign lights one letter at a time and a turquoise coupé follows the chasing bulbs to the diner.",
+  "visual": {
+    "hue": 10.4,
+    "colour": "Red",
+    "brightness": 24.1,
+    "saturation": 21.8,
+    "palette": [
+      "#2a1a34",
+      "#814350",
+      "#d37a3f",
+      "#4c99a2",
+      "#e8447e"
+    ],
+    "motion": 1.398,
+    "place": [
+      0.52,
+      0.84
+    ],
+    "path": 551,
+    "near": [
+      "131d",
+      "149d",
+      "150d",
+      "80c",
+      "139b",
+      "144a",
+      "107d",
+      "142b",
+      "124b",
+      "142a"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "Googie",
+    "midcentury roadside diner",
+    "atomic age architecture",
+    "roadside neon"
+  ]
+}

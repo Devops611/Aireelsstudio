@@ -1,0 +1,86 @@
+{
+  "id": "56a",
+  "number": 222,
+  "style": "Scarifier sunrise",
+  "title": "Zebra for Breakfast",
+  "action": "A milling drum eats a zebra crossing and passes the white stripes up its conveyor in pieces.",
+  "mechanism": "Step the contact phase through helical pick lanes. Use the displaced asphalt to determine which pieces carry a painted face over the rising belt.",
+  "risk": "Keep one whole bar in view below the hub. Bright fragments need dark broken edges as they turn onto the belt.",
+  "poster": 61,
+  "control": "STUDY_CONTROL=1 disconnects the rotating picks from the surface and chip stream.",
+  "transfer": "Carve a mosaic off a façade and sort its coloured fragments on a vibrating table.",
+  "sha256": "38d694c46b91074b30a86a2fced9cd64ad584153c52de416b15a4e8b7b458ba8",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Kinetic",
+    "scale": "Street",
+    "camera": "Track",
+    "movement": "Rupture",
+    "light": "Sunset",
+    "tags": [
+      "asphalt",
+      "roadworks",
+      "zebra crossing",
+      "milling",
+      "scarifier",
+      "road planer",
+      "conveyor belt",
+      "construction",
+      "sunrise"
+    ],
+    "signature": "A stripe vanishes under a toothed drum and climbs the conveyor as a stripe of individual broken faces.",
+    "form": "Stagger six picks in each of 37 lanes. Sample the last pass of each lane when displacing the road height.",
+    "surface": "Sample the 94 cm road repeat at each release. Keep paint on the broken top and upper rim, with dark stone exposed below.",
+    "optics": "Raise the camera above the axle and keep the hub in the lower middle. Expose for painted faces and thin the dust around them.",
+    "timing": "Advance the crossing 2.12 cm per frame and the conveyor 3.84 cm. Scatter the transfer delay by 2.9 frames around 13.7.",
+    "frame": 61,
+    "check": "Check for a whole bar approaching the drum, broken painted faces climbing clear of its cheek and unpainted furrows behind it.",
+    "bypass": "No cutting or material transfer",
+    "source": "cutter.hpp roadway, laneTurn and chips"
+  },
+  "description": "A yellow road machine grinds up a zebra crossing, sending black and white fragments up a conveyor belt.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include mill.hpp for Studio and foundry, and keep the main 2× sampling grid aligned with secondary layers that index four hits per output pixel.",
+    "start": "cutter.hpp:132",
+    "keep": "Preserve laneTurn for the cut profile and sample paint at the release position in chips so each fragment carries its original surface marking.",
+    "change": "Redraw the pattern in paint or change mill and roadway together, matching their six picks per lane and 37 lane positions."
+  },
+  "visual": {
+    "hue": 36.26,
+    "colour": "Orange",
+    "brightness": 31.8,
+    "saturation": 17.1,
+    "palette": [
+      "#232324",
+      "#554b3e",
+      "#c8a36e",
+      "#c19420",
+      "#af571c"
+    ],
+    "motion": 8.083,
+    "place": [
+      0.4091,
+      0.7273
+    ],
+    "path": 376,
+    "near": [
+      "56d",
+      "02a",
+      "44d",
+      "52b",
+      "76a",
+      "64c",
+      "91d",
+      "19d",
+      "07a",
+      "77b"
+    ]
+  },
+  "variant": {
+    "sha256": "26bf4f3653b09f2019765b256cf7dcd89f791501b1ae6e61297be748927bf6ed",
+    "label": "No cutting or material transfer"
+  },
+  "simple": false
+}

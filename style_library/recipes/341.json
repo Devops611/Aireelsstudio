@@ -1,0 +1,97 @@
+{
+  "id": "60b",
+  "number": 341,
+  "style": "Neon cyberpunk",
+  "title": "Cold Clearance",
+  "action": "A courier pushes a slab of ice through swinging freezer strips and winks at the security scanner through a clear bore.",
+  "mechanism": "Light a cold store with pink and cyan tubes in the bays and on the gate. Bend the stored scene through individual moving vinyl strips and illuminate the eye and machined brow through a real hole in the ice.",
+  "risk": "Check both gloves against the slab edges before the scan and the narrow clearance as the steel teeth lift.",
+  "poster": 83,
+  "control": "STUDY_CONTROL=1 uses a diffuse overhead source in place of the practical tube lights and the projected scanner.",
+  "transfer": "A night mechanic patches a submarine window behind curtains of condensation.",
+  "sha256": "1d1366796d85de034c597e710871423f9950a2f0022c7f2fc3b92ab67bde7318",
+  "collection": "Cinema",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Tense",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Night",
+    "tags": [
+      "neon cyberpunk",
+      "science fiction",
+      "courier",
+      "ice",
+      "vinyl",
+      "laser",
+      "checkpoint",
+      "implant",
+      "wet metal",
+      "reflections"
+    ],
+    "signature": "Alternating pink and cyan reflections fracture across swinging vinyl before the light tightens to a line across one eye.",
+    "form": "Run mesh rings from a 41 mm bore to the bevels of a 248 mm block. Wrap dark fingers across the lit edges.",
+    "surface": "Anchor bubbles in the slab. Distort the underlying radiance along each strip normal, concentrating highlights on scratches and edges.",
+    "optics": "Run blue and pink practicals along opposite aisles. Light the brow, glass and iris with one moving height function.",
+    "timing": "Bow the 15 strips apart over 48 frames. Keep the bays low until the fingers clear them and raise the light for the scan.",
+    "frame": 83,
+    "check": "The line must continue across ice and pupil. At frame 44 check the grip against the milky ice and dim the bays if the hands vanish.",
+    "bypass": "Diffuse overhead light only",
+    "source": "checkpoint.hpp Zero::layer, Zero::slab and Zero::shade"
+  },
+  "classic": {
+    "tradition": "Neon cyberpunk",
+    "category": "Cinematography",
+    "aliases": [
+      "cyberpunk cinema",
+      "neon science fiction",
+      "high-tech low life"
+    ],
+    "direction": "Use practical sources at different depths. Repeat their colours on wet or flexible materials and let the reflections guide the eye to a face."
+  },
+  "description": "A blue beam crosses an eye peering through a circular hole in ice edged with pink light.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use the local optics.hpp for Lens::shoot and focusPull because the split-focus pass supplies its own blur discs and the colour masks need a custom finish.",
+    "start": "checkpoint.hpp:270",
+    "keep": "Call Zero::layer for slab before strips and share scan with shade so the moving light crosses the subject and both transparent layers.",
+    "change": "Change courier and the block pose in Zero together since both the fingers and the slab geometry use that transform."
+  },
+  "visual": {
+    "hue": 194.01,
+    "colour": "Teal",
+    "brightness": 43.1,
+    "saturation": 30.2,
+    "palette": [
+      "#66afc3",
+      "#27334a",
+      "#65233f",
+      "#a39aaf",
+      "#dd267c"
+    ],
+    "motion": 9.072,
+    "place": [
+      0.7727,
+      0.6818
+    ],
+    "path": 399,
+    "near": [
+      "143a",
+      "63d",
+      "65b",
+      "60a",
+      "11a",
+      "143d",
+      "153d",
+      "126c",
+      "112b",
+      "19b"
+    ]
+  },
+  "variant": {
+    "sha256": "769d8b74b4d8b2d7d84481d40cba01cd431e91e5de67bbd5f4b10358332c32d0",
+    "label": "Diffuse overhead light only"
+  },
+  "simple": false
+}

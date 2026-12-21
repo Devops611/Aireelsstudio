@@ -1,0 +1,86 @@
+{
+  "id": "92c",
+  "number": 408,
+  "style": "Baleen waterfalls",
+  "title": "Straining the Sea",
+  "action": "A black jaw rises above the swell and presses a waterfall through its combs before closing again.",
+  "mechanism": "Flute thin plates beneath an arched rostrum and attach short fibres to the free edges. Feed individual ballistic sheets through the gaps as the throat contracts.",
+  "risk": "Check that water emerges from the gaps and tapers into separate trailing streams as the lower lip rises.",
+  "poster": 84,
+  "control": "STUDY_CONTROL=1 pours a continuous unmasked sheet over the same plates.",
+  "transfer": "Let the last downpour on a station roof strain through a broken gutter.",
+  "sha256": "f5ff36bc69d3f2b49c7aa16608f56cf11e1d5eaedffe6628e2840b82bddddbc5",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Awe",
+    "scale": "Monumental",
+    "camera": "Track",
+    "movement": "Flow",
+    "light": "Sunset",
+    "tags": [
+      "whale",
+      "baleen",
+      "filter feeding",
+      "waterfall",
+      "comb",
+      "spray",
+      "swell",
+      "ocean",
+      "sunset"
+    ],
+    "signature": "A dark wall lifts out of the swell, then the water breaking into hundreds of pours reveals its fine internal structure.",
+    "form": "Set 144 scalloped plates around the arch. Curve each across its width and leave five fine fibres under each trailing edge.",
+    "surface": "Vary plate length from 71 to 91 percent of the gap. Stretch keratin grain along the drop and interrupt wet highlights on the outer skin.",
+    "optics": "Keep the lens just above the wave crests. Move sideways to discover the eye behind the curtain and catch gold on the swell.",
+    "timing": "Tie discharge to jaw contraction. Use a quadratic vertical drop for each sheet and give neighbouring gaps separate shutdown times.",
+    "frame": 84,
+    "check": "Dark spaces should remain visible between white jets near the arch. If the source merges into a curtain, narrow the starting widths.",
+    "bypass": "One unmasked pour",
+    "source": "baleen.hpp plates and baleen.hpp waterfall"
+  },
+  "description": "Water streams through the fine fringes of a dark whale's open mouth above waves lit by the sunset.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Pass frame numbers to take and preserve the rewind check in quilt::take, which replaces its static Pool when the requested frame precedes the simulated one.",
+    "start": "baleen.hpp:186",
+    "keep": "Keep Lunge::gill as the common attachment surface for plates and waterfall so each stream starts on the moving jaw.",
+    "change": "Reshape the arch in Lunge and retime drain, changing the separate counts of 144 in both plates and waterfall if the spacing changes."
+  },
+  "visual": {
+    "hue": 29.32,
+    "colour": "Orange",
+    "brightness": 52.0,
+    "saturation": 15.2,
+    "palette": [
+      "#333e45",
+      "#83786d",
+      "#d0a387",
+      "#efd2a6",
+      "#adbcbc"
+    ],
+    "motion": 6.945,
+    "place": [
+      0.6364,
+      0.3182
+    ],
+    "path": 259,
+    "near": [
+      "120c",
+      "05a",
+      "84d",
+      "13b",
+      "40d",
+      "130b",
+      "85c",
+      "93a",
+      "95b",
+      "91b"
+    ]
+  },
+  "variant": {
+    "sha256": "60550f79b520d1641e9a2bfbabb101b50b5de388f62c18532b0596547f3c915d",
+    "label": "One unmasked pour"
+  },
+  "simple": false
+}

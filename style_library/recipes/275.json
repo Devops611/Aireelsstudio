@@ -1,0 +1,87 @@
+{
+  "id": "87d",
+  "number": 275,
+  "style": "Inches of moonlight",
+  "title": "Mind the Gap",
+  "action": "A jackal stretches out its nose and reverses as a porcupine throws up a striped fan.",
+  "mechanism": "Put hollow tapered quills in arcs of follicles. Register their bands against the extended fan in body space and carry those markings with the rotating shafts.",
+  "risk": "The pattern can fragment into salt and pepper where the quills cross. Inspect the curved bands behind the ear at full extension.",
+  "poster": 84,
+  "control": "STUDY_CONTROL=1 offsets each shaft by a separate random band phase while retaining the complete fan motion.",
+  "transfer": "Open a bird’s barred tail or spin up an array of striped turbine blades.",
+  "sha256": "1347815695e7ae5453164396d56f5e1bf1231b77dc84aa710ad9e33ebae08c9f",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Pull back",
+    "movement": "Unfold",
+    "light": "Night",
+    "tags": [
+      "porcupine",
+      "jackal",
+      "quills",
+      "spines",
+      "stripes",
+      "banding",
+      "moonlight",
+      "savanna",
+      "camouflage",
+      "fur"
+    ],
+    "signature": "The same ivory marks that flicker among folded quills resolve into sweeping arcs when the animal bristles.",
+    "form": "Populate 31 spinal stations with 29 rotating follicles apiece. Roll the final ring inward to give the tapered ends a hollow tip.",
+    "surface": "Measure a flattened radius on the fully raised geometry, then store 1.54 cycles per unit along each shaft. Keep that coordinate through the rotation.",
+    "optics": "Light the dark bands with a narrow cool rim and keep the ivory bright even in self shadow. Place the second actor against clear sky.",
+    "timing": "Start with a small warning lift. Offset the leading and trailing stations by 15 frames and let the tips overshoot before settling.",
+    "frame": 99,
+    "check": "Follow one dark band from the ear to the far tips. If it breaks into flecks like the bypass, reduce independent phase jitter.",
+    "bypass": "Random bands per quill",
+    "source": "night.hpp quills and material"
+  },
+  "description": "A jackal draws close to a porcupine’s raised black and white quills under a full moon.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Initialise noise before constructing a Study and keep marsh.hpp for the Stage depth passes in b through d, while Blackwater samples its own cached maps.",
+    "start": "night.hpp:109",
+    "keep": "Keep the band phase in quills tied to restDir and pass it to the SPIKE branch in material so the markings rotate with each shaft.",
+    "change": "Reshape crown and retime the row delay in quills, matching the root scale to the new body surface so follicles stay embedded during the lift."
+  },
+  "visual": {
+    "hue": 219.51,
+    "colour": "Blue",
+    "brightness": 25.8,
+    "saturation": 12.8,
+    "palette": [
+      "#151f35",
+      "#565c6c",
+      "#483635",
+      "#8d4e31",
+      "#a2a7a1"
+    ],
+    "motion": 3.363,
+    "place": [
+      0.7727,
+      0.5
+    ],
+    "path": 250,
+    "near": [
+      "82a",
+      "06a",
+      "18a",
+      "92a",
+      "94b",
+      "111c",
+      "87c",
+      "94c",
+      "88a",
+      "92b"
+    ]
+  },
+  "variant": {
+    "sha256": "42722564bdabc1203ada301c3a8a6e870f0f37839d4f69f60c6e5c249e419a70",
+    "label": "Random bands per quill"
+  },
+  "simple": false
+}

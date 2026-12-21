@@ -1,0 +1,87 @@
+{
+  "id": "72d",
+  "number": 274,
+  "style": "Drafting tape coachwork",
+  "title": "The Last Pass",
+  "action": "A profiling knife shaves a clay motorcycle fairing and carries its taped shoulder away inside a curl.",
+  "mechanism": "Run the blade along a sculpted shoulder and integrate the original arc length into a narrowing spiral. Preserve the tape on the inner wall and the cutter grooves on both cut faces.",
+  "risk": "The carriage can hide the tape when the curl becomes a cylinder. Rise above the axle before the first turn closes.",
+  "poster": 94,
+  "control": "STUDY_CONTROL=1 leaves a flat guide on the stock and a plain curl on the knife.",
+  "transfer": "Shave a violin mould and follow its pencilled waist into the chip.",
+  "sha256": "85a3640c20f03c053b41d1c092140f67428ed72bfadb10b2a8edc08333b221eb",
+  "collection": "Design",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Elegant",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Release",
+    "light": "Studio",
+    "tags": [
+      "industrial design",
+      "styling clay",
+      "motorcycle",
+      "fairing",
+      "drawknife",
+      "shaving",
+      "profiling",
+      "tape",
+      "spiral",
+      "clay model"
+    ],
+    "signature": "The line that defined the silhouette becomes a black spiral inside the discarded clay.",
+    "form": "Sample 282 steps back along the original shoulder. Use each step length to advance the coil angle, then sweep the blade profile across it.",
+    "surface": "Keep the 0.07-wide stripe in material coordinates on the inner wall. Use the same transverse grooves on the outer face and the exposed channel.",
+    "optics": "Lift the lens along the curl axis as the first turn closes. Let the handles lead the eye towards the opening.",
+    "timing": "Advance between frames 12 and 122, then withdraw on the local normal. Leave the first 0.126 units straight for blade clearance.",
+    "frame": 94,
+    "check": "Follow the tape around the inside turn and look for bare scored stock behind the edge. A double line means the source mask survived.",
+    "bypass": "Guide left on the stock",
+    "source": "d.hpp FilmD::shaving and FilmD::slice"
+  },
+  "description": "A black stripe runs through a thick shaving curling off the orange clay body of a motorcycle.",
+  "entry": {
+    "main": "film.cpp:7",
+    "shared": "Include studio.hpp before the take, pass integer frames to Stage::run and keep composite after resolve so it can read the final scene depths.",
+    "start": "d.hpp:164",
+    "keep": "Use seam to measure the consumed arc and slice for both stock and shaving so the coil inherits the profile removed from the shoulder.",
+    "change": "Reshape flank and retime cut in setup, keeping the seam tangent away from vertical because the tool frame uses its cross product with Y."
+  },
+  "visual": {
+    "hue": 25.14,
+    "colour": "Orange",
+    "brightness": 45.7,
+    "saturation": 34.5,
+    "palette": [
+      "#e1864c",
+      "#be9769",
+      "#262525",
+      "#645f56",
+      "#865230"
+    ],
+    "motion": 9.412,
+    "place": [
+      0.0455,
+      0.5
+    ],
+    "path": 22,
+    "near": [
+      "71b",
+      "38a",
+      "08b",
+      "74b",
+      "44c",
+      "41c",
+      "40c",
+      "40a",
+      "71a",
+      "41b"
+    ]
+  },
+  "variant": {
+    "sha256": "f4d22eb21c76a2d1098e8a4b52dac504fc0ff58a32f593518825f9867a8e51c0",
+    "label": "Guide left on the stock"
+  },
+  "simple": false
+}

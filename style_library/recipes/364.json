@@ -1,0 +1,87 @@
+{
+  "id": "106a",
+  "number": 364,
+  "style": "Nodal sand table",
+  "title": "Four Quiet Islands",
+  "action": "A bow coaxes sand into four golden loops until a red clamp moves and the grains rush into a cross.",
+  "mechanism": "Drive a blued steel plate with two vibration modes. Move each grain down the local amplitude gradient, with short hops and repulsion from its neighbours.",
+  "risk": "The pattern can look printed if every grain settles at once. Check for stragglers inside the four loops during the change.",
+  "poster": 53,
+  "control": "STUDY_CONTROL=1 gives each grain the same weak excitation and removes its drift towards nodal lines. The bow, plate and clamp still move.",
+  "transfer": "Let fine flour on a bakery window settle into a portrait when a bus rumbles past.",
+  "sha256": "ee1b91a31f3abf83942843b58eb11273703af0159b506fbe544236530a2f5954",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Quiet",
+    "scale": "Macro",
+    "camera": "Pull back",
+    "movement": "Transformation",
+    "light": "Studio",
+    "tags": [
+      "Chladni",
+      "cymatics",
+      "vibration",
+      "sand",
+      "standing waves",
+      "bow",
+      "steel",
+      "resonance",
+      "particles",
+      "nodal lines"
+    ],
+    "signature": "Individual bright grains scatter across blue steel and collect in the quiet seams between waves.",
+    "form": "Blend a sum of two cosines into a product of two sines on a square plate. Both fields supply analytic slopes.",
+    "surface": "Give 14,903 grains irregular facets. Repel neighbours inside one combined radius to turn the zero contours into banks of finite width.",
+    "optics": "Lift the lens from 0.238 to 1.424 radians above the plate. Take focus from one row of grains to the whole pattern.",
+    "timing": "Keep 67.6% of grain velocity per frame. Switch modes over frames 69–84 and let the grains catch up over two seconds.",
+    "frame": 99,
+    "check": "A cross should have dense arms with a faint curved trail in each quadrant. Reduce drift if the old paths vanish immediately.",
+    "bypass": "Uniform grain excitation",
+    "source": "modes.hpp cymatic::mode and Demo::step, chladni.hpp cymatic::grains"
+  },
+  "description": "Golden sand forms four rounded diamonds on a dark blue plate beside a red clamp.",
+  "entry": {
+    "main": "film.cpp:30",
+    "shared": "Assign Stage::method before rasterisation and retain any expose callback in resolve, since it draws moving detail against the opaque depth buffer.",
+    "start": "chladni.hpp:174",
+    "keep": "Keep Demo::step and plate on the same mode so the displaced surface and the grain drift agree.",
+    "change": "Reshape the pattern in mode by replacing both the wave and its two derivatives, keeping grains and resonator in the same normalised coordinates."
+  },
+  "visual": {
+    "hue": 210.78,
+    "colour": "Blue",
+    "brightness": 21.7,
+    "saturation": 14.7,
+    "palette": [
+      "#172636",
+      "#c6b271",
+      "#473930",
+      "#818686",
+      "#874028"
+    ],
+    "motion": 7.907,
+    "place": [
+      0.6818,
+      0.8182
+    ],
+    "path": 437,
+    "near": [
+      "107c",
+      "105b",
+      "17b",
+      "97c",
+      "105a",
+      "98d",
+      "128d",
+      "110d",
+      "110c",
+      "108a"
+    ]
+  },
+  "variant": {
+    "sha256": "f65f6299d407f544407fba3dd0b73909cd2f508c2f1097455ed0cb89d4d2a03b",
+    "label": "Uniform grain excitation"
+  },
+  "simple": false
+}

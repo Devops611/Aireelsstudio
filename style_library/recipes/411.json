@@ -1,0 +1,89 @@
+{
+  "id": "62d",
+  "number": 411,
+  "style": "Kitchen thunder",
+  "title": "Just One More",
+  "action": "A last golden kernel bursts on the lip of a pan and a cascade of popcorn bounces across the lunch plate.",
+  "mechanism": "Curl four scored pieces of hull around expanding starch lobes. Shade the crevices with short visibility rays, then solve rolling contacts through the tipped pan and across the plate.",
+  "risk": "Look for the kernel to split before takeoff and for the pieces to rebound at different heights on the porcelain.",
+  "poster": 93,
+  "control": "STUDY_CONTROL=1 replaces each cluster of lobes with a smooth ellipsoid matched to the estimated volume of their union. The same hulls open and the same trajectories play.",
+  "transfer": "Burst a cotton boll over a sorting table and let the locks scatter into baskets.",
+  "sha256": "ab0189e85defed4960cabf791d96b6eae5fdb221275e9844ada798d6f1f43dec",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Playful",
+    "scale": "Macro",
+    "camera": "Pull back",
+    "movement": "Rupture",
+    "light": "Daylight",
+    "tags": [
+      "popcorn",
+      "food",
+      "kernel",
+      "slow motion",
+      "burst",
+      "pop",
+      "enamel pan",
+      "collision",
+      "granular flow",
+      "ambient occlusion",
+      "cavity shading",
+      "porcelain"
+    ],
+    "signature": "A glossy shell splits to expose rough cream lobes with chestnut crevices, then the whole heap pours through the light.",
+    "form": "Give four shell valves a common foot. Bend their tips back as an irregular core pushes out four to six unequal wings.",
+    "surface": "Displace each lobe along its radii. Send six short rays toward neighbouring lobes and warm the shadowed clefts with toasted colour.",
+    "optics": "Drop to the rim with a 73 mm lens, then widen to 50 mm. A high side light casts separate landing shadows.",
+    "timing": "Open the shell from frames 40 to 55. Release after 54, then resolve the 123 pieces against the moving pan in three substeps per frame.",
+    "frame": 93,
+    "check": "At 93 the control should hold the same cascade. If both versions read as beads, deepen the clefts and offset the wings vertically.",
+    "bypass": "Smooth ellipsoids of matched volume",
+    "source": "grain.hpp Puff::branches, Puff::seen and Volume::equivalent, tumble.hpp Spill::step"
+  },
+  "description": "Popcorn tumbles from a tilted red saucepan onto a white plate with a patterned blue rim.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep kitchen::Counter and its Lens in millimetres, using Counter::f for frame cues and setting the camera before constructing any pass that caches the view.",
+    "start": "grain.hpp:180",
+    "keep": "Keep Puff::seen for crevice shading and preserve the plateHeight correction in emit so each transformed kernel settles against the sloping rim.",
+    "change": "Reshape Puff::branches and retime Spill::step, keeping index zero for the kernel tracked by Service::setup in thunder.hpp."
+  },
+  "visual": {
+    "hue": 30.41,
+    "colour": "Orange",
+    "brightness": 39.6,
+    "saturation": 18.5,
+    "palette": [
+      "#396a6d",
+      "#28322f",
+      "#c0b7a1",
+      "#88663d",
+      "#89382b"
+    ],
+    "motion": 12.504,
+    "place": [
+      0.2273,
+      0.6818
+    ],
+    "path": 371,
+    "near": [
+      "59a",
+      "62c",
+      "73c",
+      "44d",
+      "56c",
+      "01a",
+      "02d",
+      "91d",
+      "11b",
+      "109c"
+    ]
+  },
+  "variant": {
+    "sha256": "d45f464820da08ccb9d24e38ef956fc130103721fa5deecd5895d0cd32a1e1cd",
+    "label": "Smooth ellipsoids of matched volume"
+  },
+  "simple": false
+}

@@ -1,0 +1,92 @@
+{
+  "id": "158b",
+  "number": 630,
+  "style": "Liquid motion graphics",
+  "title": "Liquid motion graphics",
+  "action": "Two orange drops merge, stretch a thread between them and leave a tiny third drop hanging in the gap.",
+  "mechanism": "Use one uninterrupted glossy surface against an empty pale field. Let two large curves stretch a thin neck and give that neck a small shape of its own.",
+  "risk": "Step through the break in single frames. Both ends of the thread should narrow before parting, and the new bead should take its volume from the two outer drops.",
+  "poster": 87,
+  "transfer": "Adjust the centre paths, the neck thickness and the free oscillation to suggest another liquid.",
+  "sha256": "d633dd9da0742697e73fc800fc08acf5fe47d78a45c95d16348df46ed0a7d299",
+  "collection": "Graphics",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Playful",
+    "scale": "Macro",
+    "camera": "Push in",
+    "movement": "Rupture",
+    "light": "Studio",
+    "tags": [
+      "liquid animation",
+      "metaballs",
+      "pinch-off",
+      "droplets",
+      "viscosity",
+      "morphing",
+      "surface tension",
+      "fluid motion",
+      "volume conservation"
+    ],
+    "signature": "Use one uninterrupted glossy surface against an empty pale field. Let two large curves stretch a thin neck and give that neck a small shape of its own.",
+    "form": "Join circular cross sections with a smooth implicit envelope. Integrate the cross sections on every frame and adjust the large lobes to keep their combined volume fixed.",
+    "surface": "Carry a single broad highlight across warm orange lacquer. Bring light back under the drop with a honey-coloured rim and one soft pool of shadow.",
+    "optics": "Look straight across the joining axis. Drift closer as the drops become one, then widen the frame just enough to catch both recoils.",
+    "timing": "Fuse on frame 32 and stretch the neck over the next two seconds. Break one end four frames before the other so the smallest drop springs free.",
+    "frame": 87,
+    "check": "Step through the break in single frames. Both ends of the thread should narrow before parting, and the new bead should take its volume from the two outer drops.",
+    "bypass": "Overlapping balls with a third popping into view",
+    "source": "main.cpp Surface::area joins the sections. Surface solves their total volume and Glass::draw intersects the fluid before Glass::shade places the studio reflection."
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Use one shared volume constraint for every lobe and let the two ends of the bridge release on different frames.",
+    "change": "Adjust the centre paths, the neck thickness and the free oscillation to suggest another liquid.",
+    "shared": "The same implicit envelope supplies the ray intersections, the pressure integral and the surface normals.",
+    "start": "main.cpp:9",
+    "main": "main.cpp:135"
+  },
+  "buildSha256": "c000e39cdba5d5fce16d86cbc8a00d2852b793c936a2610dd9f41342bf51c193",
+  "description": "Two orange drops merge, stretch a thread between them and leave a tiny third drop hanging in the gap.",
+  "visual": {
+    "hue": 26.89,
+    "colour": "Orange",
+    "brightness": 85.9,
+    "saturation": 27.6,
+    "palette": [
+      "#faf0df",
+      "#fd6316",
+      "#fe9327",
+      "#f7dfc2",
+      "#fac06b"
+    ],
+    "motion": 1.13,
+    "place": [
+      0.48,
+      0.0
+    ],
+    "path": 164,
+    "near": [
+      "141c",
+      "135d",
+      "157b",
+      "131b",
+      "156d",
+      "157a",
+      "134c",
+      "130a",
+      "154d",
+      "132a"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "liquid animation",
+    "motion design",
+    "motion graphics",
+    "liquid morph",
+    "goopy graphics",
+    "metaball animation",
+    "fluid logo motion"
+  ]
+}

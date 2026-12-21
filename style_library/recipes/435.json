@@ -1,0 +1,87 @@
+{
+  "id": "78c",
+  "number": 435,
+  "style": "Suspended noodle calligraphy",
+  "title": "An Underline in Broth",
+  "action": "Two red chopsticks draw out a black brushstroke until a pale noodle uncoils across the soup.",
+  "mechanism": "Taper a bundle of swept strands into one narrow grip. Group wet highlights in two broad bands and displace a reflected pass by the rippling surface.",
+  "risk": "Check the first instant of release for a kink where the airborne tip meets the length already floating.",
+  "poster": 73,
+  "control": "STUDY_CONTROL=1 spreads the strands evenly along the sticks and dries their glints.",
+  "transfer": "Hoist a bundle of tarred ropes above a white dry dock.",
+  "sha256": "8c0f2a92f6f97627057cb29c1ef8a7564e0060135bce09ac1415b09af1f1d656",
+  "collection": "Design",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Elegant",
+    "scale": "Macro",
+    "camera": "Pull back",
+    "movement": "Release",
+    "light": "Studio",
+    "tags": [
+      "calligraphy",
+      "brushstroke",
+      "noodles",
+      "ramen",
+      "chopsticks",
+      "wet highlights",
+      "broth",
+      "porcelain",
+      "food styling",
+      "lacquer"
+    ],
+    "signature": "The black strand bundle reads as a brushstroke whose pale counterstroke lands in the soup.",
+    "form": "Cluster twenty-four swept strands at one pinch. Flare their elliptical bundle from 2 to 14 mm and free every sixth end early.",
+    "surface": "Group highlights by height and view angle. An extra render mirrored about the 64 mm broth plane bends with its normals.",
+    "optics": "Keep the bowl and backdrop near white. Pull back as the chopsticks rise 145 mm to leave a clean field behind the stroke.",
+    "timing": "Feed the pale strand onto a surface curve quadratically over frames 85 to 108. Drive the wake from the current point of contact.",
+    "frame": 73,
+    "check": "Check for one dark flowing silhouette with small breaks at its edge. A comb of parallel lines means the grip needs tightening.",
+    "bypass": "Evenly spaced dry strands",
+    "source": "c.hpp blackPath, ivory and Broth::soup"
+  },
+  "description": "Red chopsticks lift a single pale noodle among twisting black strands above a white bowl of brown soup.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Stage with frame numbers from 0 to 143 and include kitchen.hpp explicitly when isolating b, c or d, since a.hpp currently supplies kitchen::Set for all four.",
+    "start": "c.hpp:153",
+    "keep": "Keep ivory and Broth::soup sampling stroke at the same drop value so the wake starts where the descending strand touches.",
+    "change": "Redraw Broth::stroke and add lifted objects after first records the vertex count in c::run, since the reflection mirrors only later vertices about level."
+  },
+  "visual": {
+    "hue": 380.53,
+    "colour": "Neutral",
+    "brightness": 85.5,
+    "saturation": 6.4,
+    "palette": [
+      "#faf8f2",
+      "#b4a69b",
+      "#2c2222",
+      "#7a411a",
+      "#b73226"
+    ],
+    "motion": 2.418,
+    "place": [
+      0.5455,
+      0.0
+    ],
+    "path": 174,
+    "near": [
+      "132d",
+      "74a",
+      "62b",
+      "09c",
+      "132a",
+      "34c",
+      "135a",
+      "156b",
+      "131b",
+      "154d"
+    ]
+  },
+  "variant": {
+    "sha256": "437d0ff75401193843a1d5a5a9ff739323e0796de97748b1c21554bb9d9b2d60",
+    "label": "Evenly spaced dry strands"
+  },
+  "simple": true
+}

@@ -1,0 +1,88 @@
+{
+  "id": "28a",
+  "number": 277,
+  "style": "Monotype ghost pull",
+  "title": "The Sleeper on the Other Side",
+  "action": "An elephant opens one eye, backs away from the big top curtain and touches the still sleeping imprint of its trunk.",
+  "mechanism": "Take a side impression of the head under pressure. Leave thin, broken colour in the hollows and carry the heavier deposits along with the pleats as they recover.",
+  "risk": "The folded cloth must take the whole trunk and keep the eyelid shut after the animal wakes.",
+  "poster": 94,
+  "control": "STUDY_CONTROL=1 keeps the curtain displacement and removes the transferred pigment.",
+  "transfer": "A gardener finds a white fern printed on the red lining of a coat.",
+  "sha256": "968d1cc36c8d6ea756100d8d02dc5cb3583d0b5b992ae7a1811f18d74dd022a6",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Print",
+    "mood": "Tender",
+    "scale": "Room",
+    "camera": "Orbit",
+    "movement": "Reveal",
+    "light": "Studio",
+    "tags": [
+      "monotype",
+      "ghost print",
+      "ghost pull",
+      "pressure",
+      "ink transfer",
+      "elephant",
+      "circus",
+      "curtain",
+      "red",
+      "pleats",
+      "printmaking"
+    ],
+    "signature": "A pale second impression holds the closed eye while the living animal wakes and turns to look.",
+    "form": "Project the contact side of the model onto a 784 × 784 grid. Store reach and colour with the ink density weighted by surface orientation.",
+    "surface": "Load the broadest planes most heavily. Break the deposit with streaks and grain in fabric coordinates so the image bends with the folds.",
+    "optics": "Move around the shoulder as the subject withdraws. Rake the pleats from high on the left so light crosses the transferred ink.",
+    "timing": "Take the impression at frame 17. Let the fabric recover over frames 38–54 and carry a smaller travelling ripple until frame 101.",
+    "frame": 94,
+    "check": "One eye should be open and the other closed. If the printed eye also opens, freeze pigment at contact and animate only the receiving surface.",
+    "bypass": "No ink transfer",
+    "source": "transfer.hpp Plate constructor, Drape::cloth and Drape::colour"
+  },
+  "description": "A blue elephant with ivory tusks faces a faded gold elephant on a red velvet curtain.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Compile the selected lettered .cpp with a trimmed main.cpp and pass Stage::t in frames from 0 to 143 for Stage::proof.",
+    "start": "transfer.hpp:322",
+    "keep": "Keep the side projection in Plate and sample it in Drape::cloth and Drape::colour using the same fabric coordinates for dent and ink.",
+    "change": "Replace Elephant in both Plate and Drape::build, posing the first copy at peak pressure because that impression is cached across frames."
+  },
+  "visual": {
+    "hue": 355.62,
+    "colour": "Red",
+    "brightness": 28.8,
+    "saturation": 31.7,
+    "palette": [
+      "#8b1822",
+      "#54141a",
+      "#ba9360",
+      "#213550",
+      "#4d7585"
+    ],
+    "motion": 4.346,
+    "place": [
+      0.0909,
+      0.5909
+    ],
+    "path": 308,
+    "near": [
+      "28c",
+      "129d",
+      "99b",
+      "144d",
+      "33a",
+      "107d",
+      "08b",
+      "57c",
+      "32a",
+      "26a"
+    ]
+  },
+  "variant": {
+    "sha256": "9939bd67fb7915f808cb0e248ec63477e00aadb40133d97642ce78d01eac417a",
+    "label": "No ink transfer"
+  },
+  "simple": false
+}

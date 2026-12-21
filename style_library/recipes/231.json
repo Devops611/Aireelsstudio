@@ -1,0 +1,86 @@
+{
+  "id": "101b",
+  "number": 231,
+  "style": "Exploded axial drawing",
+  "title": "Nine Reasons to Slip",
+  "action": "The drill stalls in timber and its sleeves slide apart to expose an orange clutch riding across nine stationary teeth.",
+  "mechanism": "Translate the casing, bearings and motor along the shaft while scaling the contacting pair together. Set separation from the relative tooth phase and draw dashed concentric guides through the openings.",
+  "risk": "Watch the spring at the back of the clutch when the ramps reach their highest point.",
+  "poster": 113,
+  "control": "STUDY_CONTROL=1 closes the assembly and keeps the clutch at its working scale.",
+  "transfer": "Separate a telescope along its axis to reveal the focus rack jumping a tooth.",
+  "sha256": "9e68b35c0016cbba754ac6886e64a6c53c3353122a82bfe9a81cba8032aa18ca",
+  "collection": "Science",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Kinetic",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Assembly",
+    "light": "Studio",
+    "tags": [
+      "exploded view",
+      "engineering drawing",
+      "technical manual",
+      "clutch",
+      "hand drill",
+      "motor",
+      "cross hatching",
+      "assembly",
+      "gear teeth"
+    ],
+    "signature": "Components separate like a parts catalogue while the enlarged cam pair continues turning under load.",
+    "form": "Use one shaft axis for every subassembly. Move its sleeves apart and scale both working rings together to 1.336 times their size.",
+    "surface": "Quantise diffuse shading, trace changes in depth and normal with navy ink, then hatch the darker planes against a pale drafting grid.",
+    "optics": "Pull back through the opening stroke. Swing across the shaft and push in again so the gaps between teeth read clearly.",
+    "timing": "Build matching triangular ramps. Lift the driving plate by twice tooth height times the absolute wrapped phase, then let the spring close it.",
+    "frame": 113,
+    "check": "The fixed side should hold while the orange plate rides over it. If teeth intersect, check that axial travel uses the enlarged tooth height.",
+    "bypass": "Assembled at working scale",
+    "source": "drill.hpp Explode::clutch, Explode::casework and Explode::surface"
+  },
+  "description": "The separated parts of a blue electric drill reveal an orange clutch and a spring against squared paper.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Pass normalised time to the study constructor, which builds the geometry and calls Lab::shoot to composite ghost over live and print the frame.",
+    "start": "drill.hpp:8",
+    "keep": "Keep clutch deriving both tooth profiles from saw and the same phase that controls impact so the ramps stay in contact.",
+    "change": "Redesign front and casework around Oshaft, using open for sleeve separation and scale for the working pair."
+  },
+  "visual": {
+    "hue": 207.26,
+    "colour": "Blue",
+    "brightness": 71.7,
+    "saturation": 12.9,
+    "palette": [
+      "#eeecdb",
+      "#27425a",
+      "#466a86",
+      "#9ba6aa",
+      "#aa5833"
+    ],
+    "motion": 5.191,
+    "place": [
+      0.7727,
+      0.0909
+    ],
+    "path": 242,
+    "near": [
+      "155a",
+      "132a",
+      "139d",
+      "141c",
+      "131b",
+      "21b",
+      "155c",
+      "154d",
+      "21d",
+      "157d"
+    ]
+  },
+  "variant": {
+    "sha256": "146c5bc65a00642d16b4cc147a0c41991e910358e1109fec01950ed70edd5c61",
+    "label": "Assembled at working scale"
+  },
+  "simple": true
+}

@@ -1,0 +1,87 @@
+{
+  "id": "70b",
+  "number": 204,
+  "style": "Ribbon ligatures",
+  "title": "For Both of You",
+  "action": "Two gift cartons pull their shared bow into an ampersand, lurch against the taut ribbon and drift closer again.",
+  "mechanism": "Sweep one flat woven band through the loops, reserving depth for the crossovers. Solve the slack in the tails against a fixed length and turn the returning stroke edge on.",
+  "risk": "A sharp twist at the returning tip can obscure the short stroke of the ampersand.",
+  "poster": 80,
+  "control": "STUDY_CONTROL=1 threads round cord through the same path and overpasses.",
+  "transfer": "Draw a violin clef with a silk climbing sling as two performers put weight on opposite ends.",
+  "sha256": "501cf8e626ba734f8f0353c5ba6a663bf39d5c65ad4bbbb259691ab147ff18a6",
+  "collection": "Design",
+  "recipe": {
+    "family": "Textile",
+    "mood": "Elegant",
+    "scale": "Intimate",
+    "camera": "Pull back",
+    "movement": "Transformation",
+    "light": "Studio",
+    "tags": [
+      "ampersand",
+      "typography",
+      "ligature",
+      "satin",
+      "ribbon",
+      "gift wrap",
+      "bow",
+      "calligraphy",
+      "black",
+      "silk"
+    ],
+    "signature": "A strip of satin writes its thick strokes face on and its hairlines edge on.",
+    "form": "Draw both shapes with 34 matching knots. Route the main diagonal in front of the lower loop and carry the return behind it.",
+    "surface": "Sweep a gently cupped band 0.332 units across. Turn the return by 1.246 radians and add a thin contrasting selvedge.",
+    "optics": "Ease to an almost frontal view 8.535 units back. Rake the satin with a left strip and keep the shadow off the letter’s counters.",
+    "timing": "Let the cartons recoil at 71 and finish the letter at 78. Solve four depth undulations by bisection to hold 19.887 units within 0.006.",
+    "frame": 80,
+    "check": "The downstroke should remain broad across both crossings. Compare the round cord and use KNOT_AUDIT=1 to inspect the length through the pull.",
+    "bypass": "Round cord",
+    "source": "knot.hpp target, shape, bow and clock"
+  },
+  "description": "A black ribbon forms a large ampersand between two gift boxes, one red and one cream.",
+  "entry": {
+    "main": "main.cpp:23",
+    "shared": "Keep kit.hpp and both Stage dispatches in main.cpp when extracting a take, including the separate Question::background branch for the harbour sky.",
+    "start": "knot.hpp:120",
+    "keep": "Keep bow bisecting the depth amplitude against the length from shape and check KNOT_AUDIT if a new contour approaches the stock limit.",
+    "change": "Redraw target and slack with matching knot counts and shared endpoints so the interpolation in bow leaves both ends fixed to the cartons."
+  },
+  "visual": {
+    "hue": 5.33,
+    "colour": "Red",
+    "brightness": 54.5,
+    "saturation": 21.2,
+    "palette": [
+      "#d8a29d",
+      "#a77e79",
+      "#2a242f",
+      "#db4f49",
+      "#e4c495"
+    ],
+    "motion": 2.767,
+    "place": [
+      0.4091,
+      0.1364
+    ],
+    "path": 81,
+    "near": [
+      "64d",
+      "10b",
+      "123c",
+      "37d",
+      "115d",
+      "131b",
+      "68d",
+      "37c",
+      "43c",
+      "48a"
+    ]
+  },
+  "variant": {
+    "sha256": "fa6636f6a959627f94781aa9e9d6c10436b4f3c53d2a5a3d1a70451187844f30",
+    "label": "Round cord"
+  },
+  "simple": true
+}

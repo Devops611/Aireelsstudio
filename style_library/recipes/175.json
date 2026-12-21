@@ -1,0 +1,86 @@
+{
+  "id": "99b",
+  "number": 175,
+  "style": "Carbon transfer relief",
+  "title": "Three Little Dots",
+  "action": "A star die strikes four tickets and their brass arms fan apart to show the last three surviving marks.",
+  "mechanism": "Curl a stack of leaves over the platen and press each surface along the die profile. Compare local pressure with successive transfer thresholds in the paper coordinates, giving three small bosses the greatest height.",
+  "risk": "Watch the overlaps between sheets as the escapement opens and the star points break apart.",
+  "poster": 116,
+  "control": "STUDY_CONTROL=1 sends the full first impression to every leaf.",
+  "transfer": "Trace a raised seal impressed through a stack of folded letters.",
+  "sha256": "56fbca9a57d5ad0ec16da917a9570eab0b0243a9b99f771f50480c1fb8df2835",
+  "collection": "Science",
+  "recipe": {
+    "family": "Print",
+    "mood": "Playful",
+    "scale": "Macro",
+    "camera": "Pull back",
+    "movement": "Impact",
+    "light": "Studio",
+    "tags": [
+      "typewriter",
+      "carbon paper",
+      "transfer",
+      "embossing",
+      "pressure",
+      "star",
+      "tickets",
+      "letterpress",
+      "printmaking"
+    ],
+    "signature": "A single impact leaves a sequence of increasingly fragile impressions for the camera to compare.",
+    "form": "Loft four gridded leaves over a cylinder. Give each a separate arm and 0.048 units of initial depth separation.",
+    "surface": "Disturb the die pressure with two scales of paper fibre. Raise the transfer threshold from 0.29 to 1.347 across the stack.",
+    "optics": "Show the die face as it swings up towards the lens. Pull back on the return stroke to keep all impressions together.",
+    "timing": "Hold peak compression from frames 34 to 37. Start fanning the leaves at frame 56 and stagger release by five frames.",
+    "frame": 116,
+    "check": "The third star should break at its points before the three bosses fade. Increase the pressure contribution of each boss if the last sheet empties.",
+    "bypass": "Full pressure on every copy",
+    "source": "carbon.hpp Carbon::curl, Carbon::leaf and Carbon::surface"
+  },
+  "description": "Four coloured tickets fan out among brass gears, with blue stars in fading ink on the first three.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Reuse Lab::shoot and construct a fresh scene at normalised time, clearing Thermal::history if a new run changes the pressure mask or cloth path.",
+    "start": "carbon.hpp:8",
+    "keep": "Retain distance in curl and surface so the indentation and ink remain registered in each moving sheet’s local coordinates.",
+    "change": "Redesign point and the outline in distance together with tool, since the stamp currently folds angles into five identical sectors."
+  },
+  "visual": {
+    "hue": 34.12,
+    "colour": "Orange",
+    "brightness": 40.8,
+    "saturation": 19.2,
+    "palette": [
+      "#131823",
+      "#e3b97f",
+      "#494340",
+      "#805b38",
+      "#adb89f"
+    ],
+    "motion": 11.152,
+    "place": [
+      0.5455,
+      0.7727
+    ],
+    "path": 389,
+    "near": [
+      "26a",
+      "28a",
+      "74b",
+      "28c",
+      "129d",
+      "97d",
+      "29a",
+      "50d",
+      "103b",
+      "65d"
+    ]
+  },
+  "variant": {
+    "sha256": "73f2839ddf3e7efd33cafa1ceadb298023646f0876647a2ee53109222cb59a2a",
+    "label": "Full pressure on every copy"
+  },
+  "simple": false
+}

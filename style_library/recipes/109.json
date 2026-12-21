@@ -1,0 +1,87 @@
+{
+  "id": "22a",
+  "number": 109,
+  "style": "Rubbed charcoal",
+  "title": "Slipping the Hook",
+  "action": "A boxer ducks and the red glove wipes away the face he left behind.",
+  "mechanism": "Shade seven older poses in the present camera and erase their charcoal along the swept knuckles in world space. Press the current drawing into a rough diagonal paper tooth.",
+  "risk": "Check the disappearing brow between the red glove and the top rope during the second duck.",
+  "poster": 28,
+  "control": "STUDY_CONTROL=1 clears the old drawings while retaining the paper, shadows and present stroke.",
+  "transfer": "A falcon sweeps through the chalky residue left by a flock of pigeons.",
+  "sha256": "60348abcb7d8f56382dd1a693baf31a9c9be6a0e7006439110c947107cdd9d4c",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Tense",
+    "scale": "Intimate",
+    "camera": "Track",
+    "movement": "Impact",
+    "light": "Chiaroscuro",
+    "tags": [
+      "charcoal",
+      "eraser",
+      "ghosting",
+      "boxing",
+      "portrait",
+      "punch",
+      "smudging",
+      "paper",
+      "motion trails",
+      "red glove"
+    ],
+    "signature": "A moving fist scrubs a face out of the paper a beat after the sitter ducks.",
+    "form": "Rebuild the last seven selected poses as reduced meshes. Retain the visible grains and their world positions in the current camera.",
+    "surface": "Layer dark masses at ages 2 through 27 frames, strongest at 21. Cross a coarse diagonal drag with finer paper fibres.",
+    "optics": "Throw a hard shadow from above left. Keep the brightest colour for the object doing the erasing.",
+    "timing": "Sample the eraser path every four frames. Feather removal between 62 and 90 mm around each segment, about one knuckle radius.",
+    "frame": 82,
+    "check": "A faded brow hangs above the crouching fighter. If it stays after the pass, trace the whole curved swing from each deposit time.",
+    "bypass": "Fresh charcoal only",
+    "source": "charcoal.hpp echoes and charcoal.hpp Act"
+  },
+  "description": "A bright red glove approaches a boxer drawn in charcoal, his black gloves raised to guard his face.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include atelier.hpp before the scene header and initialise Stage with normalised time, since draw converts it to frames before sampling earlier poses.",
+    "start": "charcoal.hpp:8",
+    "keep": "Keep echoes rasterising past boxer poses with the current camera and using the sampled hand path to erase their charcoal.",
+    "change": "Rekey Act and redraw boxer, keeping the moving glove on hand because echoes samples that point to locate the erased strip."
+  },
+  "visual": {
+    "hue": 372.79,
+    "colour": "Neutral",
+    "brightness": 53.3,
+    "saturation": 5.5,
+    "palette": [
+      "#dad6cd",
+      "#262020",
+      "#817f7a",
+      "#494844",
+      "#ad2e26"
+    ],
+    "motion": 7.759,
+    "place": [
+      0.6818,
+      0.0909
+    ],
+    "path": 94,
+    "near": [
+      "21a",
+      "25d",
+      "35a",
+      "112a",
+      "24a",
+      "27a",
+      "35b",
+      "31a",
+      "22d",
+      "34c"
+    ]
+  },
+  "variant": {
+    "sha256": "d3d782978610e21921859345b33e6518585b7952f356b2fcd234cb7f84f104b3",
+    "label": "Fresh charcoal only"
+  },
+  "simple": true
+}

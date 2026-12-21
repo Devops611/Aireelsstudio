@@ -1,0 +1,84 @@
+{
+  "id": "14c",
+  "number": 41,
+  "style": "Living pin screen",
+  "title": "Pins and Tickles",
+  "action": "A ladybird climbs a sleeping nose, wakes the face and rides a sneeze towards the lens.",
+  "mechanism": "Drive a hexagonal field of polished pins with the depth of a moving face. Recess the pupils, plant alternating tripods on specific pin heads and send one pressure wave through the board on the sneeze.",
+  "risk": "Small previews can shimmer along the pin rows and hide the ladybird’s feet on the steep side of the nose.",
+  "poster": 55,
+  "control": "STUDY_CONTROL=1 joins neighbouring pin heights into a continuous skin and removes the shafts and caps.",
+  "transfer": "Press the chase and catch of a goalkeeper into a wall of pins seen from the stands.",
+  "sha256": "7b2dbea3ca476766f02ec2d1896afe66f201cc7cd365c0059bd47c612599b3e2",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Playful",
+    "scale": "Macro",
+    "camera": "Pull back",
+    "movement": "Release",
+    "light": "Studio",
+    "tags": [
+      "pin art",
+      "pins",
+      "ladybird",
+      "ladybug",
+      "metal",
+      "portrait",
+      "sneeze"
+    ],
+    "signature": "A continuous expression emerges from moving polished pin heads.",
+    "form": "Sample facial depth on staggered rows at 0.0208 pitch with 0.866 pitch spacing. Anchor each tripod to the moving pins, then release the last footholds in the insect’s local frame to limit reach.",
+    "surface": "Keep cap positions fixed laterally and let exposed shaft length draw the nostrils and lip edges.",
+    "optics": "Separate pin caps from shafts with cool and warm side lights. Graze the ladybird’s legs with a warm strip before shifting focus to the insect.",
+    "timing": "Squeeze the eyes over frames 66–88 and centre the jump pulse at frame 98. Send the ladybird to the right of the eyelid as it takes flight.",
+    "frame": 12,
+    "check": "Check for separate bright caps stepping down the cheek. Reinstate shafts if the nose reads as smooth metal.",
+    "bypass": "Continuous face without pins",
+    "source": "pinface.hpp Screen and Face, ladybird.hpp Scarab"
+  },
+  "description": "A silver face with a fine mesh texture looks cross-eyed at a red ladybird on its nose.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep light.hpp for Canvas, reset it with start for each frame and preserve nested headers such as ladybird.hpp inside the pins namespace.",
+    "start": "pinface.hpp:16",
+    "keep": "Keep Screen sampling Face::z on staggered rows and drawing fixed cap positions so changes in depth reveal the shafts.",
+    "change": "Replace the expression in Face and move Scarab::perch with it because the camera starts there and contact samples the same relief for the feet."
+  },
+  "visual": {
+    "hue": 366.46,
+    "colour": "Neutral",
+    "brightness": 26.9,
+    "saturation": 5.7,
+    "palette": [
+      "#313a36",
+      "#66513e",
+      "#707f77",
+      "#1d1d18",
+      "#99bbb8"
+    ],
+    "motion": 9.077,
+    "place": [
+      0.5455,
+      0.6364
+    ],
+    "path": 481,
+    "near": [
+      "71b",
+      "08b",
+      "41b",
+      "74b",
+      "38d",
+      "111a",
+      "151c",
+      "40c",
+      "05b",
+      "16c"
+    ]
+  },
+  "variant": {
+    "sha256": "770a3e77e2f361a4ae968a323c5a50a54880c46c6a836f49a590820c6611150a",
+    "label": "Continuous face without pins"
+  },
+  "simple": true
+}

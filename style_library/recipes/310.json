@@ -1,0 +1,87 @@
+{
+  "id": "89a",
+  "number": 310,
+  "style": "Liquid armour on sea kale",
+  "title": "Borrowed Gold",
+  "action": "A drop spreads across a waxy leaf and lifts off wearing a necklace of grit.",
+  "mechanism": "Integrate a rippled radial sheet to hold liquid volume as the rim thickens. Attach grit at the advancing edge and refract the leaf and meadow through the curving surfaces.",
+  "risk": "Check the upper contour at maximum rebound and the instant the grit leaves its original patch.",
+  "poster": 123,
+  "control": "STUDY_CONTROL=1 pins the expanded rim to the leaf, preventing the return stroke and liftoff.",
+  "transfer": "Study a splash of hot glass that picks up a ring of coloured frit.",
+  "sha256": "5464a4f89899708e2e07f1098be2987f3e77b5b9112e4be75005feae7d95f6fe",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Playful",
+    "scale": "Macro",
+    "camera": "Follow",
+    "movement": "Impact",
+    "light": "Transmitted",
+    "tags": [
+      "water",
+      "raindrop",
+      "rebound",
+      "lamella",
+      "superhydrophobic",
+      "sea kale",
+      "leaf",
+      "refraction",
+      "pollen",
+      "surface tension"
+    ],
+    "signature": "A silver edge sweeps the leaf and returns to the air as a belt of gold.",
+    "form": "Integrate each radial profile over 256 annuli and correct for the corrugated perimeter. Increase the radius from 0.426 to 1.188 while conserving volume.",
+    "surface": "Keep grit fixed to the ribbed blade until the advancing rim meets it. Transfer the azimuth to both sheets and preserve it through recoil.",
+    "optics": "Use 0.751 and 1.331 for the two refractive ratios. Approximate the exit with an ellipsoid in flight and the blade normal when flat.",
+    "timing": "Reach impact at frame 31. Pause the spread near frame 56 and narrow the returning rim before the jump at 92.",
+    "frame": 123,
+    "check": "Look for inverted yellow flowers below the grit and a dry gap beneath the drop. A broken necklace means the particles lost their azimuth.",
+    "bypass": "Pinned rim after impact",
+    "source": "kale.hpp motion, surface and glass"
+  },
+  "description": "A clear water droplet ringed with golden grains hangs above the ridges of a blue-green leaf.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Call initNoise before the Study constructor and retain marsh.hpp for a, c and d, while Filament draws its strands directly into frame buffers.",
+    "start": "kale.hpp:84",
+    "keep": "Keep the volume integral in motion paired with surface so increasing radius thins the drop and glass sees the same thickness as the mesh.",
+    "change": "Change the bounce in motion or replace blade, using the same ground height in raytrace to keep the refracted leaf aligned with the contact patch."
+  },
+  "visual": {
+    "hue": 39.91,
+    "colour": "Gold",
+    "brightness": 45.6,
+    "saturation": 28.6,
+    "palette": [
+      "#4f6e46",
+      "#52a89d",
+      "#946f24",
+      "#356d65",
+      "#d39828"
+    ],
+    "motion": 5.086,
+    "place": [
+      0.3182,
+      0.4091
+    ],
+    "path": 275,
+    "near": [
+      "91c",
+      "87a",
+      "82b",
+      "119a",
+      "81a",
+      "57d",
+      "81c",
+      "91a",
+      "81d",
+      "63a"
+    ]
+  },
+  "variant": {
+    "sha256": "2872c27b4b98fbb6fe4d532434d49bc1f1d713434d0e44cdb8a291db3f9643cb",
+    "label": "Pinned rim after impact"
+  },
+  "simple": false
+}

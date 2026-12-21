@@ -1,0 +1,15 @@
+{
+  "release": "2.5.0",
+  "command": "python -m unittest discover",
+  "tests_run": 544,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "elapsed_seconds": 114.881,
+  "source_files_unchanged": true,
+  "source_file_count": 145,
+  "source_sha256": "e74756ae83fca7c2c4b2ef09c85fda2800b67a752b9c62b609c8da819b5f2eb0",
+  "failed_tests": [],
+  "skipped_tests": [],
+  "passed": true
+}

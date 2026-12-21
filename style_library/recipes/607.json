@@ -1,0 +1,94 @@
+{
+  "id": "152c",
+  "number": 607,
+  "style": "İznik underglaze ceramics",
+  "title": "İznik underglaze ceramics",
+  "action": "Fifteen cobalt rosettes turn over in a wave. A single painted garden comes together as the last tile settles.",
+  "mechanism": "A sweeping serrated saz leaf gathers a loose spray of tulips and carnations. Fine dark contours separate cobalt, turquoise and raised red slip on a creamy white ground.",
+  "risk": "Follow the large blue leaf across the middle seam. The painted details should align while the glaze catches a separate reflection on each tile.",
+  "poster": 140,
+  "transfer": "Recompose the main spray in bouquet and fit the other flowers around the new centre of gravity.",
+  "sha256": "fe77c1fc31efc75e3a07d2b4bb767282b87a266a33d40b180281063f97b51210",
+  "collection": "Materials",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Elegant",
+    "scale": "Room",
+    "camera": "Orbit",
+    "movement": "Reveal",
+    "light": "Reflected",
+    "tags": [
+      "İznik",
+      "Turkey",
+      "Ottoman",
+      "fritware",
+      "tilework",
+      "ceramics",
+      "underglaze",
+      "bole red",
+      "saz leaf",
+      "cobalt",
+      "tulips",
+      "carnations",
+      "rosettes"
+    ],
+    "signature": "A sweeping serrated saz leaf gathers a loose spray of tulips and carnations. Fine dark contours separate cobalt, turquoise and raised red slip on a creamy white ground.",
+    "form": "Place an original bouquet across fifteen convex, bevelled tiles. Give the reverse of each its own repeating rosette and set a vertical axle through the tile.",
+    "surface": "Deposit strokes of pigment and raised red slip in the coordinates of the complete panel. Divide them between the tiles and preserve small irregularities along each edge.",
+    "optics": "Move a bright reflection over the transparent glaze. Let it bend at the corners, break over the red slip and leave the exposed body dull.",
+    "timing": "Turn the tiles in a diagonal wave. Decelerate the camera close to a square view and leave enough time to trace the stems over the joins.",
+    "frame": 140,
+    "check": "Follow the large blue leaf across the middle seam. The painted details should align while the glaze catches a separate reflection on each tile.",
+    "bypass": "Independent decals on a uniformly glossy wall",
+    "source": "main.cpp Ground::bouquet, Ground::saz, Tiles::kiln and Tiles::shade"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Use an asymmetric sweep of pointed leaves and fine black contours around a restricted underglaze palette.",
+    "change": "Recompose the main spray in bouquet and fit the other flowers around the new centre of gravity.",
+    "shared": "One field of deposited colour and relief feeds the geometry and glaze of all fifteen tiles.",
+    "start": "main.cpp:117",
+    "main": "main.cpp:243"
+  },
+  "buildSha256": "b3a94cdf5d12c4809867bcef84bde253cf1298003e583399c7cda3688b69cad0",
+  "description": "Fifteen cobalt rosettes turn over in a wave. A single painted garden comes together as the last tile settles.",
+  "visual": {
+    "hue": 204.96,
+    "colour": "Blue",
+    "brightness": 49.7,
+    "saturation": 19.7,
+    "palette": [
+      "#0f2f3a",
+      "#ecead9",
+      "#6f9ba2",
+      "#30558c",
+      "#b25142"
+    ],
+    "motion": 4.169,
+    "place": [
+      0.88,
+      0.48
+    ],
+    "path": 96,
+    "near": [
+      "74c",
+      "45b",
+      "25b",
+      "77c",
+      "01a",
+      "59b",
+      "02b",
+      "88c",
+      "09c",
+      "75b"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "Iznik pottery",
+    "Iznik tiles",
+    "Ottoman tile painting",
+    "Turkish ceramics",
+    "İznik çini"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "47d",
+  "number": 412,
+  "style": "Brazilian golden grass weaving",
+  "title": "The Extra Long Note",
+  "action": "A grass mouse blows three hats off its bandmates before the trumpet springs back and gives the soloist a hat of its own.",
+  "mechanism": "Wind flattened bundles of golden stalks around the players and bell, catching each turn with pale palm stitches. Slide the nested sections out in sequence and time the hats to the advancing rim.",
+  "risk": "Check that the pale bindings stay in contact with the stalks as the bell widens and folds over the soloist.",
+  "poster": 142,
+  "control": "STUDY_CONTROL=1 keeps the moving coils and gives them a continuous brass surface without stalks or palm ties.",
+  "transfer": "Weave a grass tortoise whose domed shell unfolds into a row of concert drums.",
+  "sha256": "1958eb9d21e22abd84e1cba1142a1d9ed2997da9534933a46c42cee6a1bc621d",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Textile",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Collision",
+    "light": "Studio",
+    "tags": [
+      "capim dourado",
+      "Jalapão",
+      "Brazilian golden grass",
+      "grass coiling",
+      "palm fibre",
+      "basketry",
+      "spiral",
+      "mouse",
+      "trumpet",
+      "drums",
+      "hat"
+    ],
+    "signature": "Parallel highlights run along fine golden stalks. Pale bindings duck into the gaps between successive turns.",
+    "form": "Sweep one flattened bundle around the changing profile. Measure the local pitch in the tangent plane and set the half width to 59 percent of it.",
+    "surface": "Wrap 22 turns around the bell with 16 rows of pale palm stitches. Vary the tint and narrow reflection across each constituent stalk.",
+    "optics": "Pass a broad studio strip over the coil. Break up its reflection along the stalks and keep the cross stitches matte.",
+    "timing": "Stagger six sliding joints by 4.08 frames each. Trigger each reaction where the moving rim reaches the corresponding hat.",
+    "frame": 142,
+    "check": "Find the fine horizontal strands under the vertical bindings. If the bell reads as brass, separate the reflections along the fibres and deepen the stitch valleys.",
+    "bypass": "Smooth brass coils without palm ties",
+    "source": "grass.hpp Winder::wind, Band::pipe and Band::impact"
+  },
+  "classic": {
+    "tradition": "Brazilian golden grass weaving",
+    "category": "World traditions",
+    "aliases": [
+      "Capim dourado",
+      "Golden grass coiling",
+      "Jalapão golden grass craft"
+    ],
+    "direction": "Bend bundles of golden stalks along a continuous coil. Make the bindings disappear into gaps as highlights travel down each length."
+  },
+  "description": "A woven straw mouse holds a trumpet that curls over its head into a broad, bell-shaped hat.",
+  "entry": {
+    "main": "run.cpp:6",
+    "shared": "Reuse loom.hpp and pass frame numbers to Stage, preserving the local coordinates stored by Point because the material patterns depend on them.",
+    "start": "grass.hpp:323",
+    "keep": "Give Winder::wind a centreline and an outward direction so it can measure the local pitch and widen the bundle to meet the next turn.",
+    "change": "Reposition the players in Band::position and retime the extension in Act, keeping the forward sweep inside the frame 37–80 search in Band::impact."
+  },
+  "visual": {
+    "hue": 34.23,
+    "colour": "Orange",
+    "brightness": 23.6,
+    "saturation": 26.0,
+    "palette": [
+      "#0d373e",
+      "#1c1410",
+      "#541512",
+      "#7b5424",
+      "#bf8e38"
+    ],
+    "motion": 11.595,
+    "place": [
+      0.1364,
+      0.7727
+    ],
+    "path": 326,
+    "near": [
+      "37b",
+      "10b",
+      "47a",
+      "115b",
+      "64d",
+      "37d",
+      "53b",
+      "40c",
+      "37c",
+      "47c"
+    ]
+  },
+  "variant": {
+    "sha256": "44e24a21d5c0b02d37397bf76fb50addd848fe0884c4e4e636075c47374c440a",
+    "label": "Smooth brass coils without palm ties"
+  },
+  "simple": false
+}

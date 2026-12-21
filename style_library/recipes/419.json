@@ -1,0 +1,114 @@
+{
+  "id": "48a",
+  "number": 419,
+  "style": "Needle-felt stop motion",
+  "title": "Unravelling the Encore",
+  "action": "A badger snags his scarlet stool with a violin bow and keeps playing as it unravels beneath him.",
+  "mechanism": "Plant bent filaments at fixed barycentric roots in sculpted wool. Roll the yarn onto the bow and squash the loose pile with the collapsing stool.",
+  "risk": "Check that the twist feeds into the heel of the bow and that the whiskers stay visible through the nap.",
+  "poster": 82,
+  "control": "STUDY_CONTROL=1 strips off filaments and pressed flecks while keeping the sculpted forms and the same performance.",
+  "transfer": "Try a gardener pulling a loose strand from a giant striped turnip.",
+  "sha256": "a896fd6ecc8413d8389f4633da583d503651bf6c67581be0522f7374e3fa9254",
+  "collection": "Animation",
+  "recipe": {
+    "family": "Textile",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Pull back",
+    "movement": "Rupture",
+    "light": "Backlit",
+    "tags": [
+      "needle felting",
+      "felt animation",
+      "wool stop motion",
+      "woolly puppets",
+      "violin",
+      "badger",
+      "fibres",
+      "yarn",
+      "theatre",
+      "glasses"
+    ],
+    "signature": "A thin halo catches on the ear and the same red fleece travels from the stool to the bow.",
+    "form": "Round the compacted forms and press uneven dents into them. Run a separate curling loft between moving contact points to pull wool free.",
+    "surface": "Scatter 4,020 bent fibres per square unit on the surface at full resolution. Give loose wool 0.058 units of reach and coat cloth 0.022.",
+    "optics": "Depth test individual strands before the lens gather. Use warm grazing light on pale flyaways and leave dark fibres in the face.",
+    "timing": "Expose the puppet on twos. A 28-frame stroke winds three coils before the seat drops between frames 87 and 100.",
+    "frame": 82,
+    "check": "Look for wisps along the ears and a red thread thicker than the bow. Shorten the nap on the paws if it hides claws.",
+    "bypass": "Smooth compacted forms",
+    "source": "solo.hpp recital::shot, fleece.hpp Stage::fibres and the take a gate in lens.hpp Stage::resolve"
+  },
+  "classic": {
+    "tradition": "Needle-felt stop motion",
+    "category": "Animation",
+    "aliases": [
+      "needle felting",
+      "felt animation",
+      "wool stop motion",
+      "woolly puppets"
+    ],
+    "direction": "Press the form from interlocked fibres. Track the loose hairs through a held pose and light the fine halo along the silhouette."
+  },
+  "description": "A fuzzy badger in round spectacles plays the violin on a stool of unravelling red wool.",
+  "entry": {
+    "main": "studio.cpp:17",
+    "shared": "Keep fleece.hpp when isolating a shot or remove the call to Stage::fibres from lens.hpp, since Stage::resolve still references it even for other take IDs.",
+    "start": "solo.hpp:124",
+    "keep": "Tag the new surfaces COAT, FELT or FLUFF for Stage::fibres and drive squish on impact to shorten the loose fleece.",
+    "change": "Restage the puppet in recital::shot using its two-frame pose clock and keep the wool endpoint attached to heel if the bow moves."
+  },
+  "visual": {
+    "hue": 14.85,
+    "colour": "Red",
+    "brightness": 27.1,
+    "saturation": 27.0,
+    "palette": [
+      "#2d243f",
+      "#a55b35",
+      "#6e1824",
+      "#55524f",
+      "#ccbca5"
+    ],
+    "motion": 6.436,
+    "place": [
+      0.0,
+      0.6818
+    ],
+    "path": 334,
+    "near": [
+      "53c",
+      "115b",
+      "37d",
+      "16b",
+      "64d",
+      "47a",
+      "37c",
+      "115d",
+      "10b",
+      "123c"
+    ]
+  },
+  "variant": {
+    "sha256": "dc267561f683009fa1a6743932b4672faa130253b02e66fba4af791b1422aee1",
+    "label": "Smooth compacted forms"
+  },
+  "other": {
+    "title": "A cuckoo clock",
+    "note": "A strand gives way, the wool catches the light and the bird clings to a swinging sun.",
+    "file": "examples/48a.mp4",
+    "sha256": "68a8cfae37209aca823a962398c1499b1bcb34e2eea39dca927075e91572cbf4",
+    "frames": 144,
+    "terms": [
+      "cuckoo",
+      "cuckoo clock",
+      "wool bird"
+    ],
+    "tile": "examples/48a-84.webp",
+    "poster": 84,
+    "code": "examples/48a.zip",
+    "sourceSha256": "062db7e8790842269b99b76b57d69d3df1f72d6fc52479f457a55b335f56ecaa"
+  },
+  "simple": false
+}

@@ -1,0 +1,98 @@
+{
+  "id": "60d",
+  "number": 355,
+  "style": "Split-diopter suspense",
+  "title": "The Listening Post",
+  "action": "A diner listens through fogged glass as a waiter pockets a ruby ring, then turns one eye to the hole in the steam.",
+  "mechanism": "Set the ear against a steamed pane and bevel the brass divider at the split. Resolve different ranges on either side with a half-lens attachment and let a white coat cross the join.",
+  "risk": "Check the passing shoulder across the split at frame 17 and the far pinch as the ring leaves its cushion.",
+  "poster": 68,
+  "control": "STUDY_CONTROL=1 removes the near converging element and keeps the distant waiter in focus.",
+  "transfer": "Show a lighthouse keeper checking a thumb-sized compass while a distant wreck slips under.",
+  "sha256": "c84877bda67ba7bc489a9eaf3c6ea2be36919ae5a61e89020378f79b9ef5fde1",
+  "collection": "Cinema",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Tense",
+    "scale": "Room",
+    "camera": "Locked",
+    "movement": "Reveal",
+    "light": "Chiaroscuro",
+    "tags": [
+      "split diopter",
+      "split field",
+      "dual focus",
+      "suspense",
+      "theft",
+      "ring",
+      "waiter",
+      "ear",
+      "eye",
+      "condensation",
+      "glass"
+    ],
+    "signature": "The distant ruby and a huge, damp ear both resolve as the passing uniform slips between two different degrees of blur.",
+    "form": "Give each focus plane a small action. Place a bevelled brass upright against the window to cover the glass edge of the half lens.",
+    "surface": "Compress the cartilage against the pane. Use stationary bead coordinates and clear an oval in the fog that persists through the head turn.",
+    "optics": "Aim a 39.5 mm lens at the waiter. Compute separate blur discs about 1280 and 163 mm with depth tests across the split.",
+    "timing": "Swing a passing shoulder across the junction at frame 17. Keep both planes occupied until the ring drops and the near eye opens at frame 124.",
+    "frame": 68,
+    "check": "The hoop, helix and ruby should resolve together. If the control keeps the helix crisp, check the near disc against the distant focus setting.",
+    "bypass": "Far focus without half lens",
+    "source": "listening.hpp Pass::optics, Pass::extra and Pass::pinna"
+  },
+  "classic": {
+    "tradition": "Split-diopter suspense",
+    "category": "Cinematography",
+    "aliases": [
+      "split diopter",
+      "split-field cinematography",
+      "dual focus suspense"
+    ],
+    "direction": "Put two related actions at very different distances in simultaneous focus. Conceal the join in the set and let a passing form betray it."
+  },
+  "description": "A turquoise earring fills the foreground as a waiter holds a ruby ring beyond the misted glass.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use the local optics.hpp for Lens::shoot and focusPull because the split-focus pass supplies its own blur discs and the colour masks need a custom finish.",
+    "start": "listening.hpp:393",
+    "keep": "Keep Pass::optics computing both blur discs from the original depth buffer and calling focusPull with the blended radii.",
+    "change": "Reblock listener and waiter around the near and far focus distances and realign mullion if you move the split near 57% of image width."
+  },
+  "visual": {
+    "hue": 24.87,
+    "colour": "Orange",
+    "brightness": 40.3,
+    "saturation": 18.3,
+    "palette": [
+      "#a6795a",
+      "#656f75",
+      "#302825",
+      "#e3cdae",
+      "#92282b"
+    ],
+    "motion": 3.334,
+    "place": [
+      0.4545,
+      0.3182
+    ],
+    "path": 194,
+    "near": [
+      "60a",
+      "146b",
+      "58c",
+      "142b",
+      "58b",
+      "57a",
+      "58a",
+      "146a",
+      "144a",
+      "63d"
+    ]
+  },
+  "variant": {
+    "sha256": "f7d9e7cd8aa21b04e69dea4675b736b323a380cdfbf6f638fcd0f681dfad4418",
+    "label": "Far focus without half lens"
+  },
+  "simple": false
+}

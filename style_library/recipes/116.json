@@ -1,0 +1,89 @@
+{
+  "id": "22b",
+  "number": 116,
+  "style": "Palette knife swipes",
+  "title": "The Outside Edge",
+  "action": "A skater crosses the turn and gouges a wedge out of the scarlet paint streaming from the inside blade.",
+  "mechanism": "Loft opaque ridges over earlier shin and blade positions along a circular track. Slice the older triangles with the newer skate and raise a lip of cream paint along the cut.",
+  "risk": "At the crossover, check the red ridge for a torn inner edge and the raised boot for clearance.",
+  "poster": 35,
+  "control": "STUDY_CONTROL=1 withdraws the swept surfaces and leaves the skater on scumbled ice.",
+  "transfer": "A pair of oars cut through alternating bands of wet oil paint.",
+  "sha256": "8c366ea941e79ef2123207f72d2d6f487a970ca8b13b91ffebaf50af61ccdced",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Kinetic",
+    "scale": "Room",
+    "camera": "Overhead",
+    "movement": "Flow",
+    "light": "Studio",
+    "tags": [
+      "palette knife",
+      "impasto",
+      "oil paint",
+      "speed skating",
+      "ice",
+      "skates",
+      "crossover",
+      "motion trail",
+      "indigo",
+      "scarlet",
+      "thick oil",
+      "wet oils"
+    ],
+    "signature": "The moving blade lays down thick ribbons of colour and slices an earlier one open.",
+    "form": "Loft three ridged strips between poses in the track frame. Vary the far edge with several sine waves for ragged ends.",
+    "surface": "Project the cutting blade at half-frame intervals. Clip intersecting triangles and lift the surviving edge by up to 34 mm.",
+    "optics": "Rise from 0.41 to 1.12 radians above horizontal. Rake bright strokes across the figure and keep the ice dark.",
+    "timing": "Use a 42-frame stride cycle. Trail the shin for 9.2 frames and the lower edge for 13 before tapering each strip.",
+    "frame": 76,
+    "check": "The gold stroke crosses a wedge cut from the red one. A floating hole means the cutter and paint used different track transforms.",
+    "bypass": "Skates without swept paint",
+    "source": "impasto.hpp swipes and impasto.hpp Racer"
+  },
+  "description": "Seen from above, a skater in yellow leans into a blue bend, trailing streaks of red and gold paint.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include atelier.hpp before the scene header and initialise Stage with normalised time, since draw converts it to frames before sampling earlier poses.",
+    "start": "impasto.hpp:20",
+    "keep": "Preserve the historical skate samples in swipes and their arc transforms so old paint and the cutting heel share the current frame of reference.",
+    "change": "Rekey skate in Racer and adapt runner, keeping the positive foot as the cutter because swipes clips only the negative side’s triangles."
+  },
+  "visual": {
+    "hue": 214.33,
+    "colour": "Blue",
+    "brightness": 31.7,
+    "saturation": 30.3,
+    "palette": [
+      "#284770",
+      "#9a6f60",
+      "#d0cd9d",
+      "#df5138",
+      "#e9bb42"
+    ],
+    "motion": 14.605,
+    "place": [
+      0.9545,
+      0.5
+    ],
+    "path": 145,
+    "near": [
+      "34b",
+      "140d",
+      "105a",
+      "107b",
+      "76b",
+      "37a",
+      "59b",
+      "149a",
+      "68c",
+      "27b"
+    ]
+  },
+  "variant": {
+    "sha256": "42a1e97c50a12d51a64301a98c719cc8454fc9a943c694b64ce3cd8a3cb7ac85",
+    "label": "Skates without swept paint"
+  },
+  "simple": false
+}

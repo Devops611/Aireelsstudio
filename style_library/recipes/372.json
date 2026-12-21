@@ -1,0 +1,88 @@
+{
+  "id": "76b",
+  "number": 372,
+  "style": "Racquet string graphics",
+  "title": "Sweet Spot",
+  "action": "A shuttle sinks into a pink target, kicks free and whips its feathers behind the cork.",
+  "mechanism": "Weave two banks of round strings and store their lengths at rest. Paint concentric arcs in these coordinates, then deflect the surface around the cork and send a ripple out through the rings.",
+  "risk": "At full load the near rim can hide the cork. Check that the paint stays attached during the recoil.",
+  "poster": 40,
+  "control": "STUDY_CONTROL=1 gives each cord one unbroken colour while preserving the weave and impact.",
+  "transfer": "Paint a signal across a climbing net and stretch the mark under a deep sea diver’s boots.",
+  "sha256": "00c4f1f78269125e47e8209c46d48fd4648fa8f9f2bc8e3a759d9a9cd608a649",
+  "collection": "Design",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Kinetic",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Collision",
+    "light": "Studio",
+    "tags": [
+      "badminton",
+      "racquet",
+      "racket",
+      "shuttlecock",
+      "bullseye",
+      "weave",
+      "string tension",
+      "feathers",
+      "cork",
+      "sports graphics",
+      "pink"
+    ],
+    "signature": "A hot pink target caves in one string at a time and snaps back into rings.",
+    "form": "Alternate the crimp by one cord radius at each crossing. Move both banks along the same deflected surface normal.",
+    "surface": "Integrate the length of each woven strand before impact. Recover its position from that distance to mask bright rings across both banks.",
+    "optics": "Begin at 27 degrees of camera yaw and swing towards 57 degrees. Watch the frame edge so the point of contact remains visible.",
+    "timing": "Push the centre back 0.578 units against a 1.351 unit rim radius. Start the half turn at frame 86 with extra lag at each feather tip.",
+    "frame": 57,
+    "check": "A pink arc should buckle around the cork without leaving the strings. If its border swims, sample the resting length before bending.",
+    "bypass": "One colour per string",
+    "source": "b.hpp FilmB::cords and FilmB::fdepth"
+  },
+  "description": "A white feathered shuttlecock strikes the centre of a pink target on the black strings of a badminton racket.",
+  "entry": {
+    "main": "film.cpp:25",
+    "shared": "Stage rasterises the mesh built in setup, but take d also needs releaseShutter in film.cpp to sample fractional poses during the turn.",
+    "start": "b.hpp:148",
+    "keep": "Retain the alternating offsets in cords and the normal computed by point from fdepth so the two banks stay interlaced as they sink.",
+    "change": "Replace shuttle and set hit in FilmB::setup, updating the contact radius in fdepth and the offset of head from pivot for the new projectile."
+  },
+  "visual": {
+    "hue": 200.14,
+    "colour": "Blue",
+    "brightness": 28.2,
+    "saturation": 29.9,
+    "palette": [
+      "#115a7e",
+      "#182236",
+      "#969c8a",
+      "#c42466",
+      "#72315f"
+    ],
+    "motion": 10.116,
+    "place": [
+      1.0,
+      0.5
+    ],
+    "path": 146,
+    "near": [
+      "140d",
+      "107b",
+      "14d",
+      "100b",
+      "15c",
+      "66a",
+      "131a",
+      "68c",
+      "71c",
+      "39d"
+    ]
+  },
+  "variant": {
+    "sha256": "171858a481a1569a34bcdbbc51ed3b3526d117557631e1b1be07197c40247961",
+    "label": "One colour per string"
+  },
+  "simple": true
+}

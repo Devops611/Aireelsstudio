@@ -1,0 +1,23 @@
+test_state_and_request_contracts (test_publishing_frontend.PublishingClient.test_state_and_request_contracts) ... ok
+test_admin_can_approve_and_viewer_cannot_create_a_draft (test_v21_http.V21HTTP.test_admin_can_approve_and_viewer_cannot_create_a_draft) ... ok
+test_approval_requires_explicit_consent_verified_target_audience_and_disclosures (test_v21_http.V21HTTP.test_approval_requires_explicit_consent_verified_target_audience_and_disclosures) ... ok
+test_approved_file_hash_is_checked_before_any_provider_write (test_v21_http.V21HTTP.test_approved_file_hash_is_checked_before_any_provider_write) ... Publishing job stopped (ProviderError)
+ok
+test_editor_can_edit_drafts_with_revision_but_owner_must_approve (test_v21_http.V21HTTP.test_editor_can_edit_drafts_with_revision_but_owner_must_approve) ... ok
+test_four_real_adapters_stream_demo_and_finish_from_durable_checkpoints (test_v21_http.V21HTTP.test_four_real_adapters_stream_demo_and_finish_from_durable_checkpoints) ... ok
+test_legacy_and_unapproved_queued_jobs_are_reviewed_without_provider_effects (test_v21_http.V21HTTP.test_legacy_and_unapproved_queued_jobs_are_reviewed_without_provider_effects) ... ok
+test_live_disabled_preflight_approval_and_dispatch_remain_guarded (test_v21_http.V21HTTP.test_live_disabled_preflight_approval_and_dispatch_remain_guarded) ... Publishing job stopped (ProviderError)
+ok
+test_multi_platform_request_is_idempotent_and_different_settings_are_rejected (test_v21_http.V21HTTP.test_multi_platform_request_is_idempotent_and_different_settings_are_rejected) ... ok
+test_preflight_probes_real_mp4_and_makes_no_provider_request (test_v21_http.V21HTTP.test_preflight_probes_real_mp4_and_makes_no_provider_request) ... ok
+test_provider_capabilities_and_target_lists_require_auth_and_hide_tokens (test_v21_http.V21HTTP.test_provider_capabilities_and_target_lists_require_auth_and_hide_tokens) ... ok
+test_role_revocation_after_approval_blocks_dispatch (test_v21_http.V21HTTP.test_role_revocation_after_approval_blocks_dispatch) ... ok
+test_social_discovery_is_owner_admin_only_while_targets_are_member_readable (test_v21_http.V21HTTP.test_social_discovery_is_owner_admin_only_while_targets_are_member_readable) ... ok
+test_stale_workspace_and_oversized_request_key_errors_are_bounded (test_v21_http.V21HTTP.test_stale_workspace_and_oversized_request_key_errors_are_bounded) ... ok
+test_uncertain_linkedin_post_is_never_automatically_reissued (test_v21_http.V21HTTP.test_uncertain_linkedin_post_is_never_automatically_reissued) ... Publishing job stopped (ProviderTransportError)
+ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 22.856s
+
+OK

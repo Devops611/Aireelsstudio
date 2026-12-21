@@ -1,0 +1,86 @@
+{
+  "id": "21d",
+  "number": 102,
+  "style": "Continuous vermilion contour",
+  "title": "By a Whisker",
+  "action": "A pole vaulter turns upside down, brushes the crossbar with one shoe and drops clear as the bar shivers.",
+  "mechanism": "Carry one red path from shoulder to wrist, around the fingers and back along the inside edge, continuing around the torso and legs. Fit both grips to a circular arc of fixed length through the plant.",
+  "risk": "The contour can knot where the hands pass the face and the body twists over the bar.",
+  "poster": 79,
+  "control": "STUDY_CONTROL=1 exchanges the continuous routes for closed cross sections on the same posed body.",
+  "transfer": "An acrobat threading herself through a spinning hoop.",
+  "sha256": "b35c78c58b089f55fff4ed0b0397cbfe82d8e50299022ec6e64258571bf79b05",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Kinetic",
+    "scale": "Street",
+    "camera": "Follow",
+    "movement": "Flight",
+    "light": "Daylight",
+    "tags": [
+      "one line",
+      "continuous line",
+      "red ink",
+      "contour",
+      "gesture drawing",
+      "pole vault",
+      "athlete",
+      "stadium",
+      "athletics"
+    ],
+    "signature": "A single line travels round the joints and tightens to hairline pressure as it changes direction.",
+    "form": "Solve the skeleton first. Carry one path down the outer muscle, around the extremity and back up the inside of the limb.",
+    "surface": "Use the cross product of bone and sight line for the visible edge. Give a leading spiral the first 36% of the limb.",
+    "optics": "Keep the moving line saturated against a pale stadium. Rise above the action at the clearance so the near upright moves aside.",
+    "timing": "Bend a 4.63 unit circular arc through 2.1 radians and back over 53 frames. Release the low hand first.",
+    "frame": 79,
+    "check": "Follow the stroke from hip to shoe where the foot grazes the bar. Disconnected hoops mean the turn ended before the long edge.",
+    "bypass": "Separate cross sections",
+    "source": "vault.hpp Vault::bone and Vault::athlete"
+  },
+  "description": "A pole vaulter drawn in red lines hangs head down over a striped crossbar before a pale grey crowd.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Canvas from mark.hpp for projected strokes and paper grain, feeding normalised time to the constructor before shoot works in frames.",
+    "start": "vault.hpp:162",
+    "keep": "Keep bone computing its outline from the camera and limb axis, then feed the resulting pressure taper into visit.",
+    "change": "Resequence arm and leg in athlete, checking each join because the final loop connects every adjacent pair of points stored by visit."
+  },
+  "visual": {
+    "hue": 53.05,
+    "colour": "Gold",
+    "brightness": 85.3,
+    "saturation": 11.3,
+    "palette": [
+      "#e2e0cb",
+      "#d6a995",
+      "#4e7976",
+      "#c9715f",
+      "#cf4431"
+    ],
+    "motion": 10.368,
+    "place": [
+      0.7273,
+      0.0
+    ],
+    "path": 113,
+    "near": [
+      "132a",
+      "67d",
+      "101b",
+      "79a",
+      "139a",
+      "66b",
+      "72b",
+      "155a",
+      "134c",
+      "116b"
+    ]
+  },
+  "variant": {
+    "sha256": "d86d82fba5b1072dd8c231616b0044e8e593119a30d14a84bf5ec389102cb814",
+    "label": "Separate cross sections"
+  },
+  "simple": true
+}

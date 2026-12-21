@@ -1,0 +1,97 @@
+{
+  "id": "34a",
+  "number": 445,
+  "style": "Expressionism",
+  "title": "Just a Little Off the Ear",
+  "action": "One stroke of a comb reveals a crab on a customer's ear, and the whole barbershop recoils with him.",
+  "mechanism": "Chisel exaggerated planes into the head, then drive a shared shear of the cheekbones, cabinet and bands of acid light from the opening eyes. Vary the black edge pressure with diagonal brush grain.",
+  "risk": "The claw needs to remain fixed on the ear while the shop tips and the crab swings.",
+  "poster": 113,
+  "control": "STUDY_CONTROL=1 retains the flinch while removing the room distortion and slashing edge treatment.",
+  "transfer": "Fracture the platforms of a station as a stranded commuter sees the last train leave.",
+  "sha256": "a2ec7a5bf286cb288eb2a224c0d03eda8d2a8cc0e59cbdb47a1f581cf0ecb70d",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Push in",
+    "movement": "Reveal",
+    "light": "Chiaroscuro",
+    "tags": [
+      "German Expressionism",
+      "expressionist painting",
+      "acid colour",
+      "black contours",
+      "barber",
+      "crab",
+      "mirror",
+      "scream",
+      "distortion",
+      "impasto"
+    ],
+    "signature": "The grimace travels through the room, bending doorposts and biting black strokes into acidic colour.",
+    "form": "Give the face sharp malar planes, asymmetrical brows and an independent jaw. Anchor a moving prop in the local frame of the ear.",
+    "surface": "Drag two scales of oblique brush grain through the pigment. Widen the broken black contour where the local bristles clump.",
+    "optics": "Apply the same shear to the face and the set before projection. Amplify it beyond 92 mm from the central axis.",
+    "timing": "Open the eyes at 53%, then drop the jaw at 64%. Let the painted architecture register the shock before the mouth opens.",
+    "frame": 113,
+    "check": "Check the steep bottle shelf against the level control. If the actor seems to rotate alone, increase the displacement with depth.",
+    "bypass": "Steady room and even edges",
+    "source": "barber.hpp Client::head, pincers and run"
+  },
+  "classic": {
+    "tradition": "Expressionism",
+    "category": "Painting",
+    "aliases": [
+      "German Expressionism",
+      "Expressionist painting",
+      "Expressionist art"
+    ],
+    "direction": "Pass a character’s inner state into the angles of the set and the pressure of the marks. Let the room react with the body."
+  },
+  "description": "A wide-eyed man opens his mouth in alarm as a small orange crab clings to his ear.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use atelier.hpp with the local Stage and drive each run function with normalised time, converting frame cues such as impacts by dividing by 143.",
+    "start": "barber.hpp:237",
+    "keep": "Apply the skew displacement to all vertices before develop and use it to widen the broken rim around the forms.",
+    "change": "Replace Client::sitter in barber::run and retime the fear response there, since it also twists the shop and contracts the irises."
+  },
+  "visual": {
+    "hue": 35.03,
+    "colour": "Orange",
+    "brightness": 30.3,
+    "saturation": 21.7,
+    "palette": [
+      "#1c1824",
+      "#3d684b",
+      "#d4b06d",
+      "#b4452a",
+      "#bfc23f"
+    ],
+    "motion": 5.048,
+    "place": [
+      0.5,
+      0.9091
+    ],
+    "path": 425,
+    "near": [
+      "30b",
+      "32a",
+      "32d",
+      "138b",
+      "20a",
+      "18d",
+      "34b",
+      "32c",
+      "23c",
+      "116d"
+    ]
+  },
+  "variant": {
+    "sha256": "00cc66c9d40b11a9e30722f46a6e20d97da9453e615e7bfbfa04b91c22227671",
+    "label": "Steady room and even edges"
+  },
+  "simple": false
+}

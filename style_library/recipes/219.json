@@ -1,0 +1,86 @@
+{
+  "id": "85d",
+  "number": 219,
+  "style": "The red bank peels",
+  "title": "What the Tide Left Hanging",
+  "action": "A crack runs behind a bronze shoot. The whole garden pitches into the tide until a web of roots catches the falling bank.",
+  "mechanism": "Wash out the heel of a clay bank. Couple eleven sections with torsional springs and let the upper rim creep open before roots take the load.",
+  "risk": "The greenery can seem to appear from nowhere if the camera drops too soon. Follow the bronze shoot across the tear.",
+  "poster": 80,
+  "control": "STUDY_CONTROL=1 severs each supporting root as its section gives way and lets the sod tumble into the channel.",
+  "transfer": "Suspend a crumbling section of plaster ceiling from the horsehair still woven through its laths.",
+  "sha256": "c10f7919e255948e21095108219ae437042137aa57d3aea7e4a671a6d2f96bb4",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Tense",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Rupture",
+    "light": "Daylight",
+    "tags": [
+      "mangrove",
+      "erosion",
+      "root tension",
+      "soil layers",
+      "landslide",
+      "tidal creek",
+      "clay",
+      "water",
+      "root fibres"
+    ],
+    "signature": "One bronze shoot traces the fall of a clay bank as the rim tears from left to right and a web of roots catches it twice.",
+    "form": "Cut a ledge with a scalloped rim and a tapered heel from one solid. Couple eleven sections with torsional springs and give each a buried anchor.",
+    "surface": "Shade the clay bands in their original coordinates. Attach each plant to a single patch so the stem travels with the folding ground.",
+    "optics": "Raise the camera from 2.79 to 3.33 metres to reveal the opening seam. Descend with the plants, keeping the pale roots against dark soil.",
+    "timing": "Pry each section loose over 23 frames. Integrate tension at 240 Hz and release more root length after the first rebound to permit a second drop.",
+    "check": "At frame 115 taut roots hold the greenery at the waterline. If the bank disappears under water, reduce slack or increase restoring torque.",
+    "bypass": "Sever the supporting roots",
+    "source": "fibres.hpp Lip::solve and Lip::twist, roots.hpp Roots::erosion",
+    "frame": 115
+  },
+  "description": "Exposed roots dangle above the green leaves sliding from a bank of red earth into muddy water.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Reuse the Study across increasing frame numbers, but recreate Slip on a backward seek because advance only moves its grain simulation forward.",
+    "start": "roots.hpp:165",
+    "keep": "Retain the coupling between neighbours in Lip::solve and apply root tension only when a tie stretches beyond the length returned by exposed.",
+    "change": "Restage the split in erosion and Lip::failure, keeping tidal.hpp inside Roots since it supplies the member function that draws the scene."
+  },
+  "visual": {
+    "hue": 19.67,
+    "colour": "Orange",
+    "brightness": 22.6,
+    "saturation": 19.0,
+    "palette": [
+      "#4a2416",
+      "#384526",
+      "#241f12",
+      "#866a46",
+      "#863b21"
+    ],
+    "motion": 3.981,
+    "place": [
+      0.6818,
+      0.5455
+    ],
+    "path": 213,
+    "near": [
+      "84c",
+      "95c",
+      "94d",
+      "94c",
+      "86c",
+      "95d",
+      "82c",
+      "86a",
+      "103d",
+      "102d"
+    ]
+  },
+  "variant": {
+    "sha256": "ff803eaf648fe865db266b5c6b9efb4e986e548dae85f133e31251be32719b4f",
+    "label": "Sever the supporting roots"
+  },
+  "simple": false
+}

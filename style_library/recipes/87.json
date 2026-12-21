@@ -1,0 +1,87 @@
+{
+  "id": "111a",
+  "number": 87,
+  "style": "Basalt shadow relief",
+  "title": "The key to morning",
+  "action": "A gloved hand turns a little key and its shadow, grown into black columns, draws the bolts on a sleeping city.",
+  "mechanism": "Project the bow, shaft and teeth from a point lamp onto a brass lock. Raise individual jointed prisms along the projection and sink them as the paired doors part.",
+  "risk": "Check that the bow stays hollow as the stone rises and that the thumb stays in front of the rim.",
+  "poster": 72,
+  "control": "STUDY_CONTROL=1 leaves the cast key on the plate and removes the columns and chips.",
+  "transfer": "A paper kite casts a ridge of volcanic islands across a harbour.",
+  "sha256": "54ebe83fe19b957976d6563569c9db2142c737766467be12a4a2c383233478ab",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Awe",
+    "scale": "Monumental",
+    "camera": "Push in",
+    "movement": "Turn",
+    "light": "Chiaroscuro",
+    "tags": [
+      "shadow",
+      "basalt",
+      "relief",
+      "castle",
+      "key",
+      "prisms",
+      "gates",
+      "brass",
+      "stone",
+      "sunrise"
+    ],
+    "signature": "An ordinary shadow rears up in black columns and throws a second shadow of its own.",
+    "form": "Project the moving silhouette through a point source at 4.3 times life size. Test hexagon centres against its signed distance in rotating coordinates.",
+    "surface": "Stagger rows 16.5 units apart with a horizontal pitch of 11√3. Trim the nominal 11-unit radius to 10.703 and bevel each top to 76 percent.",
+    "optics": "Light the dark extrusion from high left across a warm receiver. Reserve a second, near-axis light for the original silhouette.",
+    "timing": "Let the relief rise in a wave from the handle while the hand steadies, then rotate both from frames 58 to 82.",
+    "frame": 72,
+    "check": "Look under the shaft for a separate long shadow. If the bow fills in, reduce cell radius before widening the cut.",
+    "bypass": "Cast shadow alone",
+    "source": "a.hpp Gate::cut and Gate::relief"
+  },
+  "description": "A red glove holds a tiny gold key beside a giant black key on a golden disc.",
+  "entry": {
+    "main": "main.cpp:11",
+    "shared": "Use a sample scale of two in Stage because Film and the additional passes read a block of four hits for every output pixel.",
+    "start": "a.hpp:268",
+    "keep": "Preserve the shared theta and reciprocal mag scaling that register insignia with the rotating field of columns in relief.",
+    "change": "Replace insignia and its distance field in cut together, enlarging the hexagon loop in relief if the new silhouette extends farther."
+  },
+  "visual": {
+    "hue": 34.24,
+    "colour": "Orange",
+    "brightness": 32.1,
+    "saturation": 20.5,
+    "palette": [
+      "#242a34",
+      "#4c4035",
+      "#815137",
+      "#ba894a",
+      "#f3d769"
+    ],
+    "motion": 6.826,
+    "place": [
+      0.1818,
+      0.8636
+    ],
+    "path": 415,
+    "near": [
+      "38c",
+      "29c",
+      "08b",
+      "40c",
+      "16c",
+      "47b",
+      "74b",
+      "18d",
+      "14c",
+      "71b"
+    ]
+  },
+  "variant": {
+    "sha256": "3cf5c5c7c87400ce168ef3ccc68418bbb418f196498c128c0ade0d06ae3ca545",
+    "label": "Cast shadow alone"
+  },
+  "simple": false
+}

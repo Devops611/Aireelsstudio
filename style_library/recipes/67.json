@@ -1,0 +1,85 @@
+{
+  "id": "20b",
+  "number": 67,
+  "style": "Fissured limestone",
+  "title": "A Slight to Jupiter",
+  "action": "A pigeon pecks a sleeping monument awake, escapes its furious stare and leaves a feather on the god’s nose.",
+  "mechanism": "Carve the lids, laurels and beard in pitted stone. Start a branching fracture at the beak, throw chips off the moving sculpture and let the hot edges cool after the eyes open.",
+  "risk": "The hottest cracks skirt the pupils as the head lurches up. Watch the feather settle across the bridge of the nose.",
+  "poster": 87,
+  "control": "STUDY_CONTROL=1 removes the mineral pits, fractures, flying chips and light inside the stone.",
+  "transfer": "A glacier calving at midnight exposes a city burning beneath the ice.",
+  "sha256": "c1220bc8d725588e628075f77716faa68c1196f76456dc216a5ab7f717de5da8",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Rupture",
+    "light": "Emissive",
+    "tags": [
+      "stone",
+      "bust",
+      "pigeon",
+      "statue",
+      "fracture",
+      "glow",
+      "lichen",
+      "feather"
+    ],
+    "signature": "A branching incandescent fracture wakes a weathered stone head.",
+    "form": "Build separate carved locks, eyelids and laurel leaves and start branching segments beneath a small intruder.",
+    "surface": "Transform stone samples into skull coordinates before adding multiscale pits, olive lichen and a shared fracture field.",
+    "optics": "Darken the crack bed by up to 87% before adding orange heat and separate light around the sockets.",
+    "timing": "Plant each foot on a separate ridge. Open the lids over 64–72 and raise eye fire over 66–78. Catch the feather on the nose at 130.",
+    "frame": 84,
+    "check": "Trace a branch across the brow. If it slips as the head turns, sample the fracture after applying the inverse skull transform.",
+    "bypass": "Plain statue without heat or chips",
+    "source": "wrath.hpp Break::branch and wrath.hpp Scene::shade"
+  },
+  "description": "A grey pigeon spreads its wings above a stone head with glowing eyes and bright gold cracks.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Include studio.hpp to bring in Actor and Stage, and pass time in frame units to the Scene constructor so its easing keys and contact checks agree.",
+    "start": "wrath.hpp:47",
+    "keep": "Keep shade transforming points through skull.inverse before sampling cracks and surface noise so both follow the head turn.",
+    "change": "Move the branch roots in Break::draw using skull coordinates and retime their starts with wake in Scene because each branch advances from its own frame."
+  },
+  "visual": {
+    "hue": 46.35,
+    "colour": "Gold",
+    "brightness": 41.1,
+    "saturation": 12.3,
+    "palette": [
+      "#6d7665",
+      "#3b4438",
+      "#4a7079",
+      "#9b9474",
+      "#d1ab51"
+    ],
+    "motion": 5.159,
+    "place": [
+      0.1364,
+      0.9091
+    ],
+    "path": 411,
+    "near": [
+      "49b",
+      "16c",
+      "38c",
+      "29c",
+      "38d",
+      "14c",
+      "111a",
+      "09b",
+      "40a",
+      "44a"
+    ]
+  },
+  "variant": {
+    "sha256": "c23e6e0031a966bbc61cd5fb788a2f92beb28c6a7ff0a2dce1c09e0aeea39698",
+    "label": "Plain statue without heat or chips"
+  },
+  "simple": false
+}

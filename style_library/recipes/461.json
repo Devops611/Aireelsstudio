@@ -1,0 +1,87 @@
+{
+  "id": "49c",
+  "number": 461,
+  "style": "False-depth peepshow",
+  "title": "A Parcel for the Reader",
+  "action": "A porter follows a shrinking arcade until a giant pair of reading glasses peers out at his parcel.",
+  "mechanism": "Raise the floor while tapering the clear span, vaulted ribs and tile rows together. Keep the porter at a fixed scale and dolly sideways as the doors open.",
+  "risk": "Inspect the planted shoes on the ramp and the clearance between the spectacles and the door frame.",
+  "poster": 116,
+  "control": "STUDY_CONTROL=1 keeps the bays and doorway at the full entrance width while preserving the walking slope.",
+  "transfer": "Make a lighthouse keeper loom over a ship arriving at the end of a tapered canal.",
+  "sha256": "6976148ebdb849f4d57495f55c4746c1eb749b9f3aee3a8483063cffdbcd3451",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Playful",
+    "scale": "Room",
+    "camera": "Push in",
+    "movement": "Reveal",
+    "light": "Daylight",
+    "tags": [
+      "forced perspective",
+      "peepshow",
+      "trompe l’oeil",
+      "miniature architecture",
+      "arches",
+      "porter",
+      "checkerboard",
+      "reading glasses",
+      "parcel",
+      "giant"
+    ],
+    "signature": "A shrinking vault makes a short walk feel impossibly deep until a pair of spectacles fills the doorway.",
+    "form": "Scale the transverse section from 1 to 0.419 over nine units. Raise the floor by 0.113 for each unit of depth.",
+    "surface": "Alternate light and dark tiles along the shortening bays. Repeat flutes, lamps and gold trim to carry the apparent scale through each opening.",
+    "optics": "Begin near the central axis. Move the eye 1.271 units sideways as the doors swing, allowing the arches to overlap the doorway.",
+    "timing": "Keep the walker full size and sample each stance foot from the sloped floor. Swing the doors between frames 72 and 108.",
+    "frame": 75,
+    "check": "The far doors should look small beside the planted porter. Removing convergence must make the doors tower over him along the same route.",
+    "bypass": "Parallel full-size bays",
+    "source": "gallery.hpp gallery::scale and gallery::shoot"
+  },
+  "description": "A giant in round spectacles peers through a doorway at a red-uniformed porter holding a parcel.",
+  "entry": {
+    "main": "studio.cpp:21",
+    "shared": "Keep ray.hpp, booth.hpp and cabinet.hpp together because Stage::mirror and light.hpp reference both scenes and fair.hpp borrows cabinet::silver.",
+    "start": "gallery.hpp:251",
+    "keep": "Use gallery::scale for the architecture and level for the floor so the shrinking vault and rising path share a depth coordinate.",
+    "change": "Replace porter and reader in gallery::shoot, keeping the walker full size and sampling level at each planted foot."
+  },
+  "visual": {
+    "hue": 25.09,
+    "colour": "Orange",
+    "brightness": 38.6,
+    "saturation": 26.6,
+    "palette": [
+      "#987152",
+      "#2e464a",
+      "#9e412c",
+      "#4a2c26",
+      "#d29e4e"
+    ],
+    "motion": 10.598,
+    "place": [
+      0.0,
+      0.3636
+    ],
+    "path": 71,
+    "near": [
+      "45a",
+      "45d",
+      "44b",
+      "122a",
+      "100c",
+      "80c",
+      "107a",
+      "67b",
+      "104d",
+      "80a"
+    ]
+  },
+  "variant": {
+    "sha256": "6646ef48a4fdb91c4e206532834de543220c32c458af4667044d6beabbaf9920",
+    "label": "Parallel full-size bays"
+  },
+  "simple": false
+}

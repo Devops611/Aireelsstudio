@@ -1,0 +1,87 @@
+{
+  "id": "106b",
+  "number": 371,
+  "style": "String envelopes",
+  "title": "A Bell for Two",
+  "action": "A turquoise pick lifts the blue string, whose recoil kicks a little red lever into the copper string below.",
+  "mechanism": "Sum 13 damped harmonics on each fixed string. Slow the clock through both contacts, then integrate the reflected light over a separate shutter interval for each wire.",
+  "risk": "The transfer is lost if the second envelope arrives before the brass pad strikes. At frame 63 the lower wire should still be straight.",
+  "poster": 87,
+  "control": "STUDY_CONTROL=1 records each wire at a single instant, preserving both vibrations and the rocker response.",
+  "transfer": "Trace the bending and release of a wet diving board during a synchronised double takeoff.",
+  "sha256": "f9b4647b1ed1019c228370fa38564fe84bfd6a48a6a6ff0a752d7e65bedd07e0",
+  "collection": "Science",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Elegant",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Release",
+    "light": "Emissive",
+    "tags": [
+      "string",
+      "stretched wire",
+      "harmonics",
+      "long exposure",
+      "vibration",
+      "plectrum",
+      "resonance",
+      "music",
+      "instrument",
+      "motion blur"
+    ],
+    "signature": "A bright hairline widens into a translucent spindle whose brightest edges mark the turning points.",
+    "form": "Expand a triangular bend in 13 sine modes. Use a velocity impulse for the second wire when the rocker reaches it.",
+    "surface": "Project the diameters of the moving wires at 246 times per exposure. Accumulate squared colour by coverage and reject samples behind the mechanism.",
+    "optics": "Hold a close view across both impacts. Increase the exposure of each wire separately to 1.004 periods over frames 47–59 and 70–83.",
+    "timing": "Integrate the rocker 32 times per simulation frame. Stretch the 4.53-frame transfer over 19 screen frames so the two contacts register.",
+    "frame": 63,
+    "check": "The upper wire fills a translucent spindle. The lower wire should touch the brass pad and only then start to bend.",
+    "bypass": "One instant per exposure",
+    "source": "strings.hpp bridge::timeAt and Action, stringing.hpp bridge::expose"
+  },
+  "description": "Blue and copper strings blur into broad bands on either side of a red lever in a wooden frame.",
+  "entry": {
+    "main": "film.cpp:30",
+    "shared": "Assign Stage::method before rasterisation and retain any expose callback in resolve, since it draws moving detail against the opaque depth buffer.",
+    "start": "stringing.hpp:228",
+    "keep": "Keep expose sampling stringPoint over a vibration period so the wire accumulates light near its turning points.",
+    "change": "Restage rocker and pick in stringing on the timeAt clock, matching anchor to the endpoints set by half, level and plane."
+  },
+  "visual": {
+    "hue": 17.52,
+    "colour": "Orange",
+    "brightness": 25.9,
+    "saturation": 29.1,
+    "palette": [
+      "#622917",
+      "#8f4f2e",
+      "#211212",
+      "#bd5a2f",
+      "#456a7b"
+    ],
+    "motion": 9.054,
+    "place": [
+      0.2727,
+      0.5909
+    ],
+    "path": 382,
+    "near": [
+      "73d",
+      "63a",
+      "119b",
+      "108d",
+      "17a",
+      "54b",
+      "49d",
+      "110a",
+      "77d",
+      "54c"
+    ]
+  },
+  "variant": {
+    "sha256": "3a2e280d895d03b50426c5403df44c084c90be6c52b861408367ab91eb9a6830",
+    "label": "One instant per exposure"
+  },
+  "simple": false
+}

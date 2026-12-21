@@ -1,0 +1,84 @@
+{
+  "id": "12c",
+  "number": 40,
+  "style": "Thermal survey",
+  "title": "The Ground Opens",
+  "action": "A fissure tears through cold basalt and a fountain of molten rock breaks through ahead of the descending camera.",
+  "mechanism": "Tilt chilled plates as the fissure opens and cool each fragment along its arc. Pass the heat through rising gas and soften the brightest signals before translating them into false colour.",
+  "risk": "An overbright plume can hide the lip of the vent as the camera levels out.",
+  "poster": 104,
+  "control": "STUDY_CONTROL=1 removes the hot emission and absorbing gas to show the underlying relief.",
+  "transfer": "Follow a racing motorcycle into the pits and watch its exhaust cool as the front disc lights up.",
+  "sha256": "5acb9f9e0983ef0e1a6f064f4899043002d4b6c8aad987acee57028d899d1424",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Kinetic",
+    "scale": "Landscape",
+    "camera": "Follow",
+    "movement": "Rupture",
+    "light": "False colour",
+    "tags": [
+      "lava",
+      "thermal imaging",
+      "basalt",
+      "volcano",
+      "fissure",
+      "infrared",
+      "eruption"
+    ],
+    "signature": "A seam of white heat opens under purple crust before throwing cooling fragments into the air.",
+    "form": "Open irregular banks around a moving seam. Let large cold slabs hinge up beside the smaller debris and emit ballistic fragments with individual heat values.",
+    "surface": "Feed gas-filtered heat and 0.49 times the bloom into the spectrum. Roll the hottest values off above 0.775 and taper the halo over fresh ejecta.",
+    "optics": "Hold cold rock at deep violet to expose faint warm edges around broken slabs.",
+    "timing": "Lower the eye by 25.7 units through 82% and ease up late to follow the fountain.",
+    "frame": 108,
+    "check": "Look for darker orange grains above the white vent. Increase cooling along the arc if the whole spray stays white.",
+    "bypass": "Greyscale without thermal variation",
+    "source": "rift.hpp Rift::spatters and Rift::spectrum"
+  },
+  "description": "Orange lava sprays from a glowing crack in dark rock beneath clouds of purple smoke.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Call initNoise before constructing the Study and reuse it across draw calls, including solid.hpp for the three scenes that use Solid.",
+    "start": "rift.hpp:14",
+    "keep": "Keep the gas and halo contributions in draw ahead of spectrum so the hottest fragments retain contrast as the signal rolls off.",
+    "change": "Redraw fissure and adjust front and force, remembering that the precomputed jets and update share a six-second clock."
+  },
+  "visual": {
+    "hue": 19.59,
+    "colour": "Orange",
+    "brightness": 24.8,
+    "saturation": 28.1,
+    "palette": [
+      "#21233b",
+      "#5d235a",
+      "#a6304c",
+      "#e76132",
+      "#f5c764"
+    ],
+    "motion": 8.513,
+    "place": [
+      0.6364,
+      0.9545
+    ],
+    "path": 445,
+    "near": [
+      "06b",
+      "99c",
+      "102b",
+      "103d",
+      "103c",
+      "128d",
+      "96d",
+      "98a",
+      "100d",
+      "97d"
+    ]
+  },
+  "variant": {
+    "sha256": "693bef71bfdf01c16c613907afe617733554f4c9b7129017025b249982bd5c1d",
+    "label": "Greyscale without thermal variation"
+  },
+  "simple": false
+}

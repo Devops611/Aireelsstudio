@@ -1,0 +1,86 @@
+{
+  "id": "115b",
+  "number": 206,
+  "style": "Gravity-stripped pattern",
+  "title": "A Diamond for the Maestro",
+  "action": "A harlequin bows, shedding a shower of diamonds into the pit, and the conductor rises to catch the last one on his forehead.",
+  "mechanism": "Fit alternating rows of lozenges to a continuous suit and record the pose as each seam gives way. Flatten the curved patches over four frames and send them tumbling over the apron.",
+  "risk": "Watch for a jump as the plates unpin and for the last red diamond settling above the conductor’s eyes.",
+  "poster": 64,
+  "control": "STUDY_CONTROL=1 holds the entire pattern on the suit through the bow and leaves the conductor bareheaded.",
+  "transfer": "As a yacht heels over, the checks from its sail fall spinning across the deck.",
+  "sha256": "730251559f92fb8617a85a4300e68b83416d1ce7a0ce82bc62ea9e58e95fd318",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Textile",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Tilt",
+    "movement": "Release",
+    "light": "Studio",
+    "tags": [
+      "harlequin",
+      "theatre",
+      "conductor",
+      "pattern",
+      "diamonds",
+      "motley",
+      "fabric",
+      "costume",
+      "gravity"
+    ],
+    "signature": "A tailored pattern suddenly gains thickness, falls away and leaves a plain ivory suit underneath.",
+    "form": "Stagger seven rows of thirteen lozenges on a varying elliptical torso. Sample the underlying suit at each patch vertex before release.",
+    "surface": "Keep the coloured faces curved while sewn. Give each lozenge a paler reverse and a 2.4-unit gold edge for the tumble.",
+    "optics": "Light from above the audience so each falling tile casts a moving shadow across the footlights. Hold both actors in frame.",
+    "timing": "Lead the seam failure from the shoulders, varying release by facing. Direct the nearest plates away from the face. Reserve the red plate from frame 81 for the catch at 113.",
+    "frame": 64,
+    "check": "The pattern should have spread beyond the suit while the jacket remains intact. If plates jump, sample the spine at their own release time.",
+    "bypass": "Lozenges stay sewn",
+    "source": "b.hpp Motley::suit, Motley::plate and Motley::judge"
+  },
+  "description": "A harlequin bows on a wooden stage as colourful diamond shapes tumble from the costume.",
+  "entry": {
+    "main": "main.cpp:11",
+    "shared": "Keep Film in tools.hpp for the frame clock and four-hit expose pass, adding player.hpp only where the scene uses the Player head rig.",
+    "start": "b.hpp:290",
+    "keep": "Preserve the release pose from spine in plate so vertex can blend the curved suit patch into a rigid falling tile.",
+    "change": "Rework the catch in plate and the target in judge together, keeping the reserved last tile aimed at the moving head after impact."
+  },
+  "visual": {
+    "hue": 10.28,
+    "colour": "Red",
+    "brightness": 24.7,
+    "saturation": 29.2,
+    "palette": [
+      "#6b2927",
+      "#32111a",
+      "#b55537",
+      "#d89d4d",
+      "#7a8986"
+    ],
+    "motion": 3.43,
+    "place": [
+      0.0,
+      0.8636
+    ],
+    "path": 329,
+    "near": [
+      "37d",
+      "115d",
+      "64d",
+      "37c",
+      "37b",
+      "48a",
+      "124a",
+      "119b",
+      "47d",
+      "16b"
+    ]
+  },
+  "variant": {
+    "sha256": "75df49c06e6c9b14c54918b4323737ecc2c6897ff33b8b68654f2c659305b95a",
+    "label": "Lozenges stay sewn"
+  },
+  "simple": false
+}

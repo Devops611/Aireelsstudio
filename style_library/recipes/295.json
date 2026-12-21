@@ -1,0 +1,86 @@
+{
+  "id": "73c",
+  "number": 295,
+  "style": "Electrophoretic luggage tags",
+  "title": "Already Sorted",
+  "action": "A red paddle commits a spotted case to the wrong belt just as its label rewrites itself in checks.",
+  "mechanism": "Wrap a gridded substrate over the suitcase corners. Invert, clear and rewrite clusters of pigment on different local clocks while the parallel cranks drive the pusher.",
+  "risk": "The inversion must remain readable on the rounded front as the white band crosses the top.",
+  "poster": 54,
+  "control": "STUDY_CONTROL=1 changes the entire pattern at once on satin plastic.",
+  "transfer": "Reprint a conductor’s destination blind as the tram climbs over a crest.",
+  "sha256": "f176ecc50480684754aa5a5f3316505b1e657dc72b53a545e208bddda6260871",
+  "collection": "Design",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Pull back",
+    "movement": "Transformation",
+    "light": "Daylight",
+    "tags": [
+      "e-ink",
+      "electrophoretic display",
+      "electronic paper",
+      "luggage tag",
+      "polka dots",
+      "checkerboard",
+      "suitcase",
+      "microcapsules",
+      "conveyor"
+    ],
+    "signature": "A slow granular inversion creeps over a fold while a faster mechanical decision becomes irreversible.",
+    "form": "Bend a 76 interval grid over both edges and recover its material coordinates from each visible triangle. Preserve pitch along the bend.",
+    "surface": "Use fixed noise at 21, 67 and 227 cells per unit to stagger pigment clusters. Leave a faint ghost of the outgoing dots.",
+    "optics": "Start close enough to see the old and new motifs at once. Rise over the receiving belts to show the consequence.",
+    "timing": "Start the write after the pusher has moved. Delay the far edge by 21 frames and allow 14.6 frames per patch for inversion, reset and settling.",
+    "frame": 54,
+    "check": "Find checks, granular white and original dots on one moving label. Increase the crossing time if the three zones merge.",
+    "bypass": "Instant satin print",
+    "source": "c.hpp Sort::powder and optics.hpp patchUV"
+  },
+  "description": "Black dots fade into checks on the label of an orange suitcase between two others on metal rollers.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include optics.hpp before the shot headers, passing normalised time to shot and preserving triangle order wherever patchUV reconstructs grid coordinates.",
+    "start": "c.hpp:127",
+    "keep": "Keep patchUV tied to the first triangle of each tag and retain the noise in Sort::powder in those coordinates so the pigment stays on the fold.",
+    "change": "Replace spot and check in powder and retime the advancing write against push, preserving SCREEN for the one changing tag."
+  },
+  "visual": {
+    "hue": 15.16,
+    "colour": "Orange",
+    "brightness": 43.3,
+    "saturation": 23.8,
+    "palette": [
+      "#4a5a53",
+      "#c0c6bd",
+      "#232d34",
+      "#ce3c1a",
+      "#c0a134"
+    ],
+    "motion": 21.199,
+    "place": [
+      0.2727,
+      0.6818
+    ],
+    "path": 372,
+    "near": [
+      "62d",
+      "76a",
+      "44d",
+      "11c",
+      "01a",
+      "41a",
+      "91d",
+      "77b",
+      "02d",
+      "05c"
+    ]
+  },
+  "variant": {
+    "sha256": "0e2c85458affd6c27091f045936d2153562ba262933acc223d53c4a5477949a2",
+    "label": "Instant satin print"
+  },
+  "simple": false
+}

@@ -1,0 +1,85 @@
+{
+  "id": "40a",
+  "number": 195,
+  "style": "Steam-bent café furniture",
+  "title": "Table for One",
+  "action": "A customer tugs a red umbrella from a bentwood chair and takes the chair along for three hops.",
+  "mechanism": "Sweep ash hoops around a woven seat and coil the front rail around a moving umbrella shaft. Bend the upper frame while the feet stay planted, then release into three decreasing parabolas.",
+  "risk": "Inspect the hooked rail at release and the shadow under each returning foot.",
+  "poster": 55,
+  "control": "STUDY_CONTROL=1 fills the open back, arm and foot loops with matching timber.",
+  "transfer": "Tangle a curling bicycle rack around a departing courier’s bag.",
+  "sha256": "029d83b109c1fab0f8acf2a0304d1df4407dc428479307e38d57b7bf345a6c3c",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Release",
+    "light": "Backlit",
+    "tags": [
+      "bentwood",
+      "steam bending",
+      "café",
+      "chair",
+      "umbrella",
+      "ash",
+      "turned wood",
+      "loops"
+    ],
+    "signature": "The coiled chair frame stretches into a tug and springs across the floor in three diminishing hops.",
+    "form": "Sweep each arm as a tilted oval and the front end as an open helix. Turn the helix from 0.61 to 1.97 times pi.",
+    "surface": "Run the grain along rail length and around its section. Use a brass cap to make the moving end legible.",
+    "optics": "Track from a low oblique angle against bright café windows. Read rail openings and floor shadows through the jump.",
+    "timing": "Pin the first five units of each foot. Release at frames 41, 70 and 95 with peak lifts of 67, 44 and 24 units.",
+    "frame": 55,
+    "check": "Look through the backrest to the windows. If the loops crowd together, change the viewing angle so the two arms separate.",
+    "bypass": "Filled timber loops",
+    "source": "bent.hpp Chair::loop and Chair::warp, bistro.hpp Cafe::take"
+  },
+  "description": "A hand grips a folded red umbrella beside a bentwood café chair suspended above chequered tiles.",
+  "entry": {
+    "main": "main.cpp:8",
+    "shared": "Keep studio.hpp before the selected scene header because its nested headers build the moving subject with Stage and Frame in scope.",
+    "start": "bent.hpp:39",
+    "keep": "Route all bent strips through Chair::loop and Chair::warp so they share one lean and the bend fades out at foot level.",
+    "change": "Rebuild Chair::make and edit the jump table in Chair, updating Cafe::take if the camera needs to follow a different horizontal path."
+  },
+  "visual": {
+    "hue": 38.62,
+    "colour": "Orange",
+    "brightness": 44.6,
+    "saturation": 21.1,
+    "palette": [
+      "#3d3e35",
+      "#7d6848",
+      "#eade99",
+      "#6e3e25",
+      "#bd9b68"
+    ],
+    "motion": 8.429,
+    "place": [
+      0.0,
+      0.4091
+    ],
+    "path": 24,
+    "near": [
+      "71a",
+      "38a",
+      "44c",
+      "09b",
+      "29c",
+      "40c",
+      "72d",
+      "47b",
+      "41c",
+      "48d"
+    ]
+  },
+  "variant": {
+    "sha256": "b5759b231fcd6096949ace5f5e021cc7517f9813365331de1c337625015dbd70",
+    "label": "Filled timber loops"
+  },
+  "simple": false
+}

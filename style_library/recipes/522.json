@@ -1,0 +1,92 @@
+{
+  "id": "131b",
+  "number": 522,
+  "style": "Didone fashion masthead",
+  "title": "Didone fashion masthead",
+  "action": "A length of crimson silk slips through the O of MODE as the four black capitals draw closer on ivory.",
+  "mechanism": "Vertical stress, very thin unbracketed serifs and upright black stems set the rhythm. One continuous red fold passes through a counter and across the baseline.",
+  "risk": "Check that the silk passes behind the left stem of the O and in front of the right one. Can you still see the thin cross strokes and read all four capitals on a small tile?",
+  "poster": 12,
+  "transfer": "Cut new capitals in Matrices, then route Silk::spine through a generous counter or a space between stems.",
+  "sha256": "1fcba33551ff9fb2805ea6232e236d4d2a186495777ac5dfcbfe6df3c613b9a0",
+  "collection": "Graphics",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Elegant",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Release",
+    "light": "Studio",
+    "tags": [
+      "Didone",
+      "editorial design",
+      "fashion",
+      "typography",
+      "hairline serifs",
+      "masthead",
+      "negative space",
+      "satin",
+      "ivory",
+      "crimson"
+    ],
+    "signature": "Vertical stress, very thin unbracketed serifs and upright black stems set the rhythm. One continuous red fold passes through a counter and across the baseline.",
+    "form": "Pair separate inner and outer curves for the bowls. Cut the hairlines about a tenth the weight of a stem, slightly overshoot the round letters and extrude the whole setting.",
+    "surface": "Give the faces a deep neutral black and the narrow reveals a warmer sheen. Twist a rippled silk strip about its tangent, rolling a pair of small hems down both edges.",
+    "optics": "Set ivory well behind the lettering to soften the shadows. Keep the lens nearly square to the capitals and let the silk move from the back plane to the front through the O.",
+    "timing": "Let the leading folds establish the diagonal. Pull the tail through the opening around frame 70, close the tracking as tension comes off the silk and hold the finished setting.",
+    "frame": 12,
+    "check": "Check that the silk passes behind the left stem of the O and in front of the right one. Can you still see the thin cross strokes and read all four capitals on a small tile?",
+    "bypass": "Even-weight type with a flat red diagonal",
+    "source": "In main.cpp, Matrices cuts and sets the capitals, Silk::weave builds the cloth and frame stages the pull. Studio::visibility in press.hpp casts soft shadows."
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the vertical stress, the large difference between stem and hairline and a single fabric accent.",
+    "change": "Cut new capitals in Matrices, then route Silk::spine through a generous counter or a space between stems.",
+    "shared": "Studio rasterises the type and fabric into the same camera and light depth buffers.",
+    "start": "main.cpp:32",
+    "main": "main.cpp:167"
+  },
+  "buildSha256": "9689361407f59bf724d1a23065159625ef0d2b5b26ca04051ef8bdd8fb22bdb8",
+  "description": "A length of crimson silk slips through the O of MODE as the four black capitals draw closer on ivory.",
+  "visual": {
+    "hue": 351.82,
+    "colour": "Red",
+    "brightness": 75.2,
+    "saturation": 11.6,
+    "palette": [
+      "#f4f1e7",
+      "#c2bab0",
+      "#221d1d",
+      "#bc122a",
+      "#841324"
+    ],
+    "motion": 1.686,
+    "place": [
+      0.8,
+      0.0
+    ],
+    "path": 161,
+    "near": [
+      "154d",
+      "132a",
+      "141c",
+      "157b",
+      "135c",
+      "135d",
+      "155a",
+      "158b",
+      "135a",
+      "67d"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "fashion editorial typography",
+    "high contrast serif",
+    "fashion magazine cover",
+    "modern roman lettering",
+    "luxury wordmark",
+    "silk ribbon"
+  ]
+}

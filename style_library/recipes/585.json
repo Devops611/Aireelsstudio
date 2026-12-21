@@ -1,0 +1,94 @@
+{
+  "id": "147a",
+  "number": 585,
+  "style": "Petzval portrait",
+  "title": "Petzval portrait",
+  "action": "A red fox pricks one ear, turns towards the lens and tilts its head inside a swirl of sunlit leaves.",
+  "mechanism": "The eyes stay sharp in a small central field. Round highlights just behind the head stretch into tangential crescents near the corners, making still trees seem to swirl.",
+  "risk": "Compare the central catchlights with a corner of the frame. The outer highlights should be narrow and tangential while the trunks behind them remain upright.",
+  "poster": 95,
+  "transfer": "Replace the fox calls in Petzval::expose and adjust the eye height and distance to suit the new sitter.",
+  "sha256": "cf69a890b95222fefc10071bb30f8cf58ee4217fced6aa81cd8ac07fb5c576aa",
+  "collection": "Optics",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Tender",
+    "scale": "Intimate",
+    "camera": "Track",
+    "movement": "Turn",
+    "light": "Backlit",
+    "tags": [
+      "Petzval",
+      "portrait lens",
+      "optical vignetting",
+      "cat eye bokeh",
+      "swirl",
+      "field curvature",
+      "woodland",
+      "red fox",
+      "fur",
+      "wildlife photography",
+      "catchlights"
+    ],
+    "signature": "The eyes stay sharp in a small central field. Round highlights just behind the head stretch into tangential crescents near the corners, making still trees seem to swirl.",
+    "form": "Build a tapering muzzle and pin the eyelids and ears to the turning skull. Place sunlit points in loose clusters on several planes far behind the subject.",
+    "surface": "Comb short hairs away from the nose and longer guards into the ruff. Give the eyes a dark wet edge and one small patch of reflected sky.",
+    "optics": "Curve the field of best focus and clip each projected aperture more strongly along its radial axis as it moves off centre. Extend the tangent and soften fine detail outside the central field.",
+    "timing": "Slide the camera slowly through the shot. Let one ear turn before the muzzle, hold the gaze and finish with a small head tilt and a blink.",
+    "frame": 95,
+    "check": "Compare the central catchlights with a corner of the frame. The outer highlights should be narrow and tangential while the trunks behind them remain upright.",
+    "bypass": "Use a flat field and round blur discs throughout",
+    "source": "main.cpp Petzval::pupil, Petzval::wood and Petzval::expose, coat.hpp Vixen::skull and face.hpp Vixen::features"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the point of interest close to the optical axis with small luminous shapes at several depths behind it.",
+    "change": "Replace the fox calls in Petzval::expose and adjust the eye height and distance to suit the new sitter.",
+    "shared": "film.hpp supplies the rasteriser, world camera, defocus buffers and colour response.",
+    "start": "main.cpp:56",
+    "main": "main.cpp:83"
+  },
+  "buildSha256": "72d65f42a36e29ef23e7efd51df71698fb78c524091027bc56516fd42bc5180c",
+  "description": "A red fox pricks one ear, turns towards the lens and tilts its head inside a swirl of sunlit leaves.",
+  "visual": {
+    "hue": 40.63,
+    "colour": "Gold",
+    "brightness": 36.9,
+    "saturation": 20.8,
+    "palette": [
+      "#262a19",
+      "#525b2f",
+      "#a09d4e",
+      "#a2987f",
+      "#c4712d"
+    ],
+    "motion": 2.307,
+    "place": [
+      0.44,
+      0.48
+    ],
+    "path": 275,
+    "near": [
+      "81a",
+      "91c",
+      "90c",
+      "36b",
+      "87a",
+      "91a",
+      "65c",
+      "111b",
+      "81c",
+      "130b"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "Petzval lens",
+    "swirly bokeh",
+    "cat eye bokeh",
+    "vintage portrait lens",
+    "field curvature",
+    "fox portrait",
+    "wildlife portrait"
+  ]
+}

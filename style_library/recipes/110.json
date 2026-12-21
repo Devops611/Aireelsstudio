@@ -1,0 +1,86 @@
+{
+  "id": "52a",
+  "number": 110,
+  "style": "Flash wall acrobatics",
+  "title": "Hold it there",
+  "action": "An acrobat springs off her partner’s palm, leaving their perfect handstand in the luminous tiles.",
+  "mechanism": "Project two sculpted bodies from a low side lamp into a depth map at release. Let the tiles retain a fading negative as the real performers dismount.",
+  "risk": "The two wrists must read as one continuous bridge at the flash and in its shadow.",
+  "poster": 79,
+  "control": "STUDY_CONTROL=1 gives the phosphor zero afterglow.",
+  "transfer": "A bicycle messenger leaves a shadow behind on a curving subway tunnel.",
+  "sha256": "220eded3b7aaa359bbec70f4b66d1d163890f4d2ff351826ce1c21d19032ce44",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Playful",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Balance",
+    "light": "Emissive",
+    "tags": [
+      "circus",
+      "phosphor",
+      "shadow",
+      "flash",
+      "handstand",
+      "acrobatics",
+      "silhouette",
+      "afterglow",
+      "green"
+    ],
+    "signature": "A bright wall holds the silhouette of a pose long after the performers have separated.",
+    "form": "Drive both wrists from one contact. Model the display as three solid panels with the returns turned in by 0.52 radians.",
+    "surface": "Break the stored light with grout on a 32 cm pitch and vary each tile’s gain in local coordinates.",
+    "optics": "Project from a low off-axis source into a 2096 pixel depth map. Place it far enough sideways to separate the cast and their negative.",
+    "timing": "Expose frame 46 and hold the palm contact until 62. Decay the image exponentially at 0.0034 per frame.",
+    "frame": 79,
+    "check": "Look for one connected shadow beside two separated bodies. If the wrists break apart, move the shared contact within both arm spans.",
+    "bypass": "Zero phosphor afterglow",
+    "source": "flash.hpp shoot and poseBody"
+  },
+  "description": "An acrobat in blue leaps clear of her partner while their shadows balance hand to hand on green tiles.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include atelier.hpp first and use Studio::frame for exposure cues, reserving Stage::t for motion normalised over frames 0–143.",
+    "start": "flash.hpp:204",
+    "keep": "Keep the frozen neg shadow map separate from the live key and sample its visibility on PANEL as after decays.",
+    "change": "Restage duo through poseBody and latch, changing both frame 46 references and the hit and after cues together if contact moves."
+  },
+  "visual": {
+    "hue": 150.43,
+    "colour": "Green",
+    "brightness": 50.6,
+    "saturation": 31.6,
+    "palette": [
+      "#34966f",
+      "#73d89b",
+      "#2e454d",
+      "#6c2e29",
+      "#cab685"
+    ],
+    "motion": 3.077,
+    "place": [
+      0.9091,
+      0.2727
+    ],
+    "path": 245,
+    "near": [
+      "20d",
+      "73b",
+      "93b",
+      "81c",
+      "81d",
+      "54a",
+      "56c",
+      "90b",
+      "96a",
+      "104a"
+    ]
+  },
+  "variant": {
+    "sha256": "c90e1bc9de90795d292b99364414749f32ee326df3e69c5293bf73f84b540530",
+    "label": "Zero phosphor afterglow"
+  },
+  "simple": false
+}

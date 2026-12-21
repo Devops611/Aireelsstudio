@@ -1,0 +1,86 @@
+{
+  "id": "94b",
+  "number": 457,
+  "style": "Eyes along the flood line",
+  "title": "The Thirteenth Pair",
+  "action": "A doe lifts her head from a flooded wood and a dozen pairs of amber eyes answer her.",
+  "mechanism": "Place the rising light just behind the camera and pass its direction through a recessed pupil. Return amber through the same aperture, allowing lids and reeds to eclipse individual eyes.",
+  "risk": "Watch for pairs shining through the reeds or the far side of a turning muzzle.",
+  "poster": 128,
+  "control": "STUDY_CONTROL=1 leaves the same iris, lid and corneal geometry under diffuse light alone.",
+  "transfer": "A slow torch beam finds the reflective trim on lifejackets drifting among boats.",
+  "sha256": "946a21f80d9ae5cf1f71e307846a66a11d2d539a568b8786dbb46cd620d76a5a",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Eerie",
+    "scale": "Landscape",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Night",
+    "tags": [
+      "deer",
+      "eyeshine",
+      "retroreflection",
+      "tapetum",
+      "flooded forest",
+      "moonlight",
+      "stag",
+      "fawn",
+      "rushes"
+    ],
+    "signature": "A small change in gaze switches on a pair of amber returns deep inside a cool blue scene.",
+    "form": "Build an iris with a central opening and a concave receiver 0.174 to 0.269 pupil radii behind it. Give each lid a separate mesh.",
+    "surface": "Project the incoming ray through the opening. Fall off towards the receiver edge and dim the return as the viewing ray leaves the axis.",
+    "optics": "Raise a source behind the camera and resolve the glints at twice the output dimensions. Use the rushes to interrupt individual returns.",
+    "timing": "Lift the first head after 5.8 percent of the shot. Offset the other twelve starts and let each lift take about one second.",
+    "frame": 128,
+    "check": "A hidden far eye should stay dark while its neighbour glows. Tighten aperture clipping before increasing the amber gain.",
+    "bypass": "Diffuse iris alone",
+    "source": "b.hpp Stop::gain, Grove::pupil and Grove::surface"
+  },
+  "description": "A herd of deer with glowing amber eyes stands among reeds in a flooded blue woodland.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include lens.hpp and call the selected shoot with both normalised time and frame number, rebuilding the static Lake in take a if output dimensions change.",
+    "start": "b.hpp:217",
+    "keep": "Keep Stop::gain in the pupil’s local frame and use the RETINA material offset to look up the matching aperture in Grove::surface.",
+    "change": "Replace the deer placements in Grove::build and call pupil once per eye so the recessed mesh, aperture and lids share a transform."
+  },
+  "visual": {
+    "hue": 207.78,
+    "colour": "Blue",
+    "brightness": 22.3,
+    "saturation": 13.5,
+    "palette": [
+      "#1c2e3b",
+      "#223a50",
+      "#3f383b",
+      "#375874",
+      "#555558"
+    ],
+    "motion": 1.827,
+    "place": [
+      0.9545,
+      0.8636
+    ],
+    "path": 489,
+    "near": [
+      "94a",
+      "88d",
+      "96b",
+      "19c",
+      "74d",
+      "55c",
+      "36d",
+      "131d",
+      "143a",
+      "90b"
+    ]
+  },
+  "variant": {
+    "sha256": "4e55d69dd6b7519c3cb0720735703f7e2020268505842c24f76571f835f14eaa",
+    "label": "Diffuse iris alone"
+  },
+  "simple": false
+}

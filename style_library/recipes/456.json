@@ -1,0 +1,97 @@
+{
+  "id": "79b",
+  "number": 456,
+  "style": "Pop Art",
+  "title": "Catch of the Day",
+  "action": "Two tins peel open for a sardine to swap shelves in midair.",
+  "mechanism": "Separate the same fish drawing into four sets of flat inks and stamp the corrugated tins in ranks. Use the printed contour as the profile for a silver fish with a flexing tail.",
+  "risk": "If the silver body disappears among the labels, check its ivory trap and the clearance above the rolled lids.",
+  "poster": 73,
+  "control": "STUDY_CONTROL=1 leaves the procession and jump intact on bare brushed tins.",
+  "transfer": "Send one real sneaker springing between display cartons on a luggage carousel.",
+  "sha256": "f1077a5723235a608a2a062e153edd240fd13539a742021b40b4d577d8fbdfff",
+  "collection": "Design",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Flight",
+    "light": "Studio",
+    "tags": [
+      "pop art",
+      "screenprint",
+      "serial repetition",
+      "supermarket",
+      "tins",
+      "sardine",
+      "fish",
+      "commodity",
+      "packaging",
+      "flat colour"
+    ],
+    "signature": "The same fish repeats in four colours until a silver one leaps free of the pattern.",
+    "form": "Share a 99 mm flank profile between the label mask and elliptical body sections. Keep the eye, gill and fork in register.",
+    "surface": "Alternate four sets of solid inks over corrugated tins. Offset the keyline up to a millimetre from the colour plates.",
+    "optics": "Step each shelf back 134 mm and up 97 mm. Trap the free silhouette with a dark contour and thin ivory outer edge.",
+    "timing": "Curl the lids around a 34 mm bend. Ease tail flex to zero at the apex to recover the printed silhouette.",
+    "frame": 73,
+    "check": "Compare the airborne gill and fin to the two labels below. A curved spine at the apex breaks the match.",
+    "bypass": "Bare brushed tins",
+    "source": "b.hpp hull, emblem, Peel and liveFish"
+  },
+  "classic": {
+    "tradition": "Pop Art",
+    "category": "Design",
+    "aliases": [
+      "Pop art sculpture",
+      "Pop art screenprint",
+      "Pop art multiples"
+    ],
+    "direction": "Repeat a commonplace motif with commercial precision and emphatic colour. A single break in the repeat should change what the whole image means."
+  },
+  "description": "A blue and silver sardine hangs above two open tins against rows of brightly coloured fish labels.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Stage for the supersampled depth passes and include costumes.hpp directly for c or d, since both use actors through a.hpp.",
+    "start": "b.hpp:140",
+    "keep": "Preserve hull and centre as common coordinates for emblem and liveFish so the moving outline matches the printed one when the bend vanishes.",
+    "change": "Edit the leap in liveFish and the lid cues in b::run together, matching the flight endpoints to the tin spacing set by space."
+  },
+  "visual": {
+    "hue": 50.83,
+    "colour": "Gold",
+    "brightness": 39.2,
+    "saturation": 41.9,
+    "palette": [
+      "#352c47",
+      "#62a1a4",
+      "#d32a4b",
+      "#2a3caf",
+      "#dbbe1a"
+    ],
+    "motion": 20.373,
+    "place": [
+      0.0,
+      0.5909
+    ],
+    "path": 336,
+    "near": [
+      "72b",
+      "79c",
+      "101a",
+      "70a",
+      "16a",
+      "73a",
+      "112d",
+      "151b",
+      "68d",
+      "14d"
+    ]
+  },
+  "variant": {
+    "sha256": "b30ad60e46cb9b7969f809c83e1b4260e0e8fa19b7d22fc2dfb68e5865763c09",
+    "label": "Bare brushed tins"
+  },
+  "simple": false
+}

@@ -1,0 +1,88 @@
+{
+  "id": "72b",
+  "number": 260,
+  "style": "Split chevron camouflage",
+  "title": "Right of Way",
+  "action": "One enormous truck splits into two citrus vans around a puffin on traffic duty, and the gust lifts his cap.",
+  "mechanism": "Cut a single rounded front and windscreen in half. Paint an off-centre chevron in the joined pose so its long arm breaks across the gap as the vans peel apart.",
+  "risk": "A bevel at the join, inner headlamps or early body roll will give away the split before the orange band breaks.",
+  "poster": 63,
+  "control": "STUDY_CONTROL=1 centres a separate symmetrical chevron on each van with the same ink, glass and camera.",
+  "transfer": "Paint a single sweeping gold collar across the closed doors of a theatre organ, then fan the doors open to expose the pipes.",
+  "sha256": "2801bc0b5167f9e927854ef3a18e84d2925a898df6bec41dc06f3dd00bd89f21",
+  "collection": "Design",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Mischievous",
+    "scale": "Street",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Daylight",
+    "tags": [
+      "Dazzle freight livery",
+      "camouflage",
+      "chevrons",
+      "false contour",
+      "striping",
+      "delivery vans",
+      "traffic police",
+      "puffin",
+      "canyon",
+      "optical illusion",
+      "registration"
+    ],
+    "signature": "An orange chevron disguises two vans as one wide truck. Only the right van keeps the point when they part.",
+    "form": "Cut a rounded front and visor flush down the middle. Keep lights at the outside corners and store the joined vertex positions as paint coordinates.",
+    "surface": "Place the tip 0.565 units right of centre. Rise 0.359 per unit left and 0.775 per unit right, nesting an orange stripe 0.19 high inside black.",
+    "optics": "Track head-on and hold the lens on the seam. Drop 1.9 units as the blue and orange sides come into view.",
+    "timing": "Synchronise the suspension through frame 46. Open the seam on 47 and stagger the outward rolls by 2.3 frames to give each half its own weight.",
+    "frame": 35,
+    "check": "Trace one straight orange edge across the centre. A second tip means the paint coordinates restarted on each half. Save them before shifting the pivots.",
+    "bypass": "One centred chevron per van",
+    "source": "b.hpp FilmB::half and FilmB::chevrons"
+  },
+  "description": "Two blue vans with striped fronts veer around a small puffin in a peaked cap.",
+  "entry": {
+    "main": "film.cpp:7",
+    "shared": "Include studio.hpp before the take, pass integer frames to Stage::run and keep composite after resolve so it can read the final scene depths.",
+    "start": "b.hpp:10",
+    "keep": "Preserve the joined position in uv before half subtracts park and keep GASKET on the cut faces so the seam shades separately from the rounded front.",
+    "change": "Redraw chevrons in joined coordinates and change trailCenter with heading so the vans turn along the same tracks used by the dust pass."
+  },
+  "visual": {
+    "hue": 34.04,
+    "colour": "Orange",
+    "brightness": 54.9,
+    "saturation": 36.1,
+    "palette": [
+      "#c9a478",
+      "#e3b05c",
+      "#32322d",
+      "#3e829f",
+      "#dd5d1b"
+    ],
+    "motion": 9.619,
+    "place": [
+      0.3636,
+      0.1818
+    ],
+    "path": 79,
+    "near": [
+      "73a",
+      "76d",
+      "70d",
+      "67d",
+      "79b",
+      "80d",
+      "21d",
+      "47a",
+      "67c",
+      "66b"
+    ]
+  },
+  "variant": {
+    "sha256": "969e6a84444f744832b0ba13f76035f6dfe852738029055c13cb07c2b73cb38f",
+    "label": "One centred chevron per van"
+  },
+  "simple": false
+}

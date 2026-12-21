@@ -1,0 +1,96 @@
+{
+  "id": "43d",
+  "number": 300,
+  "style": "Chinese paper lantern making",
+  "title": "Two Minutes to Moonrise",
+  "action": "A bundle tumbles down the station steps, springs into a glowing rabbit and bends an ear against the clock.",
+  "mechanism": "Bind nested bamboo hoops to four spines in each body chamber. Carry a pleated paper skin between the hoops and attenuate its warm interior light along each rib.",
+  "risk": "Watch the clearance at the clock and the narrow stripes as the tips finish unrolling.",
+  "poster": 97,
+  "control": "STUDY_CONTROL=1 gives the paper uniform emission, concealing the bamboo and its shadows.",
+  "transfer": "A lantern fleet of goldfish rises from folded bundles beside a pier.",
+  "sha256": "0e23f5df3d82796352a4ec11ad45080dba878f2eebc1f651b591b8f9e1091e58",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Paper",
+    "mood": "Playful",
+    "scale": "Room",
+    "camera": "Follow",
+    "movement": "Unfold",
+    "light": "Emissive",
+    "tags": [
+      "Dengcai",
+      "Chinese lantern",
+      "bamboo ribs",
+      "pleated paper",
+      "transmission",
+      "concertina",
+      "rabbit",
+      "station",
+      "clock"
+    ],
+    "signature": "Hoops spread apart inside pools of glowing paper and crowd back together where a soft tip folds over.",
+    "form": "Sample oval hoops normal to a curved spine. Bind four longitudinal splints around each chamber and subdivide each pleat into four strips.",
+    "surface": "Pin the skin at the hoops and contract each valley by 1.7 percent. Draw narrow rib shadows through warmer, more diffuse paper.",
+    "optics": "Use a cool station wall behind the lamp and spill amber light onto the landing. Retain texture at the centre of the glow.",
+    "timing": "Open the torso from frame 54, head from 61 and ears from 68 and 72. Bend the struck tip progressively along its spine.",
+    "frame": 102,
+    "check": "The thirteen ear bays should bunch under the clock while the straight ear stays open. A bright rubber silhouette means the rib shadows have disappeared.",
+    "bypass": "Even glow over the hoop frame",
+    "source": "lantern.hpp Fan::chamber, Fan::ear and Fan::paper"
+  },
+  "classic": {
+    "tradition": "Chinese paper lantern making",
+    "category": "World traditions",
+    "aliases": [
+      "Chinese paper lanterns",
+      "Dengcai",
+      "Chinese lantern craft"
+    ],
+    "direction": "Give the frame and the glowing skin different jobs. Let the spacing of the ribs change the brightness and shape of the paper between them."
+  },
+  "description": "A glowing yellow rabbit lantern with one bent ear sits beneath a clock beside the station steps.",
+  "entry": {
+    "main": "run.cpp:6",
+    "shared": "Keep loom.hpp and frame-based Stage::t, using Stage::layers after the opaque pass for any GAUZE surfaces that must transmit light.",
+    "start": "lantern.hpp:231",
+    "keep": "Keep the chamber ID and rib count encoded by Fan::chamber so Fan::paper can place its glow and decoration between the moving hoops.",
+    "change": "Replace Fan::rabbit with new chamber axes and radii, avoiding tangents parallel to Z because chamber uses that axis to build its cross sections."
+  },
+  "visual": {
+    "hue": 30.65,
+    "colour": "Orange",
+    "brightness": 22.0,
+    "saturation": 24.1,
+    "palette": [
+      "#153450",
+      "#0e1625",
+      "#542222",
+      "#dfb856",
+      "#ce5a29"
+    ],
+    "motion": 8.135,
+    "place": [
+      0.1818,
+      0.7273
+    ],
+    "path": 350,
+    "near": [
+      "53c",
+      "03c",
+      "64b",
+      "01c",
+      "49d",
+      "36b",
+      "03a",
+      "42d",
+      "48b",
+      "16c"
+    ]
+  },
+  "variant": {
+    "sha256": "c8b45c561b492b7df4457d5da53bd2910c6ba8889706d9fe732dccd7b104e38c",
+    "label": "Even glow over the hoop frame"
+  },
+  "simple": false
+}

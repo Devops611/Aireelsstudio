@@ -1,0 +1,84 @@
+{
+  "id": "02d",
+  "number": 56,
+  "style": "Sugar and flame",
+  "title": "Torchlight",
+  "action": "A blue torch crosses a lemon tart, bending the meringue tips and leaving a smoking line of toasted peaks.",
+  "mechanism": "Ray march the gas cone, brief sugar flames and rising smoke around spiralling ridges of foam. Integrate the jet’s exposure across a three-dimensional grid so the peaks shrink and brown before their sheltered folds.",
+  "risk": "Check the blue cone against the back row and the lag between a tip catching fire and the smoke rising.",
+  "poster": 87,
+  "control": "STUDY_CONTROL=1 removes permanent browning and shrinkage while keeping the flame and the brief dip under pressure.",
+  "transfer": "A potter draws a torch across raw copper glaze to leave a permanent iridescent track.",
+  "sha256": "a6ca443705865faa8cdc7e10122ea32c3867e353c84d8ca13e3159ff2402924a",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Tender",
+    "scale": "Macro",
+    "camera": "Track",
+    "movement": "Transformation",
+    "light": "Firelight",
+    "tags": [
+      "meringue",
+      "torch",
+      "heat",
+      "browning",
+      "pastry",
+      "cream",
+      "flame"
+    ],
+    "signature": "A travelling flame leaves a permanent brown trail on twisted ridges.",
+    "form": "Vary the wrist turn and lean as each fluted peak tapers. Bend the upper 49% of the foam briefly under the gas jet.",
+    "surface": "Accumulate jet exposure at the surface and take the colour through gold and brown into char.",
+    "optics": "Let blue light wash ahead of the permanent colour and keep foreground crust slightly soft.",
+    "timing": "Slow over the tallest kiss near 52.7% and hurry off the darkening tip. Lift the torch from 78% and fade the blue flame from 84% to 97.1%.",
+    "frame": 108,
+    "check": "Compare the newest pink peak with the dark left ridge. Retain accumulated dose if the gold follows the flame away.",
+    "bypass": "Heat staining and setting disabled",
+    "source": "d.hpp Oven and Jet"
+  },
+  "description": "A blue blowtorch flame browns the ridged peaks of white meringue on a golden tart.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Keep kitchen.hpp for Set geometry and photograph, which reads camera focus and material IDs for blur while draw receives time normalised over 143 intervals.",
+    "start": "d.hpp:9",
+    "keep": "Use the same Jet for the visible flame and Oven::preheat so the grid retains the path after the nozzle moves on.",
+    "change": "Rearrange kiss calls in pipe or animate a new target in Jet, checking that the heated surfaces stay inside the fixed Oven grid."
+  },
+  "visual": {
+    "hue": 28.95,
+    "colour": "Orange",
+    "brightness": 40.4,
+    "saturation": 27.3,
+    "palette": [
+      "#ab9890",
+      "#864618",
+      "#1b2a3e",
+      "#5d3a28",
+      "#c07d21"
+    ],
+    "motion": 6.463,
+    "place": [
+      0.2727,
+      0.7727
+    ],
+    "path": 359,
+    "near": [
+      "17d",
+      "62c",
+      "09d",
+      "07a",
+      "41a",
+      "78d",
+      "105d",
+      "02a",
+      "62d",
+      "59a"
+    ]
+  },
+  "variant": {
+    "sha256": "5f46d81c98bdf6b9455051318b885948f7a688943921348e1220af5a29f0fdef",
+    "label": "Heat staining and setting disabled"
+  },
+  "simple": false
+}

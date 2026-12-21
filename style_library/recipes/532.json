@@ -1,0 +1,93 @@
+{
+  "id": "133d",
+  "number": 532,
+  "style": "Gothic stop-motion puppetry",
+  "title": "Gothic stop-motion puppetry",
+  "action": "A monocled toymaker winds a box until a tiny skull in a matching top hat springs out and sets his own teeth chattering.",
+  "mechanism": "Pair an impossibly long silhouette with an exact little mechanical joke. Stage both in a skewed miniature room and hold the main puppet on twos while springs, teeth and flame move on ones.",
+  "risk": "Step through the hand leaving the crank. The fingertips must uncurl without stretching, the elbow must clear the desk and the toy must stay attached to the top coil through its overshoot.",
+  "poster": 67,
+  "transfer": "Give the puppet another trade and echo one of its most distinctive features on the object that surprises it.",
+  "sha256": "dce8c38c4115fa5afe7b6d94dff53dfbdb637dea82354ff291c52d1ff28d5bdb",
+  "collection": "Puppetry",
+  "recipe": {
+    "family": "Puppetry",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Push in",
+    "movement": "Reveal",
+    "light": "Firelight",
+    "tags": [
+      "gothic",
+      "stop motion",
+      "puppet",
+      "top hat",
+      "glass eyes",
+      "clockwork",
+      "jack in the box",
+      "spring",
+      "skull",
+      "candlelight",
+      "miniature",
+      "tweed"
+    ],
+    "signature": "Pair an impossibly long silhouette with an exact little mechanical joke. Stage both in a skewed miniature room and hold the main puppet on twos while springs, teeth and flame move on ones.",
+    "form": "Wrap two independently hinged eyelids over mismatched glass spheres. Drive the winding hand from the crank and rotate the elbow around the shoulder to wrist axis until the sleeve clears the table.",
+    "surface": "Keep mottled silicone warm at the cheek and nose. Break the broadcloth with fine crossed threads, give the monocle a sharp brass edge and repeat its circle inside the box.",
+    "optics": "Backlight the puppet with a crooked blue window and let one tall candle warm the opposite side. Retreat just far enough for the bouncing hat before closing in on the paired jaws.",
+    "timing": "Wind through frame 49, snap the latch and flip the lid before the spring extends at 57. Delay the hat by five frames, damp the skull bounce and pass its jaw rhythm back to the maker.",
+    "frame": 67,
+    "check": "Step through the hand leaving the crank. The fingertips must uncurl without stretching, the elbow must clear the desk and the toy must stay attached to the top coil through its overshoot.",
+    "bypass": "Smooth motion and polished plastic throughout",
+    "source": "clock.hpp action, stageBox and toy, maker.hpp eye, portrait and winder, main.cpp Stage::run"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Retain the mismatched glass eyes, tactile cloth and the split exposure cadence between the puppet and its mechanism.",
+    "change": "Give the puppet another trade and echo one of its most distinctive features on the object that surprises it.",
+    "shared": "One performance clock drives the crank, two-link elbow, hinged box, rising spring and delayed facial response.",
+    "start": "clock.hpp:6",
+    "main": "main.cpp:114"
+  },
+  "buildSha256": "a12610cc24209c56be17474516c5769b69e9f76289089f1c7fc56a7f21b42d87",
+  "description": "A monocled toymaker winds a box until a tiny skull in a matching top hat springs out and sets his own teeth chattering.",
+  "visual": {
+    "hue": 13.53,
+    "colour": "Red",
+    "brightness": 21.5,
+    "saturation": 19.8,
+    "palette": [
+      "#2c1b1c",
+      "#522e22",
+      "#893320",
+      "#325c7d",
+      "#ce9a66"
+    ],
+    "motion": 3.124,
+    "place": [
+      0.12,
+      0.96
+    ],
+    "path": 81,
+    "near": [
+      "46c",
+      "04b",
+      "36a",
+      "04c",
+      "04d",
+      "39a",
+      "10c",
+      "51d",
+      "116a",
+      "107d"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "gothic puppet film",
+    "gothic feature animation",
+    "dark fantasy stop motion",
+    "macabre puppet comedy",
+    "stop frame animation"
+  ]
+}

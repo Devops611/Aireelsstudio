@@ -1,0 +1,105 @@
+{
+  "schema": "ai-reels-studio.scene-manifest.v2.2",
+  "integration_status": "Internal interchange; native HyperFrames execution pending",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "max_duration_seconds": 240,
+  "target_seconds": 240,
+  "style": "cinematic",
+  "transition": "fade",
+  "scenes": [
+    {
+      "duration": 23.966666666666665,
+      "transition": "fade",
+      "visual": "orbit",
+      "text": "Every good video begins with a clear idea. Before choosing colors, music, or motion, decide what the audience should understand when the final frame appears. A short announcement may need only a few seconds. A practical explanation needs more room.",
+      "start_frame": 0,
+      "end_frame": 719,
+      "frames": 719
+    },
+    {
+      "duration": 28.1,
+      "transition": "slide",
+      "visual": "grid",
+      "text": "Choose the time that serves your message, up to four minutes. Write your story as one complete script. Start with a question that matters, explain the situation, offer useful steps, and close with a clear next action. Keep the language direct. Use familiar words and specific examples.",
+      "start_frame": 719,
+      "end_frame": 1562,
+      "frames": 843
+    },
+    {
+      "duration": 24.333333333333332,
+      "transition": "zoom",
+      "visual": "pulse",
+      "text": "Read each sentence aloud so that the story sounds natural when someone hears it for the first time. Now prepare the scenes. The studio divides the script into manageable sections while keeping the words in order. You can review each scene before rendering begins.",
+      "start_frame": 1562,
+      "end_frame": 2292,
+      "frames": 730
+    },
+    {
+      "duration": 19.033333333333335,
+      "transition": "fade",
+      "visual": "orbit",
+      "text": "Give the opening enough space to establish the idea. Let the middle explain it with useful detail. Reserve a moment at the end for the audience to remember it. Choose a visual style that supports the message.",
+      "start_frame": 2292,
+      "end_frame": 2863,
+      "frames": 571
+    },
+    {
+      "duration": 24.666666666666668,
+      "transition": "slide",
+      "visual": "grid",
+      "text": "Consistent colors and simple movement help the viewer follow the story without making the screen feel crowded. Captions make the spoken words visible. Keep them readable against the background and watch the complete preview to check the timing before sharing your finished video.",
+      "start_frame": 2863,
+      "end_frame": 3603,
+      "frames": 740
+    },
+    {
+      "duration": 21.933333333333334,
+      "transition": "zoom",
+      "visual": "pulse",
+      "text": "Narration takes real time. The renderer creates the voice first and measures its length. A script that cannot fit the chosen duration needs your attention. You can shorten that script or select a longer duration within the four minute limit.",
+      "start_frame": 3603,
+      "end_frame": 4261,
+      "frames": 658
+    },
+    {
+      "duration": 25.333333333333332,
+      "transition": "fade",
+      "visual": "orbit",
+      "text": "The studio will explain the mismatch instead of cutting the sentence in the middle. When the voice fits, the remaining time gives each scene room to breathe. The final video uses the chosen duration while preserving the complete spoken story. Background music can add continuity between scenes.",
+      "start_frame": 4261,
+      "end_frame": 5021,
+      "frames": 760
+    },
+    {
+      "duration": 26.8,
+      "transition": "slide",
+      "visual": "grid",
+      "text": "Sound effects can mark a change. Keep their volume low enough that the narration remains easy to understand. Review the rendered video from beginning to end. Look for clear captions, comfortable pacing, complete narration, and a closing frame that matches your intended message.",
+      "start_frame": 5021,
+      "end_frame": 5825,
+      "frames": 804
+    },
+    {
+      "duration": 23.9,
+      "transition": "zoom",
+      "visual": "pulse",
+      "text": "Different publishing destinations have different requirements. Check the selected platform before uploading. A longer studio video may need a separate shorter version for a particular destination. Save the finished video and its captions with your project.",
+      "start_frame": 5825,
+      "end_frame": 6542,
+      "frames": 717
+    },
+    {
+      "duration": 21.933333333333334,
+      "transition": "fade",
+      "visual": "orbit",
+      "text": "Reuse the script when you need another version, then choose a duration that suits the next audience. You control the story and the time it needs. Start with one idea, keep the words clear, and turn one complete script into a finished video.",
+      "start_frame": 6542,
+      "end_frame": 7200,
+      "frames": 658
+    }
+  ],
+  "actual_frames": 7200,
+  "duration": 240.0
+}

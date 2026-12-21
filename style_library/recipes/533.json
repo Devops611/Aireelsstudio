@@ -1,0 +1,96 @@
+{
+  "id": "134a",
+  "number": 533,
+  "style": "Colour ASCII art",
+  "title": "Colour ASCII art",
+  "action": "A tabby swivels an ear, turns to meet your gaze, then gives you a slow blink and a questioning tilt.",
+  "mechanism": "Lines of amber type follow the curvature of a face. Dense capitals catch the light, punctuation holds the half tones and two emerald eyes break the colour rule.",
+  "risk": "Freeze the turn halfway through. The letters must follow the bridge of the nose, and the far whiskers must emerge from behind the cheek without a gap.",
+  "poster": 117,
+  "transfer": "Replace skull, pinna and hair with the new subject’s surface and accents, then choose a single revealing turn in frame.",
+  "sha256": "c28253f6c08202d70c104bf9e66bdfad6a5327c7b66f20720cc12791349d6ac2",
+  "collection": "Graphics",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Locked",
+    "movement": "Turn",
+    "light": "Emissive",
+    "tags": [
+      "ASCII",
+      "typography",
+      "cat",
+      "tabby",
+      "terminal",
+      "glyphs",
+      "phosphor",
+      "blink",
+      "monospace",
+      "whiskers"
+    ],
+    "signature": "Lines of amber type follow the curvature of a face. Dense capitals catch the light, punctuation holds the half tones and two emerald eyes break the colour rule.",
+    "form": "Displace closed latitude rings for brow, eye, nose and muzzle, then space the characters by arc length. Print each whisker as a tapering chain of dashes rooted in the cheek.",
+    "surface": "Rank hand-punched five by seven letter matrices by ink coverage. Choose from this ramp using the normal and a fixed per-cell deviation, then add a small phosphor halo.",
+    "optics": "Keep a long lens at eye height and use depth-tested letter cells. The letters narrow around the far cheek and disappear behind the nose as the head turns.",
+    "timing": "Move one ear and shift the pupils before yawing the skull. Let the gaze settle for half a second before the slow blink, then tilt once on reopening.",
+    "frame": 117,
+    "check": "Freeze the turn halfway through. The letters must follow the bridge of the nose, and the far whiskers must emerge from behind the cheek without a gap.",
+    "bypass": "A smoothly shaded amber tabby",
+    "source": "main.cpp skull, tabby, pinna, row, stamp and frame"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the hand-punched alphabet, the spacing by arc length and one contrasting colour reserved for the moving feature.",
+    "change": "Replace skull, pinna and hair with the new subject’s surface and accents, then choose a single revealing turn in frame.",
+    "shared": "The row sampler feeds the same depth-tested type printer for closed skull rings and folded ears.",
+    "start": "main.cpp:133",
+    "main": "main.cpp:302"
+  },
+  "buildSha256": "935b8b772b137536302afbd918e89ac505ebe6aaf499685694e1310ac898bbd0",
+  "description": "A tabby swivels an ear, turns to meet your gaze, then gives you a slow blink and a questioning tilt.",
+  "visual": {
+    "hue": 362.57,
+    "colour": "Neutral",
+    "brightness": 10.7,
+    "saturation": 5.8,
+    "palette": [
+      "#030a0c",
+      "#342f28",
+      "#889f88",
+      "#6d5c43",
+      "#9f8657"
+    ],
+    "motion": 2.218,
+    "place": [
+      0.72,
+      0.88
+    ],
+    "path": 462,
+    "near": [
+      "134d",
+      "128b",
+      "141d",
+      "134b",
+      "15c",
+      "139b",
+      "142a",
+      "110c",
+      "110a",
+      "141a"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "ascii",
+    "letters",
+    "ASCII character art",
+    "text art",
+    "made of letters",
+    "ASCII portrait",
+    "terminal art",
+    "text mode",
+    "character graphics",
+    "typographic illustration"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "82c",
+  "number": 128,
+  "style": "Amber flight membranes",
+  "title": "Between Two Cedars",
+  "action": "A flying squirrel pushes off a branch, spreads all four paws and banks through a corridor of cedar trunks.",
+  "mechanism": "Span the limbs with a wrinkled surface whose local area sets transmission. Shadow it from above with the same furry limbs that tension the leading edges.",
+  "risk": "In the sharp bank the far wing folds almost out of sight. The near membrane should carry the glow.",
+  "poster": 90,
+  "control": "STUDY_CONTROL=1 fixes optical thickness across the folds while retaining their shape and self shadow.",
+  "transfer": "Stretch a wet tent across a lantern and let the wind press luminous dents into it.",
+  "sha256": "98b5b4d6f89385b917577a8c68a7971a773324bee5d4b6929e0fd40c7111adb4",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Awe",
+    "scale": "Intimate",
+    "camera": "Follow",
+    "movement": "Flight",
+    "light": "Backlit",
+    "tags": [
+      "flying squirrel",
+      "patagium",
+      "gliding",
+      "stretch",
+      "membrane",
+      "backlight",
+      "fur",
+      "cedar",
+      "forest",
+      "sunlight"
+    ],
+    "signature": "Thin patches flare amber between the dark folds as the animal opens into a glider.",
+    "form": "Join two quadratic limb curves with a ruled patch. Use the same four endpoints for claws, wrist fur and membrane.",
+    "surface": "Measure area from two tangents sampled 0.006 apart. Ramp transmission across stretch ratios of 0.34 to 1.37, attenuating the creases.",
+    "optics": "Move the lens below the traveller. Project a local shadow map through the fur and let transmitted light peak between the limbs.",
+    "timing": "Release the paws from frame 20 through 48. Load each wrist asymmetrically as the bank approaches 0.81 radians.",
+    "frame": 70,
+    "check": "Look for bright scallops bounded by dark wrist shadows. If the whole patch is brown, keep distant trees out of the local shadow map.",
+    "bypass": "Uniform membrane thickness",
+    "source": "sceneC.hpp Cedar::pilot and Cedar::coat"
+  },
+  "description": "Sunlight shines through the outstretched skin of a brown flying squirrel gliding between tall tree trunks.",
+  "entry": {
+    "main": "studio.cpp:15",
+    "shared": "Retain stage.hpp and light.hpp for the Stage::paint callback and include fleece.hpp explicitly for d, which gets Pelage through sceneC.hpp.",
+    "start": "sceneC.hpp:134",
+    "keep": "Keep the patch stretched between the two bez curves in pilot so the claws, fur and membrane still meet at wrist and ankle during banking.",
+    "change": "Change flight and the deployment cues in sceneC, adding the new airborne mesh after castFrom to keep the forest out of its shadow pass."
+  },
+  "visual": {
+    "hue": 34.7,
+    "colour": "Orange",
+    "brightness": 43.9,
+    "saturation": 20.9,
+    "palette": [
+      "#462c20",
+      "#bbaa7e",
+      "#77684b",
+      "#f7edb9",
+      "#a05c28"
+    ],
+    "motion": 7.035,
+    "place": [
+      0.5455,
+      0.4545
+    ],
+    "path": 200,
+    "near": [
+      "95d",
+      "130b",
+      "125c",
+      "89d",
+      "92d",
+      "05a",
+      "85d",
+      "84d",
+      "86c",
+      "93c"
+    ]
+  },
+  "variant": {
+    "sha256": "d6cf751099125ec631dc3e173fcd59a1d3d99de3b34ae344c7c04bedb812edd9",
+    "label": "Uniform membrane thickness"
+  },
+  "simple": true
+}

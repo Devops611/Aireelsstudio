@@ -1,0 +1,87 @@
+{
+  "id": "95c",
+  "number": 492,
+  "style": "A migrating river",
+  "title": "Where the Forest Was",
+  "action": "Two milk-blue bends bite through the forest and leave a dark oxbow behind.",
+  "mechanism": "Move 385 centreline samples along their curvature normals. Keep a record of the inside banks as raised ridges, divert the channel at contact and settle silt only in the old loop.",
+  "risk": "Watch the bars accumulate inside each bend. The current should find its shortcut before the old water darkens.",
+  "poster": 137,
+  "control": "STUDY_CONTROL=1 omits accumulated point bars so closed canopy returns right up to the waterline.",
+  "transfer": "Trace a wandering ceramic nozzle by the small overlapping ridges left inside its curves.",
+  "sha256": "c339b13e48db2ebdb17ee155e3a6446c884f974be0ad252a688e4e2ff97bb553",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Awe",
+    "scale": "Landscape",
+    "camera": "Overhead",
+    "movement": "Transformation",
+    "light": "Daylight",
+    "tags": [
+      "river",
+      "forest",
+      "oxbow",
+      "meander",
+      "erosion",
+      "sediment",
+      "floodplain",
+      "point bars",
+      "time lapse",
+      "aerial"
+    ],
+    "signature": "Pale scrolls on the inside of a moving bend reveal the path the river took to cut itself off.",
+    "form": "Offset the channel opposite the local curvature vector. Smooth the velocities over 21 neighbours and test the gap against two half-widths of 0.498 units.",
+    "surface": "Archive the bank every third migration step. Raise the old edges by up to 0.048 units and thin trees across the deposited sand.",
+    "optics": "Tilt a high camera just enough to disclose canopy height. Let low sun pick out each scroll and carry the glare across the current.",
+    "timing": "The neck meets near frame 84. Open a shortcut through the throat before narrowing the old ends and settling silt in the loop.",
+    "frame": 137,
+    "check": "A dark crescent should sit above a pale river. If forest fills the crescent’s mouth, restore the abandoned bank heights and suppress new growth there.",
+    "bypass": "No sandbars on the inside bends",
+    "source": "c.hpp Course::advance and Plain::evolve"
+  },
+  "description": "Seen from above, a pale winding river skirts a dark oxbow lake in dense green forest.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include lens.hpp and pass i/143.f and frame i (0–143) to shoot so Autumn::location switches from flight to the cached path on the right frame.",
+    "start": "c.hpp:162",
+    "keep": "Keep the bank ridges in Archive and track main and loop separately in Plain::evolve so the abandoned bend retains its sandbars when the shortcut opens.",
+    "change": "Redraw Course::start and adjust both search windows in find, keeping at least 19 beds or guarding the reads through index 18 in Archive."
+  },
+  "visual": {
+    "hue": 36.26,
+    "colour": "Orange",
+    "brightness": 35.3,
+    "saturation": 16.6,
+    "palette": [
+      "#1c392d",
+      "#375d37",
+      "#a3c4b7",
+      "#daad6a",
+      "#8d7d56"
+    ],
+    "motion": 3.076,
+    "place": [
+      0.6818,
+      0.4091
+    ],
+    "path": 253,
+    "near": [
+      "91b",
+      "85d",
+      "05a",
+      "95b",
+      "86a",
+      "88a",
+      "82c",
+      "06a",
+      "94c",
+      "125c"
+    ]
+  },
+  "variant": {
+    "sha256": "e21b2f8ebab6987e7352104619e0aa7608e43340274bbac93dc77466af6464ba",
+    "label": "No sandbars on the inside bends"
+  },
+  "simple": false
+}

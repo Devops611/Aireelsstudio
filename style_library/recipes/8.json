@@ -1,0 +1,86 @@
+{
+  "id": "08a",
+  "number": 8,
+  "style": "Sunlit impasto",
+  "title": "The Weight of a Ladybird",
+  "action": "A ladybird shoulders its red cases apart and takes off, springing the sunflower upright in a shower of pollen.",
+  "mechanism": "Sculpt each petal into a tapered curl of oil and rake light across its broken pigment ridges. Integrate twenty poses of veined membrane against the sharply painted shell.",
+  "risk": "Watch the near wing against the seed head at takeoff and the tips as they cross the bright sky.",
+  "poster": 95,
+  "control": "STUDY_CONTROL=1 removes the furrows and bristle relief while retaining the flower's curl and the moving light.",
+  "transfer": "Follow a snowplough throwing heavy blue and white strokes over a roadside hedge.",
+  "sha256": "c4c4e44a7d349f9391e2347604501cac524e1e1e6e511e93cbd83753cbaf64a7",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Playful",
+    "scale": "Macro",
+    "camera": "Follow",
+    "movement": "Flight",
+    "light": "Daylight",
+    "tags": [
+      "impasto",
+      "oil paint",
+      "ladybird",
+      "beetle",
+      "sunflower",
+      "wings",
+      "garden",
+      "brushstroke",
+      "thick paint"
+    ],
+    "signature": "Raised oil ridges stay crisp under the flicker of translucent wings.",
+    "form": "Curl each petal as a tapered patch and split the spotted wing cases along a central seam.",
+    "surface": "Displace the ridge by local width and break the furrows with noise sampled at 6 by 14 in patch coordinates.",
+    "optics": "Skim the ridges with a side light. Resolve the nearest vein or membrane in each of twenty poses over 0.807 of a frame before blending with the dry flower.",
+    "timing": "Open the cases at 27.8 percent, spread the wings at 36.5 and delay lift until 51.8. Launch pollen from the moving flower at each grain’s release time.",
+    "frame": 78,
+    "check": "Check the gold petal ridges under the near wing. If they blur too, integrate just the membranes.",
+    "bypass": "Smooth petals without bristle relief",
+    "source": "garden.hpp beetle and garden.hpp fans"
+  },
+  "description": "A ladybird spreads its spotted red wing cases on a sunflower against broad blue brushstrokes.",
+  "entry": {
+    "main": "frames.cpp:6",
+    "shared": "Create a fresh Screen from media.hpp per frame and pass material IDs and surface coordinates through Sample for the study’s own print callback.",
+    "start": "garden.hpp:236",
+    "keep": "Keep the width-scaled ridge displacement in Sunflower::draw and the separate exposure loop for fans so wing blur leaves the paint sharp.",
+    "change": "Restage beetle in draw and pass the same center and body to fans, updating both spread ramps if you move the wing opening."
+  },
+  "visual": {
+    "hue": 38.87,
+    "colour": "Orange",
+    "brightness": 49.2,
+    "saturation": 40.2,
+    "palette": [
+      "#d8a93a",
+      "#a05434",
+      "#355278",
+      "#5ea9b7",
+      "#5a7860"
+    ],
+    "motion": 6.847,
+    "place": [
+      0.0909,
+      0.0
+    ],
+    "path": 1,
+    "near": [
+      "27c",
+      "30c",
+      "130c",
+      "35b",
+      "12d",
+      "35c",
+      "35d",
+      "05d",
+      "30a",
+      "31d"
+    ]
+  },
+  "variant": {
+    "sha256": "94142486cbf98430f97cdd1c6120e35691943ae9eaaac113f077d85f31462111",
+    "label": "Smooth petals without bristle relief"
+  },
+  "simple": false
+}

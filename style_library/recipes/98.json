@@ -1,0 +1,105 @@
+{
+  "id": "96c",
+  "number": 98,
+  "style": "Ripple caustics",
+  "title": "Trouble at the Other Focus",
+  "action": "A plunger hits one focus of an oval pool and the reflected ripples tip a sailor duck into the water at the other.",
+  "mechanism": "Propagate a damped wave with a reflecting rim. Bend parallel rays through the slopes and add their footprints on the pool floor to draw warm folds of light.",
+  "risk": "The rim can leak energy, weakening the reflected rings before they cross under the bill.",
+  "poster": 65,
+  "control": "STUDY_CONTROL=1 spreads the same light evenly across the diffuser while preserving wave reflections, splashes and motion.",
+  "transfer": "Throw the turbulence of a fountain onto the vaulted ceiling of a tiled bath.",
+  "sha256": "65e8f1b306d7400e83e100b6d1e1d0bf54a29103abffd8edcd154bcc88ae2538",
+  "collection": "Science",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Impact",
+    "light": "Transmitted",
+    "tags": [
+      "water",
+      "caustics",
+      "ripple tank",
+      "waves",
+      "ellipse",
+      "rubber duck",
+      "refraction",
+      "reflections",
+      "pool",
+      "sailor",
+      "pool caustics",
+      "ripple focus"
+    ],
+    "signature": "Concentrated light traces crossing wave fronts as they meet again at the opposite focus of a pool.",
+    "form": "Carve a reflecting ellipse with semiaxes 3.78 and 2.859. Place the source and floating subject at opposite foci, about 2.47 from centre.",
+    "surface": "Advance a 282 by 216 height grid five times per frame. Match the displaced slope to the normal used for surface reflections.",
+    "optics": "Deposit four rays per floor texel, distributing each between four neighbours. Blur by one texel before converting excess light to gold.",
+    "timing": "Drive pitch from a pair of height samples 0.34 units apart. Add a short splash when the bill dips below the surface at frame 99.",
+    "frame": 65,
+    "check": "Two crossing ladders of bright arcs should span the pool. Check the reflecting boundary first if only the outward rings appear.",
+    "bypass": "Uniform pool floor illumination",
+    "source": "tank.hpp Tank::simulate and Tank::focus"
+  },
+  "description": "Bright ripples cross an oval pool towards a yellow rubber duck wearing a white sailor cap.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use bench.hpp and pass the frame first to take, restarting Tank or Pulse for backward jumps because their static simulations only advance.",
+    "start": "tank.hpp:172",
+    "keep": "Run Tank::focus after simulate so the floor receives light redistributed by the same wave slopes that drive pitch and bob.",
+    "change": "Replace bird and its transform in tank::take, relocating the separately positioned splash and matching it to the new dip."
+  },
+  "visual": {
+    "hue": 183.33,
+    "colour": "Teal",
+    "brightness": 45.5,
+    "saturation": 36.6,
+    "palette": [
+      "#158f95",
+      "#144b53",
+      "#b3b391",
+      "#6fb0a1",
+      "#b88f30"
+    ],
+    "motion": 10.94,
+    "place": [
+      1.0,
+      0.2727
+    ],
+    "path": 228,
+    "near": [
+      "122c",
+      "81d",
+      "96a",
+      "104a",
+      "93b",
+      "74d",
+      "20d",
+      "99a",
+      "36d",
+      "151d"
+    ]
+  },
+  "variant": {
+    "sha256": "6e0846ff572c83fb2d30e1c73fea6fdb93ccb07cc031e207f9d0e0bd17b85c3c",
+    "label": "Uniform pool floor illumination"
+  },
+  "other": {
+    "title": "A harp in a pool",
+    "note": "A falling pebble sends a pulse of focused light up one harp string.",
+    "file": "examples/96c.mp4",
+    "sha256": "dc153d6a6648de44c132ce099776bde5b9bbc287d4c94dcea14d387d194cb857",
+    "frames": 144,
+    "terms": [
+      "harp",
+      "water harp",
+      "harp string"
+    ],
+    "tile": "examples/96c-80.webp",
+    "poster": 80,
+    "code": "examples/96c.zip",
+    "sourceSha256": "205524e44cb0e3ca8a99b3356f247a4a3a5889ac5ce524d10f1e544c15856b1c"
+  },
+  "simple": false
+}

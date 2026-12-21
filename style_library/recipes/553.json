@@ -1,0 +1,94 @@
+{
+  "id": "139a",
+  "number": 553,
+  "style": "Digital glitch",
+  "title": "Digital glitch",
+  "action": "A spinning basketball glitches into ten coloured strips, slips through a metal grille and snaps back together for the next bounce.",
+  "mechanism": "Horizontal jumps in position and time break up a single moving object. Red and cyan edges leak into short runs of missing data as its parts slide apart.",
+  "risk": "Inspect the ball on either side of the grille. A visible split in a black seam after the second bounce or any jump in a court marking gives the effect away.",
+  "poster": 58,
+  "transfer": "Replace the sphere profile and panel markings in Game::band and Game::paint, then match the slice pitch to a new obstacle.",
+  "sha256": "3d24f6ddad350204cbe6eb0e658134fc880abb6fe38e460f24cdeea430cf2a99",
+  "collection": "Graphics",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Rupture",
+    "light": "Daylight",
+    "tags": [
+      "digital glitch",
+      "channel separation",
+      "RGB split",
+      "data corruption",
+      "displacement",
+      "basketball",
+      "slow motion",
+      "bounce",
+      "scan lines",
+      "signal loss"
+    ],
+    "signature": "Horizontal jumps in position and time break up a single moving object. Red and cyan edges leak into short runs of missing data as its parts slide apart.",
+    "form": "Divide a sphere into ten capped bands. Compress each band to fit the pitch of an actual metal grille and give it an individual lead or lag through the slot.",
+    "surface": "Map the seams and pebbled rubber in the spinning ball's coordinates. On a few rows fetch the red and green channels from an earlier angle, then restore alignment.",
+    "optics": "Track at court level and swing across the grille as the pieces pass. Give each band a contact shadow while keeping the bright court and its markings completely stable.",
+    "timing": "Establish a full bounce before the first dropout. Stagger the ten crossings over the middle two seconds, then restore the surface in time to squash on the floor.",
+    "frame": 58,
+    "check": "Inspect the ball on either side of the grille. A visible split in a black seam after the second bounce or any jump in a court marking gives the effect away.",
+    "bypass": "A whole ball bouncing across an open court",
+    "source": "main.cpp Game::offset, Game::band, Game::paint, Game::fragments and Game::barrier"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Localise the fault to the moving body and tie each fragment's position to the gap it must clear.",
+    "change": "Replace the sphere profile and panel markings in Game::band and Game::paint, then match the slice pitch to a new obstacle.",
+    "shared": "film.hpp supplies the perspective camera, triangle rasteriser and depth test for the court, solid sections and loose blocks.",
+    "start": "main.cpp:27",
+    "main": "main.cpp:218"
+  },
+  "buildSha256": "7ffba4d5a1894f6a0f8d514e61f6bd3f40ec86b11e73755dac5021e9af06d4ec",
+  "description": "A spinning basketball glitches into ten coloured strips, slips through a metal grille and snaps back together for the next bounce.",
+  "visual": {
+    "hue": 198.99,
+    "colour": "Blue",
+    "brightness": 72.2,
+    "saturation": 10.6,
+    "palette": [
+      "#c1cfd6",
+      "#4f5b69",
+      "#13171c",
+      "#bf2b29",
+      "#9e575e"
+    ],
+    "motion": 3.339,
+    "place": [
+      0.84,
+      0.12
+    ],
+    "path": 623,
+    "near": [
+      "155a",
+      "66b",
+      "157d",
+      "135a",
+      "67d",
+      "141c",
+      "132a",
+      "154d",
+      "135c",
+      "21d"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "glitch",
+    "glitch art",
+    "RGB glitch",
+    "channel split",
+    "broken signal",
+    "databending",
+    "glitch effect",
+    "digital distortion"
+  ]
+}

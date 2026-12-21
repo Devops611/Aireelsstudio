@@ -1,0 +1,98 @@
+{
+  "id": "30b",
+  "number": 340,
+  "style": "Baroque chiaroscuro",
+  "title": "Another Pair",
+  "action": "A hand in a scarlet sleeve catches a gambler by the cuff and shakes two spare dice from its folds.",
+  "mechanism": "Foreshorten the arm across the table and cut a diagonal band of amber light through the room. Work from a burnt umber ground to broken ridges of lead white on the linen.",
+  "risk": "The gripping fingers can vanish inside the linen and the dice need light all the way to the felt.",
+  "poster": 72,
+  "control": "STUDY_CONTROL=1 opens the window and fills the shadows.",
+  "transfer": "A surgeon brings a pearl out of an oyster before a room of silent diners.",
+  "sha256": "444a12a342d13e9fd6bbcad88fdaab14392812912f41bb74bd0b10f5b841c1ad",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Push in",
+    "movement": "Release",
+    "light": "Chiaroscuro",
+    "tags": [
+      "diagonal ensemble lighting",
+      "tenebrism",
+      "Baroque painting",
+      "chiaroscuro",
+      "gambler",
+      "dice",
+      "tavern",
+      "lace cuff",
+      "gold",
+      "window light",
+      "scumbling"
+    ],
+    "signature": "One diagonal of amber holds the eyes and the caught cuff together while two ivory dice fall through it.",
+    "form": "Bring the action across the lens. Gather a sleeve in 14 and 19 unequal pleats so adjacent ridges alternate in the key.",
+    "surface": "Paint a dark umber first pass. Scumble warm white across ridges with a broken threshold tied to the sleeve coordinates.",
+    "optics": "Feather a sloping band of light from 72 to 211 units off axis. Let real occluders interrupt the band under the brim.",
+    "timing": "Keep the eyes in the shaft as the wrist rises from frame 53. Release the dice at frames 62 and 65 for staggered impacts.",
+    "frame": 72,
+    "check": "Read both dice against the sleeve and felt. If the eyes are lost under the brim, lower the window and tilt the brim back.",
+    "bypass": "Broad window with shadow fill",
+    "source": "knave.hpp Deal::glaze and Deal::spill"
+  },
+  "classic": {
+    "tradition": "Baroque chiaroscuro",
+    "category": "Painting",
+    "aliases": [
+      "Baroque painting",
+      "dramatic chiaroscuro",
+      "tenebrism"
+    ],
+    "direction": "Draw one diagonal of illuminated faces and hands through deep darkness. Bring the evidence of what just happened into that same beam."
+  },
+  "description": "A hand grips a startled gambler’s cuff as two white dice fall towards a table strewn with coins.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Link the chosen lettered .cpp with a trimmed main.cpp, passing frame numbers to Stage and keeping two samples per axis for the depth effects.",
+    "start": "knave.hpp:186",
+    "keep": "Keep the world-space shaft in Deal::glaze and the blurred highlight pass in Deal::paint, moving the shaft origin to the new focus of attention.",
+    "change": "Change the gesture in Deal::move and releases in Deal::spill, sampling the wrist at each release so the falling objects detach cleanly."
+  },
+  "visual": {
+    "hue": 18.73,
+    "colour": "Orange",
+    "brightness": 13.4,
+    "saturation": 16.0,
+    "palette": [
+      "#1e140c",
+      "#30120b",
+      "#642614",
+      "#ad582d",
+      "#efab5c"
+    ],
+    "motion": 2.017,
+    "place": [
+      0.4545,
+      0.9091
+    ],
+    "path": 424,
+    "near": [
+      "20a",
+      "34a",
+      "32d",
+      "142d",
+      "32a",
+      "32b",
+      "18d",
+      "58a",
+      "23c",
+      "32c"
+    ]
+  },
+  "variant": {
+    "sha256": "501366e85702a32a4c21664791300c551978ab574155c7c94dbe3e855519053d",
+    "label": "Broad window with shadow fill"
+  },
+  "simple": false
+}

@@ -1,0 +1,98 @@
+{
+  "id": "75b",
+  "number": 344,
+  "style": "Streamline Moderne",
+  "title": "The Smaller Crossing",
+  "action": "A silver cover races an ocean liner around a harbour café and lifts to reveal a cake with matching funnels.",
+  "mechanism": "Bend fluted chrome strips and ribbon glazing around one bullnose. Carry those curves through the dome by intersecting reflected rays with the circular window wall.",
+  "risk": "A window post across the funnels can spoil the likeness at the reveal.",
+  "poster": 82,
+  "control": "STUDY_CONTROL=1 substitutes separate upright bays and stepped counter faces for the continuous bands and their reflections.",
+  "transfer": "Track a brass luggage cart around a curved airport terminal as an airship turns outside.",
+  "sha256": "82340d0fed95f9fdd78f8691d8475c1cf7f546ca35e6ae29a90d02d67fae040e",
+  "collection": "Design",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Playful",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Reflected",
+    "tags": [
+      "Streamline Moderne",
+      "Paquebot",
+      "ocean liner",
+      "Art Moderne",
+      "diner",
+      "chrome",
+      "bullnose",
+      "ribbon windows",
+      "cloche",
+      "cake"
+    ],
+    "signature": "The same long curves run round a café, across a polished dome and along the ship outside.",
+    "form": "Use concentric sweeps for the cornice, glazing and counter. Set the moving rail at 4.24 units inside a window radius of 6.78.",
+    "surface": "Intersect reflected rays with the cylindrical wall. Repeat the transom, hull and porthole intervals on the dome and mirror the service above the counter.",
+    "optics": "Track near counter height. Begin behind the load to see the bend and draw alongside to compare silhouettes through the glass.",
+    "timing": "Let the dish settle by frame 102, close the jaws by 108 and lift from 110 to 132. Hold the visual rhyme.",
+    "frame": 68,
+    "check": "At the bend, two bright bands should run through the curved chrome. Check the cylinder intersection if they stay pinned to the dome.",
+    "bypass": "Upright bays and stepped edges",
+    "source": "b.hpp Harbour::cornice and Air::bands"
+  },
+  "classic": {
+    "tradition": "Streamline Moderne",
+    "category": "Design",
+    "aliases": [
+      "Streamline Modern",
+      "Ocean Liner style",
+      "Paquebot style",
+      "Art Moderne"
+    ],
+    "direction": "Continue a low horizontal sweep around a rounded corner. Let a travelling reflection tie the different scales of the design together."
+  },
+  "description": "A domed silver dish cover rests on a turquoise counter with an ocean liner visible through the window.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Pass normalised time to shot and retain optics.hpp for expose and finish, capturing any reflected views before adding the surfaces that receive them.",
+    "start": "b.hpp:278",
+    "keep": "Keep cornice and booth concentric with the cylindrical wall in Air::bands so its transom follows the curved highlight across the cover.",
+    "change": "Restage liner and update the hull and porthole intervals in bands, passing the same bow position to both for each frame."
+  },
+  "visual": {
+    "hue": 180.56,
+    "colour": "Teal",
+    "brightness": 56.3,
+    "saturation": 21.6,
+    "palette": [
+      "#69a4ac",
+      "#c2d0c7",
+      "#374e57",
+      "#57b1a2",
+      "#713023"
+    ],
+    "motion": 7.099,
+    "place": [
+      0.9091,
+      0.1818
+    ],
+    "path": 102,
+    "near": [
+      "07b",
+      "01b",
+      "80a",
+      "06c",
+      "152c",
+      "75c",
+      "45d",
+      "69b",
+      "69d",
+      "124d"
+    ]
+  },
+  "variant": {
+    "sha256": "9ae0115046c2ec86ab7bf3c417f9d06e28e165c90c88b9dc0e8bcfaa71bd0660",
+    "label": "Upright bays and stepped edges"
+  },
+  "simple": false
+}

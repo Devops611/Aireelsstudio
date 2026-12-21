@@ -1,0 +1,86 @@
+{
+  "id": "74d",
+  "number": 330,
+  "style": "Waterline fragrance",
+  "title": "A Seal Below the Surface",
+  "action": "A scarlet seal slips sideways as its flask sinks onto a plinth and raises a crown around the stopper.",
+  "mechanism": "Trace through the front wall of water or the deformed top interface into a rounded glass box. Refract again to the recessed seal and drive the annular crown from impact.",
+  "risk": "A thick water band can hide the displaced seal. Keep the contact line level as the camera changes angle.",
+  "poster": 93,
+  "control": "STUDY_CONTROL=1 gives the water the refractive index of air and keeps the same waves and glints.",
+  "transfer": "Let the markings on a rescue buoy slip as waves roll across a split-level lens.",
+  "sha256": "3c071dc02c37b45e744b8f8ad4ae7daaa2e5c349243f9a8c081741d6289f9422",
+  "collection": "Design",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Elegant",
+    "scale": "Intimate",
+    "camera": "Track",
+    "movement": "Impact",
+    "light": "Transmitted",
+    "tags": [
+      "perfume",
+      "refraction",
+      "glass bottle",
+      "waterline",
+      "underwater",
+      "crown splash",
+      "seal",
+      "product photography",
+      "liquid"
+    ],
+    "signature": "A straight boundary cuts the seal in two and the same optics scatter its colour through the rising wave.",
+    "form": "Start with a rounded glass box and a seal recessed 0.185 units inside the face. Sculpt an annular water mesh at impact.",
+    "surface": "Compute the embossed rosette where the transmitted ray reaches the seal. Keep the gold border and red wax together in that plane.",
+    "optics": "Use indices 1.333 and 1.55 for water and glass. Test for a second interface where a ray leaves the thin splash.",
+    "timing": "Accelerate the bottle into the plinth around frame 81. Crest the wave twelve frames later and send smaller drops along staggered arcs.",
+    "frame": 62,
+    "check": "Compare the two halves of the red seal across the black edge. If they align, check the index and the angle through the front wall.",
+    "bypass": "Air index through the water",
+    "source": "d.hpp FilmD::interface, FilmD::decanter and FilmD::primary"
+  },
+  "description": "Water splashes in a crown around the stopper of an amber flask with a red seal.",
+  "entry": {
+    "main": "film.cpp:7",
+    "shared": "Include studio.hpp first and reuse Stage::run to reset geometry before setup and call composite after resolve, with t equal to frame divided by 143.",
+    "start": "d.hpp:245",
+    "keep": "Keep interface testing for a second water crossing and let decanter trace the refracted ray to the recessed seal.",
+    "change": "Replace seal and its outline in decanter or change the fall in setup, synchronising impact and crown with the new contact time."
+  },
+  "visual": {
+    "hue": 195.15,
+    "colour": "Blue",
+    "brightness": 27.9,
+    "saturation": 23.2,
+    "palette": [
+      "#122e39",
+      "#2f6a7b",
+      "#cf9543",
+      "#a0cccb",
+      "#b24f43"
+    ],
+    "motion": 3.119,
+    "place": [
+      0.9545,
+      0.9091
+    ],
+    "path": 487,
+    "near": [
+      "36d",
+      "88d",
+      "108b",
+      "99a",
+      "01c",
+      "20d",
+      "90b",
+      "77d",
+      "110a",
+      "109d"
+    ]
+  },
+  "variant": {
+    "sha256": "5337806131474e5b6d05bac009318bec592a07891a72c4b6e693cbcad953984a",
+    "label": "Air index through the water"
+  },
+  "simple": false
+}

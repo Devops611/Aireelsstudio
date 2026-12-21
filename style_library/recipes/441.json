@@ -1,0 +1,87 @@
+{
+  "id": "108d",
+  "number": 441,
+  "style": "Stacked focal relief",
+  "title": "The Missing Tooth",
+  "action": "A spring press carries a loose tooth over a turning pinion, stops above the matching fracture and seats it before the gears restart.",
+  "mechanism": "Resolve the moving pieces in object coordinates and retain the smallest blur circle across a stepped focal sweep. Clip defocused silhouettes at depth changes and spread nearer highlights over the sharp layer.",
+  "risk": "Blurring across the rack can print a ghost of a tooth on the gear beneath it.",
+  "poster": 78,
+  "control": "STUDY_CONTROL=1 keeps only the current shallow plane during the same sweep.",
+  "transfer": "Ascend a pollen-covered flower to find a mite clinging to the anther.",
+  "sha256": "c142669a4abc3b12944afef67d41a455406d54efb58ce733b1e296be57d7ea6e",
+  "collection": "Science",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Elegant",
+    "scale": "Microscopic",
+    "camera": "Change focus",
+    "movement": "Reveal",
+    "light": "Reflected",
+    "tags": [
+      "focus stacking",
+      "microscope",
+      "depth of field",
+      "gears",
+      "watchmaking",
+      "brass",
+      "broken tooth",
+      "rack",
+      "ruby",
+      "horology"
+    ],
+    "signature": "The sharp region climbs through turning gears until both sides of a tiny break can be inspected and joined.",
+    "form": "Mesh the rack and pinion at 0.68 unit pitch. Share eight fracture samples between the stump and the piece held by the press.",
+    "surface": "Brush the annuli with radius in local coordinates. Split the red witness mark over the fractured faces so their connection remains clear in motion.",
+    "optics": "Register each visible point at its current depth and minimise the blur radius over 21 planes. Spread defocused foreground light separately across occlusions.",
+    "timing": "Stop the rack at frame 77. Hold the fracture open by 0.113 units from frames 86 to 98 before closing the spring press.",
+    "frame": 93,
+    "check": "Check the gap between the matching red marks. Both fracture edges should stay sharp even after the shallow focal plane has passed them.",
+    "bypass": "Current focal plane only",
+    "source": "d.hpp Clock::stack and Clock::rack, optics.hpp Stage::develop"
+  },
+  "description": "A spring holds a brass fragment over a broken gear tooth, with red stripes marking both pieces.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Construct a fresh Stage per frame and keep the study’s own expose, develop and write sequence because some shots merge several depth or colour passes.",
+    "start": "d.hpp:258",
+    "keep": "Preserve stack between expose and write so each pixel uses its nearest visited focus plane before foreground blur.",
+    "change": "Change movement and rack together, retaining the relation between travel and ang and the shared fracture samples in edgeFraction."
+  },
+  "visual": {
+    "hue": 35.18,
+    "colour": "Orange",
+    "brightness": 24.9,
+    "saturation": 11.7,
+    "palette": [
+      "#212a2d",
+      "#664d2d",
+      "#443520",
+      "#6c787c",
+      "#b69569"
+    ],
+    "motion": 8.396,
+    "place": [
+      0.4091,
+      0.6364
+    ],
+    "path": 283,
+    "near": [
+      "103b",
+      "77d",
+      "87a",
+      "108b",
+      "127a",
+      "73d",
+      "109d",
+      "19c",
+      "91a",
+      "49a"
+    ]
+  },
+  "variant": {
+    "sha256": "7de3d6930322152aa15ace64d38df0049cb5ac5a88b14e0ee968e8e8be99c916",
+    "label": "Current focal plane only"
+  },
+  "simple": false
+}

@@ -1,0 +1,17 @@
+{
+  "initial_gate": {
+    "tests": 625,
+    "failures": 1,
+    "errors": 1,
+    "skipped": 0
+  },
+  "corrections": [
+    "The scene rebuild error now names the actual button for media/style clearing. Existing style regression contract preserved.",
+    "The unavailable-media preparation test now expects the intentional user-actionable ValueError; the HTTP layer returns a validation error rather than an internal error."
+  ],
+  "draft_review_fixes": [
+    "Same-active Edit copy preserves and detaches the current draft.",
+    "New/Open/Edit copy retain edits arriving while the preservation save is in flight."
+  ],
+  "final_gate": "unit-tests.json"
+}

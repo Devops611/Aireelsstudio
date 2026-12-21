@@ -1,0 +1,87 @@
+{
+  "id": "120b",
+  "number": 346,
+  "style": "Expanding airshaft",
+  "title": "The Longest Toast",
+  "action": "A descending lift pulls two neighbours apart just before their cups meet, then the shaft springs shut and coffee spills across the gap.",
+  "mechanism": "Delay the lateral expansion with depth while holding each inhabited bay rigid. Match the returning rims at one frame and drive the liquid sheets, foam and flying drops from the same impact.",
+  "risk": "The cup handles need to stay inside the grips when the camera climbs and the falling lift passes them.",
+  "poster": 34,
+  "control": "STUDY_CONTROL=1 keeps the shaft narrow while the camera climbs and the lift descends, removing the rebound.",
+  "transfer": "Two climbers on either side of a crevasse watch their rope suddenly span a canyon.",
+  "sha256": "1acb40f3c74cfb9c56a99ccc3a4ac0d07e562699310ef51aaf0d669de8c3b3ba",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Awe",
+    "scale": "Room",
+    "camera": "Overhead",
+    "movement": "Collision",
+    "light": "Night",
+    "tags": [
+      "vertigo",
+      "elevator",
+      "lift",
+      "coffee",
+      "toast",
+      "windows",
+      "balconies",
+      "shaft",
+      "city lights",
+      "splash"
+    ],
+    "signature": "Two nearby windows open onto a deep city shaft and a tiny domestic gesture takes on the scale of a street.",
+    "form": "Translate each bay and its occupant as one piece. Delay expansion by depth across 23 storeys and bridge the widening interval with bowed lamp cables.",
+    "surface": "Keep the hands, handles and knit cuffs in a shared frame. On impact disturb the foam and raise thin curved sheets from opposite sides of the rims.",
+    "optics": "Pull up above the opening. Retain both cup silhouettes against low blue light while warm windows and the lift recede through haze.",
+    "timing": "Move each side by up to 2.273 metres. Lock rim contact at frame 117 and let the rebound carry liquid over the lip.",
+    "frame": 55,
+    "check": "Cups should hold opposite edges of the frame. If they retreat into a central cluster, apply the bay transform before positioning each hand.",
+    "bypass": "Narrow shaft and no recoil",
+    "source": "courts.hpp shaft, city and drink"
+  },
+  "description": "Two hands hold coffee cups over opposite sides of a deep lift shaft lined with glowing windows.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Give Salon the output width and height with a sample scale of two for expose, preserving each study’s material tags when moving geometry between Local frames.",
+    "start": "courts.hpp:219",
+    "keep": "Use shaft at each floor height in city so rails move rigidly with their bays while the cables span the widening gap.",
+    "change": "Replace the paired props in drink, adjusting the resting X offset to their rim radius and sharing opening with the architecture."
+  },
+  "visual": {
+    "hue": 215.48,
+    "colour": "Blue",
+    "brightness": 27.2,
+    "saturation": 22.4,
+    "palette": [
+      "#232c49",
+      "#315b83",
+      "#784b3b",
+      "#496c63",
+      "#cd814e"
+    ],
+    "motion": 10.69,
+    "place": [
+      0.8182,
+      0.7273
+    ],
+    "path": 474,
+    "near": [
+      "123b",
+      "119d",
+      "104b",
+      "69a",
+      "106c",
+      "107d",
+      "45d",
+      "125b",
+      "100b",
+      "69b"
+    ]
+  },
+  "variant": {
+    "sha256": "7b089ea4ff8f9c3d9a7d7ca3d87ef8fe6360a18935110724605cbd76fbf17007",
+    "label": "Narrow shaft and no recoil"
+  },
+  "simple": false
+}

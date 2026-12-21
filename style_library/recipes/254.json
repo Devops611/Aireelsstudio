@@ -1,0 +1,87 @@
+{
+  "id": "87a",
+  "number": 254,
+  "style": "A lake on one eyelid",
+  "title": "Under the Cypress",
+  "action": "An alligator watches through the trees reflected in its eye, draws a milky veil and sinks.",
+  "mechanism": "Refract the recessed iris through a convex cornea and move the curved scattering edge across it. Reflect a cypress stand at the wet interfaces and fold the visible eye into the creek at grazing incidence.",
+  "risk": "The silhouette of the trees can vanish against gold. Check the trunk crossing the dark pupil before the dive.",
+  "poster": 5,
+  "control": "STUDY_CONTROL=1 clears the scattering veil and its second reflection while keeping the corneal film and dive.",
+  "transfer": "Watch a departing train through a glazed porthole that ices over from the rim.",
+  "sha256": "1bd6d50fb53aca77e31777038fbaa18bde8419f70ce9e1847d15741d87e93302",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Tense",
+    "scale": "Macro",
+    "camera": "Push in",
+    "movement": "Reveal",
+    "light": "Reflected",
+    "tags": [
+      "alligator",
+      "eye",
+      "nictitating membrane",
+      "water",
+      "tree reflection",
+      "iris",
+      "wet scales",
+      "refraction",
+      "blackwater",
+      "cypress"
+    ],
+    "signature": "The trees remain outside the eye while a milky membrane overtakes the pupil from within.",
+    "form": "Set a recessed moving dish at depth 0.505 inside a convex cap of radius 0.954. Shape the surrounding relief around an asymmetric aperture.",
+    "surface": "Vary the opacity of the crossing membrane with stretched noise. Anchor the radial fibres on the dish so a glance leaves the highlights in place.",
+    "optics": "Use a refraction ratio of 0.749 and sample one cylindrical panorama separately with the film normal and the bowed membrane normal.",
+    "timing": "Send the first sweep across in 11 frames, allow a last saccade, then repeat the sweep just ahead of the flood.",
+    "frame": 50,
+    "check": "The advancing edge divides the pupil from its gold fringe. If the trees slip with the iris, rotate only the refracted ray into gaze space.",
+    "bypass": "Clear inner membrane",
+    "source": "blackwater.hpp eye and stand"
+  },
+  "description": "An alligator’s golden eye peers over the waterline, its narrow black pupil reflected in the ripples.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Initialise noise before constructing a Study and keep marsh.hpp for the Stage depth passes in b through d, while Blackwater samples its own cached maps.",
+    "start": "blackwater.hpp:183",
+    "keep": "Keep the refracted iris lookup in eye relative to look and sample the sky reflection from the outer normal so only the iris follows the gaze.",
+    "change": "Retarget look and veil in Blackwater::draw or change the aperture in opening, rebuilding armor when the shape changes because it caches the lid."
+  },
+  "visual": {
+    "hue": 50.83,
+    "colour": "Gold",
+    "brightness": 26.6,
+    "saturation": 11.9,
+    "palette": [
+      "#141f19",
+      "#364732",
+      "#667951",
+      "#908d50",
+      "#e0c460"
+    ],
+    "motion": 5.967,
+    "place": [
+      0.4545,
+      0.5
+    ],
+    "path": 278,
+    "near": [
+      "81a",
+      "19c",
+      "91c",
+      "89b",
+      "77d",
+      "108d",
+      "91a",
+      "81c",
+      "127a",
+      "103b"
+    ]
+  },
+  "variant": {
+    "sha256": "ded37a14028e49ddda2491b7c2d8b31d07f506a49fd1ba23c2174c5409f27872",
+    "label": "Clear inner membrane"
+  },
+  "simple": false
+}

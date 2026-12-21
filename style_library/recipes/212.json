@@ -1,0 +1,87 @@
+{
+  "id": "85c",
+  "number": 212,
+  "style": "A glacier turns turtle",
+  "title": "The Keel at Sunset",
+  "action": "A dirty white tower rolls into a swell and a scalloped blue keel rises through a curtain of spray.",
+  "mechanism": "Integrate the submerged volume and its moment about the centre of mass to drive heave and roll. Trace the air content through the turning mesh relative to its original waterline.",
+  "risk": "The blue can appear painted on if the optical chord ends at the first surface or follows the new waterline.",
+  "poster": 103,
+  "control": "STUDY_CONTROL=1 gives the submerged keel the same high bubble concentration as the old summit. All forces and surface relief stay intact.",
+  "transfer": "Make a floating slab of blown glass roll beneath a workshop skylight and reveal layers of trapped air.",
+  "sha256": "907e844cdb908adb4cbc54c7bdedf19533d2bbab66e2f058b86661aa381c6580",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Awe",
+    "scale": "Monumental",
+    "camera": "Follow",
+    "movement": "Turn",
+    "light": "Transmitted",
+    "tags": [
+      "iceberg",
+      "capsize",
+      "glacial ice",
+      "buoyancy",
+      "waterline",
+      "scallops",
+      "spray",
+      "blue ice",
+      "sunset",
+      "translucency"
+    ],
+    "signature": "A chalky spire dives beneath the waves and a luminous keel rises in its place, shedding water from each hollow.",
+    "form": "Estimate mass and rotational inertia from tetrahedra inside an asymmetric hull. Displace 84.3% of its volume to find the resting waterline.",
+    "surface": "Cut staggered hollows into the original submerged surface. Keep air concentration and dust in local coordinates throughout the roll.",
+    "optics": "Rasterise near and far intersections. Sample nine points along each chord to mix milky scattering with blue light transmitted through clear ice.",
+    "timing": "Integrate buoyancy and torque six times per frame. Launch spray on entry and delay drainage from emerging hollows by up to ten frames.",
+    "check": "At frame 103 the exposed keel should stay clear between the white rims. A uniformly chalky body indicates too much air below the original line.",
+    "bypass": "Uniform bubble concentration",
+    "source": "mass.hpp Berg::solve, under.hpp Under::body and Under::ice",
+    "frame": 103
+  },
+  "description": "Spray rises around a mound of bright blue ice in dark waves beneath a pink sky.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Reuse the Study across increasing frame numbers, but recreate Slip on a backward seek because advance only moves its grain simulation forward.",
+    "start": "under.hpp:34",
+    "keep": "Feed Berg::shape to both volume and Under::body so the mass, inertia and rendered hull respond to the same change of profile.",
+    "change": "Reshape the hull in Berg::shape and set the initial pose in Berg::solve before rebuilding Under, since spillage precomputes spray from the cached motion."
+  },
+  "visual": {
+    "hue": 207.85,
+    "colour": "Blue",
+    "brightness": 41.8,
+    "saturation": 25.0,
+    "palette": [
+      "#223751",
+      "#7a7184",
+      "#4684b0",
+      "#b07b7c",
+      "#d59468"
+    ],
+    "motion": 8.055,
+    "place": [
+      0.7727,
+      0.4091
+    ],
+    "path": 221,
+    "near": [
+      "95a",
+      "92c",
+      "13a",
+      "85a",
+      "11d",
+      "91b",
+      "92a",
+      "18a",
+      "06a",
+      "87c"
+    ]
+  },
+  "variant": {
+    "sha256": "b805b3e536e022f60cf8008118fe40ae31f6b7d7b33303dbae3a4e3ecf4615f0",
+    "label": "Uniform bubble concentration"
+  },
+  "simple": true
+}

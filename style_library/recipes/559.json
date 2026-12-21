@@ -1,0 +1,92 @@
+{
+  "id": "140c",
+  "number": 559,
+  "style": "Gatefold magazine cover",
+  "title": "Gatefold magazine cover",
+  "action": "Two blue halves of a magazine jacket swing open and a dahlia blooms right across the masthead.",
+  "mechanism": "Two semicircular cuts frame the bud. As the jacket opens they become matching scallops at the outer edges and the flower outgrows the original aperture.",
+  "risk": "Inspect each half of the masthead as the flap turns almost edge on. If the printed line drifts or jumps near the notch, recover the paper coordinates before shading.",
+  "poster": 121,
+  "transfer": "Replace the dahlia in Paper::flower and redraw the printed identity in mast and smallPrint to suit the issue.",
+  "sha256": "ebdcaa4cef36208d507cca5695d8e628d8f90ca0cc31f8f4bd58157d1dac07be",
+  "collection": "Paper",
+  "recipe": {
+    "family": "Paper",
+    "mood": "Elegant",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Reveal",
+    "light": "Studio",
+    "tags": [
+      "magazine cover",
+      "gatefold",
+      "paper engineering",
+      "masthead",
+      "packaging reveal",
+      "editorial motion",
+      "die cut",
+      "flower",
+      "dahlia",
+      "print design",
+      "page turn"
+    ],
+    "signature": "Two semicircular cuts frame the bud. As the jacket opens they become matching scallops at the outer edges and the flower outgrows the original aperture.",
+    "form": "Wrap two flexible leaves around the bound edges of a magazine. Cut half of the same circular window from each free edge and give both leaves a return surface.",
+    "surface": "Register the title, issue number and foil rings to the material coordinates of each leaf. Print the reverse in a second palette and reserve the brightest pigment for the emerging subject.",
+    "optics": "Let a high side light project the opening onto the cream cover. Turn the camera slightly as the paper curls so the shadow moves independently of the print.",
+    "timing": "Start one fold eight frames ahead of the other. Spread the outer petals as the second leaf clears the window and bring the last rank forward through the closing shot.",
+    "frame": 121,
+    "check": "Inspect each half of the masthead as the flap turns almost edge on. If the printed line drifts or jumps near the notch, recover the paper coordinates before shading.",
+    "bypass": "A single cover without the hinged outer jacket",
+    "source": "main.cpp uses Scene::sheet, Paper::book and Paper::flower with Press::shade to follow the changing folds."
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the matching cut edges, the reverse print and the upper light projected through both openings.",
+    "change": "Replace the dahlia in Paper::flower and redraw the printed identity in mast and smallPrint to suit the issue.",
+    "shared": "Stage in studio.hpp preserves paper coordinates, depth and surface normals through projection.",
+    "start": "main.cpp:77",
+    "main": "main.cpp:228"
+  },
+  "buildSha256": "bffa738c13863c86fe913e0625d7b17d67bb086e433831f173a342d1c5086312",
+  "description": "Two blue halves of a magazine jacket swing open and a dahlia blooms right across the masthead.",
+  "visual": {
+    "hue": 20.66,
+    "colour": "Orange",
+    "brightness": 73.9,
+    "saturation": 29.5,
+    "palette": [
+      "#e1cfbc",
+      "#f89965",
+      "#f85421",
+      "#f64358",
+      "#2c386e"
+    ],
+    "motion": 1.67,
+    "place": [
+      0.56,
+      0.04
+    ],
+    "path": 184,
+    "near": [
+      "155d",
+      "154d",
+      "131b",
+      "156b",
+      "150b",
+      "135d",
+      "09c",
+      "136d",
+      "74a",
+      "48b"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "physical magazine reveal",
+    "fold out cover design",
+    "editorial page curl",
+    "die cut magazine",
+    "botanical cover reveal"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "68c",
+  "number": 155,
+  "style": "Tear strip illustration",
+  "title": "Seconds Out",
+  "action": "Two printed fists race away on a parcel’s torn seals before two leather gloves burst through the lid and touch knuckles.",
+  "mechanism": "Wrap a graphic around a rounded carton by arc length and carry both sides of the artwork through the moving return folds. Throw the lid panels open and repeat the fist bump in leather on sprung plungers.",
+  "risk": "A short return radius can hide the illustrated fingers and turn the early pull into a colour wipe.",
+  "poster": 111,
+  "control": "STUDY_CONTROL=1 inks the fists on the blue stock beneath plain tear strips.",
+  "transfer": "Ink a pair of foxes on the seals of a theatre case before real puppets come dancing out.",
+  "sha256": "aa6827033c925482213a1f97fa0f9c1dcbe5edd036d836466ddd547e1e36d455",
+  "collection": "Design",
+  "recipe": {
+    "family": "Print",
+    "mood": "Kinetic",
+    "scale": "Intimate",
+    "camera": "Pull back",
+    "movement": "Rupture",
+    "light": "Studio",
+    "tags": [
+      "tear strip",
+      "perforation",
+      "packaging",
+      "boxing gloves",
+      "fist bump",
+      "parcel",
+      "ribbon",
+      "paper",
+      "boxing ring",
+      "spring"
+    ],
+    "signature": "Two fist prints reverse direction as their ribbon folds back and live gloves take over the gesture.",
+    "form": "Parameterise each half perimeter by length. After the 0.106 corner radius, keep the same tangent and continue the art across the side.",
+    "surface": "Mirror the fist around the central tab. Print both faces of the released strip and leave the perforation marks on the box.",
+    "optics": "Start close enough to count four knuckles. Open the field from 4.893 to 8.466 units to catch the widening flaps.",
+    "timing": "Integrate 321 steps outward from each moving fold with a 0.103 bend radius. Let the real gloves collide on frame 111.",
+    "frame": 34,
+    "check": "Both prints should fold back with their fingers leading away from centre. If the stars slide, separate the stationary stock coordinates from the tape.",
+    "bypass": "Fists on the carton",
+    "source": "bout.hpp perimeter, parcel, signal and plunger"
+  },
+  "description": "Two red boxing gloves on springs touch knuckles above an open blue box inside a boxing ring.",
+  "entry": {
+    "main": "main.cpp:23",
+    "shared": "Load kit.hpp first for Local transforms and keep the same id in Stage::run and Stage::material when extracting one scene.",
+    "start": "bout.hpp:108",
+    "keep": "Keep perimeter returning the tangent angle and carry the same length coordinate onto both TAPE sections as the fold travels.",
+    "change": "Redraw signal and rework plunger, allowing for the mirrored side transform in parcel when matching the printed and moving gestures."
+  },
+  "visual": {
+    "hue": 224.88,
+    "colour": "Blue",
+    "brightness": 22.2,
+    "saturation": 33.7,
+    "palette": [
+      "#11318a",
+      "#1f2141",
+      "#d02725",
+      "#96949d",
+      "#873f3e"
+    ],
+    "motion": 8.244,
+    "place": [
+      0.9545,
+      0.5455
+    ],
+    "path": 147,
+    "near": [
+      "132b",
+      "76b",
+      "68a",
+      "136a",
+      "140d",
+      "28c",
+      "14d",
+      "37a",
+      "22b",
+      "107b"
+    ]
+  },
+  "variant": {
+    "sha256": "6a4b9136622a0c3e5af8065c7818d9560d1b9d1b9128dd0471636a5c09b8fcd6",
+    "label": "Fists on the carton"
+  },
+  "simple": false
+}

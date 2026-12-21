@@ -1,0 +1,87 @@
+{
+  "id": "118a",
+  "number": 283,
+  "style": "Travelling seasons",
+  "title": "The October Local",
+  "action": "A steam train pulls summer through a frozen orchard and catches the last red leaf in its wagon.",
+  "mechanism": "Measure each twig against a moving calendar fixed to the boiler. Fold and colour leaves on that clock, then let them acquire the speed of the wagon as they settle.",
+  "risk": "Watch the lip of the wagon for leaves sliding sideways after landing.",
+  "poster": 47,
+  "control": "STUDY_CONTROL=1 gives the entire orchard one date and synchronises the harvest.",
+  "transfer": "A diver tows a tide of spring flowers through a drowned ballroom.",
+  "sha256": "fe3e8bd3ef6d28d031a53016c08aea05cbe8b543901a6dd461f9646da4a4b7a7",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Surrealism",
+    "mood": "Tender",
+    "scale": "Landscape",
+    "camera": "Track",
+    "movement": "Transformation",
+    "light": "Backlit",
+    "tags": [
+      "season",
+      "train",
+      "steam",
+      "orchard",
+      "autumn",
+      "maple",
+      "time field",
+      "snow",
+      "winter",
+      "foliage"
+    ],
+    "signature": "A sliver of summer travels with the carriage while winter stands still on either side.",
+    "form": "Plant branching trees from repeatable fork seeds. Give the nearest leaves a folded midrib and four extra notches on each side.",
+    "surface": "Drive leaf area, hue and detachment from the distance behind the vehicle divided by 3.6. Let each seed perturb its own date.",
+    "optics": "Use warm light from high behind the trees and blue fill on snow. Narrow the view from 9.14 to 4.21 metres away.",
+    "timing": "Turn the wheels by travel divided by radius. Ease the final drift over a quarter of the shot and keep the leaf anchored after impact.",
+    "frame": 47,
+    "check": "Check for bare branches on both sides of the moving crown. If everything leafs at once, replace global time with signed distance.",
+    "bypass": "One date across the orchard",
+    "source": "orchard.hpp Grove::date, Grove::twig and carry"
+  },
+  "description": "A green steam train pulls a wagon of bright leaves through an orchard of bare trees in snow.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Pass Salon a normalised clock and a scale of two for expose, and retain any shutter samples around the scene before the single call to emit.",
+    "start": "orchard.hpp:251",
+    "keep": "Keep the branch seeds stable in twig and evaluate date at each tip relative to the passing carriage.",
+    "change": "Replace train and the collection point in carry together, adding the displacement from miles even after the cargo lands."
+  },
+  "visual": {
+    "hue": 29.17,
+    "colour": "Orange",
+    "brightness": 45.4,
+    "saturation": 25.6,
+    "palette": [
+      "#3f3d49",
+      "#8d94b0",
+      "#8e6655",
+      "#dd6e29",
+      "#c4ac41"
+    ],
+    "motion": 20.807,
+    "place": [
+      0.1818,
+      0.5
+    ],
+    "path": 340,
+    "near": [
+      "115a",
+      "95d",
+      "117c",
+      "118c",
+      "113c",
+      "123d",
+      "114b",
+      "31c",
+      "119c",
+      "122b"
+    ]
+  },
+  "variant": {
+    "sha256": "ab96e5167625cc1055a9d1e8aa9d1171865729003b91a19e6621675468a3bca2",
+    "label": "One date across the orchard"
+  },
+  "simple": false
+}

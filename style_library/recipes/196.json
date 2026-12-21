@@ -1,0 +1,87 @@
+{
+  "id": "100a",
+  "number": 196,
+  "style": "Catchment casting",
+  "title": "The Two Hill Towns",
+  "action": "A blue reservoir climbs the terraces, spills under a footbridge and fills a dry basin beyond two hill towns.",
+  "mechanism": "Clip terrain triangles into horizontal laminations and propagate the earliest arrival of water from one source. Keep the far pool connected to the descending stream at every frame.",
+  "risk": "A pool appearing beyond the ridge before the lip is wet usually means a diagonal shortcut across a dry corner.",
+  "poster": 104,
+  "control": "STUDY_CONTROL=1 fills every terrace from its own elevation and removes the delay behind the saddle.",
+  "transfer": "Expose a sealed courtyard as seawater creeps through a Venetian street model.",
+  "sha256": "62a5ca288c07a3bba0bf64999f751f4315723188d35d46812fbdbb95829c3f05",
+  "collection": "Science",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Awe",
+    "scale": "Landscape",
+    "camera": "Track",
+    "movement": "Flow",
+    "light": "Daylight",
+    "tags": [
+      "catchment",
+      "reservoir",
+      "flood",
+      "topography",
+      "terrain",
+      "contour model",
+      "hill town",
+      "village",
+      "terraces",
+      "water"
+    ],
+    "signature": "Blue water traces each laminated hillside before finding the single pass into a dry valley.",
+    "form": "Cut triangles at 0.104 unit elevation intervals. Bridge each pair of cut points with a darker vertical face and place buildings on the tread.",
+    "surface": "Propagate arrival through a 175 by 133 grid, taking the later of local overtopping time and travel time. Recheck the wet component from the inlet.",
+    "optics": "Look across the saddle with a high oblique lens. Blend the water from cobalt in deep cells to sea green at the banks.",
+    "timing": "Raise the source 0.01195 units per frame. Let the stream travel first, then fill the downstream pool between frames 100 and 136.",
+    "frame": 76,
+    "check": "The right basin should still show bare laminate. If the control also stays dry, check that it bypasses the final connectivity test.",
+    "bypass": "Every low cell fills at once",
+    "source": "catchment.hpp Domain::terrace, Domain::threshold and Domain::water"
+  },
+  "description": "A footbridge joins two red-roofed villages where blue water reaches into a terraced sandy basin.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include bench.hpp and call take with frame, width and height in that order, rebuilding the static Domain or Almanac if the underlying site changes.",
+    "start": "catchment.hpp:54",
+    "keep": "Keep terrace and the arrival calculation on the same stepY grid, then let water reject cells disconnected from the source.",
+    "change": "Change elevation and the source cell in Domain, updating the matching flood seed in water and the hardcoded barrier divisor if level rises faster."
+  },
+  "visual": {
+    "hue": 198.55,
+    "colour": "Blue",
+    "brightness": 51.9,
+    "saturation": 37.1,
+    "palette": [
+      "#b4bf74",
+      "#606c43",
+      "#0865ab",
+      "#b34f2e",
+      "#2eb6bf"
+    ],
+    "motion": 8.489,
+    "place": [
+      0.7727,
+      0.3182
+    ],
+    "path": 256,
+    "near": [
+      "88b",
+      "91b",
+      "85a",
+      "149a",
+      "85c",
+      "13a",
+      "14a",
+      "95a",
+      "10a",
+      "121d"
+    ]
+  },
+  "variant": {
+    "sha256": "869363d25a29bd022a129c99b104a4a9c36b37846c08bc95d9e2bece5d2aab71",
+    "label": "Every low cell fills at once"
+  },
+  "simple": false
+}

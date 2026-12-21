@@ -1,0 +1,92 @@
+{
+  "id": "81d",
+  "number": 107,
+  "style": "Cathedral surf",
+  "title": "Cape Lantern",
+  "action": "A wave folds over a striped lighthouse and drops a seam of white water down the barrel towards us.",
+  "mechanism": "Sweep a breaking cross-section along a reef and delay its impact by distance. Refract at entry, advance through a variable wall thickness and use a second disturbed normal to bend the view of the cape.",
+  "risk": "Watch the falling lip for a rigid edge and check whether the distant cliffs turn with the water.",
+  "poster": 102,
+  "control": "STUDY_CONTROL=1 looks straight through the wall while retaining absorption, surface reflections and spray.",
+  "transfer": "Film a glass blower drawing a street of bright shop windows into the neck of a bottle.",
+  "sha256": "231f91b011f92f02307f04b12a966bcb86db260d2ac3ff45bf7a0d57e41dc453",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Awe",
+    "scale": "Landscape",
+    "camera": "Fly through",
+    "movement": "Impact",
+    "light": "Transmitted",
+    "tags": [
+      "wave",
+      "surf",
+      "breaker",
+      "barrel",
+      "water",
+      "refraction",
+      "lighthouse",
+      "sea",
+      "foam",
+      "spray",
+      "breaking wave",
+      "giant wave",
+      "transmission",
+      "sunlight",
+      "sea spray"
+    ],
+    "signature": "A headland reappears in folds of luminous water as the falling crest closes around the lens.",
+    "form": "Sweep a shrinking circular section from trough to overhang. Sample the falling edge separately and round it with a 0.021 unit lip.",
+    "surface": "Carry foam along angular and axial coordinates. Seed each spray droplet by index so its ballistic arc survives changes elsewhere in the wave.",
+    "optics": "Refract into the wall at 0.7502. Advance through a slope-adjusted thickness and refract out at 1.333 using a second perturbed normal.",
+    "timing": "Advance impact by 0.1194 of the shot per unit of depth. Fire short spray arcs from that line as it overtakes the camera.",
+    "check": "The far cliff breaks into dark folds on the right while the tower holds steady. If the horizon stays straight, check the exit normal.",
+    "bypass": "Straight transmission through the curl",
+    "source": "barrel.hpp Barrel::Surf::ring and Barrel::glass",
+    "frame": 102
+  },
+  "description": "A curling turquoise wave frames a red and white lighthouse on dark rocks beyond the spray.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Call initNoise before constructing a Study and reuse it across frames, since some constructors paint background plates that draw samples throughout the shot.",
+    "start": "barrel.hpp:105",
+    "keep": "Keep Surf::ring driving wall and let glass sample the surroundings along the refracted rays so the folds distort the same view as the clear sky.",
+    "change": "Change the camera path in Surf and the breaking front in impact together, since both the falling edge and spray depend on depth along Z."
+  },
+  "visual": {
+    "hue": 179.76,
+    "colour": "Teal",
+    "brightness": 58.8,
+    "saturation": 26.3,
+    "palette": [
+      "#308e95",
+      "#4fc2bb",
+      "#c2d2cc",
+      "#7ea09e",
+      "#34515b"
+    ],
+    "motion": 8.137,
+    "place": [
+      0.9545,
+      0.2727
+    ],
+    "path": 229,
+    "near": [
+      "96a",
+      "96c",
+      "122c",
+      "93b",
+      "20d",
+      "74d",
+      "12b",
+      "95a",
+      "114a",
+      "89a"
+    ]
+  },
+  "variant": {
+    "sha256": "3bed72861fd673f496515ec47317ede8ae603e10610243f9aa4aad2898d5c095",
+    "label": "Straight transmission through the curl"
+  },
+  "simple": false
+}

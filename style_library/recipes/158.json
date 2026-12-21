@@ -1,0 +1,87 @@
+{
+  "id": "23d",
+  "number": 158,
+  "style": "Shattered still life",
+  "title": "One for the House",
+  "action": "A popping cork hits the first coupe and sends three drinks tumbling across a café table.",
+  "mechanism": "Clip the common mesh against five oblique cutting planes. Reproject the six volumes from different elevations, bridging every exposed seam with a darker strip of paint.",
+  "risk": "Watch the cork as it crosses from the bottle view to the lower slice. A wide offset can split it beyond recognition.",
+  "poster": 77,
+  "control": "STUDY_CONTROL=1 uses one elevation and removes the cut faces.",
+  "transfer": "A bag of oranges splitting open on a staircase.",
+  "sha256": "7c8bea41a5258b22585fe12efafda7e5a366edf714217c75b4044213327505f5",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Pan",
+    "movement": "Collision",
+    "light": "Reflected",
+    "tags": [
+      "cubism",
+      "still life",
+      "broken perspective",
+      "painted glass",
+      "champagne",
+      "cork",
+      "café",
+      "fruit",
+      "liquid",
+      "dominoes"
+    ],
+    "signature": "Six elevations fracture a single table while a tumbling cork carries the eye across each break.",
+    "form": "Clip triangles against oblique planes through the scene. Join both projections of every new cut edge with an opaque quadrilateral.",
+    "surface": "Paint the bridges with 42% teal. Leave irregular open facets in the glass and trace the lip twice to keep it legible.",
+    "optics": "Use elevations from −0.154 to 0.696 radians about the glass rim. Keep one horizontal coordinate in every view.",
+    "timing": "Launch the cork on frame 27 and start each successive fall seven frames after the last. Release the liquid from the tipping rim.",
+    "frame": 77,
+    "check": "Find both the open bottle mouth and the tipping glass. Move a cut away from the neck if the mouth splits into unrelated shapes.",
+    "bypass": "Single elevation",
+    "source": "wine.hpp Wine::tri and Wine::screen"
+  },
+  "description": "A cork flies past a green bottle as red droplets spill from toppling glasses over a chequered table.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Reuse Paint from pigment.hpp and call reset on each frame to clear alternate before installing any scene-specific projection.",
+    "start": "wine.hpp:40",
+    "keep": "Route geometry through tri and half so each piece is clipped before screen projects it and the cut edges receive their teal bridges.",
+    "change": "Redesign bottle and glass or retune elevation, keeping the six zone values aligned with the seven edge and slope boundaries."
+  },
+  "visual": {
+    "hue": 154.45,
+    "colour": "Teal",
+    "brightness": 45.5,
+    "saturation": 22.6,
+    "palette": [
+      "#31644e",
+      "#8bb37c",
+      "#232d2c",
+      "#aa943f",
+      "#9a3636"
+    ],
+    "motion": 2.903,
+    "place": [
+      0.7727,
+      0.1818
+    ],
+    "path": 123,
+    "near": [
+      "23a",
+      "32b",
+      "34a",
+      "31a",
+      "145a",
+      "40b",
+      "23c",
+      "27b",
+      "18d",
+      "35b"
+    ]
+  },
+  "variant": {
+    "sha256": "94a16f2c001b68b99773460fefd62d97d4c3b9a08815d795b1f9ed5bd8ab9420",
+    "label": "Single elevation"
+  },
+  "simple": false
+}

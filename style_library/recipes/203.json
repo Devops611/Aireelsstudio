@@ -1,0 +1,87 @@
+{
+  "id": "100b",
+  "number": 203,
+  "style": "Travel-time terrain",
+  "title": "The Long Way to the Ward",
+  "action": "A bridge lifts in front of an ambulance, raising the hospital district until a shortcut opens through the park.",
+  "mechanism": "Recompute shortest travel times from the waiting junction. Turn the delay at each junction into elevation and close the gaps with pleated copper walls.",
+  "risk": "Watch the front tyres on the final bend, where a rising road can cut across a level intersection.",
+  "poster": 56,
+  "control": "STUDY_CONTROL=1 flattens every delay while keeping the bridge lift, shortcut and responding vehicle.",
+  "transfer": "Lift the islands of a ferry map according to how long the next connection takes.",
+  "sha256": "d484ec9ff1e32e7adcbb30ae62d5baeb41576018e22dc08e1fb8520598312605",
+  "collection": "Science",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Tense",
+    "scale": "Street",
+    "camera": "Follow",
+    "movement": "Transformation",
+    "light": "Night",
+    "tags": [
+      "travel time",
+      "routing",
+      "shortest path",
+      "city map",
+      "accessibility",
+      "drawbridge",
+      "ambulance",
+      "hospital",
+      "isochrone",
+      "miniature"
+    ],
+    "signature": "A closed crossing raises the far district on copper folds and a shorter route lowers it again.",
+    "form": "Run Dijkstra twice on a six by six junction graph. Scale each extra unit of travel time to 0.211 units of elevation.",
+    "surface": "Keep building parcels level. Pleat the exposed banks in 32 segments per block and alternate face brightness to reveal the growing height.",
+    "optics": "Widen as the bridge rises to hold the stranded vehicle and the lifted destination together. Track the secondary route as the grade drops.",
+    "timing": "Add a crossing cost of 14.1 between frames 22 and 54. Relax the park penalty over frames 58 to 78 as the gate rises.",
+    "frame": 56,
+    "check": "The copper wall should elevate the hospital well above the ambulance. The control keeps both street grids level and the same bridge raised.",
+    "bypass": "Travel delays flattened",
+    "source": "access.hpp Roads::find, Roads::h and Roads::ambulance"
+  },
+  "description": "A miniature ambulance faces a raised bridge across the river from a hospital marked with a red cross.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include bench.hpp and call take with frame, width and height in that order, rebuilding the static Domain or Almanac if the underlying site changes.",
+    "start": "access.hpp:299",
+    "keep": "Preserve both cost searches in Roads::find and the interpolation in h so streets and buildings share the height added by each delay.",
+    "change": "Adjust crossing costs in Roads and redraw route for ambulance separately, since its explicit waypoints are independent of the shortest path search."
+  },
+  "visual": {
+    "hue": 211.26,
+    "colour": "Blue",
+    "brightness": 27.5,
+    "saturation": 19.0,
+    "palette": [
+      "#22354c",
+      "#585450",
+      "#c57c4d",
+      "#318d73",
+      "#cac5bc"
+    ],
+    "motion": 10.458,
+    "place": [
+      0.9545,
+      0.6364
+    ],
+    "path": 143,
+    "near": [
+      "107b",
+      "76b",
+      "15c",
+      "97c",
+      "14d",
+      "140d",
+      "07d",
+      "141d",
+      "125b",
+      "128d"
+    ]
+  },
+  "variant": {
+    "sha256": "498adb5bc5d849cae0e896d44b2538164e42479b155c4f11f1ad1cc0c6c21360",
+    "label": "Travel delays flattened"
+  },
+  "simple": false
+}

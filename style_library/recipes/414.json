@@ -1,0 +1,87 @@
+{
+  "id": "77d",
+  "number": 414,
+  "style": "Flush black glass",
+  "title": "Under the Surface",
+  "action": "The lower handle of a steaming pan trips a silver tab. A black extractor rises from its reflection and gulps the plume sideways.",
+  "mechanism": "A mirrored camera doubles the emerging vanes across the hob. A moving field of suction turns buoyant parcels towards the intake.",
+  "risk": "Ceiling streaks can overwhelm the hairline slot before it opens.",
+  "poster": 111,
+  "control": "STUDY_CONTROL=1 replaces the mirror with a matt worktop and preserves the heating ring.",
+  "transfer": "For a recording desk, mirror a hidden mixing console across polished black glass. Let a reflected strip of light double in length as the controls rise.",
+  "sha256": "2d92c53fe724184bd9c087da2af6a359b2cff57845e10d77badfcb31f1726b4e",
+  "collection": "Design",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Elegant",
+    "scale": "Intimate",
+    "camera": "Pull back",
+    "movement": "Reveal",
+    "light": "Reflected",
+    "tags": [
+      "black glass",
+      "reflection",
+      "induction hob",
+      "mirror plane",
+      "vapour",
+      "steam",
+      "extractor",
+      "kitchen",
+      "pressure switch",
+      "enamel"
+    ],
+    "signature": "A bright seam opens in a black mirror and the vertical fins grow in two directions at once.",
+    "form": "Build the slot and its moving vanes in one frame of reference. Trim the vanes at the worktop before drawing either view.",
+    "surface": "Reflect camera position and basis in the surface. Resample the second exposure at the same pixel, weighting it by 0.449 plus a grazing term.",
+    "optics": "Stage long light boxes above the set. Curve the front panel gently to catch a narrowing band as the camera descends.",
+    "timing": "Raise the panel over frames 53–98. Start suction at 77 and integrate each wisp from its own emission time so the oldest curls turn first.",
+    "frame": 111,
+    "check": "Vanes should meet their doubles at a continuous dark seam. Check for hidden geometry below the worktop if a second plinth appears.",
+    "bypass": "Matt dark worktop",
+    "source": "d.hpp D::shot and Galley::surface, vapour.hpp Steam::advect"
+  },
+  "description": "Steam curves from a red saucepan towards a black extractor above a gleaming glass hob.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Include optics.hpp and hand.hpp before the chosen scene so its Actor inherits the mesh tools, then pass shot a frame index divided by 143.",
+    "start": "d.hpp:251",
+    "keep": "In D::shot expose the mirrored scene before adding glass and run Steam::illuminate on both views so the plume appears in the reflection.",
+    "change": "Replace Kitchen::saucepan and its pot motion together, since Steam::advect samples that transform at each parcel’s emission time to set position and velocity."
+  },
+  "visual": {
+    "hue": 6.85,
+    "colour": "Red",
+    "brightness": 17.3,
+    "saturation": 11.6,
+    "palette": [
+      "#161819",
+      "#c1311e",
+      "#3e444d",
+      "#65221a",
+      "#878f9a"
+    ],
+    "motion": 4.523,
+    "place": [
+      0.4545,
+      0.5909
+    ],
+    "path": 281,
+    "near": [
+      "19c",
+      "73d",
+      "51a",
+      "109d",
+      "108d",
+      "87a",
+      "108b",
+      "69b",
+      "110a",
+      "54b"
+    ]
+  },
+  "variant": {
+    "sha256": "e0145c0932f1e661705cc5b2a6dd1a7c6b618b75c8be2444ae3c4358f190fcf7",
+    "label": "Matt dark worktop"
+  },
+  "simple": true
+}

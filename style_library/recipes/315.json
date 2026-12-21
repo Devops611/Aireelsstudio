@@ -1,0 +1,87 @@
+{
+  "id": "104b",
+  "number": 315,
+  "style": "Ruled brass throat",
+  "title": "One Hundred Crossings",
+  "action": "A scarlet rod sweeps a cooling tower, throwing sparks where it meets the brass ribs as the camera climbs over the rim.",
+  "mechanism": "Join two offset circles with straight ribs and reverse the angular offset for the moving member. Solve the crossing height on each rib to launch a travelling weld.",
+  "risk": "Watch the waist for shimmer as close ribs overlap, and the upper ring for a disconnect from the rod.",
+  "poster": 70,
+  "control": "STUDY_CONTROL=1 removes the opposing family of brass generators and its contact sparks.",
+  "transfer": "Run a seam of light through the skew spokes of a transparent watch escapement.",
+  "sha256": "c59a266000180fcdbd597284516644ad3b756f09d247feb762712dca3a94a44d",
+  "collection": "Science",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Awe",
+    "scale": "Monumental",
+    "camera": "Orbit",
+    "movement": "Turn",
+    "light": "Sunset",
+    "tags": [
+      "hyperboloid",
+      "ruled surface",
+      "cooling tower",
+      "brass",
+      "sparks",
+      "geometry",
+      "city",
+      "aerial",
+      "industrial",
+      "generator"
+    ],
+    "signature": "A straight scarlet member appears to trace a curved shell because every glint is a real crossing with another straight rib.",
+    "form": "Space 100 generators on equal circles, offsetting their ends by ±1.1263 radians. Reverse those signs on the travelling rod.",
+    "surface": "Give the brass a blue edge reflection and a broad warm lobe. Shade far ribs darker so front crossings read distinctly.",
+    "optics": "Rise from the waist past the rim and look through the hollow core. Integrate distant architecture along 0.369 frame of projected motion.",
+    "timing": "Advance 0.0346 radians per frame. For wrapped angle difference d and offset a, use height fraction ½ + tan(d/2)/(2 tan a).",
+    "frame": 70,
+    "check": "The hot band should sit on the straight rod. Test agreement of both generators at each spark birth and discard heights outside [0, 1].",
+    "bypass": "Rings and moving rod alone",
+    "source": "tower.hpp foundry::rule, crossing and sparks"
+  },
+  "description": "A diagonal red rod crosses the golden ribs of an hourglass-shaped cooling tower above a city at dusk.",
+  "entry": {
+    "main": "film.cpp:30",
+    "shared": "Preserve the study’s method assignment on Stage and guard the call to shutter after resolve if you remove the tower header.",
+    "start": "tower.hpp:312",
+    "keep": "Keep rule and crossing on the same offset so sparks locates the intersections of the two families of straight ribs.",
+    "change": "Restage works and harbor in tower, editing the camera inside Flight because shutter samples it again between frames."
+  },
+  "visual": {
+    "hue": 10.34,
+    "colour": "Red",
+    "brightness": 30.2,
+    "saturation": 18.6,
+    "palette": [
+      "#2d3148",
+      "#814d5a",
+      "#6e5f55",
+      "#d86e5c",
+      "#af8954"
+    ],
+    "motion": 13.442,
+    "place": [
+      0.4545,
+      0.6818
+    ],
+    "path": 477,
+    "near": [
+      "54d",
+      "75a",
+      "69b",
+      "123b",
+      "75c",
+      "96d",
+      "117b",
+      "14b",
+      "124c",
+      "111a"
+    ]
+  },
+  "variant": {
+    "sha256": "fb99020249e93a6450337c64076c31c835c3d509be2752d249f37fe35bd75d60",
+    "label": "Rings and moving rod alone"
+  },
+  "simple": false
+}

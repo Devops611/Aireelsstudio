@@ -1,0 +1,86 @@
+{
+  "id": "81a",
+  "number": 86,
+  "style": "Snell’s window",
+  "title": "A Drink Above the Trees",
+  "action": "An elephant reaches through a round patch of sky and sends a ring of broken trees racing past the lens.",
+  "mechanism": "Solve the refracted position of every mesh vertex at the calm water plane, then look up that projection using wave normals and the sampled height. Switch to the reflected riverbed at the critical angle.",
+  "risk": "Near the first bubbles, check that the submerged trunk stays joined to the part seen through air.",
+  "poster": 82,
+  "control": "STUDY_CONTROL=1 extends transmission past the critical angle and suppresses the reflection of the riverbed.",
+  "transfer": "Watch a flock collapse into a circular patch of sky beneath a thawing lake.",
+  "sha256": "bd20e10229ffd6d975080e720f6924c76975e6c0260240928736ad39ff2d10a4",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Awe",
+    "scale": "Intimate",
+    "camera": "Locked",
+    "movement": "Impact",
+    "light": "Underwater",
+    "tags": [
+      "Snell's window",
+      "total internal reflection",
+      "refraction",
+      "elephant",
+      "trunk",
+      "forest",
+      "water",
+      "river",
+      "critical angle"
+    ],
+    "signature": "A circle of open sky breaks into mirror fragments as a nose crosses the waterline.",
+    "form": "Place a camera 0.88 units below the surface. Solve the entry point for each vertex by bisecting the tangent of the ray angle.",
+    "surface": "Build tangled roots and ribbon plants below the eye. Project that bed from a mirrored eye and perturb its lookup with the surface normal.",
+    "optics": "Use a water index of 1.33333 and a focal length of 0.419 frame heights. Blend to full reflection near 49 degrees.",
+    "timing": "Launch a pressure ring at 53.6 percent of the shot, then let the narrower ripples follow the submerged tip.",
+    "check": "The tusks remain in the window while the bubbles split its lower rim. If greenery fills the corners, check the refracted direction’s discriminant.",
+    "bypass": "Transmission beyond the critical angle",
+    "source": "pool.hpp Pool::above and Pool::water",
+    "frame": 82
+  },
+  "description": "An elephant reaches its trunk down towards us through a circular opening in the leafy canopy.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Call initNoise before constructing a Study and reuse it across frames, since some constructors paint background plates that draw samples throughout the shot.",
+    "start": "pool.hpp:278",
+    "keep": "Preserve the refracted projection in Pool::above and both maps passed to water so a displaced ray can find the colour and height above it.",
+    "change": "Replace elephant and animate Action::toe at the crossing, keeping the TRUNK tag on any part that must appear in the underwater pass."
+  },
+  "visual": {
+    "hue": 64.39,
+    "colour": "Gold",
+    "brightness": 25.6,
+    "saturation": 11.6,
+    "palette": [
+      "#212f22",
+      "#4a4327",
+      "#556126",
+      "#928f61",
+      "#c8d6cc"
+    ],
+    "motion": 4.071,
+    "place": [
+      0.5,
+      0.5455
+    ],
+    "path": 277,
+    "near": [
+      "81c",
+      "87a",
+      "91c",
+      "91a",
+      "88d",
+      "09a",
+      "19c",
+      "108b",
+      "147a",
+      "89b"
+    ]
+  },
+  "variant": {
+    "sha256": "cb20c6bdad5771920a2425563f757124c92c4b5a0783168f9026ccdc24777596",
+    "label": "Transmission beyond the critical angle"
+  },
+  "simple": false
+}

@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:01,411
+Use the reference to
+
+2
+00:00:01,411 --> 00:00:03,653
+arrange your studio workspace.
+
+3
+00:00:04,233 --> 00:00:06,536
+Keep the visual and complete narration
+
+4
+00:00:06,536 --> 00:00:08,001
+together in every scene.
+
+5
+00:00:08,567 --> 00:00:10,982
+Review the finished video with captions
+
+6
+00:00:10,982 --> 00:00:12,474
+and sound before export.

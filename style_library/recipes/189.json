@@ -1,0 +1,87 @@
+{
+  "id": "99d",
+  "number": 189,
+  "style": "Contact print under suction",
+  "title": "The Last Whisker",
+  "action": "A roller pushes the final pocket of air off the cheek of a bronze lion trapped under a vacuum sheet.",
+  "mechanism": "Relax a wrinkled membrane against a carved height field and trace open gaps back to perimeter vents. Charge isolated pockets with milky scattering and let the roller chase the largest one to the seal.",
+  "risk": "Watch the cheek and nose where the pressure front meets the fine whiskers.",
+  "poster": 86,
+  "control": "STUDY_CONTROL=1 reveals the die through the same shell without gap-dependent scattering.",
+  "transfer": "Reveal a vacuum-formed map as air drains out along the river valleys.",
+  "sha256": "213758c6dbc1cadef5e1b6d188f2dc49ff2db42fb0c83a67af79f86bdd23e53c",
+  "collection": "Science",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Elegant",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Reveal",
+    "light": "Studio",
+    "tags": [
+      "vacuum forming",
+      "relief",
+      "lion",
+      "bronze",
+      "membrane",
+      "air pockets",
+      "roller",
+      "scattering",
+      "mould",
+      "thermoforming"
+    ],
+    "signature": "Milky pockets move independently of a gilded relief, leaving crisp chased lines wherever the film touches.",
+    "form": "Carve grooves into a height field. Relax a second sheet in 22 passes, projecting it back above the mould after every update.",
+    "surface": "Flood gaps greater than 0.019 from vent slots. Use stronger milky scatter in the remaining sealed cells and retain a free surface highlight.",
+    "optics": "Read the metal normal from the die and the reflected lamp from the membrane. Orbit past the nose to separate their highlights.",
+    "timing": "Draw the sheet tight over 54 frames. Move the large remaining pocket just ahead of a segmented roller and collapse it by frame 114.",
+    "frame": 86,
+    "check": "The roller should approach a pale cheek while the opposite whiskers are sharp. Check vent connectivity if the whole relief stays opaque.",
+    "bypass": "Clear membrane without air scatter",
+    "source": "vacuum.hpp Vacuum::Relief, Vacuum::relax and Vacuum::surface"
+  },
+  "description": "A red roller presses a transparent sheet over a bronze lion’s face framed by rows of bolts.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Reuse Lab::shoot and construct a fresh scene at normalised time, clearing Thermal::history if a new run changes the pressure mask or cloth path.",
+    "start": "vacuum.hpp:130",
+    "keep": "Retain the obstacle projection in relax and pass the resulting gap to surface so contact sharpens detail and trapped air diffuses it.",
+    "change": "Recarve Relief and edit the roller motion in Vacuum, keeping the pocket centre in relax ahead of the same cx used by roller."
+  },
+  "visual": {
+    "hue": 33.05,
+    "colour": "Orange",
+    "brightness": 33.6,
+    "saturation": 17.5,
+    "palette": [
+      "#133b39",
+      "#5a5f50",
+      "#715031",
+      "#bc925c",
+      "#b7bbad"
+    ],
+    "motion": 4.062,
+    "place": [
+      0.3636,
+      0.8182
+    ],
+    "path": 364,
+    "near": [
+      "109c",
+      "41a",
+      "78d",
+      "01a",
+      "105d",
+      "87b",
+      "15a",
+      "09c",
+      "62a",
+      "62c"
+    ]
+  },
+  "variant": {
+    "sha256": "2455816254a1e0f73185913f966afa6bcc332a96e53282dcb2babfd355e1ddc2",
+    "label": "Clear membrane without air scatter"
+  },
+  "simple": false
+}

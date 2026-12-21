@@ -1,0 +1,87 @@
+{
+  "id": "104c",
+  "number": 322,
+  "style": "Constant-width road",
+  "title": "No Spill, Three Corners",
+  "action": "The middle roller rises as its neighbours dip, carrying a mint fizz across the bar without spilling a drop.",
+  "mechanism": "Sweep three arcs of equal radius about the opposite vertices. Advance the middle roller by sixty degrees and integrate each axle from its own lower support distance.",
+  "risk": "Look at the bottom contact as a vertex rolls through the vertical and at the far end of the tray for slip.",
+  "poster": 72,
+  "control": "STUDY_CONTROL=1 changes the rollers to filleted equilateral triangles under the same angular drive.",
+  "transfer": "Build a constant-width cam that guides a delicate glass lens through a grinding jig.",
+  "sha256": "7c2b112081590655b034711c9a256a51c6fdfc1ccf2de4077e32ba05e408f54d",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Track",
+    "movement": "Balance",
+    "light": "Studio",
+    "tags": [
+      "Reuleaux triangle",
+      "constant width",
+      "rolling",
+      "geometry",
+      "wheels",
+      "mint fizz",
+      "cocktail",
+      "tray",
+      "brass",
+      "mechanics"
+    ],
+    "signature": "Three triangular hubs bob in counterpoint beneath the straight, level brass line of a loaded tray.",
+    "form": "Sweep a 60-degree arc of radius 1.325 about each vertex of an equilateral triangle with that same side length.",
+    "surface": "Keep a triangular inlay, asymmetric pointer and brass hub locked to the material coordinates. Give the running face a darker wood grain.",
+    "optics": "Track at the height of the tray with zero camera roll. Use a slim bright rail under the glass as a straight reference.",
+    "timing": "Roll clockwise by 0.03619 radians per frame with the middle wheel 60 degrees ahead. Integrate both support distances separately for each axle.",
+    "frame": 72,
+    "check": "The middle hub rises about 0.205 units above its neighbours. Verify tray height stays within 0.000001 of 1.325 across all 144 frames.",
+    "bypass": "Ordinary filleted triangle rollers",
+    "source": "roller.hpp reuleaux::tangent, Rolling and wheel"
+  },
+  "description": "A bright green iced drink with a striped straw sits on a bar supported by three triangular rollers.",
+  "entry": {
+    "main": "film.cpp:30",
+    "shared": "Preserve the study’s method assignment on Stage and guard the call to shutter after resolve if you remove the tower header.",
+    "start": "roller.hpp:268",
+    "keep": "Preserve Rolling and tangent to integrate axle travel and deck travel separately from the two support points.",
+    "change": "Swap platter and mixdrink in roller using base, which already follows the moving deck independently of each wheel centre."
+  },
+  "visual": {
+    "hue": 29.84,
+    "colour": "Orange",
+    "brightness": 33.9,
+    "saturation": 25.2,
+    "palette": [
+      "#2d3029",
+      "#6c4026",
+      "#c58b47",
+      "#3f8760",
+      "#80cc7c"
+    ],
+    "motion": 5.393,
+    "place": [
+      0.6364,
+      0.8182
+    ],
+    "path": 433,
+    "near": [
+      "97d",
+      "107c",
+      "100d",
+      "101d",
+      "98a",
+      "103c",
+      "97a",
+      "105b",
+      "101c",
+      "110c"
+    ]
+  },
+  "variant": {
+    "sha256": "7ae65c150487be62b897969b19d4360767edb79d6dcfc6324a71cdbe36ff6631",
+    "label": "Ordinary filleted triangle rollers"
+  },
+  "simple": false
+}

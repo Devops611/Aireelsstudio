@@ -1,0 +1,88 @@
+{
+  "id": "70d",
+  "number": 218,
+  "style": "Monoline punctuation rigging",
+  "title": "Can You Lift It?",
+  "action": "A dock crane misses a black safe, hooks it on the second try and lifts it into place as the dot of a question mark.",
+  "mechanism": "Bend a square steel section around a single stroke. Fit a short lifting block to the stem and damp the load about the same axis.",
+  "risk": "The hook can merge with the handle on the first descent or clip the top of the safe on the second.",
+  "poster": 120,
+  "control": "STUDY_CONTROL=1 replaces the curved jib with a right-angled gantry between the same two mounts.",
+  "transfer": "Rotate a swing bridge into the crossbar of a giant lowercase t.",
+  "sha256": "13b10ed81e0a70baddef9e76d2e1d9e133b192eac2120d13ad6cbd88353573ed",
+  "collection": "Design",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Playful",
+    "scale": "Monumental",
+    "camera": "Pull back",
+    "movement": "Reveal",
+    "light": "Sunset",
+    "tags": [
+      "question mark",
+      "typography",
+      "punctuation",
+      "monoline",
+      "dock crane",
+      "harbour",
+      "safe",
+      "orange",
+      "steel",
+      "hook",
+      "industrial design"
+    ],
+    "signature": "A constant steel section traces the curve of the question mark and a real load supplies its dot.",
+    "form": "Sample the stroke in 227 sections. Offset each flange by 0.832 units perpendicular to the tangent, keeping both in the drawing plane.",
+    "surface": "Lay the recessed web between raised orange flanges. Space plate seams by arc length every 1.06 units so they follow the bend.",
+    "optics": "Separate the pale hook and brass handle against a defocused harbour, then pull back from frame 67 for a near-frontal silhouette against the sunset.",
+    "timing": "Slide the open tip through on frames 48–58. Share a pivot from frame 64 and damp the swing exponentially at 0.038 per frame from 72.",
+    "frame": 120,
+    "check": "The safe should read as a dot beneath the short stem. Compare the straight gantry and centre both cable runs if the dot drifts.",
+    "bypass": "Right-angled gantry",
+    "source": "interrogative.hpp sectionPoint, jib, clock and haul"
+  },
+  "description": "An orange dock crane forms a question mark with a round black safe hanging beneath it as the dot.",
+  "entry": {
+    "main": "main.cpp:23",
+    "shared": "Keep kit.hpp and both Stage dispatches in main.cpp when extracting a take, including the separate Question::background branch for the harbour sky.",
+    "start": "interrogative.hpp:196",
+    "keep": "Keep jib deriving the in-plane normal and accumulated length from sectionPoint so both flanges and their seams follow the same bend.",
+    "change": "Redraw bent and place its final point at anchor, then adjust clock in haul so the hook and load share a pivot when the swing starts."
+  },
+  "visual": {
+    "hue": 28.61,
+    "colour": "Orange",
+    "brightness": 58.0,
+    "saturation": 23.6,
+    "palette": [
+      "#ebd6ab",
+      "#31464a",
+      "#998c79",
+      "#dd5415",
+      "#7f2c16"
+    ],
+    "motion": 7.496,
+    "place": [
+      0.3636,
+      0.1364
+    ],
+    "path": 78,
+    "near": [
+      "76d",
+      "124c",
+      "72b",
+      "70a",
+      "67c",
+      "67d",
+      "66d",
+      "117b",
+      "150b",
+      "51b"
+    ]
+  },
+  "variant": {
+    "sha256": "3885da68b58e940b533e7328ba86b0781a75f7e59c58d0b80098737b438fc39b",
+    "label": "Right-angled gantry"
+  },
+  "simple": true
+}

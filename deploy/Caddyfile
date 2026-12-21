@@ -1,0 +1,17 @@
+{
+    email {$ACME_EMAIL}
+}
+
+{$STUDIO_HOSTNAME} {
+    encode zstd gzip
+    header Strict-Transport-Security "max-age=31536000"
+    reverse_proxy api:8000 {
+        # One edge proxy is trusted. Always replace a caller-supplied value.
+        header_up X-Real-IP {remote_host}
+        transport http {
+            keepalive off
+        }
+    }
+    # Access logging is deliberately not enabled: account/OAuth link queries
+    # can carry one-use secrets. Never log complete request URLs in this stack.
+}

@@ -1,0 +1,86 @@
+{
+  "id": "101a",
+  "number": 224,
+  "style": "Following cutaway",
+  "title": "One Tooth Short",
+  "action": "A second token knocks the first past a pawl and a packet of crisps tumbles out of the helix.",
+  "mechanism": "Subtract a moving cylinder from each section of the ribbed cover. Close the exposed faces with black hatching measured in arc length and thickness as the camera tracks the arrest and release.",
+  "risk": "Check the edge of the bore where it crosses the cover seam and the coin passes the pawl.",
+  "poster": 55,
+  "control": "STUDY_CONTROL=1 keeps the cabinet intact through the same vend.",
+  "transfer": "Follow a knot snagging successive guides inside a sewing machine.",
+  "sha256": "83f86f1f374db6769a8653a4265c09fde45487f1ad586690257d9af396ee5cf2",
+  "collection": "Science",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Track",
+    "movement": "Release",
+    "light": "Studio",
+    "tags": [
+      "technical illustration",
+      "cutaway",
+      "section hatching",
+      "vending machine",
+      "crisps",
+      "coins",
+      "gears",
+      "pawl",
+      "cylinder"
+    ],
+    "signature": "A striped cut edge follows the obstruction through every rib of a moving machine.",
+    "form": "Slice each box at 133 ordinates along a circular cutter. Insert exact corner crossings and cap each new edge between front and back.",
+    "surface": "Wrap diagonal hatching around the inner wall by combining arc length with 1.14 times depth. Use a dark lip against light section faces.",
+    "optics": "Start off axis to expose wall thickness. Follow the jam, then widen enough to include the driven helix and its load.",
+    "timing": "Let the tokens meet at frame 52. Trip the pawl over 15 frames and turn the helix once between frames 61 and 104.",
+    "frame": 55,
+    "check": "Both stars and the red pawl should share a clear opening. Split the housing at cutter tangencies if slivers flicker along the rim.",
+    "bypass": "Cabinet stays intact",
+    "source": "vend.hpp Vend::panel, Vend::chute and Vend::surface"
+  },
+  "description": "Two tokens stamped with gold stars sit above exposed gears beside a red packet of crisps.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Pass normalised time to the study constructor, which builds the geometry and calls Lab::shoot to composite ghost over live and print the frame.",
+    "start": "vend.hpp:8",
+    "keep": "Cut each new wall with panel and retain the hatch branch of surface so the stripes follow the curved caps.",
+    "change": "Replace chute and dispenser in Vend, moving ox and oy with the new obstruction before skin cuts the opening."
+  },
+  "visual": {
+    "hue": 14.26,
+    "colour": "Red",
+    "brightness": 35.9,
+    "saturation": 38.0,
+    "palette": [
+      "#cd4624",
+      "#1b3938",
+      "#6d311c",
+      "#9b9f7f",
+      "#cc9f4a"
+    ],
+    "motion": 16.692,
+    "place": [
+      0.0455,
+      0.5909
+    ],
+    "path": 338,
+    "near": [
+      "68d",
+      "45c",
+      "119b",
+      "79b",
+      "16a",
+      "151b",
+      "79c",
+      "70a",
+      "73a",
+      "37d"
+    ]
+  },
+  "variant": {
+    "sha256": "0bf70e69644e0d7738734469d06cd1830add5d27d32ac962f583fe207d3619a2",
+    "label": "Cabinet stays intact"
+  },
+  "simple": false
+}

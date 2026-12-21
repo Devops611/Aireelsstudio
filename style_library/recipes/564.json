@@ -1,0 +1,94 @@
+{
+  "id": "141d",
+  "number": 564,
+  "style": "Global flow map",
+  "title": "Global flow map",
+  "action": "Points of light converge on the Atlantic coast, cross the ocean in a single stream and fan out from a European hub.",
+  "mechanism": "Amber traffic rides raised great-circle arcs over a cool dotted globe. The line weight and spacing of moving lights carry the traffic pattern across the turning horizon.",
+  "risk": "Follow the longest arc as its destination moves around the limb. The lit tip should keep travelling at a steady speed in space and disappear behind the globe whenever the route goes out of view.",
+  "poster": 111,
+  "transfer": "Change itinerary to use a different origin, relay order or route weight and set the longitude of the camera path to follow the main transfer.",
+  "sha256": "628bb6ee3eb3c022d5565e4e8a733e7afaedc671396e8d451dde4dd38f5ffbf7",
+  "collection": "Graphics",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Awe",
+    "scale": "Cosmic",
+    "camera": "Orbit",
+    "movement": "Flow",
+    "light": "Emissive",
+    "tags": [
+      "data globe",
+      "flow map",
+      "earth",
+      "routes",
+      "great circle",
+      "global network",
+      "geographic visualisation",
+      "dotted map",
+      "Atlantic",
+      "cartography",
+      "relay",
+      "hubs"
+    ],
+    "signature": "Amber traffic rides raised great-circle arcs over a cool dotted globe. The line weight and spacing of moving lights carry the traffic pattern across the turning horizon.",
+    "form": "Use illustrative routes and simplified hand-drawn coastlines. Place each port on a sphere, interpolate directions along the shortest spherical path and loft the interior of each arc away from the surface.",
+    "surface": "Dot the land on latitude bands with fewer points towards the poles. Keep the oceans dark enough to see pale moving tips and a slim orange wake.",
+    "optics": "Orbit east with the first crossing and let the blue limb hide the far side of each route. Use the globe depth for the path, the travelling bead and its landing ring.",
+    "timing": "Launch the first seven routes towards one hub. Send the trunk packet across in 28 frames and begin the eastbound fan only after it lands. Space the following packets by arc length.",
+    "frame": 111,
+    "check": "Follow the longest arc as its destination moves around the limb. The lit tip should keep travelling at a steady speed in space and disappear behind the globe whenever the route goes out of view.",
+    "bypass": "Straight links on a flat map",
+    "source": "main.cpp itinerary, Arc::along, planet, transmit and frame with coast.hpp Coast::area and ink3.hpp Studio::stroke"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the shared spherical depth test and arc-length traversal with a contrasting head and tail.",
+    "change": "Change itinerary to use a different origin, relay order or route weight and set the longitude of the camera path to follow the main transfer.",
+    "shared": "The coast mask, graticule, hub markers and path endpoints use one longitude and latitude convention.",
+    "start": "main.cpp:16",
+    "main": "main.cpp:146"
+  },
+  "buildSha256": "c291268bce1e722281aebac12783d470cda61aa90102895a38a37ede866623e3",
+  "description": "Points of light converge on the Atlantic coast, cross the ocean in a single stream and fan out from a European hub.",
+  "visual": {
+    "hue": 213.29,
+    "colour": "Blue",
+    "brightness": 12.7,
+    "saturation": 21.0,
+    "palette": [
+      "#040f20",
+      "#0b254c",
+      "#2074b7",
+      "#0e3e86",
+      "#827f78"
+    ],
+    "motion": 1.228,
+    "place": [
+      0.76,
+      0.92
+    ],
+    "path": 460,
+    "near": [
+      "134d",
+      "134a",
+      "139b",
+      "128b",
+      "142a",
+      "55c",
+      "92a",
+      "107b",
+      "15c",
+      "141b"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "data globe",
+    "globe with arcs",
+    "flow globe",
+    "animated world map",
+    "global data flows",
+    "international route map"
+  ]
+}

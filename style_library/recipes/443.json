@@ -1,0 +1,86 @@
+{
+  "id": "93d",
+  "number": 443,
+  "style": "Cliff chalk",
+  "title": "Six Inches of Safety",
+  "action": "An ibex jumps down a rust-red cliff, dragging two white lines behind its hind feet before they catch.",
+  "mechanism": "Seat each half of the hoof on a fractured shelf. Widen the two exposed mineral bands with slip distance and throw chips from the moving contact.",
+  "risk": "Watch both strokes stop under the dark hooves while the last chips clear the cliff.",
+  "poster": 106,
+  "control": "STUDY_CONTROL=1 removes fresh limestone and debris while preserving the skid.",
+  "transfer": "A speed skater checks a turn hard enough to expose a pale seam of ice.",
+  "sha256": "838ca2cfafc5bad12aa6994b90a3ca61cd481e07d28832c9aeb9d8936d9eb03e",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Tense",
+    "scale": "Landscape",
+    "camera": "Follow",
+    "movement": "Balance",
+    "light": "Daylight",
+    "tags": [
+      "ibex",
+      "mountain goat",
+      "cloven hoof",
+      "limestone",
+      "abrasion",
+      "chalk",
+      "hoof prints",
+      "skid",
+      "cliff"
+    ],
+    "signature": "Only the sliding contacts carve bright parallel scars into the rock.",
+    "form": "Solve the planted limbs from four separate landings. Seat each toe independently using the same height field that shapes the slope.",
+    "surface": "Centre a separate cutting edge 0.035 units either side of each contact. Increase its width from 0.015 to 0.053 with sliding distance.",
+    "optics": "Raise the tracking lens during the skid to separate the two tracks. Keep the whole horn arc against the cold distant peaks.",
+    "timing": "Start the two skids at 52.9 and 55.4 percent. Arrest the first before the second and allow loose chips to fall freely.",
+    "frame": 106,
+    "check": "Both scars should finish against the hind hooves. If a white tongue projects beyond one, clip the scar with its instantaneous travel.",
+    "bypass": "Clean rock during the skid",
+    "source": "d.hpp Buck::foot, Mark::travel and Light::surface"
+  },
+  "description": "An ibex with long curved horns stands on a red cliff with white streaks behind its hooves.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include lens.hpp and call the chosen shoot with both normalised time and the frame index, then send its returned Frame to output.",
+    "start": "d.hpp:308",
+    "keep": "Keep Mark::at on shelf and use the same track timing in Buck::foot and Light::surface so each bright scar grows beneath the sliding toe.",
+    "change": "Edit track to move the two rear landings and skids, then adjust the front targets separately in foot since those limbs land without sliding."
+  },
+  "visual": {
+    "hue": 20.62,
+    "colour": "Orange",
+    "brightness": 39.0,
+    "saturation": 15.9,
+    "palette": [
+      "#636d76",
+      "#563221",
+      "#818990",
+      "#b66233",
+      "#a58065"
+    ],
+    "motion": 3.745,
+    "place": [
+      0.5455,
+      0.2273
+    ],
+    "path": 186,
+    "near": [
+      "53a",
+      "58c",
+      "91d",
+      "59a",
+      "11c",
+      "88c",
+      "05c",
+      "105d",
+      "87b",
+      "07a"
+    ]
+  },
+  "variant": {
+    "sha256": "de97d04f1b5501602708aebcc38803c218d86e865a83d0efd30424dc1dcc1626",
+    "label": "Clean rock during the skid"
+  },
+  "simple": true
+}

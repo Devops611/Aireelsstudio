@@ -1,0 +1,87 @@
+{
+  "id": "107c",
+  "number": 406,
+  "style": "Gravity histogram",
+  "title": "How to Make Two Mountains",
+  "action": "A striped deflector sends a shower of brass washers past the middle chutes and a second peak builds on the right.",
+  "mechanism": "Resolve gravity, staggered peg collisions and washer contacts in a shallow case. Assign a bin at the throat, then turn each washer onto its collecting rod and raise the stack by its thickness.",
+  "risk": "The final washer should reach its place on the right stack before the shot ends.",
+  "poster": 86,
+  "control": "STUDY_CONTROL=1 leaves the deflector withdrawn for the identical seeded release of 100 washers.",
+  "transfer": "Compare the effect of a broken breakwater on a row of sediment collectors.",
+  "sha256": "79ff0d9e3af8d9e28e8c13697f10fa3be686cf9751e70947d80f4f6649de4349",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Pull back",
+    "movement": "Collision",
+    "light": "Studio",
+    "tags": [
+      "Galton board",
+      "pegs",
+      "histogram",
+      "distribution",
+      "gravity",
+      "washers",
+      "brass",
+      "counting",
+      "probability",
+      "marble run"
+    ],
+    "signature": "One striped obstruction turns a broad mound into two banks of individually countable brass rings.",
+    "form": "Space pegs 0.254 units apart with alternating half steps. At the bin throat, assign each arrival the next free stack index.",
+    "surface": "Turn the stamped face onto the collecting rod over 3.6 frames. Each ring occupies 0.048 units with a bright bevel at its edge.",
+    "optics": "Start close enough to see individual collisions. Pull out to include the diverter and its bins, then move in to read the totals.",
+    "timing": "Use seven collision substeps per frame. Extend the sloped diverter across frames 26–34 while keeping the same 100 releases for comparison.",
+    "frame": 143,
+    "check": "The printed case has 22 and 21 washers on the two tall right rods. Set HIST=1 to check all 15 counts against the bypass.",
+    "bypass": "Deflector withdrawn",
+    "source": "c.hpp Galton::advance and ringStock"
+  },
+  "description": "Brass washers tumble past a striped bar on a green pegboard and pile up in narrow channels.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Pass with photometry.hpp and keep plumage.hpp and stage.hpp in their original order inside namespace d, where both depend on Show.",
+    "start": "c.hpp:106",
+    "keep": "Keep advance using hist to assign each arrival a permanent stack index before ringStock draws the settling washer.",
+    "change": "Move the diverter endpoints in Galton and retime extension there, allowing for the ten frames added to the simulation clock in scene."
+  },
+  "visual": {
+    "hue": 173.04,
+    "colour": "Teal",
+    "brightness": 20.3,
+    "saturation": 15.1,
+    "palette": [
+      "#183f3a",
+      "#221217",
+      "#793733",
+      "#ab9262",
+      "#615b4b"
+    ],
+    "motion": 7.42,
+    "place": [
+      0.6818,
+      0.7727
+    ],
+    "path": 436,
+    "near": [
+      "105b",
+      "106a",
+      "110c",
+      "110d",
+      "102a",
+      "97d",
+      "07d",
+      "104c",
+      "128d",
+      "97c"
+    ]
+  },
+  "variant": {
+    "sha256": "acf5f472ed4368db5bff2440afe98f1a379556ab447a942ced8ea934ffc9ce3f",
+    "label": "Deflector withdrawn"
+  },
+  "simple": false
+}

@@ -1,0 +1,90 @@
+{
+  "id": "148c",
+  "number": 591,
+  "style": "Mid-century limited animation",
+  "title": "Mid-century limited animation",
+  "action": "A jazz cat plucks four notes on an upright bass, leans into a fifth and knocks his shades down his nose.",
+  "mechanism": "Build a sharp silhouette from a triangular jacket, tiny ankles and two long diagonals. Hold most of it still while a hand, a tail or a single glance delivers the beat.",
+  "risk": "Cover the tail and glasses during the last note. The finger should still pull one pale string clear of the others and the bass should stay balanced on its endpin.",
+  "poster": 107,
+  "transfer": "Replace the instrument with a different prop that can carry most of the movement before a full-body accent.",
+  "sha256": "a03e70f8be10d549f05bdbb45daf577e499a8dfcb3362f93743c956f529b4245",
+  "collection": "Graphics",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Playful",
+    "scale": "Room",
+    "camera": "Locked",
+    "movement": "Gesture",
+    "light": "Studio",
+    "tags": [
+      "mid-century",
+      "limited animation",
+      "jazz",
+      "double bass",
+      "cat",
+      "sunglasses",
+      "starburst",
+      "cartoon",
+      "graphic shapes",
+      "stepped timing"
+    ],
+    "signature": "Build a sharp silhouette from a triangular jacket, tiny ankles and two long diagonals. Hold most of it still while a hand, a tail or a single glance delivers the beat.",
+    "form": "Cut the bass waist into a rounded wooden body and carry four live strings from its bridge to the pegs. Keep both shoes in place while the knee bends and the arms track the neck and the plucked string.",
+    "surface": "Restrict the main shapes to coral, charcoal and tangerine with a few mint accents. Let a hard pool of light and the outsized shadows describe the depth of the stage.",
+    "optics": "Keep the whole act in view. Tilt the projected light across a bare wall and reserve the starbursts for the two outside corners.",
+    "timing": "Hold head and rib poses in groups of five frames. Pluck at 8, 24, 42 and 55, then spend the whole body on frame 90 and delay the glasses until 92.",
+    "frame": 107,
+    "check": "Cover the tail and glasses during the last note. The finger should still pull one pale string clear of the others and the bass should stay balanced on its endpin.",
+    "bypass": "Uniform motion on every joint",
+    "source": "main.cpp jazz, room, cat, arm and bass"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the uneven distribution of movement, the tapered forms and the graphic light wedge.",
+    "change": "Replace the instrument with a different prop that can carry most of the movement before a full-body accent.",
+    "shared": "One list of note times drives the finger pull, recoil, head nod, tail and delayed reaction.",
+    "start": "main.cpp:51",
+    "main": "main.cpp:215"
+  },
+  "buildSha256": "26468085c64797245658af1c62661ffcab30ceb3172134df290b07cb4f30df46",
+  "description": "A jazz cat plucks four notes on an upright bass, leans into a fifth and knocks his shades down his nose.",
+  "visual": {
+    "hue": 183.77,
+    "colour": "Teal",
+    "brightness": 50.0,
+    "saturation": 30.4,
+    "palette": [
+      "#498c87",
+      "#dfcc8f",
+      "#37363f",
+      "#d8923d",
+      "#bd3839"
+    ],
+    "motion": 1.844,
+    "place": [
+      0.96,
+      0.08
+    ],
+    "path": 147,
+    "near": [
+      "126b",
+      "158a",
+      "139d",
+      "137b",
+      "156d",
+      "155c",
+      "131c",
+      "15c",
+      "135d",
+      "135a"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "limited animation",
+    "mid century cartoon",
+    "atomic age animation",
+    "fifties cartoon"
+  ]
+}

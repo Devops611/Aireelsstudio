@@ -1,0 +1,96 @@
+{
+  "id": "146a",
+  "number": 581,
+  "style": "Rotating polariser",
+  "title": "Rotating polariser",
+  "action": "A break in the reflected canopy reveals a red and white koi, then gold leaves fill the pond again.",
+  "mechanism": "The lens turns through a half circle. A reflected canopy thins to a veil and builds back up while a lily on the surface keeps its full colour.",
+  "risk": "Watch the white petals, the fish and the sky at once. The petals should hold steady while the sky recedes unevenly across the ripples and the fish becomes easy to see.",
+  "poster": 46,
+  "transfer": "Replace Koi::fish and move the swimming shadow in Analyser::gravel to follow the new subject.",
+  "sha256": "519d73cb3f477cab3e4a798fbb8fe241650863e40c7b72237443abfcb7191dcc",
+  "collection": "Cinematography",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Quiet",
+    "scale": "Intimate",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Reflected",
+    "tags": [
+      "polariser",
+      "polarization",
+      "koi",
+      "clear water",
+      "glare",
+      "water lily",
+      "refraction",
+      "reflections",
+      "optical filter",
+      "autumn",
+      "maple",
+      "ripples"
+    ],
+    "signature": "The lens turns through a half circle. A reflected canopy thins to a veil and builds back up while a lily on the surface keeps its full colour.",
+    "form": "Model the swimmer, gravel bed, floating leaves and trees at four separate depths. Let the tail trace a larger arc than the head and the long fins trail each turn.",
+    "surface": "Bend the submerged view through the waterline. Ripple the reflected tree with the same surface slopes and leave a soft swimming shadow on the stones.",
+    "optics": "Look down about 37 degrees from horizontal. Project the filter axis onto each ray and weight the two Fresnel reflectances by the squared components along and across its plane of incidence.",
+    "timing": "Track the fish almost at its swimming speed. Reach the clearest angle after two and a half seconds, dwell for a second, then complete the turn.",
+    "frame": 46,
+    "check": "Watch the white petals, the fish and the sky at once. The petals should hold steady while the sky recedes unevenly across the ripples and the fish becomes easy to see.",
+    "bypass": "Hold the filter parallel to the reflected glare",
+    "source": "main.cpp Analyser::expose and Analyser::gravel, pond.hpp Koi::fish, Garden::shore and Garden::surface"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep a bright reflection above a darker subject and at least one unfiltered object on the waterline.",
+    "change": "Replace Koi::fish and move the swimming shadow in Analyser::gravel to follow the new subject.",
+    "shared": "film.hpp projects submerged vertices through the surface and supplies the mirrored camera and colour buffers.",
+    "start": "pond.hpp:43",
+    "main": "main.cpp:68"
+  },
+  "buildSha256": "b33a4860c178b6411451609a4241c06d215818b9ad71372b4c63b5c06ba686b9",
+  "description": "A break in the reflected canopy reveals a red and white koi, then gold leaves fill the pond again.",
+  "visual": {
+    "hue": 30.3,
+    "colour": "Orange",
+    "brightness": 36.5,
+    "saturation": 17.9,
+    "palette": [
+      "#314240",
+      "#7f5f40",
+      "#467436",
+      "#5e98a8",
+      "#b7ad9c"
+    ],
+    "motion": 5.862,
+    "place": [
+      0.52,
+      0.6
+    ],
+    "path": 443,
+    "near": [
+      "51b",
+      "58b",
+      "142b",
+      "146b",
+      "137c",
+      "63d",
+      "90d",
+      "153c",
+      "144b",
+      "89d"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "polarizing filter",
+    "polarising filter",
+    "circular polarizer",
+    "CPL",
+    "remove glare",
+    "koi pond",
+    "reflections on water",
+    "Brewster angle"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "release": "2.7.0",
+  "tests": 625,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "elapsed_seconds": 133.63,
+  "successful": true,
+  "source_unchanged": true,
+  "source_sha256": "b13f9eb39027a1396b33649c300ab639617af823022c1adc50b2b9bc66a1a9d3",
+  "source_file_count": 808,
+  "scope": "Python suites, real loopback API/worker/media checks and controlled JavaScript DOM/network contracts. No live external providers or browser pixel validation."
+}

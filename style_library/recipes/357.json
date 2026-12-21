@@ -1,0 +1,87 @@
+{
+  "id": "105d",
+  "number": 357,
+  "style": "Oil streaks on a hull",
+  "title": "Bare at the Bow",
+  "action": "A swept fin rises through amber oil and a horseshoe of polished metal opens at its foot before two bare tracks run aft.",
+  "mechanism": "Transport oil volume and tracer mass over a convex surface in a prescribed shear field. Divert flow from the fin and absorb reflected light in proportion to the remaining coating.",
+  "risk": "Watch for jagged highlights around the leading edge and keep the two clearing fronts separate.",
+  "poster": 101,
+  "control": "STUDY_CONTROL=1 freezes oil transport while the fin, camera and wet reflections still move.",
+  "transfer": "Reveal the wind shadow behind a bus stop by following a thin layer of blowing sand.",
+  "sha256": "dc9d3b638d61b904e9be60dfd586951741ba5887b0c6f1a8b9398dfe5e0efed4",
+  "collection": "Science",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Elegant",
+    "scale": "Intimate",
+    "camera": "Track",
+    "movement": "Flow",
+    "light": "Reflected",
+    "tags": [
+      "oil film",
+      "wall shear",
+      "streaks",
+      "viscosity",
+      "aerodynamics",
+      "fin",
+      "hull",
+      "amber",
+      "metal",
+      "boundary layer"
+    ],
+    "signature": "A bright, forked track in a wet surface makes the flow around a rising obstacle visible.",
+    "form": "Weight thickness by the local area of a curved hull on a 496 by 192 grid. Leave a sheltered strip behind the fin.",
+    "surface": "Send each cell’s oil and tracer mass to four neighbours in four substeps per frame. Keep incoming tracer variations at the upstream edge.",
+    "optics": "Raise the wet surface by 0.009 per thickness unit. Apply stronger blue than red absorption so the steel reads cool inside the track.",
+    "timing": "Raise the fin over frames 18–61. Delay the downstream change by 20 frames per unit so the clearing travels along the skin.",
+    "frame": 101,
+    "check": "Look for a bright fork with oil still between the arms. If it clears everywhere at once, check the downstream delay.",
+    "bypass": "Frozen oil transport",
+    "source": "d.hpp SkinFilm::flow and SkinFilm::advance"
+  },
+  "description": "A grey fin with an orange tip rises from a curved strip of polished metal surrounded by amber oil.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Pass for the opaque scene and keep photometry.hpp with darkroom.hpp for the shared windows and metal shading, then let print apply lens effects.",
+    "start": "d.hpp:92",
+    "keep": "Preserve the area weighting from metric and the four transfers per cell in advance to transport film and both tracers together.",
+    "change": "Change wing in scene and the obstacle in SkinFilm::flow together, keeping lift as the clock for the foil and its delayed wake."
+  },
+  "visual": {
+    "hue": 20.32,
+    "colour": "Orange",
+    "brightness": 34.7,
+    "saturation": 22.7,
+    "palette": [
+      "#1c2d39",
+      "#6c3b23",
+      "#8497a3",
+      "#be633d",
+      "#c0af93"
+    ],
+    "motion": 3.04,
+    "place": [
+      0.3182,
+      0.8182
+    ],
+    "path": 355,
+    "near": [
+      "02a",
+      "62c",
+      "17d",
+      "62a",
+      "56b",
+      "41a",
+      "02d",
+      "78d",
+      "07a",
+      "99d"
+    ]
+  },
+  "variant": {
+    "sha256": "1e71898d1b87e6061dfdd2cc16953f2f50c2aa51d648019a7d867105385818c0",
+    "label": "Frozen oil transport"
+  },
+  "simple": false
+}

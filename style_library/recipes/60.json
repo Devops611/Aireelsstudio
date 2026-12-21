@@ -1,0 +1,84 @@
+{
+  "id": "20a",
+  "number": 60,
+  "style": "Umber glazes",
+  "title": "The Encore",
+  "action": "A soprano bows on the last note, spots a rose flying out of the stalls and catches the stem between her lips.",
+  "mechanism": "Stretch small slanted strokes over the planes of a moving portrait. Lift the light through a warm ground in successive translucent bands, leaving the deepest folds cool beneath the glaze.",
+  "risk": "Follow the shadow at frame 84, then check that the red lips cover the centre of the stem as she closes her mouth.",
+  "poster": 132,
+  "control": "STUDY_CONTROL=1 removes the strokes, warm ground, canvas and glaze while retaining the physical light.",
+  "transfer": "A midnight banquet ends when a greyhound pulls the tablecloth away.",
+  "sha256": "4d831edf2fd9c92ec2a7fc253b575f9071f5a11d91afbdb2c36e08d86da2fb69",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Gesture",
+    "light": "Chiaroscuro",
+    "tags": [
+      "opera",
+      "portrait",
+      "rose",
+      "oil paint",
+      "glaze",
+      "brushwork",
+      "singer"
+    ],
+    "signature": "A moving shadow crosses a glazed portrait just before the model catches its source.",
+    "form": "Rig the flower relative to the mouth at capture and work backwards into its airborne arc.",
+    "surface": "Warp two tilted noise fields in local UV and perturb skin normals by 0.094 against 0.18 on other painted surfaces.",
+    "optics": "Leave eyes and lashes clean and use soft cast shadows to show the distance from stem to cheek.",
+    "timing": "Track the rose with the eyes from frames 51–55, catch it on the lower lip at 86 and close both lips over the stem by 90.",
+    "frame": 71,
+    "check": "Check the cheek under the stem shadow. If paint slides with the shadow, evaluate stroke coordinates on the underlying face.",
+    "bypass": "Physical light without painted finish",
+    "source": "aria.hpp Scene::shade, aria.hpp Scene::rose and actor.hpp Actor::lipEdge"
+  },
+  "description": "A singer in pearls holds a red rose between her lips in front of crimson stage curtains.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Include studio.hpp to bring in Actor and Stage, and pass time in frame units to the Scene constructor so its easing keys and contact checks agree.",
+    "start": "aria.hpp:13",
+    "keep": "Keep the FACE and LIPS branches of shade on local surface coordinates so the paint follows the moving facial mesh.",
+    "change": "Place a new prop in the hold frame inside rose and retime the catch around frame 86 in Scene, rose and petals together."
+  },
+  "visual": {
+    "hue": 5.88,
+    "colour": "Red",
+    "brightness": 16.5,
+    "saturation": 21.6,
+    "palette": [
+      "#4b1313",
+      "#221210",
+      "#663725",
+      "#d08656",
+      "#c03935"
+    ],
+    "motion": 3.733,
+    "place": [
+      0.5,
+      0.9545
+    ],
+    "path": 421,
+    "near": [
+      "32d",
+      "30b",
+      "22d",
+      "34a",
+      "138b",
+      "116d",
+      "18d",
+      "113b",
+      "58a",
+      "32c"
+    ]
+  },
+  "variant": {
+    "sha256": "431b57d27c6ae233664d2978a2ea9677007fbb83aeb6587b4d5b83d444794f13",
+    "label": "Physical light without painted finish"
+  },
+  "simple": false
+}

@@ -1,0 +1,98 @@
+{
+  "id": "116b",
+  "number": 234,
+  "style": "Voxel art animation",
+  "title": "Parcel Spiral",
+  "action": "A yellow postal van rounds a rooftop spiral, startling a pigeon that catches a lift on its roof.",
+  "mechanism": "Fill the road and towers on one cubic lattice. Rotate separate grids at each axle and wing, then plant the feet in the same frame as the rocking roof.",
+  "risk": "Follow the wing tips over the first bend and the orange toes through the landing. Keep the lamp and tyre contacts on their actual steps.",
+  "poster": 40,
+  "control": "STUDY_CONTROL=1 takes a surface net through the occupied cells and blends their boundary normals.",
+  "transfer": "A freight train crosses flooded rice terraces as storks rise from the next embankment.",
+  "sha256": "3edc93a131f94c7be3ad3021f3ff9a3da2feee63e26444fbe77b5b35611429dc",
+  "collection": "Animation",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Playful",
+    "scale": "Street",
+    "camera": "Follow",
+    "movement": "Flight",
+    "light": "Daylight",
+    "tags": [
+      "voxel animation",
+      "voxel art",
+      "3D pixel art",
+      "voxel city",
+      "rooftops",
+      "spiral",
+      "post van",
+      "pigeons",
+      "block world",
+      "cubes"
+    ],
+    "signature": "Road, tyre, pigeon and chimney share the same square measure, even as separate parts rotate.",
+    "form": "Fill a 34-cell radius helix with a drop of 4.94 cells per radian. Retain only exposed faces on the occupied grid.",
+    "surface": "Shade concave corners from the three adjacent cells. Carry the vehicle and wings on their own grids at that same pitch.",
+    "optics": "Widen from 63 to 126 cells from frame 8. Raise the sightline through the first wing beats and let the van gain across the frame.",
+    "timing": "Test eight corners on each tyre against the steps. Average the supports and carry both feet in the chassis frame from 103 through 143.",
+    "frame": 130,
+    "check": "Each orange foot must sit flush against the cream roof despite the pitch of the cab. Look for discrete blocks in the folded wings.",
+    "bypass": "Surface nets through occupied cubes",
+    "source": "b.hpp town::Vox::prepare and town::Vox::render, town::drive for tyres and town::birds for perches"
+  },
+  "classic": {
+    "tradition": "Voxel art animation",
+    "category": "Animation",
+    "aliases": [
+      "voxel animation",
+      "voxel art",
+      "3D pixel art",
+      "voxel city"
+    ],
+    "direction": "Choose one measure for the whole world. Build moving pieces from that grid and preserve the steps in their edges as they rotate."
+  },
+  "description": "A blocky pigeon flies above a yellow postal van on a winding rooftop road.",
+  "entry": {
+    "main": "main.cpp:20",
+    "shared": "Retain the chosen Stage::material and background branches in light.hpp and call the matching finish routine after resolve, which handles the lens blur.",
+    "start": "b.hpp:332",
+    "keep": "Run Vox::prepare before render to cull internal faces, leaving an empty border since the neighbour scan skips the outer cells.",
+    "change": "Change motor and wheel in drive, updating the eight tyre support samples to match the silhouette that carries the Deck."
+  },
+  "visual": {
+    "hue": 189.38,
+    "colour": "Teal",
+    "brightness": 63.5,
+    "saturation": 26.9,
+    "palette": [
+      "#76cbd8",
+      "#c4d0c1",
+      "#43556d",
+      "#b36d57",
+      "#dca91f"
+    ],
+    "motion": 16.039,
+    "place": [
+      1.0,
+      0.0
+    ],
+    "path": 106,
+    "near": [
+      "120a",
+      "133b",
+      "70c",
+      "112b",
+      "21d",
+      "66b",
+      "15d",
+      "139a",
+      "01b",
+      "114a"
+    ]
+  },
+  "variant": {
+    "sha256": "8cae06c2a4c21f58e6301add5679bb287d158a0fdcfb7d2d22793f139e5cb6d2",
+    "label": "Surface nets through occupied cubes"
+  },
+  "simple": false
+}

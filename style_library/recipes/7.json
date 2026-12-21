@@ -1,0 +1,83 @@
+{
+  "id": "07a",
+  "number": 7,
+  "style": "Furnace halation",
+  "title": "Two Blows",
+  "action": "A steam hammer lands twice, drawing the incandescent billet out under its dies and flinging oxide scale across the shop.",
+  "mechanism": "Widen each cross section of the stock as the die lowers and carry the cooler crust with that section. Integrate the heat along the billet to light nearby metal, then spread the overexposure through drifting steam and a narrow red halo.",
+  "risk": "Check whether bright scale obscures the instant the die meets the second shoulder.",
+  "poster": 42,
+  "control": "STUDY_CONTROL=1 removes the heat reflected onto the machine, the steam and the optical spread while retaining the two blows and ejecta.",
+  "transfer": "A glassblower opens a molten gob into a bell and turns the light across her face.",
+  "sha256": "37af23915b56388f8eab7ed831e0a4800aa0b922836fa7d7ea1fab7df9434ac4",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Kinetic",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Impact",
+    "light": "Emissive",
+    "tags": [
+      "forge",
+      "steel",
+      "hammer",
+      "industrial",
+      "sparks",
+      "halation"
+    ],
+    "signature": "Two blows leave a permanent change in a luminous billet.",
+    "form": "Drive die and stock from a shared stroke curve. Compress the section from 0.96 to 0.57 units.",
+    "surface": "Carry oxide in stock coordinates and split it where the shoulder stretches. Throw more scale towards the fresh metal on the second bite.",
+    "optics": "Return orange light to the press columns against cool distant windows and soften the hottest contours.",
+    "timing": "Strike at frames 36 and 99 and advance the bar 1.67 units between frames 53 and 84.",
+    "frame": 39,
+    "check": "Check that the die seats against the flattened stock. Synchronise the three compression frames if daylight appears.",
+    "bypass": "No reflected heat, steam or halation",
+    "source": "hammer.hpp Stroke and billet"
+  },
+  "description": "Sparks fly as a heavy black steam hammer presses down on a glowing bar of metal.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Use Scene and Screen from studio.hpp for geometry and depth, and keep Image::down after each render has combined its own shading passes.",
+    "start": "hammer.hpp:8",
+    "keep": "Preserve Stroke::load in height and half so the old dent survives the next blow and shade can track the same strip via feed.",
+    "change": "Retime the hits in Stroke and update the 36 and 99 literals in render and spray, including the branches that distinguish the second impact."
+  },
+  "visual": {
+    "hue": 24.35,
+    "colour": "Orange",
+    "brightness": 35.0,
+    "saturation": 21.8,
+    "palette": [
+      "#34393e",
+      "#5b382f",
+      "#4d616b",
+      "#b36743",
+      "#f4c462"
+    ],
+    "motion": 5.323,
+    "place": [
+      0.2273,
+      0.7273
+    ],
+    "path": 374,
+    "near": [
+      "56b",
+      "02a",
+      "17d",
+      "59a",
+      "02d",
+      "76a",
+      "41a",
+      "62a",
+      "105d",
+      "42d"
+    ]
+  },
+  "variant": {
+    "sha256": "6120f296dcd2b89dd78a316b61fea4516eb98c3f03d8e31808c24bf361f23145",
+    "label": "No reflected heat, steam or halation"
+  },
+  "simple": false
+}

@@ -1,0 +1,94 @@
+{
+  "id": "138b",
+  "number": 550,
+  "style": "Painterly dramatic animation",
+  "title": "Painterly dramatic animation",
+  "action": "An actor draws a grinning sun mask away from his face. He looks into its empty eyes and bows his head as a tear runs down his cheek.",
+  "mechanism": "Set one fixed expression against a fragile, changing one. Drag broad bands of pigment across both faces and let the spotlight catch a few sharp edges of silver, wet skin and gold.",
+  "risk": "Follow one eye through the opening as the two faces separate. The skin should give way to the curtain smoothly, and the paint should turn with the brow through the bow.",
+  "poster": 90,
+  "transfer": "Reshape the prop and its openings around a new character, then time the reveal around a breath or a flinch.",
+  "sha256": "e0228924d6bf1aa1e883cf47234bb4b05aa7fc1dc979f5125c8bd6a805d130cc",
+  "collection": "Painting",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Tense",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Reveal",
+    "light": "Chiaroscuro",
+    "tags": [
+      "painted animation",
+      "dramatic acting",
+      "dry brush",
+      "theatre",
+      "mask",
+      "tragedy",
+      "actor",
+      "tear",
+      "facial performance",
+      "portrait",
+      "stage lighting"
+    ],
+    "signature": "Set one fixed expression against a fragile, changing one. Drag broad bands of pigment across both faces and let the spotlight catch a few sharp edges of silver, wet skin and gold.",
+    "form": "Chase a permanent grin into a convex shell with open eye sockets. Give the living face a mobile jaw, a furrowed brow and a sharp tuft of silver at the chin.",
+    "surface": "Anchor coarse bristle marks to the cheek planes and folded gold. Carry finer strokes through the temples, the brows and the creases under the eyes.",
+    "optics": "Split the stage into warm and cool shadow. Let the empty sockets take on the dark red of the curtain while the lens pushes closer to the exposed expression.",
+    "timing": "Give the blink a head start on the mask. Pull it clear in depth before swinging it aside, then let the gaze settle on the grin before the lower lip trembles.",
+    "frame": 90,
+    "check": "Follow one eye through the opening as the two faces separate. The skin should give way to the curtain smoothly, and the paint should turn with the brow through the bow.",
+    "bypass": "Smooth shading and painted shut eye holes",
+    "source": "main.cpp Actor::face and Actor::gilded sculpt the two expressions. Actor::glisten tracks the cheek and Stage::material breaks the light into painted strokes."
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Pair a rigid statement with a moving response and bind the brushwork to the volume of each face.",
+    "change": "Reshape the prop and its openings around a new character, then time the reveal around a breath or a flinch.",
+    "shared": "The studio.hpp mesh rasterizer resolves both surfaces in one depth buffer before lens.hpp gathers the narrow highlights.",
+    "start": "main.cpp:10",
+    "main": "main.cpp:498"
+  },
+  "buildSha256": "869785ac0504ed4bfa191b27b6ac89ded5de9cc010061a01b9b2894e0d4b12bb",
+  "description": "An actor draws a grinning sun mask away from his face. He looks into its empty eyes and bows his head as a tear runs down his cheek.",
+  "visual": {
+    "hue": 24.19,
+    "colour": "Orange",
+    "brightness": 31.3,
+    "saturation": 27.9,
+    "palette": [
+      "#252039",
+      "#c16c3b",
+      "#7d2c39",
+      "#93739c",
+      "#f3ca62"
+    ],
+    "motion": 3.713,
+    "place": [
+      0.48,
+      0.88
+    ],
+    "path": 473,
+    "near": [
+      "32d",
+      "34a",
+      "20a",
+      "116d",
+      "130c",
+      "22d",
+      "32a",
+      "35d",
+      "30b",
+      "153b"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "painted CGI",
+    "painterly 3D animation",
+    "painted CG drama",
+    "dramatic character animation",
+    "painterly portrait",
+    "theatrical reveal",
+    "expressive brushwork"
+  ]
+}

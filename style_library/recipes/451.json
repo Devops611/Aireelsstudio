@@ -1,0 +1,88 @@
+{
+  "id": "124a",
+  "number": 451,
+  "style": "An auditorium of muscle",
+  "title": "One Bow Too Many",
+  "action": "Rows of velvet seats heave and the stage flips a bowing magician through the curtains, leaving his hat to take the applause.",
+  "mechanism": "Pass a wave from hinged cushions into the floorboards and pinch two opposing decorated arcs around the performer. Carry the planted pose on the moving deck until release.",
+  "risk": "The upper trim can cover the magician if the opening relaxes too late.",
+  "poster": 81,
+  "control": "STUDY_CONTROL=1 locks the auditorium, keeping the bows and camera but removing the ejection.",
+  "transfer": "The shelves of a library cough a loud book out through the returns chute.",
+  "sha256": "9ae075a50246ad04074911f165a11b0868b44bffb3145947f025f564316cf6b4",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Pull back",
+    "movement": "Release",
+    "light": "Chiaroscuro",
+    "tags": [
+      "theatre",
+      "seats",
+      "tongue",
+      "magician",
+      "top hat",
+      "curtain",
+      "velvet",
+      "travelling wave",
+      "proscenium",
+      "stage",
+      "slapstick"
+    ],
+    "signature": "A rising ridge of chairs carries into the boards under the performer as the footlights and valance purse like lips.",
+    "form": "Mount the seat backs and cushions on separate rotations. Displace the front of the apron with the same lateral profile as the boards.",
+    "surface": "Run gilt piping and footlights along the moving arcs. Keep the nap in velvet coordinates so the highlights slide across the folds.",
+    "optics": "Start tight on the bow. Pull up and back by frame 51 to reveal the approaching bank of seats, then find the hat in the spotlight.",
+    "timing": "Delay the wave by 10.25 frames per unit towards the stage. Sample the planted foot at frame 81 for a 27 frame airborne turn.",
+    "frame": 81,
+    "check": "The performer should balance on the ridge with the hat clear of the arch. Relax the upper arc before the boards reach full height.",
+    "bypass": "Rigid seats, apron and stage",
+    "source": "a.hpp FilmA::wave, deck and performer"
+  },
+  "description": "A magician in a top hat raises his hands on a buckled stage between red velvet curtains.",
+  "entry": {
+    "main": "studio.cpp:11",
+    "shared": "Build the scene in direct and preserve the order in Stage::run because resolve invokes mist before lens blur and print invokes finish afterwards.",
+    "start": "a.hpp:261",
+    "keep": "Carry wave through both seating and deck so the moving row reaches the apron and the planted foot on one clock.",
+    "change": "Replace performer and resample foot in direct at the new takeoff frame, matching the start of throwTime."
+  },
+  "visual": {
+    "hue": 5.24,
+    "colour": "Red",
+    "brightness": 18.0,
+    "saturation": 28.8,
+    "palette": [
+      "#330c0c",
+      "#642319",
+      "#a8251f",
+      "#ca8547",
+      "#4c666e"
+    ],
+    "motion": 6.989,
+    "place": [
+      0.0455,
+      0.6818
+    ],
+    "path": 313,
+    "near": [
+      "107d",
+      "80c",
+      "69b",
+      "115b",
+      "119c",
+      "123b",
+      "118c",
+      "116d",
+      "30b",
+      "119b"
+    ]
+  },
+  "variant": {
+    "sha256": "d05c7727f0acfcc3c3b3632bb6d1ffe31b8734af9dfe5e41d6e29afab3b5bf0c",
+    "label": "Rigid seats, apron and stage"
+  },
+  "simple": false
+}

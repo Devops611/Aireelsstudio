@@ -1,0 +1,87 @@
+{
+  "id": "26a",
+  "number": 221,
+  "style": "Swell cut engraving",
+  "title": "The Eighth Voice",
+  "action": "Two leather bellows heave until a whole octave of gilt faces finally sings.",
+  "mechanism": "Wrap spindle cuts around the turning forms and let their bellies broaden in shadow. A second family crosses the first only in the deeper stops.",
+  "risk": "A texture seam down the front of a pipe will split its long swelling cuts. Start each circumference at the back.",
+  "poster": 106,
+  "control": "STUDY_CONTROL=1 keeps the choir and bellows in time with every incision held to a fine constant width and crossing cuts removed.",
+  "transfer": "Engrave a fleet of armoured fish, using swelling strokes to turn the gilded scales in and out of the sun.",
+  "sha256": "f5f63d6a11f2299d743b66d39f62b2a8ec060ab8997fcb1cc6d2a768144284df",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Print",
+    "mood": "Playful",
+    "scale": "Room",
+    "camera": "Pull back",
+    "movement": "Release",
+    "light": "Chiaroscuro",
+    "tags": [
+      "engraving",
+      "burin",
+      "intaglio",
+      "crosshatching",
+      "organ",
+      "bellows",
+      "choir",
+      "gilt",
+      "music",
+      "pipes"
+    ],
+    "signature": "Spindle cuts swell across rounded cheeks and gather into dark crossed stops beneath the lips.",
+    "form": "Sweep circumferences from the back of each turning form. Carry the same coordinates through extension, including the fifth crease of each moving bellows.",
+    "surface": "Space cuts 2.35 units apart on pipes. Taper each 24 unit stroke to both ends, staggering its neighbours by 0.283 of a stroke.",
+    "optics": "Rake light from high left. Thicken cuts with the shadow map and reserve a crossing family for shade above 0.47.",
+    "timing": "Compress the last full bellows stroke over frames 81–97. Let all eight mouths open between 80 and 91, then vary their vowels.",
+    "frame": 106,
+    "check": "Trace a cut across the central pipe. If the spindle splits down the lit face, rotate the seam to the back.",
+    "bypass": "Fine parallel cuts alone",
+    "source": "swell.hpp spindle and swell.hpp draw"
+  },
+  "description": "Eight gold and silver pipes with moustached faces sing above a pair of brown leather bellows.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Reuse Stage from stage.hpp and the helpers in atelier.hpp, and pass frame numbers to each pose constructor by multiplying normalised time by 143.",
+    "start": "swell.hpp:219",
+    "keep": "Keep both spindle calls in draw and give new meshes continuous surface coordinates so the cuts follow their motion and cross in shade.",
+    "change": "Replace pipes, wind and claviers in draw, passing one Beat to all moving parts so the mechanisms stay in time."
+  },
+  "visual": {
+    "hue": 31.43,
+    "colour": "Orange",
+    "brightness": 36.6,
+    "saturation": 13.3,
+    "palette": [
+      "#23222b",
+      "#6a473f",
+      "#c2b69c",
+      "#696b65",
+      "#a9885d"
+    ],
+    "motion": 12.696,
+    "place": [
+      0.5909,
+      0.7273
+    ],
+    "path": 387,
+    "near": [
+      "28c",
+      "08c",
+      "99b",
+      "118c",
+      "34b",
+      "26d",
+      "101c",
+      "33b",
+      "29a",
+      "24b"
+    ]
+  },
+  "variant": {
+    "sha256": "328b2032b04d5729b201908d6e1adfa1823745342f41cc884206938600afe2d2",
+    "label": "Fine parallel cuts alone"
+  },
+  "simple": false
+}

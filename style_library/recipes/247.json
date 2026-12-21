@@ -1,0 +1,88 @@
+{
+  "id": "86d",
+  "number": 247,
+  "style": "Water in a desert rosette",
+  "title": "The Last Thirsty Finger",
+  "action": "Runoff fills a sandstone hollow and a brown knot of moss opens into a green star, flicking a striped pebble away with its last curl.",
+  "mechanism": "Diffuse moisture along each fork and translate unequal expansion into a change in local curvature. Integrate successive turns to carry each leafy tip and use its velocity to launch the stone.",
+  "risk": "Submerged stems can leave their tips looking detached. Check the outer tier against the rising stream and give those stems more lift.",
+  "poster": 88,
+  "control": "STUDY_CONTROL=1 equalises expansion on both sides, leaving the wet rosette curled and the pebble in place.",
+  "transfer": "Unroll a wet calligraphy scroll from its soaked edge until one dry corner snaps a brush into the air.",
+  "sha256": "43cfa4c2598ff709856010462d78ff7982e0461e175bb52f34d80334230e5d13",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Playful",
+    "scale": "Macro",
+    "camera": "Overhead",
+    "movement": "Unfold",
+    "light": "Daylight",
+    "tags": [
+      "resurrection plant",
+      "desert moss",
+      "selaginella",
+      "hydration",
+      "hygroscopic motion",
+      "diffusion",
+      "water reflection",
+      "rosette",
+      "sandstone",
+      "agate",
+      "time lapse"
+    ],
+    "signature": "The first hint of green travels out from the flooded centre as hundreds of nested curls turn inside out.",
+    "form": "Integrate the change in tangent along 32 segments per stem. Carry a local normal into each fork so its inner face turns with the parent.",
+    "surface": "Overlap small cupped scales along both sides. Let wetness bring up the green on the protected face and retain copper on the dry back.",
+    "optics": "Rise above the centre to see the whole wave. Mirror a second camera across the pool and offset its reflection with the ripple normals.",
+    "timing": "Use a diffusion coefficient of 0.37 per substep. Hold one outer curl through frame 110, then release it over seven frames.",
+    "frame": 88,
+    "check": "All but one branch should lie open. If every tip opens together, stagger the root supply and delay the outer half of one stem.",
+    "bypass": "Equal expansion on both faces",
+    "source": "sceneD.hpp Arroyo::Frond and Arroyo::sprig"
+  },
+  "description": "Seen from above, green moss forms a star in a shallow pool surrounded by red sandstone.",
+  "entry": {
+    "main": "studio.cpp:15",
+    "shared": "Build geometry with Stage in frame units and keep light.hpp for resolve, setting the scene’s paint and env callbacks before rendering.",
+    "start": "sceneD.hpp:157",
+    "keep": "Keep the Frond water update and tangent integration together, passing the resulting bones to sprig so each fork opens with its parent.",
+    "change": "Change the stand in moss and the last release in Frond, matching the frame 115 and 116 samples in Pebble to the new tip speed."
+  },
+  "visual": {
+    "hue": 17.02,
+    "colour": "Orange",
+    "brightness": 41.6,
+    "saturation": 36.4,
+    "palette": [
+      "#c15e36",
+      "#639137",
+      "#874129",
+      "#5c6d5a",
+      "#695847"
+    ],
+    "motion": 11.373,
+    "place": [
+      0.6364,
+      0.4545
+    ],
+    "path": 205,
+    "near": [
+      "86c",
+      "95b",
+      "86b",
+      "93c",
+      "84c",
+      "13b",
+      "05c",
+      "89d",
+      "95c",
+      "95d"
+    ]
+  },
+  "variant": {
+    "sha256": "ca3fe4e7cf9d9da01e01e7fd19ff7ef1043ab2a2dec356b92681f1c93879a198",
+    "label": "Equal expansion on both faces"
+  },
+  "simple": false
+}

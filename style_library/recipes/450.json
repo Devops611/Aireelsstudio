@@ -1,0 +1,86 @@
+{
+  "id": "94a",
+  "number": 450,
+  "style": "A lake keeps the stars",
+  "title": "The Weight of Winter",
+  "action": "Snow drops from a pine and breaks the lake’s reflected stars into ladders of light.",
+  "mechanism": "Turn a spherical star catalogue through a finite shutter. Reflect every interval through the evolving splash slopes, with a separate brief exposure for falling snow.",
+  "risk": "Look below the cabin for the first arriving rings. The star trails overhead should keep their shape as the reflection breaks up.",
+  "poster": 88,
+  "control": "STUDY_CONTROL=1 freezes the lake normals at the closing instant throughout each exposure.",
+  "transfer": "Reflect the tracks of aircraft over a wet runway as a passing tyre sends a ripple through the puddles.",
+  "sha256": "907dbc351a51f63663a70c6fb1a459ce40e9f1f85d6bf2210f07d273e5d0cdca",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Awe",
+    "scale": "Landscape",
+    "camera": "Locked",
+    "movement": "Impact",
+    "light": "Night",
+    "tags": [
+      "stars",
+      "star trails",
+      "long exposure",
+      "water reflection",
+      "snow",
+      "alpine lake",
+      "pine",
+      "ripples",
+      "specular reflection"
+    ],
+    "signature": "A long shutter turns a steady sky into arcs and a disturbed reflection into short rungs.",
+    "form": "Place 4,309 emitters on a spherical cap and rotate about one tilted pole. Mirror the landscape using a second camera below the water plane.",
+    "surface": "Propagate a damped ring at 15.52 length units per shot. Resolve its radial slope at every water sample.",
+    "optics": "Accumulate 16 successive intervals of starlight. Reflect each interval through its own surface normal and keep the shoreline sharp.",
+    "timing": "Expose 16.3 percent of the shot per frame. Let the load accelerate to impact before disturbing any of the accumulated reflection.",
+    "frame": 88,
+    "check": "Look for bright rungs across the lower left. Continuous wavy lines mean the same normal sampled the entire exposure.",
+    "bypass": "One frozen slope per exposure",
+    "source": "a.hpp Catalogue::streak and Lake::exposure"
+  },
+  "description": "Circular star trails shine above snowy mountains as ripples break up their reflections near a lakeside cabin.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include lens.hpp and call the selected shoot with both normalised time and frame number, rebuilding the static Lake in take a if output dimensions change.",
+    "start": "a.hpp:264",
+    "keep": "Keep Catalogue::streak and Lake::slope on the same shutter slices in exposure so the sky and its reflection record each instant together.",
+    "change": "Restage the drop in branch and move origin and impact with it, since splash and the reflected rays measure the disturbance from those values."
+  },
+  "visual": {
+    "hue": 219.34,
+    "colour": "Blue",
+    "brightness": 29.6,
+    "saturation": 19.5,
+    "palette": [
+      "#162642",
+      "#354971",
+      "#64749f",
+      "#a9a4c0",
+      "#384d63"
+    ],
+    "motion": 1.96,
+    "place": [
+      0.9545,
+      0.8182
+    ],
+    "path": 490,
+    "near": [
+      "94b",
+      "55c",
+      "17c",
+      "36d",
+      "12b",
+      "88d",
+      "74d",
+      "90b",
+      "83a",
+      "108b"
+    ]
+  },
+  "variant": {
+    "sha256": "3108ff97bf9e7ecd54865e074d113bd03df377d7d0edfd144fde928d38539b0f",
+    "label": "One frozen slope per exposure"
+  },
+  "simple": false
+}

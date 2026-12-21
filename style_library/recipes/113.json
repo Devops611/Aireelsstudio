@@ -1,0 +1,119 @@
+{
+  "id": "67a",
+  "number": 113,
+  "style": "Bauhaus",
+  "title": "The Weight of Half a Sun",
+  "action": "A masked dancer leaps off a blue stair, catches herself on one toe and pulls a red sun round her waist.",
+  "mechanism": "Couple an open tubular wheel to the pelvis. Drive the pleats from a crank under the gloved hand and echo the whole apparatus in a hard profile light.",
+  "risk": "Watch for the hoop grazing the stair and for crossings between the free leg and the reaching hand.",
+  "poster": 73,
+  "control": "STUDY_CONTROL=1 replaces the wheel and ribbed waist with a single flared silk skirt.",
+  "transfer": "A factory packer turns three spring-loaded circular sleeves to fold a parcel.",
+  "sha256": "4e217d0f936480046c6477526af52bc8682a33edbf9e24981a3d852b650055be",
+  "collection": "Design",
+  "recipe": {
+    "family": "Puppetry",
+    "mood": "Elegant",
+    "scale": "Room",
+    "camera": "Orbit",
+    "movement": "Balance",
+    "light": "Studio",
+    "tags": [
+      "Bauhaus",
+      "Bauhaus theatre",
+      "geometric costume",
+      "ballet",
+      "primary colours",
+      "stage lighting",
+      "tubular steel",
+      "pleated silk",
+      "mask",
+      "dancer",
+      "hoop"
+    ],
+    "signature": "The dancer folds against the radius of a yellow wheel while a red semicircle opens and weights her shadow.",
+    "form": "Build a wearable compass around the hips. Pair a 0.819 m tube radius with 42 radial silk facets and a crank at 0.824 m.",
+    "surface": "Alternate the fold depths according to the unused arc length. Set bright vermilion lacquer against light-absorbing black tights and a smooth ivory mask.",
+    "optics": "Throw the shadow onto a pale flat with a profile light from camera left. Arc from 25 degrees to six degrees past centre.",
+    "timing": "Plant the toe on frame 37 and sink for six frames. Let the free leg peak on 73 and begin lowering before the fan opens fully on 79.",
+    "frame": 73,
+    "check": "Look for three gaps between the balancing hand, high foot and stair. If the limb disappears against silk, move the fan’s fixed end.",
+    "bypass": "Plain flared silk skirt",
+    "source": "ballet.hpp Stage::perform and Stage::sunwheel"
+  },
+  "classic": {
+    "tradition": "Bauhaus",
+    "category": "Design",
+    "aliases": [
+      "Bauhaus theatre",
+      "Bauhaus stage design",
+      "Bauhaus ballet",
+      "Bauhausbühne",
+      "Bauhaus stage",
+      "Bauhaus design"
+    ],
+    "direction": "Give a simple geometric shape control over a performer’s range of motion. Make weight, hesitation and recovery visible through the constraint."
+  },
+  "description": "A masked dancer balances on one toe in front of a red folding fan inside a gold hoop.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Pass the frame number to each Atelier subclass and call its own print so the finish after develop is preserved.",
+    "start": "ballet.hpp:156",
+    "keep": "Keep sunwheel and the working hand on the same rotor and top angle so the crank follows the leading spoke throughout the turn.",
+    "change": "Rescore the hip and freeToe cues in perform, preserving the slack correction that limits extension from the planted toe."
+  },
+  "visual": {
+    "hue": 8.82,
+    "colour": "Red",
+    "brightness": 38.0,
+    "saturation": 16.4,
+    "palette": [
+      "#404143",
+      "#e3daba",
+      "#1840a5",
+      "#86491f",
+      "#e4321e"
+    ],
+    "motion": 6.906,
+    "place": [
+      0.0909,
+      0.8636
+    ],
+    "path": 316,
+    "near": [
+      "64d",
+      "04d",
+      "39a",
+      "39d",
+      "46c",
+      "04b",
+      "36a",
+      "10c",
+      "133d",
+      "78b"
+    ]
+  },
+  "variant": {
+    "sha256": "7bef1da858e236946e4210622077f5d068734152ef1d9e5dd3f6cf78debcc65a",
+    "label": "Plain flared silk skirt"
+  },
+  "other": {
+    "title": "The drum major",
+    "note": "Each cymbal has a physical hinge. Notice how the shadows carry the rhythm from drum to drum.",
+    "file": "examples/67a.mp4",
+    "sha256": "f1f5b5455c3d9249360ac417393ab3ec29c4d516b0b5fc977b52f7814a29f526",
+    "frames": 144,
+    "terms": [
+      "cymbal",
+      "cymbals",
+      "drum major",
+      "percussion",
+      "brass band"
+    ],
+    "tile": "examples/67a-90.webp",
+    "poster": 90,
+    "code": "examples/67a.zip",
+    "sourceSha256": "c9c02b31a204b3b9ef471d896ffb270652778dc6eadffc2740b9892abce1b49d"
+  },
+  "simple": false
+}

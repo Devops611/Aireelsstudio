@@ -1,0 +1,309 @@
+{
+  "release": "2.7.0",
+  "date": "2026-12-17",
+  "timezone": "Asia/Dhaka",
+  "status": "Runnable private-pilot workbench; local automated checks passed; real-browser layout review pending",
+  "unit_tests": {
+    "release": "2.7.0",
+    "tests": 625,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "elapsed_seconds": 133.63,
+    "successful": true,
+    "source_unchanged": true,
+    "source_sha256": "b13f9eb39027a1396b33649c300ab639617af823022c1adc50b2b9bc66a1a9d3",
+    "source_file_count": 808,
+    "scope": "Python suites, real loopback API/worker/media checks and controlled JavaScript DOM/network contracts. No live external providers or browser pixel validation."
+  },
+  "workbench_client_contract_groups": 10,
+  "acceptance": {
+    "release": "2.7.0",
+    "result": "passed",
+    "external_provider_calls": false,
+    "live_generation_tested": false,
+    "live_publication": false,
+    "demo_scope": "Technical imported image/video composition with real offline narration; not generative cinema.",
+    "elapsed_seconds": 16.922,
+    "media_probe": {
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "video_frames": 391,
+      "video_packets": 391,
+      "video_duration": 13.033333,
+      "container_duration": 13.033333,
+      "audio_duration": 13.033333,
+      "audio_channels": 2,
+      "audio_sample_rate": 48000,
+      "keyframe_count": 9,
+      "max_keyframe_gap_seconds": 2.0,
+      "bytes": 1343986,
+      "sha256": "ed884647ffafd106d0d3486b0814b25376589bdfb4ab7324525dbdd85444a7ed"
+    },
+    "draft_revisions": [
+      1,
+      2
+    ],
+    "stale_save_rejected": true,
+    "complete_narration_retained": true,
+    "caption_words_preserved": true,
+    "imports": [
+      {
+        "id": "85319adfbb6f463d9a1bf71cb1e52256",
+        "kind": "image",
+        "sha256": "31dd7c576c61319fa2f1b2326c907d425d4fc3acf03ec2615ef5977dec38bab8",
+        "has_audio": false,
+        "width": 1919,
+        "height": 871,
+        "duration": 0.0
+      },
+      {
+        "id": "2700cd0513b34bcfb76224aaa2fb9936",
+        "kind": "video",
+        "sha256": "4611707f423e07c0ac9dccab10b8e457cc7c81c9245fc4e4dfff86fae0c258a7",
+        "has_audio": true,
+        "width": 1080,
+        "height": 1920,
+        "duration": 3.0
+      }
+    ],
+    "render_idempotency": true,
+    "credit_captured_once": 3,
+    "remaining_reserved_credits": 0,
+    "audio_rms_dbfs": -18.415,
+    "decoded_audio_sha256": "ac425a7de13f2686443387710acb2e903ad410c969c17b16ec007b0cd47fa0d5",
+    "visual_receipts": [
+      {
+        "scene": 1,
+        "start_frame": 0,
+        "end_frame": 127,
+        "narration_start_frame": 0,
+        "narration_end_frame": 110,
+        "kind": "imported_media",
+        "headline": "Your studio. Your workflow.",
+        "source": "library",
+        "needs_review": true,
+        "caption_mode": "plain",
+        "timing_source": "estimated_duration",
+        "timing_precision": "estimated",
+        "caption_segments": [
+          {
+            "start": 0.0,
+            "end": 1.411435,
+            "text": "Use the reference to"
+          },
+          {
+            "start": 1.411435,
+            "end": 3.653125,
+            "text": "arrange your studio workspace."
+          }
+        ],
+        "media_source": {
+          "id": "85319adfbb6f463d9a1bf71cb1e52256",
+          "sha256": "31dd7c576c61319fa2f1b2326c907d425d4fc3acf03ec2615ef5977dec38bab8",
+          "kind": "image",
+          "fit": "contain",
+          "start_seconds": 0.0,
+          "source_duration_seconds": 0.0,
+          "source_audio": "muted",
+          "end_behavior": "hold_image",
+          "planned_frozen_tail_seconds": 0.0,
+          "palette_scope": "overlay_and_letterbox",
+          "semantic_match_verified": false
+        }
+      },
+      {
+        "scene": 2,
+        "start_frame": 127,
+        "end_frame": 257,
+        "narration_start_frame": 127,
+        "narration_end_frame": 241,
+        "kind": "imported_media",
+        "headline": "One scene. One complete voice.",
+        "source": "library",
+        "needs_review": true,
+        "caption_mode": "plain",
+        "timing_source": "estimated_duration",
+        "timing_precision": "estimated",
+        "caption_segments": [
+          {
+            "start": 4.233333,
+            "end": 6.535771,
+            "text": "Keep the visual and complete narration"
+          },
+          {
+            "start": 6.535771,
+            "end": 8.000958,
+            "text": "together in every scene."
+          }
+        ],
+        "media_source": {
+          "id": "2700cd0513b34bcfb76224aaa2fb9936",
+          "sha256": "4611707f423e07c0ac9dccab10b8e457cc7c81c9245fc4e4dfff86fae0c258a7",
+          "kind": "video",
+          "fit": "cover",
+          "start_seconds": 0.1,
+          "source_duration_seconds": 3.0,
+          "source_audio": "muted",
+          "end_behavior": "freeze_last_frame",
+          "planned_frozen_tail_seconds": 1.433333,
+          "palette_scope": "overlay_and_letterbox",
+          "semantic_match_verified": false
+        }
+      },
+      {
+        "scene": 3,
+        "start_frame": 257,
+        "end_frame": 391,
+        "narration_start_frame": 257,
+        "narration_end_frame": 375,
+        "kind": "publishing",
+        "headline": "Review. Then export.",
+        "source": "storyboard",
+        "needs_review": false,
+        "caption_mode": "plain",
+        "timing_source": "estimated_duration",
+        "timing_precision": "estimated",
+        "caption_segments": [
+          {
+            "start": 8.566667,
+            "end": 10.982135,
+            "text": "Review the finished video with captions"
+          },
+          {
+            "start": 10.982135,
+            "end": 12.474042,
+            "text": "and sound before export."
+          }
+        ]
+      }
+    ],
+    "scene_timing": [
+      {
+        "scene": 1,
+        "frames": 127,
+        "duration": 4.233333333333333,
+        "narration_seconds": 3.653125,
+        "added_hold_seconds": 0.5802083333333333
+      },
+      {
+        "scene": 2,
+        "frames": 130,
+        "duration": 4.333333333333333,
+        "narration_seconds": 3.767625,
+        "added_hold_seconds": 0.5657083333333334
+      },
+      {
+        "scene": 3,
+        "frames": 134,
+        "duration": 4.466666666666667,
+        "narration_seconds": 3.907375,
+        "added_hold_seconds": 0.5592916666666666
+      }
+    ]
+  },
+  "visual_review": {
+    "release": "2.7.0",
+    "method": "Video Tool video_view, eight sparse frames at 480px short side; no local frame extraction",
+    "file": "AI-Reels-Studio-v2.7-Imported-Media-Demo.mp4",
+    "sha256": "ed884647ffafd106d0d3486b0814b25376589bdfb4ab7324525dbdd85444a7ed",
+    "frame_times_seconds": [
+      0,
+      1.666666667,
+      3.333333333,
+      5,
+      6.666666667,
+      8.333333333,
+      10,
+      11.666666667
+    ],
+    "observations": [
+      {
+        "interval_seconds": [
+          0,
+          4.233333
+        ],
+        "observed": "Reference dashboard image appears entirely in the central contain region. Your studio. Your workflow. remains in a separate headline area. Caption phrases are legible in the bottom region."
+      },
+      {
+        "interval_seconds": [
+          4.233333,
+          8.566667
+        ],
+        "observed": "Imported workflow clip appears centrally, with distinct headline and narration captions. The late sample retains its last workflow frame after source duration ends."
+      },
+      {
+        "interval_seconds": [
+          8.566667,
+          13.033333
+        ],
+        "observed": "Built-in publishing illustration is visible beneath Review. Then export. Caption phrases correspond to the final narration scene."
+      }
+    ],
+    "limitations": [
+      "Sparse frame inspection does not establish every-frame visual correctness or transition smoothness.",
+      "The reference screenshot is an input image in a composition demonstration, not a screenshot or recording of the newly implemented workbench.",
+      "Audio track and signal were measured separately; no perceptual listening or pronunciation review was performed.",
+      "No arbitrary semantic matching, cinematic generation quality or live editor preview was certified."
+    ],
+    "audio_listened": false,
+    "actual_dashboard_visual_review": false
+  },
+  "browser_review": {
+    "release": "2.7.0",
+    "actual_browser_review_completed": false,
+    "connected_browser_attempt": "Browser plugin initialization timed out (MCP -32603).",
+    "cloud_browser_attempt": "Browser initialized; no current Studio page or UI inspection was obtained before the temporary acceptance server closed.",
+    "controlled_client_scope": "Actual creator.js and workbench.js executed with a controlled DOM and network. Ten focused groups include scene/media binding, estimated/measured timing, save revisions, conflicts, in-flight saves, edit-copy isolation, draft replacement races, undo/redo, Viewer controls and stale-render seeking.",
+    "not_established": [
+      "Desktop/mobile pixel layout",
+      "Native drag/drop interaction and media playback in an actual browser",
+      "Screen-reader behavior and visual focus order",
+      "Cross-browser compatibility"
+    ],
+    "remaining_manual_checks": [
+      "Run Studio at the configured local origin.",
+      "Check desktop width 1440px and a narrow/mobile viewport.",
+      "Import an image and a short clip, bind/reorder scenes, save/open/copy drafts.",
+      "Render, play audio/video and export MP4/SRT/scene JSON."
+    ]
+  },
+  "upgrade_scope": {
+    "draft_table_in_migration_inventory": true,
+    "current_table_count": 40,
+    "encrypted_sqlite_draft_and_media_roundtrip_tested": true,
+    "live_postgres_migration_rerun": false
+  },
+  "retained_policy": {
+    "min_seconds": 1,
+    "max_seconds": 240,
+    "max_scenes": 40,
+    "max_scene_characters": 300,
+    "max_script_characters": 12000,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "maximum_keyframe_interval_seconds": 2
+  },
+  "current_limits": {
+    "generative_video": false,
+    "landscape_output": false,
+    "independent_audio_clip_editing": false,
+    "live_composition_preview": false,
+    "shared_review_links": false,
+    "source_audio": "muted",
+    "short_clip_behavior": "hold last frame"
+  },
+  "external_operations": {
+    "real_provider_inference": false,
+    "public_deployment": false,
+    "live_social_publication": false,
+    "live_payment": false
+  },
+  "evidence_directory": "validation",
+  "demo_directory": "demo",
+  "first_gate_corrections": "validation/iteration-notes.json"
+}

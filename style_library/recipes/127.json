@@ -1,0 +1,101 @@
+{
+  "id": "67c",
+  "number": 127,
+  "style": "Constructivism",
+  "title": "Six Points of Contact",
+  "action": "Two riggers haul a colossal steel Ж into a bridge just ahead of a freight train.",
+  "mechanism": "Rivet a load-bearing Cyrillic letter from black channel sections. Cant the horizon and drive the monochrome figures into vermilion diagonals against the warm stock.",
+  "risk": "Check the two lower sockets during the final swing and the release of both slings before the engine reaches the centre.",
+  "poster": 113,
+  "control": "STUDY_CONTROL=1 hoists a rectangular lattice of ordinary crossed struts on the same hook.",
+  "transfer": "Enormous letterforms become a working press in a newspaper factory.",
+  "sha256": "67baeb208bb7b5fd661a2a0f41a4bc3c498e1b73512ea6f3037cb23e8a722d70",
+  "collection": "Design",
+  "recipe": {
+    "family": "Print",
+    "mood": "Kinetic",
+    "scale": "Monumental",
+    "camera": "Pull back",
+    "movement": "Assembly",
+    "light": "Daylight",
+    "tags": [
+      "Constructivism",
+      "Russian Constructivism",
+      "photomontage",
+      "Cyrillic",
+      "typography",
+      "vermilion",
+      "industrial poster",
+      "riggers",
+      "steel bridge",
+      "freight train"
+    ],
+    "signature": "A black letter seats between red girders while grainy silver figures haul on the diagonals.",
+    "form": "Make type structural. Weld each of six terminals to a bearing, carrying the same 0.331 unit channel along the four oblique strokes.",
+    "surface": "Separate figures and engine onto a high-contrast grey plate with crossed screen dots in the midtones. Keep the red flanges solid over warm paper grain.",
+    "optics": "Cant the lens 14 to 19 degrees. Pull back and look up from below the deck to preserve open paper around the workers.",
+    "timing": "Damp the swing by frame 69 and shake the bearings. Drop the tag lines with the lost tension and clear the crane before the load crosses.",
+    "frame": 113,
+    "check": "A single black Ж should be readable under the wheels. If it merges into the train, open a red gap across the six bearings.",
+    "bypass": "Rectangular lattice panel",
+    "source": "gantry.hpp Iron::makeLetter, Iron::derrick and Iron::print"
+  },
+  "classic": {
+    "tradition": "Constructivism",
+    "category": "Design",
+    "aliases": [
+      "Russian Constructivism",
+      "Soviet Constructivism",
+      "Constructivist poster",
+      "Constructivist typography",
+      "Constructivist design",
+      "Constructivist graphic design",
+      "Constructivist"
+    ],
+    "direction": "Make a graphic diagonal bear a real load. Join type, cropped industrial forms and workers in a single, tilted composition."
+  },
+  "description": "Two workers hold ropes attached to a black steel letter Ж beneath a steam train on a red bridge.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Pass the frame number to each Atelier subclass and call its own print so the finish after develop is preserved.",
+    "start": "gantry.hpp:246",
+    "keep": "Keep Iron::print applying crossed dots to neutral midtones after develop so the red structure stays solid against the screened figures.",
+    "change": "Redraw makeLetter in the letter basis and relocate both pin points and the upper derrick attachments if the new stroke ends move."
+  },
+  "visual": {
+    "hue": 10.98,
+    "colour": "Red",
+    "brightness": 56.2,
+    "saturation": 27.1,
+    "palette": [
+      "#ecd9b2",
+      "#252120",
+      "#a52a19",
+      "#d42713",
+      "#7c7063"
+    ],
+    "motion": 7.302,
+    "place": [
+      0.3182,
+      0.0909
+    ],
+    "path": 36,
+    "near": [
+      "145d",
+      "52d",
+      "28d",
+      "70d",
+      "24b",
+      "26d",
+      "79a",
+      "72b",
+      "26b",
+      "67d"
+    ]
+  },
+  "variant": {
+    "sha256": "88f3ec4f2294875f89e87c7687d37dcca66368b05bac3c49d33d7b53a9bf2f28",
+    "label": "Rectangular lattice panel"
+  },
+  "simple": false
+}

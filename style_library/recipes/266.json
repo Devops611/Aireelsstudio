@@ -1,0 +1,87 @@
+{
+  "id": "102c",
+  "number": 266,
+  "style": "Strain grid in gel",
+  "title": "The Wobble Test",
+  "action": "Three blunt tines sink into raspberry jelly, warping two buried checkerboards that bounce back when the fork lifts.",
+  "mechanism": "Bind bevelled solids, bubbles and a refracting skin to one damped tetrahedral lattice. Press the surface nodes against rounded tips and guard against inversion with signed volume gradients.",
+  "risk": "Scrutinise the top row below each tine for inverted cells, clipping or a sudden break from the outer skin.",
+  "poster": 64,
+  "control": "STUDY_CONTROL=1 leaves the pink gel and bubbles intact and omits the embedded cubes.",
+  "transfer": "Measure the compression wave in a transparent sole as a runner pushes off.",
+  "sha256": "96b8d7c08fc8d7aca8d406ac68bf3bda7731575ccabed7dc837d924256c26fd8",
+  "collection": "Science",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Playful",
+    "scale": "Macro",
+    "camera": "Orbit",
+    "movement": "Release",
+    "light": "Transmitted",
+    "tags": [
+      "jelly",
+      "checkerboard",
+      "soft body",
+      "strain",
+      "tetrahedra",
+      "refraction",
+      "dessert",
+      "fork",
+      "gelatin",
+      "wobble"
+    ],
+    "signature": "Bevelled checks visible through a rosy skin reveal different strains at the surface and in the core.",
+    "form": "Split each of 24 × 12 × 10 boxes into six tetrahedra. Bind every inclusion to its four moving vertices with barycentric weights.",
+    "surface": "Place two layers of small solids at 0.36 unit horizontal pitch. Bevel their corners by 0.054 to retain glints as the rows buckle.",
+    "optics": "Render the filling first. Refract that image through a rounded skin and tint it by the depth to the next surface.",
+    "timing": "Apply two half steps per frame and retain 97.2% velocity per step. Lift over 13 frames after a much slower press.",
+    "frame": 64,
+    "check": "Look for three troughs in the upper checks. Test signed volumes through the squeeze and correct small elements along their four volume gradients.",
+    "bypass": "Clear gel without the inlay",
+    "source": "tissue.hpp Grid::sample and Cake::advance, jelly.hpp glasshouse"
+  },
+  "description": "Three blunt fork prongs press into pink jelly, bending rows of purple and yellow squares inside.",
+  "entry": {
+    "main": "film.cpp:30",
+    "shared": "Use Rig to place parts on Stage and call pane before adding a transparent front, since it resolves the background and sets later for the final raster pass.",
+    "start": "jelly.hpp:157",
+    "keep": "Bind the skin and inclusions with Grid::sample in gem and keep pane between the interior and the outer JAM surface.",
+    "change": "Arrange new embedded shapes in glasshouse in rest coordinates, keeping them inside the undeformed grid before Cake moves them."
+  },
+  "visual": {
+    "hue": 349.18,
+    "colour": "Red",
+    "brightness": 65.1,
+    "saturation": 28.0,
+    "palette": [
+      "#a1bcb5",
+      "#da6d85",
+      "#f6c077",
+      "#8668b3",
+      "#708c42"
+    ],
+    "motion": 3.792,
+    "place": [
+      0.4545,
+      0.0909
+    ],
+    "path": 168,
+    "near": [
+      "74a",
+      "77a",
+      "41d",
+      "62b",
+      "02c",
+      "157c",
+      "78c",
+      "09c",
+      "105c",
+      "78d"
+    ]
+  },
+  "variant": {
+    "sha256": "eacee9644521062352a5848b10554aa2baac67061eeea04b455bae88e0e3a17d",
+    "label": "Clear gel without the inlay"
+  },
+  "simple": false
+}

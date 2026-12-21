@@ -1,0 +1,88 @@
+{
+  "id": "123d",
+  "number": 444,
+  "style": "Paired armour",
+  "title": "The Last Pennant",
+  "action": "A tortoise ducks and a cliff fort hides beneath matching plates as darts rain down, then a lone flag ventures back out.",
+  "mechanism": "Tile two curved shells by matching polar coordinates. Send the tortoise’s closing wave to stone shutters, turret drums and the steps seven frames later.",
+  "risk": "Keep the towers beneath the brass rim and leave the flag visible long enough to read the tentative return.",
+  "poster": 26,
+  "control": "STUDY_CONTROL=1 lets the tortoise retreat while the fort leaves its stair, windows and flag exposed.",
+  "transfer": "Let the eyelids of a sleeping cat draw a concert hall’s skylights shut.",
+  "sha256": "baae85390ca4de740de7475547880b0a8eed6a16d610b9c51149219979f6c824",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Surrealism",
+    "mood": "Tender",
+    "scale": "Landscape",
+    "camera": "Track",
+    "movement": "Transformation",
+    "light": "Sunset",
+    "tags": [
+      "tortoise",
+      "shell",
+      "scutes",
+      "armour",
+      "fortress",
+      "architecture",
+      "arrows",
+      "flag",
+      "hexagons",
+      "patina",
+      "miniature"
+    ],
+    "signature": "An animal and a building share the same defensive gesture, right down to the order in which the rim descends.",
+    "form": "Divide each dome into four latitudes of 1, 7, 13 and 20 panels. Draw offset hexagons by normalising radial samples against six edges.",
+    "surface": "Put narrow gold bands at a local radius of 0.753. Modulate green horn and blue copper independently, keeping the growth rings on each plate.",
+    "optics": "Track a short distance across the nearer shell. Leave enough separation for the sunlit door to appear behind the withdrawing head.",
+    "timing": "Pass the shell overlap to the fort seven frames late. Echo the returning head with a small false start of the flag on frames 101–117.",
+    "frame": 77,
+    "check": "Only the armoured roof should meet the volley. Check each wall’s vertical travel and lower its turret drum if stone pokes through a tile.",
+    "bypass": "Fort stays open",
+    "source": "d.hpp FilmD::scute, dome and gate"
+  },
+  "description": "A green tortoise stands beside a round hilltop fort whose domed roof matches its gold-edged shell.",
+  "entry": {
+    "main": "studio.cpp:11",
+    "shared": "Keep the chosen Stage subclass intact because direct builds the frame and light.hpp routes material IDs starting at SPECIAL to its custom shader.",
+    "start": "d.hpp:280",
+    "keep": "Use scute for the phase of each dome sector so shell retains the same sequence at both scales.",
+    "change": "Rebuild tortoise and gate around tort and fort, keeping the delay in shut aligned with the citadel branch of scute."
+  },
+  "visual": {
+    "hue": 43.86,
+    "colour": "Gold",
+    "brightness": 54.9,
+    "saturation": 22.2,
+    "palette": [
+      "#a09773",
+      "#60837b",
+      "#dacda5",
+      "#584f2d",
+      "#a68b3e"
+    ],
+    "motion": 2.861,
+    "place": [
+      0.2727,
+      0.3182
+    ],
+    "path": 267,
+    "near": [
+      "125a",
+      "120d",
+      "115a",
+      "40d",
+      "05d",
+      "118a",
+      "121b",
+      "113c",
+      "113a",
+      "31c"
+    ]
+  },
+  "variant": {
+    "sha256": "4f6ecc2c66d70380338cbe4fb2138a66d5deaa24151ed87003728796ce6d528a",
+    "label": "Fort stays open"
+  },
+  "simple": false
+}

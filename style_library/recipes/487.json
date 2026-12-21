@@ -1,0 +1,97 @@
+{
+  "id": "35c",
+  "number": 487,
+  "style": "Kalighat painting",
+  "title": "Made to Measure",
+  "action": "A tailor holds his breath until a brass button flies towards us and his apprentice lifts a much larger coat.",
+  "mechanism": "Fit loaded black brush sweeps to the changing silhouettes of cheeks, wrists and belly. Draw a warm wash inward on one side and let the pupils slide towards the new coat.",
+  "risk": "A constant line width loses the gathering pressure of a single long stroke. Watch the black edge travel around the swelling coat.",
+  "poster": 76,
+  "control": "STUDY_CONTROL=1 gives the same sculpted figures even contours and conventional shading.",
+  "transfer": "Let a self-important market vendor try to conceal a watermelon under a shawl.",
+  "sha256": "29f2f7c01bbf49b6bbea3b678bf4a9abd15bfd6636dbbdb14c1aed77b7b7ed4f",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Pull back",
+    "movement": "Release",
+    "light": "Daylight",
+    "tags": [
+      "Kalighat pat",
+      "Bengali painting",
+      "patachitra",
+      "caricature",
+      "watercolour",
+      "brush taper",
+      "tailor",
+      "button",
+      "coat",
+      "sideways glance"
+    ],
+    "signature": "Sweeping black curves gain weight around a rounding belly while a narrow wash settles inside each stroke.",
+    "form": "Loft the coat through ten changing sections. Sample each ring in 126 steps and find its two projected extremes after posing the body.",
+    "surface": "Swell the loaded edge with squared sine pressure. Fade brown wash inward over 0.032 units plus 4.1 times the local stroke width.",
+    "optics": "Recompute contour distances from the moving camera. Frame almond eyes against an empty ochre alcove so a sideways glance remains readable.",
+    "timing": "Release the middle button at 42.5%. Lead the head turn with the eyes as the raised hand clears the incoming coat.",
+    "frame": 76,
+    "check": "The button should be airborne above the torn thread. Compare the tapered black cheek and warm belly edge with the uniformly modelled control.",
+    "bypass": "Even contour and directional shading",
+    "source": "button.hpp Form::draw, Fit::coat and run"
+  },
+  "classic": {
+    "tradition": "Kalighat painting",
+    "category": "World traditions",
+    "aliases": [
+      "Kalighat pat",
+      "Kalighat patachitra",
+      "Bengali Kalighat painting"
+    ],
+    "direction": "Describe the pose with a few weighted curves on a spacious ground. Let a narrow, translucent wash turn each stroke into volume."
+  },
+  "description": "A brass button hangs in mid-air between a tailor in a tight red coat and his apprentice.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep the local Stage::warp hook even when changing the camera, since the room and dock projections bend screen positions while retaining camera depth.",
+    "start": "button.hpp:371",
+    "keep": "Keep the camera in place before Form::draw measures projected edges and reserve PAINT coordinates for distance and signed brush pressure.",
+    "change": "Change Fit::coat and model together, then retime runaway separately because the loose button follows its own path."
+  },
+  "visual": {
+    "hue": 33.92,
+    "colour": "Orange",
+    "brightness": 65.8,
+    "saturation": 35.9,
+    "palette": [
+      "#f1e0b0",
+      "#d14a2f",
+      "#d69850",
+      "#2f7b7b",
+      "#563d32"
+    ],
+    "motion": 3.77,
+    "place": [
+      0.2273,
+      0.0455
+    ],
+    "path": 40,
+    "near": [
+      "24a",
+      "08d",
+      "30a",
+      "35d",
+      "32a",
+      "08a",
+      "32c",
+      "30c",
+      "152b",
+      "145c"
+    ]
+  },
+  "variant": {
+    "sha256": "4edc47ad8334404651ea7d8c1365ca5f37f4b716abefb822773bd577a4f7cc20",
+    "label": "Even contour and directional shading"
+  },
+  "simple": true
+}

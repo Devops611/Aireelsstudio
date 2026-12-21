@@ -1,0 +1,98 @@
+{
+  "id": "69b",
+  "number": 176,
+  "style": "Art Deco",
+  "title": "A Stop Called Sunrise",
+  "action": "A heel drives the lowest pedal down and the organist rises into a fan of brass reflected in the black stage.",
+  "mechanism": "Pair stepped ranks of speaking pipes with a second rank splaying behind them. Carry the chevron grilles up on the lifts and clip the pipes at floor level before rendering their reflection.",
+  "risk": "Watch the heel settle on its pedal and the highest central pipe clear the top of frame during the last flourish.",
+  "poster": 114,
+  "control": "STUDY_CONTROL=1 raises level ranks of straight, parallel pipes without the chevrons or radial grille.",
+  "transfer": "An ocean liner backs from a pier as the deck rails and glowing windows form a symmetrical sunrise.",
+  "sha256": "45ef660a2d30672f5e2154731910e60e3a79a0258b7bbfb5320a0c826eddf358",
+  "collection": "Design",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Awe",
+    "scale": "Monumental",
+    "camera": "Pull back",
+    "movement": "Reveal",
+    "light": "Reflected",
+    "tags": [
+      "Art Deco",
+      "Style Moderne",
+      "theatre organ",
+      "sunburst",
+      "chevron",
+      "brass fluting",
+      "black lacquer",
+      "mirrored stage",
+      "pedal",
+      "organist"
+    ],
+    "signature": "An ascending terraced skyline splits into radial brass ranks that reach just as far down through black lacquer.",
+    "form": "Build two ranks on either side. Step 14 pipes towards a high centre and open a second bank of 17 per side at 0.072 radian intervals.",
+    "surface": "Use dark mouth slots and triangular lips to break each pipe. Sweep paired vertical highlights across the brass and keep chevron recesses black.",
+    "optics": "Cut the moving ranks at floor level and reflect the camera through that plane. Blur the reflection by one pixel and mix in warm lacquer.",
+    "timing": "Drop the pedal over frames 14 to 20. Open the fan from 36 to 101 and let the five crown pipes finish rising on 104.",
+    "frame": 114,
+    "check": "The centreline should bisect both the raised arms and the reflected pipe crown. If the floor halves split, clip the geometry before reflecting.",
+    "bypass": "Level ranks without sunburst",
+    "source": "organ.hpp House::registration and House::print, mirror.hpp Mirror::silver"
+  },
+  "classic": {
+    "tradition": "Art Deco",
+    "category": "Design",
+    "aliases": [
+      "Arts Décoratifs",
+      "Style Moderne",
+      "Deco cinema",
+      "Art Deco architecture"
+    ],
+    "direction": "Arrange stepped masses around a strong axis. Repeat the steps in polished reflections and release them into a precisely spaced fan."
+  },
+  "description": "A glossy black stage reflects a seated organist surrounded by a fan of golden pipes.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Retain each print method because Mirror scenes call silver before adding the receiving surface and Lounge::Room uses Atelier directly.",
+    "start": "organ.hpp:138",
+    "keep": "Keep the floor clipping in House::print before silver so pipes rising from below y = 0 cannot protrude into the reflection.",
+    "change": "Recompose the front and rear pipe loops in registration and adjust spread in House, recalculating staggered start times if the rank count changes."
+  },
+  "visual": {
+    "hue": 30.71,
+    "colour": "Orange",
+    "brightness": 17.6,
+    "saturation": 14.8,
+    "palette": [
+      "#250e19",
+      "#3c271f",
+      "#5c4029",
+      "#7c5c37",
+      "#ab874b"
+    ],
+    "motion": 7.394,
+    "place": [
+      0.4545,
+      0.6364
+    ],
+    "path": 479,
+    "near": [
+      "80c",
+      "75a",
+      "77d",
+      "75c",
+      "104b",
+      "124a",
+      "107d",
+      "01a",
+      "73d",
+      "54d"
+    ]
+  },
+  "variant": {
+    "sha256": "5b6277489bf74474181d16502e3761a1ec12e1eb7c8140ed98a6057e54ba0fc0",
+    "label": "Level ranks without sunburst"
+  },
+  "simple": false
+}

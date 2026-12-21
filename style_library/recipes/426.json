@@ -1,0 +1,118 @@
+{
+  "id": "48b",
+  "number": 426,
+  "style": "Dimensional paper animation",
+  "title": "Spring Litter",
+  "action": "A sow nudges a concertina in the trough and the last piglet somersaults onto her snout.",
+  "mechanism": "Overlap curved paper gores on the heads and crease the ears into peaked flaps. Solve the height of each ridge from a fixed sheet span as the accordion expands.",
+  "risk": "The lower pleats can obscure a piglet just before it springs clear of the rim.",
+  "poster": 66,
+  "control": "STUDY_CONTROL=1 turns the panels into continuous skin, rounds the ears and smooths the pleats.",
+  "transfer": "Fold a crowded night market into a pop-up atlas, then open the stalls in sequence.",
+  "sha256": "ae5ec58d75c977353ec482e47edca669bb7f28e63f6a979b91b819376b158189",
+  "collection": "Animation",
+  "recipe": {
+    "family": "Paper",
+    "mood": "Playful",
+    "scale": "Room",
+    "camera": "Orbit",
+    "movement": "Unfold",
+    "light": "Daylight",
+    "tags": [
+      "paper sculpture",
+      "paper stop motion",
+      "papercraft",
+      "pop-up paper",
+      "concertina",
+      "origami",
+      "piglets",
+      "sow",
+      "farm",
+      "windmill"
+    ],
+    "signature": "Pale cut cores flash as the paper springs open and a single hard fold throws a moving shadow into the next.",
+    "form": "Wrap the sow’s body in 18 overlapping gores. Use 13 for her head and nine for each piglet head, leaving a pale cut edge.",
+    "surface": "Put a sharp valley inside each peaked ear. Keep the dyed face slightly grainy and reserve pale stock for the cut edges.",
+    "optics": "Aim a low side key across the ridges. Arc from 2.86 units left of centre to 3.39 right to expose the overlapping seams.",
+    "timing": "Stagger releases by 12 frames. Solve ridge height from the projected run and fixed panel length, 0.412 across the trough and 0.31 on each vertical spring.",
+    "frame": 66,
+    "check": "The pleats should change from dark recesses to lit rims as the third piglet rises. Split the normals where adjacent panels meet.",
+    "bypass": "Rounded shells and smooth ribbons",
+    "source": "fold.hpp farm::gore and farm::accordion"
+  },
+  "classic": {
+    "tradition": "Dimensional paper animation",
+    "category": "Animation",
+    "aliases": [
+      "paper sculpture",
+      "paper stop motion",
+      "papercraft",
+      "pop-up paper"
+    ],
+    "direction": "Give the cut paper a visible pale core and a crease radius. Have every opening surface cast a new shadow on its neighbour."
+  },
+  "description": "A pink paper sow stands beside three piglets on concertina folds in a green trough.",
+  "entry": {
+    "main": "studio.cpp:17",
+    "shared": "Keep fleece.hpp when isolating a shot or remove the call to Stage::fibres from lens.hpp, since Stage::resolve still references it even for other take IDs.",
+    "start": "fold.hpp:182",
+    "keep": "Keep gore panels overlapping and preserve accordion’s fixed panel length and pale EDGE strips to show the cut core at each turn.",
+    "change": "Replace animal in farm::barn and adjust the release loop, keeping index 3 for the spring that separates from its passenger."
+  },
+  "visual": {
+    "hue": 24.41,
+    "colour": "Orange",
+    "brightness": 53.9,
+    "saturation": 31.4,
+    "palette": [
+      "#c16f5b",
+      "#426876",
+      "#898e5f",
+      "#e4be96",
+      "#e0a750"
+    ],
+    "motion": 4.425,
+    "place": [
+      0.2727,
+      0.1364
+    ],
+    "path": 48,
+    "near": [
+      "155d",
+      "43b",
+      "43a",
+      "03d",
+      "53a",
+      "53c",
+      "153a",
+      "46a",
+      "43d",
+      "140c"
+    ]
+  },
+  "variant": {
+    "sha256": "0f601027ce5767e2dbb7221534e0d1a8f71e66d6d13c652f4a42fd2baba094cd",
+    "label": "Rounded shells and smooth ribbons"
+  },
+  "other": {
+    "title": "A pop-up railway",
+    "note": "Flat roofs lift off a map. The walls unfold beneath them and windows light up along the train’s path.",
+    "file": "examples/48b.mp4",
+    "sha256": "fc651b4d8e9d7db76b3b04290895a30abaf3cb48bf239823bad055e8be6bb4de",
+    "frames": 144,
+    "terms": [
+      "alpine train",
+      "pop-up railway",
+      "pop-up book",
+      "pop-up train",
+      "clock tower",
+      "steam train",
+      "folding town"
+    ],
+    "tile": "examples/48b-105.webp",
+    "poster": 105,
+    "code": "examples/48b.zip",
+    "sourceSha256": "42cb0587b11e44637d10139b818bc266eaa8f13a81a8123072ee32294e53f65f"
+  },
+  "simple": false
+}

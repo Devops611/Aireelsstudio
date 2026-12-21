@@ -1,0 +1,89 @@
+{
+  "id": "122b",
+  "number": 402,
+  "style": "Landscapes inside jaws",
+  "title": "Winter Catches Cold",
+  "action": "A yawn passes through three wolves and two snowy sunsets before the tiniest wolf sneezes the jaws shut from inside.",
+  "mechanism": "Rotate muzzle and mandible about the same hinge. Trace both lip curves into a depth stencil that admits a snowy valley with a second, yawning wolf.",
+  "risk": "Inspect the first sliver of sunset and the last exposed fangs for light spilling through closed lips.",
+  "poster": 87,
+  "control": "STUDY_CONTROL=1 replaces the two valleys with a tongue and throat inside the original jaw.",
+  "transfer": "A giant oyster opens on a pearly bay where another oyster is just waking.",
+  "sha256": "da29d0308d5b0952bf7b067c4ee716d415b54dd1c6107acad515f565f4bf7d28",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Surrealism",
+    "mood": "Eerie",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Reveal",
+    "light": "Backlit",
+    "tags": [
+      "wolf",
+      "recursion",
+      "jaws",
+      "mouth",
+      "sneeze",
+      "yawn",
+      "winter",
+      "fur",
+      "sunset",
+      "snow",
+      "portal",
+      "fangs"
+    ],
+    "signature": "A cold muzzle frames a sunset, then another muzzle frames another sky before the smallest animal sneezes.",
+    "form": "Trace both lips with 118 samples each. Clip the smaller world to their changing outline and depth test its snow against the fangs.",
+    "surface": "Anchor tapered guard hairs to cheek derivatives. Give each its own root shade and lift the fine ends in the gust.",
+    "optics": "Use cool moonlight outside and a low orange sun behind the next head. Keep the snow shelf attached to the descending lip.",
+    "timing": "Scale by 0.424 and start each yawn 22 frames later. Reverse the order for the sneeze, eight frames apart.",
+    "frame": 87,
+    "check": "A pink tongue should appear only inside the third wolf. If fur crosses a valley, stencil the host neck separately from the lips.",
+    "bypass": "Single mouth and tongue",
+    "source": "yawn.hpp winter::howl, portal, Coat::lower and valley"
+  },
+  "description": "A wolf's open jaws frame two smaller yawning wolves against snowy trees and an orange sunset.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Keep the local stage.hpp with Salon because raster uses gates and openings to control visibility inside nested scenes.",
+    "start": "yawn.hpp:321",
+    "keep": "Project both edges of Jaw::lip in portal before adding inner geometry so the openings buffer clips each level to its parent.",
+    "change": "Change Coat and the nested valley in howl together, keeping the miniature tied to the moving lower lip."
+  },
+  "visual": {
+    "hue": 217.92,
+    "colour": "Blue",
+    "brightness": 28.3,
+    "saturation": 15.4,
+    "palette": [
+      "#1b2436",
+      "#586e96",
+      "#6e5b61",
+      "#d6d4dc",
+      "#be5f35"
+    ],
+    "motion": 7.89,
+    "place": [
+      0.7727,
+      0.5909
+    ],
+    "path": 152,
+    "near": [
+      "122d",
+      "16d",
+      "20c",
+      "113d",
+      "113b",
+      "114d",
+      "19c",
+      "125b",
+      "111c",
+      "142c"
+    ]
+  },
+  "variant": {
+    "sha256": "3bcaddd6040b6bf909db1d94ee14c8e9f11eb38453ce105bd0ca952d7aa4f99b",
+    "label": "Single mouth and tongue"
+  },
+  "simple": false
+}

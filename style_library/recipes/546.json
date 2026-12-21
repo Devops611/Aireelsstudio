@@ -1,0 +1,91 @@
+{
+  "id": "137b",
+  "number": 546,
+  "style": "Sculpted cartoon caricature",
+  "title": "Sculpted cartoon caricature",
+  "action": "A man inflates his cheeks to blow out one birthday candle. It relights before his whiskers have settled.",
+  "mechanism": "Hard wedges over tiny eyes give way to ballooning cheeks. The moustache overshoots the face on each change of direction.",
+  "risk": "Check the hat against the moving skull in the smear and follow each pupil from the wick to the viewer.",
+  "poster": 40,
+  "transfer": "Recast the party guest with a different physical effort and choose a small reversal to undo the huge gesture.",
+  "sha256": "9539885fbd14371ce29c621001a6fa1595607e9f60fc6c17273ca88bd9555831",
+  "collection": "Sculpture",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Gesture",
+    "light": "Studio",
+    "tags": [
+      "caricature",
+      "sculpted cartoon",
+      "birthday",
+      "candle",
+      "cake",
+      "moustache",
+      "exaggerated pose",
+      "smear",
+      "puffed cheeks"
+    ],
+    "signature": "Hard wedges over tiny eyes give way to ballooning cheeks. The moustache overshoots the face on each change of direction.",
+    "form": "Widen a tapered jaw at the cheek line and ride a pair of hooked whiskers over the moving volumes. Shear the entire head and hat together across the snap.",
+    "surface": "Keep the skin warm and matte. Put lacquer highlights on the cherry trim and the satin bow tie.",
+    "optics": "Separate the silhouette from a diagonal field of cool light and bend the glow along with its flame.",
+    "timing": "Inflate the cheeks over 27 frames. Snap the head forward in eight, then delay the eyebrows behind the returning light.",
+    "frame": 40,
+    "check": "Check the hat against the moving skull in the smear and follow each pupil from the wick to the viewer.",
+    "bypass": "Rigid jaw with whiskers fixed to the face",
+    "source": "main.cpp Birthday::face, Birthday::cake and Stage::material"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Retain the tapered planes, moving cheek lobes, whole-head shear and delayed flexible tips.",
+    "change": "Recast the party guest with a different physical effort and choose a small reversal to undo the huge gesture.",
+    "shared": "craft.hpp frames the features in local coordinates and studio.hpp resolves the resulting meshes in depth.",
+    "start": "main.cpp:6",
+    "main": "main.cpp:197"
+  },
+  "buildSha256": "62aca64ff4c1cac53f1181714236a9a370d84023cb2d73aaca51139d18654f87",
+  "description": "A man inflates his cheeks to blow out one birthday candle. It relights before his whiskers have settled.",
+  "visual": {
+    "hue": 186.02,
+    "colour": "Teal",
+    "brightness": 47.6,
+    "saturation": 42.0,
+    "palette": [
+      "#39acb3",
+      "#237685",
+      "#522a2f",
+      "#d29870",
+      "#de524a"
+    ],
+    "motion": 1.038,
+    "place": [
+      0.8,
+      0.44
+    ],
+    "path": 487,
+    "near": [
+      "126b",
+      "151c",
+      "148c",
+      "137a",
+      "15d",
+      "23a",
+      "112c",
+      "136d",
+      "129b",
+      "38d"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "cartoon caricature",
+    "exaggerated animation",
+    "broad comedy",
+    "comic 3D",
+    "elastic face",
+    "animated caricature"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "38a",
+  "number": 139,
+  "style": "Sand roller casting",
+  "title": "The Plumed Charge",
+  "action": "A carved drum leaves a line of cavalry rising from wet sand, with the last helmet caught in the wood.",
+  "mechanism": "Wrap the depth of a mounted figure into three cavities around a drum and use the same mesh to release packed sand behind its tangent. Let the horse gather its legs and roll upright while the crest catches in the final recess.",
+  "risk": "Check the shadow beneath the rising hooves and the feather left on the last turn.",
+  "poster": 85,
+  "control": "STUDY_CONTROL=1 planes the cavities flush while the same sand figures rise.",
+  "transfer": "Roll swimming koi out of a bed of icing with a carved pastry pin.",
+  "sha256": "7b6e5c10a42cf09e0c0331561d5efbaa6e094ba081866abf0f77b7aaba0a5fec",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Track",
+    "movement": "Release",
+    "light": "Sunset",
+    "tags": [
+      "sand sculpture",
+      "horse",
+      "cavalry",
+      "carved roller",
+      "relief",
+      "mould",
+      "beach",
+      "wet sand",
+      "wood grain"
+    ],
+    "signature": "One profile sweeps into the wood and out of the sand as a fully rounded figure.",
+    "form": "Unwrap three copies of a relief around a drum of circumference 813. Derive the angle from displacement divided by radius to keep tangency.",
+    "surface": "Cut 68% of the forward depth into the wood. Bind the grain to arc length and scatter a few loose grains at release.",
+    "optics": "View the trailing edge from an oblique angle and use shallow side light to separate the cavity walls from the raised casting.",
+    "timing": "Hold the relief flat for 154 units past tangency. Rotate the volume upright by 257 units, moving extremities on a delayed rebound.",
+    "frame": 85,
+    "check": "The feather and front leg should still read inside the roller. If the silhouette smears, increase the arc resolution before deepening the cut.",
+    "bypass": "Flat drum with no cavities",
+    "source": "cavalry.hpp Seal and Beach::rise, horse.hpp Cavalier"
+  },
+  "description": "A sand-coloured rider gallops along the beach behind a wooden drum carved with the shape of a horse.",
+  "entry": {
+    "main": "main.cpp:8",
+    "shared": "Include studio.hpp before the selected take header and pass a frame number to Stage, keeping any cached impression separate from per-frame geometry.",
+    "start": "cavalry.hpp:77",
+    "keep": "Keep Seal sampling the depth of Cavalier::make and let Beach::rise unroll the same vertices and normals from the sand.",
+    "change": "Replace the figure in Cavalier::make and centre its side view at height mid within a square of width spacing so the impression matches the emerging form."
+  },
+  "visual": {
+    "hue": 29.5,
+    "colour": "Orange",
+    "brightness": 47.4,
+    "saturation": 33.1,
+    "palette": [
+      "#c07e44",
+      "#7c512f",
+      "#dac694",
+      "#3f2616",
+      "#4e7f8b"
+    ],
+    "motion": 6.199,
+    "place": [
+      0.0,
+      0.5
+    ],
+    "path": 23,
+    "near": [
+      "44c",
+      "40a",
+      "72d",
+      "49b",
+      "71a",
+      "29c",
+      "47b",
+      "48d",
+      "40c",
+      "38c"
+    ]
+  },
+  "variant": {
+    "sha256": "3be0e885b833dd50e77ca574a9a8e014203fbb0ef55d60eeccfd52e031c714b4",
+    "label": "Flat drum with no cavities"
+  },
+  "simple": false
+}

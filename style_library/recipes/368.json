@@ -1,0 +1,98 @@
+{
+  "id": "31b",
+  "number": 368,
+  "style": "Dada",
+  "title": "Approved by No. 13",
+  "action": "An official brings his stamp down so hard that the far end of his desk awards him a rosette between the eyes.",
+  "mechanism": "Print a portrait, a boot and a gear train through independent cameras. Tear the impressions over moving curved meshes, give a boot the scale of a lapel and let a clock serve as a monocle.",
+  "risk": "Check that the medal clears the desk edge and the fresh cancellation remains visible behind the lifting stamp.",
+  "poster": 41,
+  "control": "STUDY_CONTROL=1 keeps the official, lever, stamp and prize intact while removing the mismatched print fragments and borrowed machinery.",
+  "transfer": "A conductor in a typewriter collar trying to run a railway with a tuning fork.",
+  "sha256": "e4fae1ce99ca1ee2029d7e124058eb4ab0f7005586c438827374dd2db515b60f",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Paper",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Push in",
+    "movement": "Impact",
+    "light": "Studio",
+    "tags": [
+      "Dada",
+      "Dada photomontage",
+      "Dada collage",
+      "Dadaism",
+      "halftone",
+      "torn paper",
+      "rubber stamp",
+      "clockwork",
+      "rosette",
+      "bureaucrat",
+      "boot"
+    ],
+    "signature": "A tiny engraved man wraps his boss’s sleeve and a whole boot serves as a lapel beneath an enormous gear monocle.",
+    "form": "Render three separate 544-square printing plates from the original solids. Reuse the boot at a new scale and place a watch movement over one eye.",
+    "surface": "Tear the mesh boundary. Lift the coat scraps by 3 mm plus the edge weight times 24 mm times (1 + 2 × kick). Vary the edge by another 4 mm.",
+    "optics": "Keep the pivot visible beneath the envelope. Rake shadows across the torn backing and turn the portrait’s halftone screen against the stripes of the machinery.",
+    "timing": "Launch the rosette from the moving tabletop at 47.2% and pin it to the head at 70.6%. Give the ribbons a slower follow-through.",
+    "frame": 41,
+    "check": "Look for a printed face on the upper arm and a boot across the coat. If either floats, recalibrate the wrap radius at the sleeve.",
+    "bypass": "Continuous surfaces and ordinary suit",
+    "source": "b.hpp Plates, scrap and Blow::flower"
+  },
+  "classic": {
+    "tradition": "Dada",
+    "category": "Painting",
+    "aliases": [
+      "Dadaism",
+      "Dada photomontage",
+      "Dada collage"
+    ],
+    "direction": "Assemble a figure or machine from incompatible engraved parts. Give one of the substitutions a perfectly logical job with an absurd consequence."
+  },
+  "description": "An official in a hat marked 13 raises a stamp among giant cogs and scraps of newspaper.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Each header pulls in figure.hpp and expects normalised Stage::t, so keep the selected namespace and its own final pass when trimming main.cpp.",
+    "start": "b.hpp:433",
+    "keep": "Keep the curled edges and exposed backing in scrap and sample the cached Plates in Tabloid::develop to print on moving surfaces.",
+    "change": "Restage official and medal through Blow, editing Plates separately if you want new printed motifs since the atlas is built only once."
+  },
+  "visual": {
+    "hue": 39.64,
+    "colour": "Gold",
+    "brightness": 57.4,
+    "saturation": 15.6,
+    "palette": [
+      "#d8cbaa",
+      "#958c77",
+      "#3d3932",
+      "#48747a",
+      "#df4729"
+    ],
+    "motion": 12.803,
+    "place": [
+      0.7273,
+      0.1364
+    ],
+    "path": 162,
+    "near": [
+      "43b",
+      "53c",
+      "48b",
+      "48c",
+      "140c",
+      "60a",
+      "09b",
+      "29b",
+      "43a",
+      "28d"
+    ]
+  },
+  "variant": {
+    "sha256": "c12ff44e0679ef1dd9aec20fd1fd834092984c01c779499a47202722920d47a8",
+    "label": "Continuous surfaces and ordinary suit"
+  },
+  "simple": false
+}

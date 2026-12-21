@@ -1,0 +1,86 @@
+{
+  "id": "93b",
+  "number": 429,
+  "style": "Running on holes",
+  "title": "Six Feet of Air",
+  "action": "A basilisk sprints across a stream, pulling its toes free a moment before each pocket of air pinches shut.",
+  "mechanism": "Trace a split waterline through the swell. From each footfall grow a fluted pocket with a constricting neck and give its spray, rings and bubbles separate lifetimes.",
+  "risk": "Check the recovering toes against the narrowest part of the air pocket as the camera slows.",
+  "poster": 50,
+  "control": "STUDY_CONTROL=1 keeps the impact spray and ripples but suppresses entrained air and bubbles.",
+  "transfer": "Watch a diving gannet pierce the surface from a floating hide.",
+  "sha256": "c892991b3881ca9c045cf01a59b721deeb52ab005c831601913a02609d10cd6b",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Kinetic",
+    "scale": "Intimate",
+    "camera": "Track",
+    "movement": "Impact",
+    "light": "Underwater",
+    "tags": [
+      "basilisk",
+      "running lizard",
+      "split dome",
+      "waterline",
+      "splash",
+      "air cavity",
+      "pinch off",
+      "slow motion",
+      "bubbles"
+    ],
+    "signature": "A glossy air pocket makes the invisible support under each stride visible.",
+    "form": "Link both feet and fluid to one step index. Solve knees from ankle and hip, then splay five toes as they land.",
+    "surface": "Loft a 61 sided pocket to 0.907 step units deep. Constrict the neck 29 percent down and shed rising bubbles.",
+    "optics": "Aim across the stream just above the moving surface. Trace the highest intervening ripple and refract the foot through the nearer wall.",
+    "timing": "Hold each planted foot at the impact coordinate. Pinch the pocket from 0.81 to 1.19 steps, just as the next foot lands.",
+    "frame": 50,
+    "check": "The bent foot sits inside a bright hollow. If the toes pierce the edge, widen the mouth before increasing depth.",
+    "bypass": "Ripples and spray alone",
+    "source": "b.hpp Runner::leg and River::volume"
+  },
+  "description": "A bright green basilisk lizard runs across turquoise water, one hind foot inside a pocket of air.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include lens.hpp and call the chosen shoot with both normalised time and the frame index, then send its returned Frame to output.",
+    "start": "b.hpp:276",
+    "keep": "Use one step value for Runner::leg and River::volume so the cavity narrows under the same alternating foot that created it.",
+    "change": "Change the pace in B::shoot and the stance in leg, matching the offsets in volume to the new foot width and keeping stride common to both."
+  },
+  "visual": {
+    "hue": 181.13,
+    "colour": "Teal",
+    "brightness": 47.7,
+    "saturation": 30.5,
+    "palette": [
+      "#3b6a42",
+      "#105e67",
+      "#7eb265",
+      "#3eb0aa",
+      "#e7efad"
+    ],
+    "motion": 12.936,
+    "place": [
+      1.0,
+      0.3182
+    ],
+    "path": 226,
+    "near": [
+      "20d",
+      "122c",
+      "81c",
+      "96c",
+      "81d",
+      "74d",
+      "81a",
+      "58d",
+      "90b",
+      "52a"
+    ]
+  },
+  "variant": {
+    "sha256": "4381f51901038cdb01e1097efea2e8c90162aed8f6b5639aedcf226d877948f6",
+    "label": "Ripples and spray alone"
+  },
+  "simple": false
+}

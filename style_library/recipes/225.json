@@ -1,0 +1,98 @@
+{
+  "id": "71a",
+  "number": 225,
+  "style": "Arts and Crafts",
+  "title": "The Last Strawberry",
+  "action": "A thrush tears a strawberry from the back of an oak settle and flies through the carving to feed a chick.",
+  "mechanism": "Pierce the rails with a repeat of lobed leaves and fruit. Carve the wings in overlapping scallops and carry the oak grain on each joint through raking light.",
+  "risk": "Check the broken repeat at take-off and the shared grip on the berry before the chick swallows.",
+  "poster": 2,
+  "control": "STUDY_CONTROL=1 replaces the pierced arches and their companion birds with plain spindles and a fruiting twig.",
+  "transfer": "The lid of a sewing chest lifts on interlaced, flowering hinges.",
+  "sha256": "c250701e601d63239b04e69869e75cb1ba91b48613810d82e3359e82252a0c6e",
+  "collection": "Design",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Tender",
+    "scale": "Intimate",
+    "camera": "Fly through",
+    "movement": "Flight",
+    "light": "Daylight",
+    "tags": [
+      "Arts and Crafts",
+      "British Arts and Crafts",
+      "wood carving",
+      "pierced oak",
+      "botanical repeat",
+      "stained wood",
+      "thrush",
+      "strawberry",
+      "openwork",
+      "furniture",
+      "nest"
+    ],
+    "signature": "A repeating oak ornament breaks rank. Sunlight slips through the hole that its carved bird leaves behind.",
+    "form": "Set out 1.48-unit bays between pegged posts. Interlace tapering branches, scalloped leaves and feather relief so the moving subject completes one arch.",
+    "surface": "Cut veins down the ridges. Rotate growth rings and pores with each working joint, exposing warm oak through the worn red and green stains.",
+    "optics": "Rake the relief from high camera left. Open at 56.5 degrees across three bays and slip through the centre as the focus moves behind it.",
+    "timing": "Stretch the stem until frame 38, then release its damped recoil over four frames. Give the second beak the fruit from 115.",
+    "frame": 2,
+    "check": "Look for a single bird emerging from a pair of mirrored arches. If the leaded panes compete with the carving, widen the aperture.",
+    "bypass": "Plain spindles and a fruiting twig",
+    "source": "settle.hpp Panel::vines, Panel::bind and Panel::play"
+  },
+  "classic": {
+    "tradition": "Arts and Crafts",
+    "category": "Design",
+    "aliases": [
+      "Arts and Crafts movement",
+      "British Arts and Crafts",
+      "Arts & Crafts design"
+    ],
+    "direction": "Cut a local plant or animal motif into an honest material. Preserve the hand-made variations and give one break in the repeat a purpose."
+  },
+  "description": "Carved wooden thrushes perch among red strawberries and white flowers on the back of a bench.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Keep forms.hpp and studio.h together and use each scene’s print method for the finishing pass after develop.",
+    "start": "settle.hpp:266",
+    "keep": "Use bind on each moving group so surface can recover local wood grain from coords and reserve material numbers below 64 for the base inks.",
+    "change": "Restage bird and nestling in play, deriving the transfer from fruitPoint and offering so the prop stays between the two beaks."
+  },
+  "visual": {
+    "hue": 31.39,
+    "colour": "Orange",
+    "brightness": 46.1,
+    "saturation": 30.4,
+    "palette": [
+      "#683f21",
+      "#af6f37",
+      "#87824e",
+      "#ecde9c",
+      "#444c2c"
+    ],
+    "motion": 14.994,
+    "place": [
+      0.0909,
+      0.4091
+    ],
+    "path": 25,
+    "near": [
+      "40a",
+      "38a",
+      "41c",
+      "72d",
+      "40c",
+      "49b",
+      "44c",
+      "29c",
+      "71b",
+      "48d"
+    ]
+  },
+  "variant": {
+    "sha256": "4ceee2d8944c2afd4e63517c8e6e1cfcd9ef4916c07ffdd3524e9f02f1647f60",
+    "label": "Plain spindles and a fruiting twig"
+  },
+  "simple": false
+}

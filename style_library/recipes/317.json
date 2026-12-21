@@ -1,0 +1,87 @@
+{
+  "id": "89b",
+  "number": 317,
+  "style": "A web made of suns",
+  "title": "A Moment Short of Morning",
+  "action": "A heavy drop slips free as a moving line of gold reaches the lowest spoke, and the loaded web snaps back.",
+  "mechanism": "Settle a preloaded radial spring net, attach water collars to local tangents and spread finite solar highlights along them. Sample the shutter more densely where the release wave crosses the silk.",
+  "risk": "Very fine silk can flicker or form dotted echoes during the rebound. Check the lowermost rings just after the drop breaks free.",
+  "poster": 73,
+  "control": "STUDY_CONTROL=1 keeps the elastic motion and replaces the optical response of the collars and hanging drop with diffuse shading.",
+  "transfer": "Follow wet fishing lines pulled taut above a harbour.",
+  "sha256": "d231a37b6045aad3e907cdfe6e233643c0a5cb8633b157532f4428ec7e7a6b04",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Dreamlike",
+    "scale": "Macro",
+    "camera": "Push in",
+    "movement": "Release",
+    "light": "Backlit",
+    "tags": [
+      "spider web",
+      "orb web",
+      "dew",
+      "elasticity",
+      "silk",
+      "drop",
+      "sunrise",
+      "shutter",
+      "specular",
+      "spring net"
+    ],
+    "signature": "A single moving fan of golden reflections picks out the tension in nearly invisible silk.",
+    "form": "Settle 28 spokes and 19 turns as a spring lattice. Weight one outer junction and its immediate neighbours before animating the release.",
+    "surface": "Attach each spindle to the tangent of a bowed segment. Make the axial ratio vary between 1.093 and 1.73 so the small beads read as collars.",
+    "optics": "Project the half vector onto the collar, stretch the glint along the axis and scale its energy by projected radius below one pixel.",
+    "timing": "Taper the stretched neck around frame 78.5. Increase the 0.293 frame shutter to 11 samples for the first recoil.",
+    "frame": 73,
+    "check": "The golden arc should lead to a clear neck above the pendant. Compare the bypass to check that the flare follows individual collars.",
+    "bypass": "Diffuse droplets",
+    "source": "filament.hpp net, collar and pendulum"
+  },
+  "description": "A single heavy drop hangs from the lowest strand of a spider’s web dotted with golden dew.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Call initNoise before the Study constructor and retain marsh.hpp for a, c and d, while Filament draws its strands directly into frame buffers.",
+    "start": "filament.hpp:253",
+    "keep": "Keep the fractional shutter samples shared by strand and pendulum so the weighted knot, reflective collars and falling load blur in step.",
+    "change": "Move weight and the hardcoded knot in pendulum together, updating its frozen frame 78 sample and the dense shutter window if release moves."
+  },
+  "visual": {
+    "hue": 186.68,
+    "colour": "Teal",
+    "brightness": 15.9,
+    "saturation": 11.0,
+    "palette": [
+      "#0a2024",
+      "#1f3d3b",
+      "#999f87",
+      "#487c7d",
+      "#c3a770"
+    ],
+    "motion": 6.567,
+    "place": [
+      0.9545,
+      0.7727
+    ],
+    "path": 463,
+    "near": [
+      "81c",
+      "90b",
+      "87a",
+      "96b",
+      "99a",
+      "110a",
+      "109d",
+      "91c",
+      "81a",
+      "19c"
+    ]
+  },
+  "variant": {
+    "sha256": "d7f8010ccb25a74a788f8caf8194297d9480c1dc5da907a73e7906eec5cb267d",
+    "label": "Diffuse droplets"
+  },
+  "simple": true
+}

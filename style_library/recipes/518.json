@@ -1,0 +1,101 @@
+{
+  "id": "130b",
+  "number": 518,
+  "style": "Groomed fur in feature animation",
+  "title": "Groomed fur in feature animation",
+  "action": "A red panda cub watches a snowflake settle on its nose, sneezes it away and breaks into a grin.",
+  "mechanism": "The eye travels first. A searching look moves the brow, then the ears, while the pale guard hairs on the moving silhouette catch the last sun.",
+  "risk": "Step through the blink and sneeze. The eyelids should meet on the globe, the snowflake should stay on the nose until release and the roots must travel with the skull.",
+  "poster": 66,
+  "transfer": "Replace Cub::skull, the markings in Cub::face and the comb directions together when changing species.",
+  "sha256": "a6b248e3ec1cadc6175eacc680095ee9ed8a5dd2e75db30684dcb7cdfaa8aeb2",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Tender",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Gesture",
+    "light": "Backlit",
+    "tags": [
+      "guard hairs",
+      "fur clumps",
+      "character animation",
+      "red panda",
+      "brows",
+      "eyelids",
+      "eye acting",
+      "whiskers",
+      "snowflake",
+      "winter",
+      "rim lighting",
+      "bokeh",
+      "sneeze"
+    ],
+    "signature": "The eye travels first. A searching look moves the brow, then the ears, while the pale guard hairs on the moving silhouette catch the last sun.",
+    "form": "Shape the cheek, bridge, pads and eye sockets on one skull. Wrap the lids around recessed spheres and bunch the cheeks as the mouth opens.",
+    "surface": "Seed a permanent field of roots on the skin. Bend short fibres round the sockets, comb long clumps over the cheekbones and extend a few guard hairs beyond each tuft.",
+    "optics": "Keep the corneas and nose in focus against defocused winter light. Separate warm transmission at the fur tips from cool snow bounce under the chin.",
+    "timing": "Lead the turn with the pupils, hold the flake across two nose twitches and fold the ears on the sneeze. Let the whiskers swing through the rebound before the smile settles.",
+    "frame": 66,
+    "check": "Step through the blink and sneeze. The eyelids should meet on the globe, the snowflake should stay on the nose until release and the roots must travel with the skull.",
+    "bypass": "Bare sculpt with the groom and whiskers removed",
+    "source": "main.cpp Cub::pose, Cub::groom, crystal, paint and shot. The subpixel fibre rasteriser is Stage::hair in lens.hpp."
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Retain a single attention point for both eyes and strand roots fixed in the undeformed skin.",
+    "change": "Replace Cub::skull, the markings in Cub::face and the comb directions together when changing species.",
+    "shared": "The lens projects the sculpt and each curved fibre through the same depth buffer before defocus and halation.",
+    "start": "main.cpp:8",
+    "main": "main.cpp:480"
+  },
+  "buildSha256": "926ec75b7af1683944fe15c147a7ff99841cf4240d63cc3e1fd1529ce16ba60e",
+  "description": "A red panda cub watches a snowflake settle on its nose, sneezes it away and breaks into a grin.",
+  "visual": {
+    "hue": 21.24,
+    "colour": "Orange",
+    "brightness": 51.7,
+    "saturation": 19.2,
+    "palette": [
+      "#647f89",
+      "#a89186",
+      "#e3c099",
+      "#402a26",
+      "#d26841"
+    ],
+    "motion": 4.149,
+    "place": [
+      0.44,
+      0.32
+    ],
+    "path": 330,
+    "near": [
+      "84d",
+      "130d",
+      "82c",
+      "92c",
+      "92d",
+      "93c",
+      "13b",
+      "95d",
+      "05a",
+      "126a"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "Pixar",
+    "Pixar style animation",
+    "Disney Pixar",
+    "Pixar animal",
+    "fluffy character",
+    "furry feature animation",
+    "naturalistic animal animation",
+    "family feature CGI",
+    "groomed animal acting",
+    "digital fur",
+    "red panda",
+    "furry character"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "29b",
+  "number": 312,
+  "style": "Javanese batik",
+  "title": "The Wax Monsoon",
+  "action": "A child in a saffron cape jumps down the steps and sends a white crown of water into a commuter’s moustache.",
+  "mechanism": "Draw paired wax lines and dotted curls in the material grid, reserving cream first and warm soga brown before the indigo bath. Stretch the design over the breaking sheet of water.",
+  "risk": "Check the boot at landing and the clarity of the cream dots as the nearest hood turns.",
+  "poster": 81,
+  "control": "STUDY_CONTROL=1 lets the dye flood both sets of reserves on the same moving cloth and water.",
+  "transfer": "A flock of swallows taking off from a field of ripe rice.",
+  "sha256": "0c817661e45164a0fe0916c782044f021b3095243a53e2bffe25b8f9b149a291",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Textile",
+    "mood": "Mischievous",
+    "scale": "Street",
+    "camera": "Follow",
+    "movement": "Impact",
+    "light": "Overcast",
+    "tags": [
+      "Javanese batik",
+      "batik tulis",
+      "Indonesian batik",
+      "wax resist",
+      "canting",
+      "soga brown",
+      "indigo",
+      "raincoats",
+      "splash",
+      "stairs"
+    ],
+    "signature": "Cream spirals with dotted spurs wind round the cloth, then open into long cream forks in the splash.",
+    "form": "Wrap four repeats around a fluted cape, preserving the chart through every fold. Carry a second chart up the deforming surface of a hollow jet.",
+    "surface": "Build separate masks in a 768-square tile. Reserve undyed cloth with a double wax trail, protect the brown centres, then leak indigo through hairline breaks.",
+    "optics": "Lower the camera with the descending feet. Light across the folds so each pale curl turns through several values.",
+    "timing": "Land the boots at 48% of the shot. Let the jet rise under gravity for 0.47 seconds before its stems fold back.",
+    "frame": 81,
+    "check": "The child’s cape and splash should share a fine resist line. If the jet reads as a rigid wall, cut openings between its ridges.",
+    "bypass": "Both dye baths without wax",
+    "source": "b.hpp Canting, Dye::both and crown"
+  },
+  "classic": {
+    "tradition": "Javanese batik",
+    "category": "World traditions",
+    "aliases": [
+      "Batik tulis",
+      "Indonesian batik",
+      "Wax resist dyeing"
+    ],
+    "direction": "Reserve the curving pale marks before laying on dye. Hold their spacing in cloth coordinates so the pattern wraps convincingly through folds."
+  },
+  "description": "A child in an orange rain cape splashes water into the face of a man on the steps.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Use figure.hpp with the local Stage at normalised time and preserve each namespace’s material IDs, since their values control the print or carving pass.",
+    "start": "b.hpp:422",
+    "keep": "Keep Canting as a cached wax pattern and pass continuous surface coordinates into Dye::both so the same reserve wraps cloth and water.",
+    "change": "Change the landing in Walker and reset both the origin and start time in crown, which launches independently of the boot geometry."
+  },
+  "visual": {
+    "hue": 29.68,
+    "colour": "Orange",
+    "brightness": 48.5,
+    "saturation": 20.0,
+    "palette": [
+      "#7d6f61",
+      "#494e57",
+      "#e5d6ad",
+      "#834b31",
+      "#ca9150"
+    ],
+    "motion": 10.575,
+    "place": [
+      0.1818,
+      0.3182
+    ],
+    "path": 29,
+    "near": [
+      "47a",
+      "43c",
+      "10d",
+      "47c",
+      "47d",
+      "42b",
+      "53b",
+      "16b",
+      "37d",
+      "40a"
+    ]
+  },
+  "variant": {
+    "sha256": "bafa1b9c9db3b236f8a31e6a5e1e9b0a9d68fa6ec85992ffed06bf43b9f183dd",
+    "label": "Both dye baths without wax"
+  },
+  "simple": false
+}

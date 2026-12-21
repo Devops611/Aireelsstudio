@@ -1,0 +1,96 @@
+{
+  "id": "65d",
+  "number": 495,
+  "style": "Photo booth portraiture",
+  "title": "Four for a Shilling",
+  "action": "Two friends jostle for a photograph, break into laughter and slide off the stool just before the final flash.",
+  "mechanism": "Expose the same booth through a fixed frontal lens at each burst, preserving the moving shadows on the velvet. Wrap the four exposures around a continuous curling strip pulled between two chrome rollers.",
+  "risk": "Keep the same curtain folds in view as the pair falls away, or the last cell can look unexposed.",
+  "poster": 136,
+  "control": "STUDY_CONTROL=1 prints the first exposure in every cell.",
+  "transfer": "A magician makes a white rabbit vanish from a coin-operated portrait stand.",
+  "sha256": "e292ca9dbaab722049fe1e1d21f4e54b4932ed609f76e22158c90e7133aa7f50",
+  "collection": "Cinema",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Pull back",
+    "movement": "Gesture",
+    "light": "Studio",
+    "tags": [
+      "photobooth strip",
+      "automatic portrait photography",
+      "four-frame photo strip",
+      "photo booth",
+      "friends",
+      "flash photography",
+      "velvet curtain",
+      "portraits",
+      "chrome rollers"
+    ],
+    "signature": "Four square portraits catch the same velvet folds behind two laughing faces, one face and finally no faces at all.",
+    "form": "Trap the sitters between a shallow stool and a high shelf. Let one shoulder drive the other off balance.",
+    "surface": "Fit four 315-pixel square exposures inside cream margins. Curl the continuous strip from a roller to a fingertip as the draw reaches 341 mm.",
+    "optics": "Render a second view through a fixed 2.15 focal multiplier for every exposure. Cast hard shadows back onto pleated velvet.",
+    "timing": "Flash on frames 10, 35, 61 and 88. Delay the off-balance sitter by six frames to catch a different silhouette every time.",
+    "frame": 136,
+    "check": "Follow the pleats through all four portraits. If the final cell still has a pair of faces, verify the exposure index per cell.",
+    "bypass": "Repeat the first portrait",
+    "source": "booth.cpp Pair::expose and Strip::develop"
+  },
+  "classic": {
+    "tradition": "Photo booth portraiture",
+    "category": "Cinematography",
+    "aliases": [
+      "photobooth strip",
+      "automatic portrait photography",
+      "four-frame photo strip"
+    ],
+    "direction": "Repeat one fixed framing with a hard frontal flash. Keep the set constant so small differences between sittings carry the whole event."
+  },
+  "description": "A hand holds a photo booth strip showing two friends laughing and a final frame of bare curtains.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep studio.hpp for cast and lighting and remove unused calls in main.cpp before linking a single scene because each has its own object file.",
+    "start": "booth.cpp:157",
+    "keep": "Keep Pair::expose switching to the fixed square view for snapshots and let Strip::develop map all four cells onto one curling sheet.",
+    "change": "Restage friendAt in poseBoth and adjust times with the Pair cues because the same array triggers the live flash and the saved portraits."
+  },
+  "visual": {
+    "hue": 19.88,
+    "colour": "Orange",
+    "brightness": 31.7,
+    "saturation": 15.3,
+    "palette": [
+      "#132631",
+      "#5b494c",
+      "#a1aa9c",
+      "#ad5336",
+      "#efed66"
+    ],
+    "motion": 14.556,
+    "place": [
+      0.5909,
+      0.6818
+    ],
+    "path": 390,
+    "near": [
+      "57b",
+      "137c",
+      "15b",
+      "146d",
+      "58a",
+      "60a",
+      "57a",
+      "19b",
+      "57c",
+      "65b"
+    ]
+  },
+  "variant": {
+    "sha256": "bcc3a33fbb3437214698240a653257d970c58834b19aa7acea076e18bea1b48e",
+    "label": "Repeat the first portrait"
+  },
+  "simple": false
+}

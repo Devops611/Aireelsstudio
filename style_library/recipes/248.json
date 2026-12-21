@@ -1,0 +1,99 @@
+{
+  "id": "116d",
+  "number": 248,
+  "style": "Hand-painted 3D animation",
+  "title": "Encore for a Hat",
+  "action": "An opera singer vanishes behind a peacock hat, sending a ripple of craning necks through the stalls.",
+  "mechanism": "Lay overlapping fans of bristle marks in each model’s local frame. Glaze the cheek patches lightly, press hard on the velvet and catch the turned strokes in warm footlights.",
+  "risk": "Watch the cheek dabs during the turn. They must stay fixed to the smile while the gold light moves over them.",
+  "poster": 87,
+  "control": "STUDY_CONTROL=1 removes the scumbling, dry bristles and loaded strokes from the same forms and lighting.",
+  "transfer": "Two wrestlers and a referee turn under a ring of hot lamps.",
+  "sha256": "7344ad7a7958e7f38c1bb324b97b6ab97d983ca78fbf8824bef299cda86e25df",
+  "collection": "Animation",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Orbit",
+    "movement": "Turn",
+    "light": "Chiaroscuro",
+    "tags": [
+      "painterly 3D",
+      "hand painted textures",
+      "painted CGI",
+      "3D brushwork",
+      "oil painting",
+      "bristles",
+      "opera",
+      "peacock",
+      "hat",
+      "velvet",
+      "crowd"
+    ],
+    "signature": "Broad strokes bend around each cheek and sleeve, breaking into separate bristles on the feathers.",
+    "form": "Sculpt the blush into the cheek surface. Build each plume from 31 pairs of tapered barbs around a flexible gilt shaft.",
+    "surface": "Overlap three rows of bristled dabs in local coordinates. Use 22 rows per unit on faces and 11 on velvet, reversing the stroke direction.",
+    "optics": "Mix low amber footlights with a cooler overhead fill. Let dark strokes break up highlights as the model turns.",
+    "timing": "Raise the brim in 21 frames. Orbit as each row begins leaning 4.37 frames after the previous one, leading each tilt with the eyes.",
+    "frame": 87,
+    "check": "The red dress should show broad warm strokes below finer cheek marks. Scrub through the turn and check that the marks follow the folds.",
+    "bypass": "Smooth paint and continuous lighting",
+    "source": "d.hpp gala::load and dShade for brushwork, gala::Patron and gala::plumage for motion"
+  },
+  "classic": {
+    "tradition": "Hand-painted 3D animation",
+    "category": "Animation",
+    "aliases": [
+      "painterly 3D",
+      "hand painted textures",
+      "painted CGI",
+      "3D brushwork"
+    ],
+    "direction": "Follow the form with brush direction and vary the size of each mark. Hold those decisions to the moving surface through every turn."
+  },
+  "description": "Theatre patrons lean sideways around a broad purple hat decorated with a pink flower and peacock feathers.",
+  "entry": {
+    "main": "main.cpp:20",
+    "shared": "Retain the chosen Stage::material and background branches in light.hpp and call the matching finish routine after resolve, which handles the lens blur.",
+    "start": "d.hpp:363",
+    "keep": "Preserve patch coordinates in dShade so load can vary bristle direction and stroke width with the material as the models turn.",
+    "change": "Restage orchestra through Patron, keeping index zero for the lead and the row offsets in the frame passed to each spectator."
+  },
+  "visual": {
+    "hue": 9.89,
+    "colour": "Red",
+    "brightness": 32.8,
+    "saturation": 30.1,
+    "palette": [
+      "#78373a",
+      "#422039",
+      "#c2543e",
+      "#d09b79",
+      "#436d64"
+    ],
+    "motion": 12.606,
+    "place": [
+      0.1364,
+      0.6364
+    ],
+    "path": 17,
+    "near": [
+      "138b",
+      "20a",
+      "50a",
+      "34a",
+      "116a",
+      "22d",
+      "45c",
+      "32a",
+      "32d",
+      "124a"
+    ]
+  },
+  "variant": {
+    "sha256": "2496c1bf76de128da297edcec9ac6271b523f5f85904762608b7a6eb0203da76",
+    "label": "Smooth paint and continuous lighting"
+  },
+  "simple": false
+}

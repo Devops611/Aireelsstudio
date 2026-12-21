@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Connections · AI Reels Studio</title>
+  <link rel="stylesheet" href="/account.css"><script src="/connections.js" defer></script>
+  <style>
+    .manage-shell{max-width:1280px}.manage-nav{gap:18px}.page-head h1{font-size:clamp(30px,4vw,46px)}.scope{text-align:right;max-width:340px}.scope strong{display:block;overflow-wrap:anywhere}.scope small{display:block;margin-top:6px}.connections-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.connection-card{padding:24px;min-width:0}.connection-heading{display:flex;align-items:center;gap:12px;margin-bottom:18px}.platform-icon{display:grid;place-items:center;width:45px;height:45px;flex-shrink:0;background:#29283b;border:1px solid #4b425e;color:#d6c8ff;border-radius:13px;font-size:17px;font-weight:750}.connection-heading h2{margin:0;font-size:19px}.connection-heading small{display:block;font-size:11px}.connection-card p{font-size:13px;color:var(--muted)}.connection-card .badge{margin-left:auto}.connection-actions{margin-top:20px;display:flex;flex-wrap:wrap;gap:9px}.connection-actions button{font-size:12px;padding:9px 13px}.destination-list{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}.destination{border:1px solid var(--line);border-radius:11px;padding:13px 14px;background:#101521;overflow-wrap:anywhere}.destination strong{display:block;font-size:13px}.destination small{display:block;font-size:11px;margin-top:5px}.destination .badge{font-size:10px;flex-shrink:0;margin-left:8px}.destination-id{font-family:ui-monospace,monospace}.empty-destination{padding:16px;border:1px dashed var(--line);border-radius:10px;font-size:12px;color:var(--muted);margin-top:17px}.eligibility{border-left:2px solid #6b558c;padding:0 0 0 12px;font-size:12px;margin:16px 0}.card-footer{font-size:11px!important;margin:17px 0 0!important}.metric strong{font-size:27px}.notice p{margin:0;font-size:13px}.top-actions{margin:20px 0;justify-content:flex-end}.connection-state{color:var(--text)!important;font-size:14px!important;margin-bottom:6px}.scope .badge{margin-top:7px}.status{scroll-margin-top:20px}.skip{position:absolute;left:20px;top:-80px;padding:12px;background:var(--surface);z-index:5}.skip:focus{top:10px}@media(max-width:800px){.connections-grid{grid-template-columns:1fr}.scope{text-align:left}.page-head{gap:18px}.metric-row{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.metric{padding:13px}.metric span{font-size:10px}.metric strong{font-size:23px}.connection-card{padding:20px}.connection-heading h2{font-size:17px}.connection-heading .badge{font-size:10px}}@media(max-width:430px){.connection-heading{flex-wrap:wrap}.connection-heading>.badge{margin-left:0}.connection-actions button{flex:1}.manage-nav .brandword{font-size:21px}}
+  </style>
+</head>
+<body>
+<a href="#connections" class="skip">Skip to connections</a>
+<main class="manage-shell">
+  <nav class="manage-nav row spread" aria-label="Studio navigation"><a class="brandword" href="/"><span class="brandmark" aria-hidden="true">▶</span>reelsstudio <span class="version">2.1</span></a><div class="row"><a class="btn" href="/">Dashboard</a><a class="btn" href="/publish.html">Publishing</a><a class="btn" href="/team.html">Team</a></div></nav>
+  <header class="page-head row spread"><div><p class="eyebrow">SOCIAL CONNECTIONS</p><h1>Give every story a home.</h1><p>Authorize your accounts through each platform, then discover the exact destinations available to this workspace.</p></div><div class="scope"><strong id="workspace-name">Loading workspace…</strong><span id="role-badge" class="badge">Loading</span><small id="role-note"></small></div></header>
+  <div class="metric-row" aria-label="Connection overview"><div class="metric"><span>Authorizations saved</span><strong id="authorized-count">—</strong></div><div class="metric"><span>Current destinations</span><strong id="destination-count">—</strong></div><div class="metric"><span>Publishing adapters</span><strong id="adapter-count">—</strong></div></div>
+  <div id="availability" class="notice"><p>Checking workspace connections…</p></div>
+  <p id="status" class="status" role="status" aria-live="polite" tabindex="-1"></p>
+  <div id="reload-notice" class="row" hidden><a class="btn" href="/social.html">Reload this workspace</a><a href="/team.html">Choose a workspace</a></div>
+  <div class="row top-actions"><button id="refresh-connections" type="button" disabled>Refresh connections</button><a href="/publish.html" class="btn primary">Open publishing</a></div>
+  <section id="connections" class="connections-grid" aria-label="Social platforms"><p class="empty">Loading platforms…</p></section>
+  <p class="footnote">Saved authorization confirms that credentials were stored. Discovered destinations confirm a provider read. Uploads and post visibility are recorded separately in Publishing history.</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,88 @@
+{
+  "id": "91c",
+  "number": 380,
+  "style": "The green well",
+  "title": "What the Forest Drank",
+  "action": "A laden elephant ear bows over three lower leaves, staining a limestone hollow green and amber before the water spills.",
+  "mechanism": "Rasterise each translucent blade into a separate light map. Multiply the transmissions in front of each receiver and repeat the test through the damp air.",
+  "risk": "The upper edges can merge during the pour. Check for a separate jet and droplets through the recoil.",
+  "poster": 94,
+  "control": "STUDY_CONTROL=1 keeps only the nearest blade along each ray to the sun.",
+  "transfer": "Let overlapping pieces of stained glass paint a moving face in a train carriage.",
+  "sha256": "5f25bfdf220e35b3e07df231e3d094d4ddbce3fc42df877cd9db2fe51d0dbcf4",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Quiet",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Release",
+    "light": "Transmitted",
+    "tags": [
+      "leaf",
+      "elephant ear",
+      "rain",
+      "dew",
+      "waterfall",
+      "absorption",
+      "green",
+      "translucency",
+      "forest",
+      "botany",
+      "light shaft"
+    ],
+    "signature": "Patches of colour deepen and change hue where the sun sees more than one translucent layer.",
+    "form": "Shape four cupped blades with raised veins and curling edges. Cut the tears by dropping triangles from both camera and light views.",
+    "surface": "Vary optical thickness across each blade and increase it by 0.58 on ribs. Exponentiate the negative pigment density separately for each colour.",
+    "optics": "Use one 592 square light map per layer. Sample seven neighbouring rays on surfaces and 18 points along the camera ray through mist.",
+    "timing": "Delay two lower bends by 8 and 16 frames. Emit the stream from frames 79 to 108 using the tip position at each release.",
+    "frame": 94,
+    "check": "Check around the splash for a patchwork of olive and amber. A uniform coral patch means the ray stopped at the lowest leaf.",
+    "bypass": "Nearest leaf only",
+    "source": "well.hpp Well::absorb, transmission, humidity and jet"
+  },
+  "description": "Water streams from the tip of a huge green leaf into a sunlit hollow fringed with mushrooms.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Start each Study after initNoise and keep Silver’s own projection and triangle routines when isolating b, since it bypasses the Stage rasteriser.",
+    "start": "well.hpp:440",
+    "keep": "Keep the cuts made by blades before absorb and sample transmission on those same faces so tears admit light through every overlapping layer.",
+    "change": "Repose hero and retime the stream in water, keeping jet anchored to the tip at birth and converting particle age from frames at 24 fps."
+  },
+  "visual": {
+    "hue": 50.81,
+    "colour": "Gold",
+    "brightness": 34.8,
+    "saturation": 21.2,
+    "palette": [
+      "#1d2b1e",
+      "#437648",
+      "#97d567",
+      "#ce993b",
+      "#abb389"
+    ],
+    "motion": 2.963,
+    "place": [
+      0.5,
+      0.4545
+    ],
+    "path": 276,
+    "near": [
+      "81a",
+      "87a",
+      "36b",
+      "90c",
+      "89a",
+      "147a",
+      "99a",
+      "89b",
+      "91a",
+      "65a"
+    ]
+  },
+  "variant": {
+    "sha256": "b375576ba00de29473cc54a41c51bf166ad9518ebfcd7e66345233f3a174dde6",
+    "label": "Nearest leaf only"
+  },
+  "simple": false
+}

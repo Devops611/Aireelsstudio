@@ -1,0 +1,86 @@
+{
+  "id": "52d",
+  "number": 131,
+  "style": "Laundry negative",
+  "title": "Something in the Pocket",
+  "action": "An iron press lifts, leaving a rusty key on a jacket that seems to produce another as the real key slips free.",
+  "mechanism": "Rasterise the toothed metal against the weave. Let the weight move under the cloth while the pigment stays attached to the pocket, seeping further along the warp.",
+  "risk": "Check the contact ridge as the bow comes clear and the teeth emerge at the hem.",
+  "poster": 90,
+  "control": "STUDY_CONTROL=1 blocks pigment transfer while the metal still deforms the pocket.",
+  "transfer": "A muddy bicycle leaves a rust print on a tent awning.",
+  "sha256": "546b757ca88292e0446d90ad587839313f0cd829f2dfb6eff3b7d29f36705298",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Print",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Pull back",
+    "movement": "Release",
+    "light": "Daylight",
+    "tags": [
+      "iron",
+      "jacket",
+      "rust",
+      "key",
+      "pocket",
+      "oxide",
+      "transfer print",
+      "weave",
+      "laundry"
+    ],
+    "signature": "A sharp rust impression stays in the weave while the raised outline beneath it slides away.",
+    "form": "Rasterise the object from above at four samples per millimetre. Use the same height field once fixed in cloth coordinates and once following the solid.",
+    "surface": "Displace the oxide lookup by thread and stain noise. Bleed it 2.1 mm along the warp and just 0.8 mm across.",
+    "optics": "Light from the front left and a slight pull back to keep the departing object and the retained mark together.",
+    "timing": "Start the slide on frame 62. Lift the pocket binding over the metal, then give the bow a half turn after 93.",
+    "frame": 90,
+    "check": "The ring should show twice. If the upper impression travels, keep the pigment lookup in the original cloth coordinates.",
+    "bypass": "Pressure without pigment",
+    "source": "pressing.hpp Relief and suit"
+  },
+  "description": "An ornate brass key lies below a rusty brown key print on a cream jacket pocket.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include atelier.hpp first and use Studio::frame for exposure cues, reserving Stage::t for motion normalised over frames 0–143.",
+    "start": "pressing.hpp:173",
+    "keep": "Keep Relief fixed at the initial pose for PRINT and let suit map the moving bump back through the inverse key transform.",
+    "change": "Replace oldKey and animate Beat::key, checking the new silhouette against the top-down stamp view and its 10.4-unit height range."
+  },
+  "visual": {
+    "hue": 43.6,
+    "colour": "Gold",
+    "brightness": 74.4,
+    "saturation": 22.9,
+    "palette": [
+      "#e6d9ac",
+      "#beab87",
+      "#6b6253",
+      "#a0764a",
+      "#6f3418"
+    ],
+    "motion": 6.903,
+    "place": [
+      0.2727,
+      0.0455
+    ],
+    "path": 37,
+    "near": [
+      "28d",
+      "26c",
+      "24b",
+      "67c",
+      "26b",
+      "35c",
+      "44a",
+      "145d",
+      "145b",
+      "98c"
+    ]
+  },
+  "variant": {
+    "sha256": "5d89df19253854b6dadb5ccf94cb158fa056557f9431e81cd48626fa33c7949e",
+    "label": "Pressure without pigment"
+  },
+  "simple": false
+}

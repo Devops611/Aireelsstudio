@@ -1,0 +1,95 @@
+{
+  "id": "146c",
+  "number": 583,
+  "style": "Vertigo dolly zoom",
+  "title": "Vertigo dolly zoom",
+  "action": "An astronaut turns to watch a ringed planet swell across the sky as the camera retreats along a narrow deck.",
+  "mechanism": "A figure holds the same size while the foreground folds inward and a far object grows until it fills the sky.",
+  "risk": "Compare the height of the suit at both ends. More railing posts should enter beside the same boots while the distant rings grow more than fourfold.",
+  "poster": 61,
+  "transfer": "Replace Walker::suit and GasGiant::colour, then adjust lens scale to match the height of the new subject.",
+  "sha256": "6c9bf020a9bec398f72ba6db642f1018b1a60dd9edadefa62ba931b5b666e96d",
+  "collection": "Cinematography",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Awe",
+    "scale": "Cosmic",
+    "camera": "Pull back",
+    "movement": "Reveal",
+    "light": "Backlit",
+    "tags": [
+      "dolly zoom",
+      "perspective",
+      "camera move",
+      "tracking",
+      "parallax",
+      "astronaut",
+      "spacesuit",
+      "planet",
+      "rings",
+      "spacewalk",
+      "vertigo"
+    ],
+    "signature": "A figure holds the same size while the foreground folds inward and a far object grows until it fills the sky.",
+    "form": "Put one grounded figure between paired rails. Repeat posts at even intervals towards the lens and span the horizon with one strongly tilted shape.",
+    "surface": "Set a warm pressure suit against cool cloud bands and a fine atmospheric rim. Project a hard shadow across the deck from the same moving figure.",
+    "optics": "Track straight back from 3.04 metres to 12.77 metres. Keep the focal length proportional to the distance from the figure while the distant planet stays at one angular size in the world.",
+    "timing": "Start wide, let the helmet turn towards the planet in the first half and ease the camera to rest with the planet extending beyond the frame.",
+    "frame": 61,
+    "check": "Compare the height of the suit at both ends. More railing posts should enter beside the same boots while the distant rings grow more than fourfold.",
+    "bypass": "Track back with a fixed focal length",
+    "source": "main.cpp Shot::expose and Catwalk::rail, eva.hpp Walker::suit and orbit.hpp GasGiant::colour"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the figure close to the reference plane for the zoom calculation and add visible markers between that plane and the camera.",
+    "change": "Replace Walker::suit and GasGiant::colour, then adjust lens scale to match the height of the new subject.",
+    "shared": "film.hpp rasterises each articulated pose twice, once as a projected deck shadow and once in the main view.",
+    "start": "main.cpp:50",
+    "main": "main.cpp:77"
+  },
+  "buildSha256": "9b6629101717fa76affe2cddbcf63a2f9cf2a045ca3a4eceda4b8e192be76fca",
+  "description": "An astronaut turns to watch a ringed planet swell across the sky as the camera retreats along a narrow deck.",
+  "visual": {
+    "hue": 198.92,
+    "colour": "Blue",
+    "brightness": 25.6,
+    "saturation": 9.3,
+    "palette": [
+      "#060d12",
+      "#3d4c54",
+      "#9cafae",
+      "#967246",
+      "#a1371c"
+    ],
+    "motion": 2.945,
+    "place": [
+      0.64,
+      0.76
+    ],
+    "path": 437,
+    "near": [
+      "142c",
+      "126c",
+      "143a",
+      "143c",
+      "154a",
+      "148b",
+      "63d",
+      "146d",
+      "127c",
+      "153c"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "dolly zoom",
+    "vertigo effect",
+    "reverse tracking shot",
+    "zolly",
+    "push pull",
+    "perspective compression",
+    "spacewalk",
+    "ringed planet"
+  ]
+}

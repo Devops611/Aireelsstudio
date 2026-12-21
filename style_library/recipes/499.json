@@ -1,0 +1,87 @@
+{
+  "id": "95d",
+  "number": 499,
+  "style": "A roof of scarlet",
+  "title": "Twice Under the Maple",
+  "action": "A shower empties a blazing crown into the creek, where a second canopy of leaves sweeps past the boulder.",
+  "mechanism": "Schedule autumn colour by branch ancestry and carry individual folded leaves into flight. After impact the current draws them into overlapping rafts around moving eddies.",
+  "risk": "Follow the roots into the moss throughout the tilt and check each falling blade for a flip just before contact.",
+  "poster": 44,
+  "control": "STUDY_CONTROL=1 disables raft cohesion while keeping the same flight paths, current and reflections.",
+  "transfer": "Follow confetti from a paper lantern into a fountain and gather the pieces in its revolving wake.",
+  "sha256": "c1fadf08d1354f72c9f8222aa58b24fa03f694501f37dc8fe06555d0d01df870",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Tender",
+    "scale": "Intimate",
+    "camera": "Tilt",
+    "movement": "Release",
+    "light": "Backlit",
+    "tags": [
+      "maple",
+      "leaves",
+      "autumn",
+      "season",
+      "rain shower",
+      "current",
+      "eddies",
+      "reflection",
+      "leaf litter",
+      "rafts"
+    ],
+    "signature": "The same red leaves make a roof twice, first in transmitted sunlight and then against broken reflections.",
+    "form": "Flare the trunk into roots buried in the bank. Attach 1,632 folded leaves to the branches and release each from its windblown pose.",
+    "surface": "Stagger pigment loss by branch. Carry colour and veins through the tumble and curl the wet tips just above the ripples.",
+    "optics": "Tilt from backlit leaves to a mirrored view of the banks. Distort it with rings centred on the actual impacts.",
+    "timing": "After 67.4% of each fall, turn towards a fixed landing orientation. The 12 raft centres begin drifting after frame 88.",
+    "frame": 117,
+    "check": "Water should open between two dense rafts. If loose leaves fill that gap, check the attraction to the eddies against the free drift control.",
+    "bypass": "Leaves drift independently",
+    "source": "d.hpp Autumn::floatDown, Autumn::location and Ravine::buttress"
+  },
+  "description": "Sunlight filters through scarlet and orange maple leaves on dark branches seen from below.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include lens.hpp and pass i/143.f and frame i (0–143) to shoot so Autumn::location switches from flight to the cached path on the right frame.",
+    "start": "d.hpp:59",
+    "keep": "Keep Autumn::floatDown sorting by thud to give leaves in each eddy a distinct slot, then let location follow the cached path after impact.",
+    "change": "Restage the canopy in Autumn::grow and redraw rims in Ravine::maple, retaining 25 points on one side of the leaf because both mesh resolutions read through index 24."
+  },
+  "visual": {
+    "hue": 6.36,
+    "colour": "Red",
+    "brightness": 32.5,
+    "saturation": 24.4,
+    "palette": [
+      "#972d20",
+      "#3d2426",
+      "#6a6552",
+      "#cbb9a5",
+      "#648092"
+    ],
+    "motion": 10.475,
+    "place": [
+      0.5455,
+      0.4091
+    ],
+    "path": 199,
+    "near": [
+      "82c",
+      "93c",
+      "89d",
+      "85d",
+      "130b",
+      "92d",
+      "84d",
+      "86c",
+      "118a",
+      "22d"
+    ]
+  },
+  "variant": {
+    "sha256": "7f5be8f6316e4707498eb64c12d80b1c227741dbf4baeb715b76bbc1cc4e8719",
+    "label": "Leaves drift independently"
+  },
+  "simple": false
+}

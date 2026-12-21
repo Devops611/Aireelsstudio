@@ -1,0 +1,85 @@
+{
+  "id": "20d",
+  "number": 79,
+  "style": "Refracted breath",
+  "title": "Your Turn",
+  "action": "A swimmer blows an air ring for a goldfish, which swims through and blows one back.",
+  "mechanism": "Project caustics from a moving surface over swimmer, fish and flooded avenue. Bend the scene through two rising air vortices and switch from transmission to reflection near the rim of each tube.",
+  "risk": "Check the tail as the fish clears the first ring and the origin of the smaller ring at its mouth.",
+  "poster": 72,
+  "control": "STUDY_CONTROL=1 replaces the bubbles with opaque tubes and removes the water optics. STUDY_CONTACT=1 measures sampled ring clearance.",
+  "transfer": "Rain beads on a tram window carry the passing city upside down.",
+  "sha256": "451be893b4720ad908141a6daa3986d98d83ad2d3f3b276b7fd082080bfeef47",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Track",
+    "movement": "Flow",
+    "light": "Underwater",
+    "tags": [
+      "refraction",
+      "air ring",
+      "bubbles",
+      "goldfish",
+      "fish",
+      "swimmer",
+      "caustics",
+      "underwater"
+    ],
+    "signature": "A fish passes through a rising lens of air and sends a smaller one back.",
+    "form": "Sweep two uneven hoops around rising centres and release each from its own moving mouth.",
+    "surface": "Project moving caustics across the subjects and rasterise the bubbles separately against the saved scene depth.",
+    "optics": "Sample the colour plate bilinearly through the tube and switch to reflection when the refraction discriminant at index 1.333 turns negative.",
+    "timing": "Release the first ring over frames 37–43. Carry the fish forward through it and dip below the rim. Start the swimmer’s blink at 88. Release the smaller ring from the snout over 104–109.",
+    "frame": 81,
+    "check": "Check the fish occludes only the rim behind its head. If a complete ellipse overlays it, restore the depth comparison before sampling.",
+    "bypass": "Opaque hoops without water optics",
+    "source": "undertow.hpp Scene::hoop and undertow.hpp Scene::resolveWater"
+  },
+  "description": "A swimmer watches a goldfish inside a ring of air just below the rippling blue surface.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Include studio.hpp to bring in Actor and Stage, and pass time in frame units to the Scene constructor so its easing keys and contact checks agree.",
+    "start": "undertow.hpp:395",
+    "keep": "Retain resolveWater after the opaque pass so bubbles can bend the saved plate and reject fragments behind the existing depth.",
+    "change": "Restage swimmer and goldfish in print, preserving the vertex ranges used by the contact check and keeping the hoops in the later bubbles pass."
+  },
+  "visual": {
+    "hue": 189.19,
+    "colour": "Teal",
+    "brightness": 44.7,
+    "saturation": 30.5,
+    "palette": [
+      "#72c9cd",
+      "#2b8398",
+      "#33342f",
+      "#125368",
+      "#957553"
+    ],
+    "motion": 4.979,
+    "place": [
+      0.9545,
+      0.3182
+    ],
+    "path": 224,
+    "near": [
+      "58d",
+      "93b",
+      "96a",
+      "11d",
+      "74d",
+      "81c",
+      "90b",
+      "122c",
+      "52a",
+      "96c"
+    ]
+  },
+  "variant": {
+    "sha256": "712a75fad487c17a2381ad90aa02190b944ec106784a58ba500e0b73244f4df5",
+    "label": "Opaque hoops without water optics"
+  },
+  "simple": false
+}

@@ -1,0 +1,87 @@
+{
+  "id": "21b",
+  "number": 88,
+  "style": "Ballpoint tangles",
+  "title": "High C",
+  "action": "A trumpeter swells to a high note and sends his shirt button spinning at us.",
+  "mechanism": "Scatter elliptical loops over changing cheek, cuff and finger sections using repeatable surface coordinates. Weight the ink on the unlit side and draw the trumpet with parallel metal scratches.",
+  "risk": "Watch the small valve fingers against the blue hatching and the rapidly growing rim of the loose button.",
+  "poster": 83,
+  "control": "STUDY_CONTROL=1 draws straight chords between anchors and removes the interior bell coils.",
+  "transfer": "A deep diver inflating a buoyancy bag on a reef.",
+  "sha256": "95b67a3738aad97aef47bcefc32d2e0b0c4d3a160b3319dc81a9fe26d1807d21",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Release",
+    "light": "Studio",
+    "tags": [
+      "ballpoint",
+      "blue biro",
+      "scribble",
+      "pen and ink",
+      "trumpet",
+      "brass",
+      "musician",
+      "cheeks",
+      "button",
+      "caricature"
+    ],
+    "signature": "Blue scribbles swell with a breath, casting their own dense shadows where the coils crowd together.",
+    "form": "Cover a posed volume with short spirals. Add a paper shell at 95.7% radius so the distant loops disappear behind the near ones.",
+    "surface": "Start each path in a seeded tangent plane. Wind 2.07 turns over 24 segments, renormalising each point before reshaping the volume.",
+    "optics": "Use a high left key to set pen opacity. Reduce pressure where the normal halves the angle between viewer and light.",
+    "timing": "Reserve a density change for the release. Here the cheek loses most of its extra width in 11 frames after the fastening breaks.",
+    "frame": 83,
+    "check": "Look for a clear patch within the inflated cheek and denser loops along its underside. If the patch fills, ease pressure near the key.",
+    "bypass": "Straight chords between anchors",
+    "source": "blue.hpp Blue::coil and Blue::face"
+  },
+  "description": "A trumpeter drawn in blue ink puffs out his cheeks against a background of musical notes.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Canvas from mark.hpp for projected strokes and paper grain, feeding normalised time to the constructor before shoot works in frames.",
+    "start": "blue.hpp:282",
+    "keep": "Retain coil with its inset oval and seeded surface paths so the gaps between strokes show the shaded volume beneath.",
+    "change": "Rekey breath in shoot and draw a new face around neck, keeping horn relative to that pose if the prop still meets the mouth."
+  },
+  "visual": {
+    "hue": 226.98,
+    "colour": "Blue",
+    "brightness": 69.9,
+    "saturation": 17.7,
+    "palette": [
+      "#f3f0e2",
+      "#394a87",
+      "#7281b5",
+      "#b0b9d3",
+      "#213ba0"
+    ],
+    "motion": 4.889,
+    "place": [
+      0.8182,
+      0.0909
+    ],
+    "path": 241,
+    "near": [
+      "155a",
+      "131c",
+      "135a",
+      "101b",
+      "154d",
+      "139d",
+      "132a",
+      "131b",
+      "135c",
+      "155c"
+    ]
+  },
+  "variant": {
+    "sha256": "1db7bf48c9f740ffac5ad168f9cad61f75f35ac7976d101397abec63e4f179e7",
+    "label": "Straight chords between anchors"
+  },
+  "simple": true
+}

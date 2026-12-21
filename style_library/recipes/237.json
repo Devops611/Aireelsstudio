@@ -1,0 +1,87 @@
+{
+  "id": "41c",
+  "number": 237,
+  "style": "Coil-built stairwell",
+  "title": "The Last Course",
+  "action": "A mason shoulders a wet coil up the side of a well, beds the final turn and steps onto a tiled terrace.",
+  "mechanism": "Extrude a long roll with an uneven inside lip and a broad tread that takes a heel print. Raise the free end to the shoulder and widen it again as it comes to rest.",
+  "risk": "Watch the supporting palm as the mason crouches and the space between his shoes and the edge of the tread.",
+  "poster": 44,
+  "control": "STUDY_CONTROL=1 bridges the inner courses with one flush surface, keeping the top tread, wet roll and footfalls.",
+  "transfer": "A red clay observatory grows from a single winding ramp.",
+  "sha256": "c566eb784a7dd48e9678fbbac78c4c0e6f307d7d1ff2c20a0c5ad386a60a647f",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Awe",
+    "scale": "Monumental",
+    "camera": "Overhead",
+    "movement": "Assembly",
+    "light": "Daylight",
+    "tags": [
+      "terracotta",
+      "coil pottery",
+      "clay",
+      "coiling",
+      "well",
+      "spiral staircase",
+      "mason",
+      "hand building",
+      "architecture",
+      "footprints"
+    ],
+    "signature": "Each turn leaves a rounded lip hanging above a crease that darkens with depth.",
+    "form": "Extrude a soft rectangular section. Raise each turn 0.493 units against a thickness of 0.536 so the inner beads squeeze together.",
+    "surface": "Anchor pores by unwrapped angle and section angle. Distort the lip with three frequencies and depress the tread beneath each heel.",
+    "optics": "Begin above the shaft, dip towards the load and rise again. Keep deep turns in coloured shade so the near ridges catch the eye.",
+    "timing": "From frames 74 to 102 lower the free end and widen its half section from 0.146 to 0.282 units as the grip releases.",
+    "frame": 17,
+    "check": "Compare the far wall with the control. You should count separate rolls by their silhouettes and shadows even where the pigment stays uniform.",
+    "bypass": "Continuous smooth inner wall",
+    "source": "c.hpp pot, rope and Man, pigment.hpp ADOBE"
+  },
+  "description": "A mason in blue trousers carries a thick orange coil of clay around the rim of a well.",
+  "entry": {
+    "main": "studio.cpp:12",
+    "shared": "Keep the selected material cases in pigment.hpp inside Stage::material and let Stage::run clear the geometry before rebuilding each requested frame.",
+    "start": "c.hpp:258",
+    "keep": "Keep pot and rope on the same helical height function and use the third ADOBE coordinate to distinguish fresh clay from dry courses.",
+    "change": "Replace mason and edit Man together, since the laying angle drives the camera and the waist height supports the free end of the coil."
+  },
+  "visual": {
+    "hue": 20.68,
+    "colour": "Orange",
+    "brightness": 42.7,
+    "saturation": 44.7,
+    "palette": [
+      "#d4733c",
+      "#9d4729",
+      "#ab7a4b",
+      "#55342b",
+      "#37665f"
+    ],
+    "motion": 10.929,
+    "place": [
+      0.0455,
+      0.4545
+    ],
+    "path": 21,
+    "near": [
+      "47b",
+      "72d",
+      "29c",
+      "38c",
+      "71a",
+      "44c",
+      "44b",
+      "09b",
+      "40a",
+      "40c"
+    ]
+  },
+  "variant": {
+    "sha256": "a0f8d8b08077d1da7f77f8eef39580dbdbf58a9b16115ae7edcbe4abf23796f1",
+    "label": "Continuous smooth inner wall"
+  },
+  "simple": false
+}

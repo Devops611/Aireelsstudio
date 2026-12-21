@@ -1,0 +1,88 @@
+{
+  "id": "123c",
+  "number": 437,
+  "style": "Sympathetic embroidery",
+  "title": "A Snag in the High Wire",
+  "action": "A dressmaker pulls a loose thread in an embroidery hoop and gathers a circus roof, tipping two acrobats into their net.",
+  "mechanism": "Let a rising needle shorten a stitched hem and gather its full-sized counterpart a few frames later. Move the hanging lamps and trapeze suspension points with the cloth.",
+  "risk": "If the stitch gets lost in the grip or the needle jumps, the roof can seem to fold by itself.",
+  "poster": 80,
+  "control": "STUDY_CONTROL=1 keeps the needle and the stitched ruffle but disconnects the roof and its acrobats.",
+  "transfer": "Gather a stitched sleeve and let a spiral staircase fold up under a porter.",
+  "sha256": "4d98da07ddc77b3b7050f8ed64f130beec2dcb8485f84530336f34c73925222b",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Textile",
+    "mood": "Playful",
+    "scale": "Macro",
+    "camera": "Change focus",
+    "movement": "Transformation",
+    "light": "Sunset",
+    "tags": [
+      "embroidery",
+      "needle",
+      "thread",
+      "gathering",
+      "sewing",
+      "stitches",
+      "circus",
+      "trapeze",
+      "tent",
+      "acrobat",
+      "cloth simulation"
+    ],
+    "signature": "As the little satin stitches bunch, the distant roof draws into a deep fluted rosette with its trim still attached.",
+    "form": "Make a small stitched fan from 66 swept threads. Pair its draw length with a round canopy hem shrinking by 2.31 units.",
+    "surface": "Run each panel’s stripe, diamonds and piping in cloth coordinates. Anchor the lights and trapezes to individual points on the moving rim.",
+    "optics": "Start with the needle sharp, then rack focus from the hoop to the performers over frames 24–58, keeping the thread bright.",
+    "timing": "Test a small tug before the main pull on frames 51–95. Delay the roof edge 3.51 frames and its peak another four.",
+    "frame": 80,
+    "check": "Look for a scalloped hem on both scales and separate falling poses. Keep the body attached to the bar until its first tilt.",
+    "bypass": "Full-sized rigging disconnected",
+    "source": "c.hpp FilmC::draw, roof and stitched"
+  },
+  "description": "A hand holds a needle over blue embroidery as two tiny acrobats tumble above a circus net.",
+  "entry": {
+    "main": "studio.cpp:11",
+    "shared": "Keep the chosen Stage subclass intact because direct builds the frame and light.hpp routes material IDs starting at SPECIAL to its custom shader.",
+    "start": "c.hpp:255",
+    "keep": "Retain draw driving both stitched and roof, and place the trim in circus by sampling the same delayed roof surface.",
+    "change": "Replace the foreground motif in sewing and the distant canopy in circus, moving the two focus targets in direct with them."
+  },
+  "visual": {
+    "hue": 20.53,
+    "colour": "Orange",
+    "brightness": 40.6,
+    "saturation": 32.1,
+    "palette": [
+      "#be5d35",
+      "#3d3e61",
+      "#103836",
+      "#997676",
+      "#e0b882"
+    ],
+    "motion": 2.185,
+    "place": [
+      0.3182,
+      0.3182
+    ],
+    "path": 272,
+    "near": [
+      "115d",
+      "47a",
+      "64d",
+      "48a",
+      "120d",
+      "70b",
+      "10b",
+      "53b",
+      "43c",
+      "16b"
+    ]
+  },
+  "variant": {
+    "sha256": "de213c5834890234efd676eaa33d91fe7eda98808d7129568c49cfda91570fff",
+    "label": "Full-sized rigging disconnected"
+  },
+  "simple": false
+}

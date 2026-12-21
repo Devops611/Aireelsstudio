@@ -1,0 +1,146 @@
+{
+  "id": "007e22b7ceb340d29a9b5e4d337f2ebe",
+  "title": "v2.5 Same-Script-Exact",
+  "style": "cinematic",
+  "scenes": [
+    "Connection ready. Turn one clear idea into a video.",
+    "Choose your own model and keep the complete narration."
+  ],
+  "storyboard": [
+    {
+      "duration": 0.0,
+      "transition": "fade",
+      "visual": "orbit"
+    },
+    {
+      "duration": 0.0,
+      "transition": "slide",
+      "visual": "grid"
+    }
+  ],
+  "target_seconds": 17,
+  "pacing_mode": "exact",
+  "language": "en",
+  "transition": "fade",
+  "voice_provider": "offline",
+  "voice_gender": "female",
+  "alignment": "native",
+  "caption_mode": "karaoke",
+  "speed": 0,
+  "music": true,
+  "sfx": true,
+  "voice_volume": 1.0,
+  "music_volume": 1.0,
+  "reference_style": null,
+  "publishing": {},
+  "actual_durations": [
+    8.9,
+    8.1
+  ],
+  "duration": 17.0,
+  "actual_frames": 510,
+  "fps": 30,
+  "narration_seconds": 6.651562,
+  "timing_mode": "target",
+  "container_duration": 17.0,
+  "added_hold_seconds": 10.348437,
+  "unused_target_seconds": 0.0,
+  "scene_timing": [
+    {
+      "scene": 1,
+      "frames": 267,
+      "duration": 8.9,
+      "narration_seconds": 3.479625,
+      "added_hold_seconds": 5.420375
+    },
+    {
+      "scene": 2,
+      "frames": 243,
+      "duration": 8.1,
+      "narration_seconds": 3.1719375,
+      "added_hold_seconds": 4.9280625
+    }
+  ],
+  "visual_sync": {
+    "schema": "ai-reels-studio.visual-sync.v1",
+    "fps": 30,
+    "scene_count": 2,
+    "hold_ratio": 0.608732,
+    "warnings": [
+      "Caption timing is estimated from text length, not measured word boundaries. Review the phrase timing.",
+      "Karaoke was changed to plain phrase captions because exact word timing is unavailable.",
+      "More than 25% of this video is added hold time. Review scene minimums or choose Natural narration for a shorter result.",
+      "Automatic or abstract visuals need editorial review. Keyword selection does not verify semantic accuracy.",
+      "Some phrase times are estimated from narration duration. This render does not claim exact word alignment for those scenes."
+    ],
+    "scenes": [
+      {
+        "scene": 1,
+        "start_frame": 0,
+        "end_frame": 267,
+        "narration_start_frame": 0,
+        "narration_end_frame": 105,
+        "kind": "workflow",
+        "headline": "Connection ready",
+        "source": "keyword",
+        "needs_review": true,
+        "caption_mode": "plain",
+        "timing_source": "estimated_duration",
+        "timing_precision": "estimated",
+        "caption_segments": [
+          {
+            "start": 0.0,
+            "end": 1.294744,
+            "text": "Connection ready."
+          },
+          {
+            "start": 1.294744,
+            "end": 2.589488,
+            "text": "Turn one clear idea"
+          },
+          {
+            "start": 2.589488,
+            "end": 3.479625,
+            "text": "into a video."
+          }
+        ]
+      },
+      {
+        "scene": 2,
+        "start_frame": 267,
+        "end_frame": 510,
+        "narration_start_frame": 267,
+        "narration_end_frame": 363,
+        "kind": "model",
+        "headline": "Choose your own model and keep the complete narration",
+        "source": "keyword",
+        "needs_review": true,
+        "caption_mode": "plain",
+        "timing_source": "estimated_duration",
+        "timing_precision": "estimated",
+        "caption_segments": [
+          {
+            "start": 8.9,
+            "end": 10.623879,
+            "text": "Choose your own model and keep"
+          },
+          {
+            "start": 10.623879,
+            "end": 12.071938,
+            "text": "the complete narration."
+          }
+        ]
+      }
+    ]
+  },
+  "output_resolution": "1080x1920",
+  "artifact_bytes": {
+    "video.mp4": 1133473,
+    "captions.srt": 271,
+    "scene-manifest.json": 3448
+  },
+  "status": "ready",
+  "progress": 100,
+  "credit_cost": 2,
+  "error": ""
+}

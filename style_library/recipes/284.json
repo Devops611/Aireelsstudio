@@ -1,0 +1,87 @@
+{
+  "id": "28b",
+  "number": 284,
+  "style": "Blind embossed white",
+  "title": "Sit",
+  "action": "A terrier lunges after a fly, stamps two paws into a paper screen and goes cross-eyed when the fly lands on its nose.",
+  "mechanism": "Keep the high planes nearly white. Press the pad volumes into the sheet with a raised rim around each impression and use raking light to draw the forms.",
+  "risk": "Check that all eight smaller pads lift cleanly and the two dents arrive in the order of the falling paws.",
+  "poster": 124,
+  "control": "STUDY_CONTROL=1 keeps the broad sag and recoil of the sheet while removing the pad relief and compressed rims.",
+  "transfer": "A dancer crosses a white stage, leaving a pair of raised sole patterns at every turn.",
+  "sha256": "b4959a3b6bbd2558c97c9f3492881ffbd3bc524585f7e0d8a04402cf15b66ad7",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Print",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Follow",
+    "movement": "Impact",
+    "light": "Studio",
+    "tags": [
+      "blind embossing",
+      "white on white",
+      "deboss",
+      "terrier",
+      "dog",
+      "pawprints",
+      "fly",
+      "pressed paper",
+      "raking light",
+      "dry embossing"
+    ],
+    "signature": "The paper takes two sharp impressions from the same pads that reached up for the fly.",
+    "form": "Build each paw around four angled toe pads and one lobed cushion. Share their centres and radii with the deformation of the paper mesh.",
+    "surface": "Keep the cotton field uninked. Recess the sheet at 0.95 pad radii and raise a narrow collar at 1.19 radii.",
+    "optics": "Rake light across the screen from high left. Let the compressed rims catch a cool shadow while shallow planes remain near white.",
+    "timing": "Bring the paws down four frames apart. Let each ripple last 26 frames and hold the embossing after both paws withdraw.",
+    "frame": 124,
+    "check": "Count four distinct toes above either heel. If the collars join, narrow the ridges or increase the distance between pads.",
+    "bypass": "Sheet recoil without pad relief",
+    "source": "blind.hpp Paw::pad, Paw::radius and Chase::screen"
+  },
+  "description": "A shaggy white terrier peers at a fly on its nose above two embossed paw prints.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Compile the selected lettered .cpp with a trimmed main.cpp and pass Stage::t in frames from 0 to 143 for Stage::proof.",
+    "start": "blind.hpp:229",
+    "keep": "Make Paw::pad the common shape for the solid stamp and the Paw::radius test that raises the sheet and pinches its rim.",
+    "change": "Change the contacts in Paw and the arms in Chase::screen together, keeping each mark fixed on the sheet at z = 110 during withdrawal."
+  },
+  "visual": {
+    "hue": 381.57,
+    "colour": "Neutral",
+    "brightness": 89.9,
+    "saturation": 2.6,
+    "palette": [
+      "#e8e8e1",
+      "#f9f9f4",
+      "#cbcdca",
+      "#9da2a5",
+      "#394248"
+    ],
+    "motion": 3.863,
+    "place": [
+      0.6364,
+      0.0
+    ],
+    "path": 115,
+    "near": [
+      "128c",
+      "26c",
+      "79a",
+      "127b",
+      "34c",
+      "132a",
+      "126d",
+      "78c",
+      "155a",
+      "21b"
+    ]
+  },
+  "variant": {
+    "sha256": "3065b2f631bab6e21788f33cbc8b3fa3eee22e48cad0322527a05ab4ec035d01",
+    "label": "Sheet recoil without pad relief"
+  },
+  "simple": true
+}

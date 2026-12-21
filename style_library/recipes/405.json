@@ -1,0 +1,97 @@
+{
+  "id": "47c",
+  "number": 405,
+  "style": "Hawaiian quilting",
+  "title": "A Shower of Umbrellas",
+  "action": "A sleeping puppy vanishes under a quilt and shakes eight red umbrellas into a wave before peeking out again.",
+  "mechanism": "Cut one connected red appliqué across eight folds of cream cotton. Depress parallel rows of stitches around each lobe, then fit the padded cloth to the moving ears and muzzle.",
+  "risk": "The channels must stay evenly spaced around every scallop as the nose pushes up and the corners lift.",
+  "poster": 116,
+  "control": "STUDY_CONTROL=1 keeps the red appliqué and the moving cloth but flattens the stitched channels.",
+  "transfer": "Let wind fill a sail quilted with an eightfold breadfruit pattern.",
+  "sha256": "9f4a7b0d3775c7fdbd5674f6bda531e0052497bef3f4df3657fdca21ddba62fb",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Textile",
+    "mood": "Tender",
+    "scale": "Room",
+    "camera": "Overhead",
+    "movement": "Reveal",
+    "light": "Daylight",
+    "tags": [
+      "Hawaiian quilt",
+      "Hawaiian appliqué",
+      "echo quilting",
+      "cotton",
+      "batting",
+      "hand stitching",
+      "eightfold symmetry",
+      "puppy",
+      "umbrella",
+      "red and cream"
+    ],
+    "signature": "Red appliqué opens into eight matching lobes. Rows of hand stitching cast successively wider echoes of every scallop in cream batting.",
+    "form": "Fold a square into sixteen mirrored sectors. Draw half a canopy with a stem joining the centre, then unfold it as one connected cut.",
+    "surface": "Measure the distance to the nearest cut in the flat cloth. Recess stitches every 0.101 units and lift the batting between them by 0.032.",
+    "optics": "Rake sunlight across the channels from the left. Skim the crest before climbing overhead to read the whole repeat.",
+    "timing": "Fit the cloth to the highest point on each part of the moving body. Delay the pulse by 9.21 frames per unit of radius.",
+    "frame": 84,
+    "check": "Follow the nested shadows above the top umbrella. If they slide during the shake, calculate distance before displacing the cloth.",
+    "bypass": "Flat cloth with the same appliqué",
+    "source": "quilt.hpp Pattern::cut, Pattern::edt and Dream::cloth"
+  },
+  "classic": {
+    "tradition": "Hawaiian quilting",
+    "category": "World traditions",
+    "aliases": [
+      "Hawaiian quilt",
+      "Hawaiian appliqué",
+      "Echo quilting"
+    ],
+    "direction": "Begin with folded symmetry, then follow the appliqué with expanding rows of stitches. Let the padded ground catch a different shadow at every row."
+  },
+  "description": "A brown puppy with a white nose pokes out beneath a red and cream quilt.",
+  "entry": {
+    "main": "run.cpp:6",
+    "shared": "Reuse loom.hpp and pass frame numbers to Stage, preserving the local coordinates stored by Point because the material patterns depend on them.",
+    "start": "quilt.hpp:282",
+    "keep": "Keep both Pattern::edt sweeps and feed their signed distance to Dream::cloth so the stitched rows echo any new Pattern::cut outline.",
+    "change": "Swap Dream::puppy between the vertex marker and Dream::fit and update the centre and snout in height to keep the quilt clear of the new form."
+  },
+  "visual": {
+    "hue": 24.15,
+    "colour": "Orange",
+    "brightness": 41.9,
+    "saturation": 17.2,
+    "palette": [
+      "#877a6b",
+      "#582a1b",
+      "#283e36",
+      "#d7c8a0",
+      "#952a26"
+    ],
+    "motion": 15.73,
+    "place": [
+      0.1364,
+      0.3636
+    ],
+    "path": 27,
+    "near": [
+      "37c",
+      "47a",
+      "43c",
+      "29b",
+      "47d",
+      "42b",
+      "49c",
+      "37d",
+      "37b",
+      "45d"
+    ]
+  },
+  "variant": {
+    "sha256": "d8d1ec036386f17b46bad87e7437d81b5b751dabe22029a4678b749fa60f9dc5",
+    "label": "Flat cloth with the same appliqué"
+  },
+  "simple": false
+}

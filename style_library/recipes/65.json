@@ -1,0 +1,85 @@
+{
+  "id": "05d",
+  "number": 65,
+  "style": "Red earth fresco",
+  "title": "Hold Fast",
+  "action": "A calf slips at the bank, reaches for an adult’s trunk and holds on as it climbs out of the wallow.",
+  "mechanism": "Lay down broad shadows in red oxide and indigo over moving anatomy. Bend creases around the trunks and let pits in the plaster break the brightest pigment.",
+  "risk": "Check the join between trunk and brow as the calf reaches, then watch its feet clear the dark water.",
+  "poster": 104,
+  "control": "STUDY_CONTROL=1 replaces the layered skin pigments with diffuse light and strips out the wall texture and contour marks.",
+  "transfer": "Wrestlers lean into a throw as the sand lifts from the ring.",
+  "sha256": "d7a0245929cedcf0c7619cb39e359a0a9094fc18b634acd48d95d487dd9e8bfb",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Tender",
+    "scale": "Street",
+    "camera": "Track",
+    "movement": "Gesture",
+    "light": "Sunset",
+    "tags": [
+      "elephant",
+      "calf",
+      "savanna",
+      "mural",
+      "plaster",
+      "ochre",
+      "water",
+      "rescue"
+    ],
+    "signature": "Oxide washes wrap around the folds of a moving animal.",
+    "form": "Bow the adult trunk into an arc 1.533 units long. Guide the calf along a cubic curve and wrap its last third around the local axis at 91.2% of the adult arc.",
+    "surface": "Sample pigment noise in local coordinates and feed the rib pattern into both shading and surface normals.",
+    "optics": "Frame the small animal against cobalt water and crop the helper against a warm disc of light.",
+    "timing": "The calf slumps at 26.5%. The trunks overlap on screen near frame 52. Skin contact starts near 59, the calf settles into the hold at 62 and its tip finishes curling at 70. Both rear feet are ashore by 142.",
+    "frame": 74,
+    "check": "Inspect the underside of the curled trunk. If pigment slides over the folds, sample the wash in tube coordinates.",
+    "bypass": "Diffuse skin without wall finish",
+    "source": "d.hpp Pair and d.hpp Mural::paint"
+  },
+  "description": "An elephant calf and an adult link trunks at the water’s edge in golden sunlight.",
+  "entry": {
+    "main": "main.cpp:12",
+    "shared": "Reuse field.hpp for Cam, Raster and Frame, keeping any nested includes in place because bcatch.hpp supplies methods inside Work and chitin.hpp sits inside agate.",
+    "start": "d.hpp:43",
+    "keep": "Feed Mural::paint stable local coordinates and a separate scratch value to carry the pigment and creases through each pose.",
+    "change": "Replace the interaction in Pair, updating join and hold together because the final wrap follows the tangent of elder."
+  },
+  "visual": {
+    "hue": 28.8,
+    "colour": "Orange",
+    "brightness": 46.8,
+    "saturation": 30.0,
+    "palette": [
+      "#497368",
+      "#6e382d",
+      "#9c6e45",
+      "#cd9151",
+      "#c4c494"
+    ],
+    "motion": 2.887,
+    "place": [
+      0.1364,
+      0.1364
+    ],
+    "path": 6,
+    "near": [
+      "35d",
+      "12d",
+      "152d",
+      "32c",
+      "18d",
+      "23c",
+      "33a",
+      "32a",
+      "25c",
+      "08a"
+    ]
+  },
+  "variant": {
+    "sha256": "e8a1aee73c9f554c3c7367e2681461f7a22b40256f1a345441c8badf6ede323a",
+    "label": "Diffuse skin without wall finish"
+  },
+  "simple": false
+}

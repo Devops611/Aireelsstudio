@@ -1,0 +1,84 @@
+{
+  "id": "10a",
+  "number": 10,
+  "style": "Cable-knit relief",
+  "title": "Open the Pass",
+  "action": "A tug lifts the tab and unzips the blue mountains, releasing a river of hot orange satin.",
+  "mechanism": "Pin rows of V stitches to the cloth coordinates of a displacing terrain. At the seam, model the interlocking teeth and cable loops individually, then lift a second pleated surface in the wake of the slider.",
+  "risk": "Watch the fine wool rows as the camera sweeps past the pull and the red cord drops below the lens.",
+  "poster": 109,
+  "control": "STUDY_CONTROL=1 removes the knit relief and edge cables while preserving the seam, fastener and lining.",
+  "transfer": "A baker tears open a loaf and the crust unravels in loops.",
+  "sha256": "158172045a2669265a45d84c49256be8d3c088de9248d506b1085488aad05636",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Textile",
+    "mood": "Awe",
+    "scale": "Landscape",
+    "camera": "Pull back",
+    "movement": "Reveal",
+    "light": "Daylight",
+    "tags": [
+      "zipper",
+      "knitting",
+      "wool",
+      "zip",
+      "mountains",
+      "lining",
+      "brass"
+    ],
+    "signature": "A working zip opens a valley of pleated fabric.",
+    "form": "Place interlocking teeth along two seam curves and reveal a second folded mesh in the slider’s wake.",
+    "surface": "Carry rows of knit relief in cloth coordinates across the terrain and build thicker cable loops along the opening.",
+    "optics": "Start almost level with the gold teeth so their highlights lead into soft blue ridges.",
+    "timing": "Lift the pull between 2.6% and 12.8%, then raise the view through 87% to reveal the changed scale.",
+    "frame": 38,
+    "check": "Trace a stitch row from foreground into the hills. If it shimmers, anchor spacing to the cloth before displacement.",
+    "bypass": "Bare terrain without knit or cables",
+    "source": "pass.hpp Pass::range and pass.hpp Pass::pull"
+  },
+  "description": "A gold zip opens between mountains of rippled blue fabric to reveal bright orange satin.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Studio from atelier.hpp for setup, shade, lens and bloom, passing the study’s material IDs and local coordinates through Point into Hit.",
+    "start": "pass.hpp:258",
+    "keep": "Keep the undeformed coordinates stored by range so the knit stays fixed while split moves the two sides of track.",
+    "change": "Reshape the slider in pull and set its travel in shoot, keeping s as the common position for the opening and the camera."
+  },
+  "visual": {
+    "hue": 208.01,
+    "colour": "Blue",
+    "brightness": 55.7,
+    "saturation": 29.3,
+    "palette": [
+      "#88b0ce",
+      "#41658b",
+      "#cab29b",
+      "#d36f33",
+      "#6c4432"
+    ],
+    "motion": 14.286,
+    "place": [
+      0.9545,
+      0.0909
+    ],
+    "path": 234,
+    "near": [
+      "42c",
+      "82d",
+      "114a",
+      "10d",
+      "37a",
+      "14a",
+      "133b",
+      "76c",
+      "116b",
+      "88b"
+    ]
+  },
+  "variant": {
+    "sha256": "8b0aaf73ca1805b2fdd5f27b32965d99302334c46f434ae5529e900b322f9e6e",
+    "label": "Bare terrain without knit or cables"
+  },
+  "simple": false
+}

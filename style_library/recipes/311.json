@@ -1,0 +1,86 @@
+{
+  "id": "119a",
+  "number": 311,
+  "style": "Hinged water mirrors",
+  "title": "Thirsty Work",
+  "action": "A rhino dips its nose to drink and its reflection tips up the waterhole, sending it back onto its haunches.",
+  "mechanism": "Transform a second camera through the hinge and the water plane. Bend the reflected horns up to the underside and let streams fall from the elevated edge until it slaps shut.",
+  "risk": "Watch for the tips slipping from the waterline and the lifted forefeet touching the chin.",
+  "poster": 94,
+  "control": "STUDY_CONTROL=1 restores a level pool with one exact reflected pose, including the real animal’s recoil.",
+  "transfer": "A pelican takes flight as its own reflection folds up the harbour.",
+  "sha256": "24c9177c8bbad8216621cddc16e91530811b1cb61f59d4a9db3f7bf0781e11c4",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Mischievous",
+    "scale": "Landscape",
+    "camera": "Pull back",
+    "movement": "Balance",
+    "light": "Sunset",
+    "tags": [
+      "rhinoceros",
+      "rhino",
+      "waterhole",
+      "reflection",
+      "mirror",
+      "trapdoor",
+      "hinge",
+      "waterfall",
+      "savanna"
+    ],
+    "signature": "The reflected horns push against the water and one edge of the pool lifts like a lid.",
+    "form": "Reflect a second camera through a bounded surface 5.03 units wide. Invert the hinge rotation before flipping the local vertical.",
+    "surface": "Project the twin scene inside the moving perimeter. Keep the raised lip crisp and disturb the interior with two scales of travelling ripples.",
+    "optics": "Leave room above the far edge for the animal’s reaction. A bright sky catches the edge as the pool tilts through 0.383 radians.",
+    "timing": "Separate the poses between frames 35 and 58. Pin the lower horn tips to local height 0.005 before accelerating the hinge.",
+    "frame": 94,
+    "check": "At frame 94 both noses and the spill should remain visible. Raise the eye if the near edge trims the reflected face.",
+    "bypass": "Level water and matching poses",
+    "source": "pool.h Pose, head and surface, mirror.h warp"
+  },
+  "description": "A blue rhino clings to the edge of a tilted sheet of water that reflects its face.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include mirror.h before the selected study to supply Shape and Print, then send the Frame returned by its namespaced render to output.",
+    "start": "pool.h:292",
+    "keep": "Keep warp undoing the hinge rotation before reflection and let surface clip the second exposure to the moving water panel.",
+    "change": "Replace both rhino calls in render and separate the poses through Pose, pinning the gripping extremity near local Y zero as in head."
+  },
+  "visual": {
+    "hue": 25.13,
+    "colour": "Orange",
+    "brightness": 51.8,
+    "saturation": 27.0,
+    "palette": [
+      "#93b7a5",
+      "#ce7f4f",
+      "#67583a",
+      "#366164",
+      "#cdbc71"
+    ],
+    "motion": 4.061,
+    "place": [
+      0.3182,
+      0.3636
+    ],
+    "path": 274,
+    "near": [
+      "54a",
+      "119b",
+      "61c",
+      "89a",
+      "65c",
+      "54c",
+      "90c",
+      "124c",
+      "147a",
+      "120d"
+    ]
+  },
+  "variant": {
+    "sha256": "732bc66a0e6ad9fd806ec47f369f88d69518d0eccbea8bc60f0c2daf8e82075c",
+    "label": "Level water and matching poses"
+  },
+  "simple": false
+}

@@ -1,0 +1,92 @@
+{
+  "id": "137c",
+  "number": 547,
+  "style": "Anthropomorphic feature comedy",
+  "title": "Anthropomorphic feature comedy",
+  "action": "A rabbit doorman tries to stand to attention until his ears launch his cap and catch it on the way down.",
+  "mechanism": "A formal coat stays almost perfectly still as two unruly ears launch and catch the hat.",
+  "risk": "Track both tips through lift and catch. The hat must separate visibly in flight, then settle on both tips as the head turns.",
+  "poster": 68,
+  "transfer": "Swap the character, uniform and prop together, then solve the new contact points on the moving body.",
+  "sha256": "2ef572159b2d1353223ab7f4d987d19cb104b44ef7ec45e925e57b200d02e88a",
+  "collection": "Cinematography",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Pull back",
+    "movement": "Gesture",
+    "light": "Studio",
+    "tags": [
+      "anthropomorphic",
+      "rabbit",
+      "doorman",
+      "uniform",
+      "hat",
+      "flying",
+      "character comedy",
+      "ears",
+      "whiskers",
+      "groomed fur"
+    ],
+    "signature": "A formal coat stays almost perfectly still as two unruly ears launch and catch the hat.",
+    "form": "Shape a broad muzzle around two projecting teeth, then sweep long cupped ears from the crown. Balance the brim on a line between their moving tips.",
+    "surface": "Comb short guard hairs around the face. Light the pink ear folds, velvet band and brass buttons differently under the same key.",
+    "optics": "Frame the figure between two soft lamps. Pull back as the ears lift so the hat has room for its free flight.",
+    "timing": "Let a single ear twitch under the cap before the doorman bows. Release both ears over ten frames, recoil on the catch and finish with a tidy nod.",
+    "frame": 68,
+    "check": "Track both tips through lift and catch. The hat must separate visibly in flight, then settle on both tips as the head turns.",
+    "bypass": "A hat attached to the skull for the entire shot",
+    "source": "main.cpp Porter::ears, Porter::cap, Porter::head and Porter::uniform"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Give the species-specific gesture a physical consequence and let the tailored uniform retain its composure.",
+    "change": "Swap the character, uniform and prop together, then solve the new contact points on the moving body.",
+    "shared": "craft.hpp gives the muzzle, eyes and clothing their own local frames and studio.hpp samples the moving meshes and shadows.",
+    "start": "main.cpp:6",
+    "main": "main.cpp:222"
+  },
+  "buildSha256": "79c000c68162edac324855b6293e607aa85bfb27dad22d76e73c494ab42cbb97",
+  "description": "A rabbit doorman tries to stand to attention until his ears launch his cap and catch it on the way down.",
+  "visual": {
+    "hue": 34.95,
+    "colour": "Orange",
+    "brightness": 30.8,
+    "saturation": 19.6,
+    "palette": [
+      "#284a44",
+      "#132c2c",
+      "#806742",
+      "#e1b570",
+      "#a5413f"
+    ],
+    "motion": 2.577,
+    "place": [
+      0.56,
+      0.8
+    ],
+    "path": 555,
+    "near": [
+      "65d",
+      "146d",
+      "153c",
+      "146b",
+      "55b",
+      "146a",
+      "142d",
+      "142b",
+      "90a",
+      "133c"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "humanoid animal",
+    "animated animal in clothes",
+    "feature character",
+    "funny rabbit",
+    "expressive animal ears",
+    "animal comedy"
+  ]
+}

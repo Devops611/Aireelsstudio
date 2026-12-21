@@ -1,0 +1,97 @@
+{
+  "id": "63b",
+  "number": 425,
+  "style": "1980s music video",
+  "title": "Three in My Corner",
+  "action": "Three coloured shadows mirror a boxer’s punches and merge into a black profile as she steps back and the lamps draw together.",
+  "mechanism": "Project independently occluded red, green and blue lamps onto a white cyclorama. Track across foreground ring ropes, cinch the spots together on the head turn and let a little delayed chroma bleed past satin edges.",
+  "risk": "Follow the near glove through the guard and keep the final black profile clear of the bun.",
+  "poster": 49,
+  "control": "STUDY_CONTROL=1 co-locates the three lamps at equal combined power throughout.",
+  "transfer": "Track three coloured shadows of a roller skater until she stops at the starting line.",
+  "sha256": "8fd127fd280b555f1e7832006319f8dea4de3956970e31b8a31d2e67126288af",
+  "collection": "Cinema",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Kinetic",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Impact",
+    "light": "Studio",
+    "tags": [
+      "RGB shadows",
+      "new wave music video",
+      "eighties pop video",
+      "studio pop promo",
+      "boxer",
+      "boxing ring",
+      "cyclorama",
+      "satin",
+      "chroma bleed",
+      "coloured shadows"
+    ],
+    "signature": "Three complementary shadows echo every punch and merge into one black profile as the lights close in.",
+    "form": "Put a performer between three separated lights and a curved white backdrop. Keep a near rope across the dolly path for parallax.",
+    "surface": "Cut wide satin stripes to follow the torso mesh. Let each lamp make its own narrow highlight on the turning gloves.",
+    "optics": "Start the outer lamps 2090 mm either side of centre. Test a 1232-pixel shadow map independently for each channel and soften only the chroma.",
+    "timing": "Mirror the punches on frames 22 and 48. Draw the lamps together over frames 104–117, then separate them after frame 129.",
+    "frame": 49,
+    "check": "Look for the same forward glove in all three shadows. If the colours wash out, remove ambient fill from the wall.",
+    "bypass": "Three lamps together",
+    "source": "beat.hpp Cue::shoot and Cue::boxer"
+  },
+  "classic": {
+    "tradition": "1980s music video",
+    "category": "Cinematography",
+    "aliases": [
+      "eighties pop video",
+      "new wave music video",
+      "studio pop promo"
+    ],
+    "direction": "Separate coloured lights far enough to cast multiple shadows. Choreograph a sudden reunion of their silhouettes on a sharp beat."
+  },
+  "description": "A boxer in red gloves casts yellow, pink and turquoise shadows as she punches in the ring.",
+  "entry": {
+    "main": "main.cpp:8",
+    "shared": "Include cast.hpp for the geometry and lighting helpers and pass Stage::t in frames because the factor of 143 in main cancels the earlier division.",
+    "start": "beat.hpp:200",
+    "keep": "Save the three lamps and maps separately and pack their pcf visibility values into lit before the chroma blur.",
+    "change": "Rebuild boxer and retime span in Cue::shoot, keeping the performer between the lamp positions and the BOARD backdrop."
+  },
+  "visual": {
+    "hue": 59.11,
+    "colour": "Gold",
+    "brightness": 81.9,
+    "saturation": 31.4,
+    "palette": [
+      "#cfeef1",
+      "#f6f319",
+      "#da5051",
+      "#ee15eb",
+      "#2d2b3e"
+    ],
+    "motion": 6.14,
+    "place": [
+      0.5909,
+      0.0
+    ],
+    "path": 163,
+    "near": [
+      "156b",
+      "155b",
+      "156a",
+      "127b",
+      "126d",
+      "60a",
+      "28b",
+      "34c",
+      "148a",
+      "50b"
+    ]
+  },
+  "variant": {
+    "sha256": "7002d9bfa7c4e63d6156322bc1fffbee5531dec0d20ff5d21855ce0a31d42448",
+    "label": "Three lamps together"
+  },
+  "simple": true
+}

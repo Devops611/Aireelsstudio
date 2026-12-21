@@ -1,0 +1,87 @@
+{
+  "id": "120a",
+  "number": 339,
+  "style": "Pleated city distance",
+  "title": "The Riviera Shortcut",
+  "action": "A red roadster hauls the seafront into three steep pleats, leaps across the rooftops and breaks the finishing tape.",
+  "mechanism": "Integrate a travelling tangent angle along the boulevard. Seat the shops, parked cars, lines and tape on local frames, and bridge the outer crests with a free trajectory.",
+  "risk": "Watch for missing paint on a crest and air beneath the wheels before takeoff.",
+  "poster": 84,
+  "control": "STUDY_CONTROL=1 straightens the street and keeps the car on the road at the same horizontal position.",
+  "transfer": "A folding railway yard brings two distant platforms together for a single handshake.",
+  "sha256": "878bd1d89608ee02b49b1ef202a04ea05b77f1f38ecd1ec07471d4f46f95ae0e",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Kinetic",
+    "scale": "Street",
+    "camera": "Follow",
+    "movement": "Flight",
+    "light": "Daylight",
+    "tags": [
+      "roadster",
+      "race car",
+      "accordion",
+      "perspective",
+      "folding street",
+      "miniature",
+      "Riviera",
+      "seaside",
+      "racing",
+      "road"
+    ],
+    "signature": "The whole streetscape contracts as its painted lines turn into straps and the car takes a shortcut over the roofs.",
+    "form": "Accumulate unit tangents along 24 metres in 0.05 metre steps. Parent rigid buildings to the local cross section and keep valleys clear.",
+    "surface": "Sample lane paint and deck at identical stations. Give the roadside shops awnings and tiled ridges that clearly indicate their changing orientation.",
+    "optics": "Track in tight, crane above the road as it rises and return to bonnet height before the tape breaks.",
+    "timing": "Reach a tangent angle of 1.329 radians. Start the leap 41.5% into the shot and return to the descending road at 73.5%.",
+    "frame": 84,
+    "check": "All three crests should support recognisable shops, with air beneath the racer. If houses collide, shorten the fronts next to the troughs.",
+    "bypass": "Flat boulevard",
+    "source": "riviera.hpp Boulevard::bend, Boulevard::running and tension"
+  },
+  "description": "A little red racing car flies above the three sharp folds of a seafront road lined with shops.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Give Salon the output width and height with a sample scale of two for expose, preserving each study’s material tags when moving geometry between Local frames.",
+    "start": "riviera.hpp:259",
+    "keep": "Retain the integrated arc in Boulevard and sample bend for both rigid foundations and the two wheel contacts in running.",
+    "change": "Replace racer in the vehicle frame, adjusting the axle offsets in grounded and matching air to the launch and landing times."
+  },
+  "visual": {
+    "hue": 193.48,
+    "colour": "Teal",
+    "brightness": 55.0,
+    "saturation": 19.6,
+    "palette": [
+      "#9bc0c7",
+      "#4e575e",
+      "#97826d",
+      "#256e8a",
+      "#be6147"
+    ],
+    "motion": 21.19,
+    "place": [
+      0.9091,
+      0.0
+    ],
+    "path": 104,
+    "near": [
+      "116b",
+      "01b",
+      "124d",
+      "69d",
+      "80d",
+      "112b",
+      "117b",
+      "122a",
+      "119d",
+      "114a"
+    ]
+  },
+  "variant": {
+    "sha256": "9664eb6a099ec6ae735cc7f006c9f5de5629bac80e0265229b7ac745841bbc92",
+    "label": "Flat boulevard"
+  },
+  "simple": false
+}

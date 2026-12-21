@@ -1,0 +1,93 @@
+{
+  "id": "129b",
+  "number": 514,
+  "style": "Pierced modernist sculpture",
+  "title": "Pierced modernist sculpture",
+  "action": "A pale stone loop turns past a bronze one until the setting sun shines through both openings.",
+  "mechanism": "The view through the hollow carries as much weight as the surrounding mass. Two changing rims finally enclose a single disk of light.",
+  "risk": "Hide the sun and look for separate strips of sky inside both bores. If they close together too early, increase the separation along the viewing axis.",
+  "poster": 134,
+  "transfer": "Replace the paired contours in carve and tune their depth separation and final line of sight.",
+  "sha256": "f022abe15231edf1a40eac84e8a9175dbce22fe54f9e2653ee0ae2cdc88262f5",
+  "collection": "Sculpture",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Quiet",
+    "scale": "Monumental",
+    "camera": "Push in",
+    "movement": "Turn",
+    "light": "Sunset",
+    "tags": [
+      "pierced sculpture",
+      "limestone",
+      "negative space",
+      "modernism",
+      "sculpture garden",
+      "bronze",
+      "verdigris",
+      "sunset",
+      "abstract form",
+      "sea",
+      "aperture"
+    ],
+    "signature": "The view through the hollow carries as much weight as the surrounding mass. Two changing rims finally enclose a single disk of light.",
+    "form": "Pair an outer contour with an off-centre inner curve. Join corresponding points with unequal rounded sections and offset a second pierced volume behind the first.",
+    "surface": "Carry long beds of lime and small pits through the stone in object coordinates. Sink blue-green patina into the bronze and let its thin edges catch the warm sky.",
+    "optics": "Keep the horizon low and the distant sun almost still. Rake a broad warm source across the inner walls and soften the shadows along each tangent plane.",
+    "timing": "Turn the whole plinth through about sixty degrees over six seconds. Uncover the sun from the left lip of the smaller opening and slow down as the rings nest.",
+    "frame": 134,
+    "check": "Hide the sun and look for separate strips of sky inside both bores. If they close together too early, increase the separation along the viewing axis.",
+    "bypass": "Fill both openings with solid material",
+    "source": "main.cpp carve, Coast::sculpture and Coast::shade"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep unequal bores with thick, rounded returns and one small focus of light beyond both.",
+    "change": "Replace the paired contours in carve and tune their depth separation and final line of sight.",
+    "shared": "The same rotating group supplies the visible meshes, the light pass and the moving pedestal shadows.",
+    "start": "main.cpp:11",
+    "main": "main.cpp:154"
+  },
+  "buildSha256": "4de6d2e105ed1500f26f8b3efcf79e02d85af708af8783cbcc1b06511d4f48ec",
+  "description": "A pale stone loop turns past a bronze one until the setting sun shines through both openings.",
+  "visual": {
+    "hue": 21.77,
+    "colour": "Orange",
+    "brightness": 43.8,
+    "saturation": 17.7,
+    "palette": [
+      "#4f6169",
+      "#8f7265",
+      "#2d3a43",
+      "#bda086",
+      "#d5936e"
+    ],
+    "motion": 0.531,
+    "place": [
+      0.52,
+      0.4
+    ],
+    "path": 379,
+    "near": [
+      "151c",
+      "153a",
+      "111a",
+      "136d",
+      "38c",
+      "16c",
+      "136c",
+      "20b",
+      "145b",
+      "144a"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "pierced stone sculpture",
+    "abstract sculpture",
+    "organic modernism",
+    "carved limestone",
+    "negative space sculpture",
+    "patinated bronze"
+  ]
+}

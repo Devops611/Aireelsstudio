@@ -1,0 +1,92 @@
+{
+  "id": "141c",
+  "number": 563,
+  "style": "Force-directed network",
+  "title": "Force-directed network",
+  "action": "Two clusters pull their bridge apart, reconnect through a different pair of nodes and send an orange pulse across.",
+  "mechanism": "Two airy clusters on ivory move under the pull of their links. The bridge recoils when it breaks and the arriving pulse changes a whole community from grey to orange.",
+  "risk": "Identify the orange endpoints as the first bridge breaks. They should drop out of the way, and the second crossing should use a different pair of vertices.",
+  "poster": 136,
+  "transfer": "Replace the community trees and their anchors in topology and step, then choose the event that changes connectivity.",
+  "sha256": "18c1c8311da00ecad4148c0f315b864f7ed7c73d36ee9c26b5804b23ef0a041a",
+  "collection": "Graphics",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Kinetic",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Rupture",
+    "light": "Studio",
+    "tags": [
+      "network",
+      "graph",
+      "nodes",
+      "links",
+      "springs",
+      "repulsion",
+      "data visualisation",
+      "connected components",
+      "force layout",
+      "signal propagation",
+      "blue and orange"
+    ],
+    "signature": "Two airy clusters on ivory move under the pull of their links. The bridge recoils when it breaks and the arriving pulse changes a whole community from grey to orange.",
+    "form": "Use an illustrative graph of two unequal branch patterns. Relax its springs under pairwise repulsion, pull on the hubs and reconnect the nearest available pair after the original link fails.",
+    "surface": "Scale the spheres by their role, keep the secondary ties slender and use colour to mark reachability. Expand each vertex briefly as the signal arrives.",
+    "optics": "Move the orthographic lens across the centre while allowing the clusters to shift in depth. Give front nodes enough body to hide links that run behind them.",
+    "timing": "Break the strained bridge about a quarter of the way through. Extend the replacement from both ends and calculate the earliest arrival times along the new graph so the far branches light last.",
+    "frame": 136,
+    "check": "Identify the orange endpoints as the first bridge breaks. They should drop out of the way, and the second crossing should use a different pair of vertices.",
+    "bypass": "Fixed graph with simultaneous colour changes",
+    "source": "main.cpp Network::topology, step and show with ink3.hpp Studio::stroke and sphere"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep repulsion, elastic links and signal timing derived from the connected graph.",
+    "change": "Replace the community trees and their anchors in topology and step, then choose the event that changes connectivity.",
+    "shared": "The solver records a position for every vertex at every frame, and the same link list determines which way the signal can travel.",
+    "start": "main.cpp:16",
+    "main": "main.cpp:194"
+  },
+  "buildSha256": "867c383efbee7c3892f1255191ec28c60456ec2875c1939a03a7d68dadfdf29d",
+  "description": "Two clusters pull their bridge apart, reconnect through a different pair of nodes and send an orange pulse across.",
+  "visual": {
+    "hue": 382.05,
+    "colour": "Neutral",
+    "brightness": 91.9,
+    "saturation": 6.4,
+    "palette": [
+      "#f3f2ec",
+      "#a8bbdb",
+      "#ebc6ab",
+      "#ec8a3b",
+      "#2a4fb3"
+    ],
+    "motion": 0.93,
+    "place": [
+      0.84,
+      0.04
+    ],
+    "path": 158,
+    "near": [
+      "132a",
+      "155a",
+      "158b",
+      "155c",
+      "131b",
+      "154d",
+      "135d",
+      "157b",
+      "135c",
+      "156d"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "spring graph",
+    "force graph",
+    "node link diagram",
+    "graph visualisation",
+    "network animation"
+  ]
+}

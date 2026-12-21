@@ -1,0 +1,98 @@
+{
+  "id": "60c",
+  "number": 348,
+  "style": "Panning sports photography",
+  "title": "The Last Diamond",
+  "action": "A bolting greyhound clears the wire and puts both front paws on a kneeling handler’s knee.",
+  "mechanism": "Pan with the head through a full gallop. Integrate each moving joint over the shutter, smear the stands by inverse depth and solve how long the crossing wires obscure each ray.",
+  "risk": "Watch the changing elbow angle, ribbed cuff and softening gaze as the paws settle three frames apart.",
+  "poster": 1,
+  "control": "STUDY_CONTROL=1 samples the exposure midpoint for runner, stands and fence.",
+  "transfer": "Follow a fast courier boat through mooring lines until a dockhand takes the rope.",
+  "sha256": "4f78777183df5754d9c0caa34c0c66ae4b41d3b4b371da1007d667fb8d9ba0be",
+  "collection": "Cinema",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Kinetic",
+    "scale": "Street",
+    "camera": "Pan",
+    "movement": "Pursuit",
+    "light": "Daylight",
+    "tags": [
+      "panning",
+      "sports photography",
+      "slow shutter",
+      "motion blur",
+      "action",
+      "greyhound",
+      "dog",
+      "fence",
+      "parallax",
+      "sprinting",
+      "gallop"
+    ],
+    "signature": "The eye holds still as the fence sweeps past the muzzle and the track blurs beneath the feet.",
+    "form": "Drive the whole gait from distance. Subtract the first 451 mm of each 2920 mm stride at the planted paw.",
+    "surface": "Integrate the moving wire crossings along each ray. Spread background colours by inverse depth so near rails outrun distant flags.",
+    "optics": "Track the head at 53.3 mm. Average 13 poses over 0.398 frame with fresh occlusion. Switch to three samples at frame 111 as the dog slows.",
+    "timing": "Brake over frames 83 to 121. Lock each paw into the same curved trouser mesh at frames 123 and 126 as the grip closes.",
+    "frame": 1,
+    "check": "The eye stays legible behind blurred wire. At frame 126 check that the gaze lowers and the sleeve folds into the elbow over both planted paws.",
+    "bypass": "Shutter midpoint only",
+    "source": "coursing.hpp CameraCar::run, CameraCar::sleeve and Breeches::seat"
+  },
+  "classic": {
+    "tradition": "Panning sports photography",
+    "category": "Cinematography",
+    "aliases": [
+      "action panning",
+      "slow shutter sports photography",
+      "tracking sports photography"
+    ],
+    "direction": "Track a single feature through a long enough exposure to streak the background. Show relative speed in the moving limbs."
+  },
+  "description": "A brown and white greyhound in a turquoise racing vest bounds forward, tongue lolling to one side.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use the local optics.hpp for Lens::shoot and focusPull because the split-focus pass supplies its own blur discs and the colour masks need a custom finish.",
+    "start": "coursing.hpp:580",
+    "keep": "Keep the fractional Run and fresh Lens inside CameraCar::run so each shutter sample computes its own camera and occlusion before averaging.",
+    "change": "Replace Hound::body and catcher together, matching foot to Breeches::seat if contact moves and driving stride phase from distance."
+  },
+  "visual": {
+    "hue": 25.43,
+    "colour": "Orange",
+    "brightness": 43.0,
+    "saturation": 19.7,
+    "palette": [
+      "#30464a",
+      "#a38a5a",
+      "#b0a89e",
+      "#a8593e",
+      "#546550"
+    ],
+    "motion": 21.287,
+    "place": [
+      0.6364,
+      0.6364
+    ],
+    "path": 392,
+    "near": [
+      "118b",
+      "19d",
+      "55d",
+      "50b",
+      "15b",
+      "58c",
+      "153d",
+      "112b",
+      "154c",
+      "65d"
+    ]
+  },
+  "variant": {
+    "sha256": "81cc4232e4760b4c60b76621e3fce086388dd44c72d749ee7374533c7c789ded",
+    "label": "Shutter midpoint only"
+  },
+  "simple": true
+}

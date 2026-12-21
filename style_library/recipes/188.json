@@ -1,0 +1,86 @@
+{
+  "id": "39d",
+  "number": 188,
+  "style": "Gravity string ballet",
+  "title": "One Thread Left",
+  "action": "A ballerina slips off the edge of a jewel box, catches on one wrist thread and opens into an arabesque.",
+  "mechanism": "Limit wrist travel from a tilted wooden cross. Solve a hanging chain for the spare length of each other string, sample by arc length and project two fine shadows onto the wall.",
+  "risk": "Watch the trailing shoe at the box lip and the loose threads as they settle against the cushion.",
+  "poster": 125,
+  "control": "STUDY_CONTROL=1 draws every thread and its two shadows straight between the same eyelets.",
+  "transfer": "A cargo crane lowers a grand piano onto a balcony.",
+  "sha256": "20276f86bfbe76e75967a6d52588ab8fa727d1f78026c0c1da210b16c465c926",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Puppetry",
+    "mood": "Tender",
+    "scale": "Intimate",
+    "camera": "Follow",
+    "movement": "Balance",
+    "light": "Studio",
+    "tags": [
+      "marionette",
+      "strings",
+      "catenary",
+      "puppet",
+      "ballet",
+      "jewel box",
+      "arabesque",
+      "slack",
+      "tension"
+    ],
+    "signature": "One straight thread reveals which wrist is bearing the weight while the other strings open into loose curves.",
+    "form": "Place six eyelets on a moving cross. Cap the wrist distance at 1.327 units and solve the elbow from fixed lengths of 0.285 and 0.281.",
+    "surface": "Solve each catenary in its vertical plane by 20 bisections. Space 56 segments by arc length and lift any low loops onto the box.",
+    "optics": "Use a gold support thread against a dark cyclorama. Project each line twice with a 0.023 difference in horizontal slope.",
+    "timing": "Let the hand exhaust its slack near frame 54. Transfer the fall to a damped swing before the trailing leg extends.",
+    "frame": 125,
+    "check": "Look for the deep loop under the lifted knee while the wrist stays taut. In the control the same pose distributes tension across every line.",
+    "bypass": "All lines straight between eyelets",
+    "source": "d.hpp Pose, Line::at and lines"
+  },
+  "description": "A ballerina puppet in a turquoise tutu hangs on fine strings beside a blue and gold jewellery box.",
+  "entry": {
+    "main": "studio.cpp:12",
+    "shared": "Leave the two raster passes, resolve and print in Stage::run, and use the selected shoot function only to set up the camera, lights and geometry.",
+    "start": "d.hpp:243",
+    "keep": "Keep Line::at for arc-length sampling of slack threads and retain its straight-line fallback as the distance reaches the available length.",
+    "change": "Rewrite Pose with six pairs of anchors and adjust the 144-frame scan in lines if the shot length changes, since only line zero has a fixed leash."
+  },
+  "visual": {
+    "hue": 210.2,
+    "colour": "Blue",
+    "brightness": 27.2,
+    "saturation": 16.6,
+    "palette": [
+      "#2a3550",
+      "#60404c",
+      "#9d7663",
+      "#d8b46d",
+      "#649b91"
+    ],
+    "motion": 5.38,
+    "place": [
+      0.9091,
+      0.5909
+    ],
+    "path": 471,
+    "near": [
+      "39c",
+      "122d",
+      "116c",
+      "67a",
+      "04d",
+      "76b",
+      "110c",
+      "03a",
+      "51d",
+      "04b"
+    ]
+  },
+  "variant": {
+    "sha256": "fcaae533c9ef301b626d87bb16fe1f2831eb80bcbbaad9116a4a8a43669d11c3",
+    "label": "All lines straight between eyelets"
+  },
+  "simple": true
+}

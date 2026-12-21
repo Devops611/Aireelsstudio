@@ -1,0 +1,87 @@
+{
+  "id": "44a",
+  "number": 307,
+  "style": "Dry stone coursing",
+  "title": "The Third Gatepost",
+  "action": "A terrier squeezes a loose slate from a hillside wall, buckles under the load and catches it on its rump as the upper courses settle.",
+  "mechanism": "Chip six cross-sections along the beds. Let the terrier turn under the slate, flatten the coat where the underside bears and brace the hindlegs when it slips back.",
+  "risk": "Check that both ends of the load press into the coat after the turn and that the upper course lands on both supports.",
+  "poster": 92,
+  "control": "STUDY_CONTROL=1 packs the open joints flush with mortar and keeps the same loose slab.",
+  "transfer": "A swelling millpond lifts the lower plank from a stone weir.",
+  "sha256": "f774a785c2eebe94ebc97e6ee22db72f9e2bf283b9ea3a934688b3dca0db04cc",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Pull back",
+    "movement": "Release",
+    "light": "Daylight",
+    "tags": [
+      "dry stone wall",
+      "slate",
+      "masonry",
+      "through stone",
+      "stonework",
+      "terrier",
+      "dog",
+      "foxgloves",
+      "lichen",
+      "countryside"
+    ],
+    "signature": "A blade of daylight opens under an uneven bed and the weight passes to the next pair of stones.",
+    "form": "Chip six cross-sections per block. Keep the through-stone’s 1.852-unit bed flat and compress the moving support against its underside.",
+    "surface": "Break the visible corners independently. Layer fine striations across the grain and place lichen in local stone coordinates so it travels with the block.",
+    "optics": "Light the field through the joints. Bring the lens down to 0.119 units so the silhouette of the load crosses the skyline.",
+    "timing": "Drop one course from frame 73. Turn the support beneath the load, slip it back 0.146 units over seven frames and flex the rear support to catch it.",
+    "frame": 53,
+    "check": "Look for daylight between the wall stones. Later, at frame 96, check for continuous contact from shoulder to rump and flatten the fur to the bed.",
+    "bypass": "Joints pointed flush with mortar",
+    "source": "dog.hpp Stone::dress, Bearing, Terrier::trunk and bracken"
+  },
+  "description": "A brown and white terrier crouches in the grass with a slab of slate across its back.",
+  "entry": {
+    "main": "studio.cpp:17",
+    "shared": "Include lights.hpp before the scene header because it defines Stage::material and the four pawShadow positions that the terrier writes during construction.",
+    "start": "dog.hpp:274",
+    "keep": "Keep the flat beds in Stone::dress and pass their local frame to Terrier::trunk through Bearing so the coat flattens under the load.",
+    "change": "Restage trail and the pickup in bracken, updating the ledge and its rotation together when you change the supporting stone."
+  },
+  "visual": {
+    "hue": 57.11,
+    "colour": "Gold",
+    "brightness": 56.9,
+    "saturation": 23.4,
+    "palette": [
+      "#605b46",
+      "#85abbc",
+      "#a5a237",
+      "#c5cebd",
+      "#944b2e"
+    ],
+    "motion": 8.182,
+    "place": [
+      0.1364,
+      0.2727
+    ],
+    "path": 69,
+    "near": [
+      "44b",
+      "117b",
+      "45a",
+      "80d",
+      "124c",
+      "52d",
+      "100c",
+      "49c",
+      "122a",
+      "06c"
+    ]
+  },
+  "variant": {
+    "sha256": "6435b0674b2aaefbd55bdcfbb4e67c4126a1a66ec48da695afdc08550d4031ba",
+    "label": "Joints pointed flush with mortar"
+  },
+  "simple": false
+}

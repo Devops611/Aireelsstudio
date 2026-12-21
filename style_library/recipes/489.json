@@ -1,0 +1,99 @@
+{
+  "id": "50c",
+  "number": 489,
+  "style": "Cinematic anime",
+  "title": "One Balcony Too High",
+  "action": "A florist on telescoping stilts sails past a waiting hand and offers a single red poppy to the stern neighbour above.",
+  "mechanism": "Cut a pointed eyelid surface into a sculpted three-quarter face and sweep angular locks over the brow. Tilt past windblown laundry, then hold on a tiny change of gaze and moving sky reflections.",
+  "risk": "The pupil shift must survive the close framing while the fringe settles clear of the eye and the poppy clears the glasses.",
+  "poster": 141,
+  "control": "STUDY_CONTROL=1 substitutes small naturalistic eyes and a smooth rounded hairstyle with the same pose and gaze.",
+  "transfer": "Follow a courier through a rainy station, then let a passing express register in the eyes.",
+  "sha256": "c659b4cb5d6cddfca996df786fd1a4726c3ac83334d9d056bfc09245e54ab450",
+  "collection": "Animation",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Tender",
+    "scale": "Street",
+    "camera": "Tilt",
+    "movement": "Gesture",
+    "light": "Daylight",
+    "tags": [
+      "anime",
+      "Japanese animation",
+      "anime film",
+      "manga",
+      "cel shading",
+      "eye highlights",
+      "layered irises",
+      "florist",
+      "laundry",
+      "poppy",
+      "balcony"
+    ],
+    "signature": "Motion stops at the face while the irises, hanging laundry and last lock of hair finish the thought.",
+    "form": "Fit the eyelids to a tapered jaw and a curved forehead. Loft each lock through 20 cross sections and narrow it to a sharp point.",
+    "surface": "Paint separate iris, pupil and outer ring fields on the eye surface. Sweep a slanted blue reflection across them under two glints fixed to the pupil.",
+    "optics": "Tighten the field from 6.779 units towards 1.635 at eye level. Keep power lines and sunlit linen moving in soft focus behind the head.",
+    "timing": "Settle the head after overshooting the balcony. Dart the gaze over frames 82 to 85 and pinch the opening slightly before the blink at 101.",
+    "frame": 84,
+    "check": "The glints should travel with both pupils while the blue band crosses them. If the gaze goes flat, decouple reflection phase from iris position.",
+    "bypass": "Small eyes and rounded hair",
+    "source": "balcony.hpp face, lock and paint"
+  },
+  "classic": {
+    "tradition": "Cinematic anime",
+    "category": "Animation",
+    "aliases": [
+      "anime",
+      "Japanese animation",
+      "anime film",
+      "Anime"
+    ],
+    "direction": "Hold the strongest expression in a carefully lit environment. Continue the beat with tiny changes of gaze, hair and a distant moving detail."
+  },
+  "description": "A florist offers a red poppy to a woman in round glasses leaning over a balcony rail.",
+  "entry": {
+    "main": "studio.cpp:17",
+    "shared": "Keep all four scene headers before light.hpp or trim both Stage::background and Stage::material, since they reference the balcony horizon and all four paint functions.",
+    "start": "balcony.hpp:487",
+    "keep": "Keep face feeding iris coordinates to balcony::paint and preserve the 19 by 9 loft in lock unless you also change its vertex offsets.",
+    "change": "Replace florist and occupant in balcony::perform, updating floorAt and the camera height together if you move the upper encounter."
+  },
+  "visual": {
+    "hue": 25.41,
+    "colour": "Orange",
+    "brightness": 59.9,
+    "saturation": 20.1,
+    "palette": [
+      "#f1efe0",
+      "#ce9577",
+      "#473e72",
+      "#576378",
+      "#a4bfd0"
+    ],
+    "motion": 13.734,
+    "place": [
+      0.0455,
+      0.1364
+    ],
+    "path": 52,
+    "near": [
+      "50a",
+      "112a",
+      "130c",
+      "27a",
+      "31d",
+      "05d",
+      "30c",
+      "08d",
+      "23b",
+      "35c"
+    ]
+  },
+  "variant": {
+    "sha256": "c3411f5742b8f88e7f75f921e91bf485055d55547047c73cea13cc712ffbdac7",
+    "label": "Small eyes and rounded hair"
+  },
+  "simple": false
+}

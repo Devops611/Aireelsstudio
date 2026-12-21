@@ -1,0 +1,84 @@
+{
+  "id": "12d",
+  "number": 74,
+  "style": "Sunblasted fresco",
+  "title": "Seal the Dome",
+  "action": "A telescope folds away and its shutters meet moments before a rolling dust wall swallows the observatory.",
+  "mechanism": "Anchor broken strokes of mineral colour to curved plaster and metal under sharply cast blue shadows. Advect a bank of ochre through the light, letting it stain each surface before thicker airborne pigment hides it.",
+  "risk": "The three warning lamps should still read through the dust in the last few frames.",
+  "poster": 52,
+  "control": "STUDY_CONTROL=1 removes the advancing sand, airborne grit and the stains they leave on the building.",
+  "transfer": "Follow a cyclist through the coloured powder of a festival procession.",
+  "sha256": "986a2519506553ed9053b6efd257f9bac5708c96080a8c91a1cc6354d196410b",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Tense",
+    "scale": "Landscape",
+    "camera": "Push in",
+    "movement": "Reveal",
+    "light": "Daylight",
+    "tags": [
+      "fresco",
+      "observatory",
+      "dust storm",
+      "desert",
+      "plaster",
+      "telescope",
+      "haboob"
+    ],
+    "signature": "Ochre dust consumes a white building in stages while blue shadows still describe its shape.",
+    "form": "Nest moving shutters on a 5.74 unit dome. Give the sunward lip a raised weather strip so its cast shadow closes over the opposite seal. Stagger two smaller domes behind it.",
+    "surface": "Anchor broken pigment to surface position and tint the plaster before dense airborne sand obscures it.",
+    "optics": "Keep hard blue shadows across the cylinder and integrate dust to the visible surface depth.",
+    "timing": "Retract the instrument at 7.8–41.6% and close the shutters at 32.2–70.1%. Raise the pilot current under the last beacon pulse as the near rail disappears.",
+    "frame": 90,
+    "check": "Check that the left dome fades first while the near railing stays dark. Limit extinction by surface distance.",
+    "bypass": "Remove dust, grit and surface stains",
+    "source": "haboob.hpp Haboob::wash and Haboob::dome"
+  },
+  "description": "A telescope points through an open white dome as an orange dust cloud rises behind the observatory.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Call initNoise before constructing the Study and reuse it across draw calls, including solid.hpp for the three scenes that use Solid.",
+    "start": "haboob.hpp:216",
+    "keep": "Retain the projected shadow filter in wash and sample the dust field at surface depth to preserve detail ahead of the cloud.",
+    "change": "Restage architecture for both camera and shadow passes, moving the fixed shadow target in draw if the new subject leaves the platform."
+  },
+  "visual": {
+    "hue": 29.91,
+    "colour": "Orange",
+    "brightness": 52.9,
+    "saturation": 31.8,
+    "palette": [
+      "#9e9489",
+      "#2480ac",
+      "#323962",
+      "#d99257",
+      "#ecd8b2"
+    ],
+    "motion": 4.206,
+    "place": [
+      0.1364,
+      0.0
+    ],
+    "path": 42,
+    "near": [
+      "35d",
+      "24a",
+      "05d",
+      "35b",
+      "08a",
+      "27c",
+      "30a",
+      "27a",
+      "08d",
+      "61a"
+    ]
+  },
+  "variant": {
+    "sha256": "c7a1b321ceeedc58fde83a33ebdf819c8cf636bdb2fa47d2d8655f764eb3bcdb",
+    "label": "Remove dust, grit and surface stains"
+  },
+  "simple": false
+}

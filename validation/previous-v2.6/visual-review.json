@@ -1,0 +1,30 @@
+{
+  "release": "2.6.0",
+  "video": "AI-Reels-Studio-v2.6-Style-Library-Demo.mp4",
+  "method": "Timestamped video-tool frame inspection against the authored narration; frames only, no listening assessment",
+  "samples": [
+    {
+      "seconds": 2,
+      "observed": "Gold-toned bulb, One idea headline, separate phrase caption; recipe503 palette applied to existing idea illustration"
+    },
+    {
+      "seconds": 6,
+      "observed": "Grey processor/network illustration, Choose your model headline and separate caption; recipe603 colors without clay geometry"
+    },
+    {
+      "seconds": 10,
+      "observed": "Purple microphone/waveform with voice headline; reference-only recipe537 retains base palette"
+    },
+    {
+      "seconds": 14,
+      "observed": "Purple calendar and paper-plane publishing illustration; unselected scene retains project palette"
+    }
+  ],
+  "layout_observations": "Sampled headlines, illustrations and captions occupy distinct areas; sampled subjects match the explicitly authored four-scene script.",
+  "scope_limits": [
+    "Four sampled frames, not an entire frame-by-frame review",
+    "No human listening or pronunciation assessment",
+    "No manual word-onset alignment reference",
+    "No general semantic-match certification"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "116a",
+  "number": 227,
+  "style": "Handcrafted low poly animation",
+  "title": "A Course Too Far",
+  "action": "A guest steals the entire roast on a table-length fork while six courtiers duck and the carver raises two cleavers.",
+  "mechanism": "Arrange broad planes around the brow, haunch and silver bevels. Light each modelling quad with one normal derived from both diagonals and keep narrow faces for bent fingers.",
+  "risk": "A smooth normal at a knuckle will smear the passing reflections. Check the tines as the plate leaves frame.",
+  "poster": 86,
+  "control": "STUDY_CONTROL=1 subdivides the two axes of each curved cage with quarter cuts and interpolates normals.",
+  "transfer": "An alpine rescue winch pulls a brass diving suit out of a mountain lake.",
+  "sha256": "7f0314074d2ec810238925d44f3856dc8947c73fd91a282894c557a74dce70bd",
+  "collection": "Animation",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Orbit",
+    "movement": "Reveal",
+    "light": "Firelight",
+    "tags": [
+      "low poly",
+      "faceted 3D",
+      "polygon art",
+      "flat shading",
+      "banquet",
+      "fork",
+      "roast",
+      "candlelight",
+      "geometry",
+      "silver",
+      "knuckles"
+    ],
+    "signature": "Long reflections jump between broad silver planes while tiny angular knuckles keep a firm grip on the handle.",
+    "form": "Choose rings around anatomical landmarks. Use thirteen planes around a broad haunch and seven around a finger, reserving narrow cuts for nails.",
+    "surface": "Compute one normal by crossing both diagonals of each quad. Give both raster triangles the same value to suppress accidental seams.",
+    "optics": "Start close to the long axis, then arc sideways by frame 76. Use four warm lights against a cool silver reflection.",
+    "timing": "Lift on frame 31 and let the load oscillate after frame 44. Stagger guests by nine frames, raising their hands before dropping each 0.923 units.",
+    "frame": 78,
+    "check": "The fourth guest braces while three heads sink beneath the fork. The near tine and knuckles should catch light in broad planes.",
+    "bypass": "Subdivided cages and smooth normals",
+    "source": "loom.hpp Stage::grid and a.hpp feast::serving, feast::guest for the wave of ducks"
+  },
+  "classic": {
+    "tradition": "Handcrafted low poly animation",
+    "category": "Animation",
+    "aliases": [
+      "low poly",
+      "faceted 3D",
+      "polygon art",
+      "flat shading"
+    ],
+    "direction": "Cut the silhouette by hand into broad planes. Keep enough facets at joints and contact points for precise acting and make each plane catch its own light."
+  },
+  "description": "A giant fork holds a roast bird above a banquet table as a chef raises two cleavers.",
+  "entry": {
+    "main": "main.cpp:20",
+    "shared": "Retain the chosen Stage::material and background branches in light.hpp and call the matching finish routine after resolve, which handles the lens blur.",
+    "start": "a.hpp:280",
+    "keep": "Keep the sparse loft cross sections in serving and route both fingers and silverware through W so the grip follows the tool.",
+    "change": "Swap pheasant and the guest reactions in aScene, preserving the moving Plate origin because roast also sets the camera focus."
+  },
+  "visual": {
+    "hue": 5.22,
+    "colour": "Red",
+    "brightness": 28.8,
+    "saturation": 31.4,
+    "palette": [
+      "#89282d",
+      "#3a1c28",
+      "#c97936",
+      "#30634a",
+      "#b49d8c"
+    ],
+    "motion": 11.329,
+    "place": [
+      0.0455,
+      0.6364
+    ],
+    "path": 18,
+    "near": [
+      "38c",
+      "16c",
+      "38d",
+      "116d",
+      "40c",
+      "74b",
+      "09b",
+      "08b",
+      "133d",
+      "47b"
+    ]
+  },
+  "variant": {
+    "sha256": "8bd8961c28a3a14c7f8283bb40b8f06145807e0497b85243889f9d16631bd5da",
+    "label": "Subdivided cages and smooth normals"
+  },
+  "simple": false
+}

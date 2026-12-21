@@ -1,0 +1,88 @@
+{
+  "id": "77b",
+  "number": 400,
+  "style": "Coaxial precision controls",
+  "title": "Sit. Stay.",
+  "action": "A gloved photographer winds a silver dial. A terrier pops into the finder and leans close enough to fill it with one eye.",
+  "mechanism": "A ball follows the scalloped brass cam. The last detent releases an inner ring and flips a real mirror up into the light.",
+  "risk": "Broad white reflections can erase the fine divisions and diamond grip.",
+  "poster": 96,
+  "control": "STUDY_CONTROL=1 gives both drums smooth satin faces and removes the diamond knurling.",
+  "transfer": "Pan along an observatory telescope as a brass focuser locks onto Saturn and a second collar brings its rings into focus.",
+  "sha256": "90f5ef462b7de9ee5e5ff6643f8373c932679b2cdb45e51b5472138debf31c73",
+  "collection": "Design",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Mischievous",
+    "scale": "Macro",
+    "camera": "Track",
+    "movement": "Turn",
+    "light": "Studio",
+    "tags": [
+      "turned aluminium",
+      "diamond knurling",
+      "anisotropy",
+      "machining",
+      "camera",
+      "viewfinder",
+      "detent",
+      "dial",
+      "terrier",
+      "dog",
+      "eye"
+    ],
+    "signature": "Sunburst highlights cross concentric metal grooves and break into tiny diamonds on the grip.",
+    "form": "Nest turned profiles around one spindle. Cut two opposing helices around the outer grip with 111 repeats and a peak depth of 0.018.",
+    "surface": "Use the circumferential tangent on the face. On the knurl, tilt it towards the axle and displace the mesh at each crossing.",
+    "optics": "Sweep the lens past two reflected panels. Shape each glint by the squared tangent dot half vector, with gains of 8.6 and 6.1 before squaring.",
+    "timing": "Slow into each of four detents between frames 15 and 70. Release the inner collar over 14 frames and bring the mirror up behind it.",
+    "frame": 26,
+    "check": "A bright sector should cross several grooves while the rim breaks into facets. Check the local tangent and actual relief if both read as satin.",
+    "bypass": "Smooth satin drums",
+    "source": "b.hpp CameraBody::knurl and Negative::surface, terrier.hpp Portrait::eye"
+  },
+  "description": "A finely milled silver camera dial sits beside a screen showing a brown and white puppy.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Include optics.hpp and hand.hpp before the chosen scene so its Actor inherits the mesh tools, then pass shot a frame index divided by 143.",
+    "start": "b.hpp:206",
+    "keep": "Keep the two crossing cuts in CameraBody::knurl and the KNURL material in Negative::surface so highlights break across the actual ridges.",
+    "change": "Rewrite dial and its steps in B::shot, feeding the same angle to operate and adapting the thumb and index offsets to the new radius."
+  },
+  "visual": {
+    "hue": 21.63,
+    "colour": "Orange",
+    "brightness": 33.1,
+    "saturation": 12.4,
+    "palette": [
+      "#1c2025",
+      "#555c65",
+      "#9bb0a9",
+      "#91603f",
+      "#cd5d27"
+    ],
+    "motion": 10.288,
+    "place": [
+      0.4091,
+      0.6818
+    ],
+    "path": 384,
+    "near": [
+      "78d",
+      "02a",
+      "76a",
+      "62c",
+      "25b",
+      "42d",
+      "56a",
+      "52b",
+      "102d",
+      "07a"
+    ]
+  },
+  "variant": {
+    "sha256": "79497b1549ac3d758552e655074b1b694e55574f8621d0587452a90eadea7a28",
+    "label": "Smooth satin drums"
+  },
+  "simple": false
+}

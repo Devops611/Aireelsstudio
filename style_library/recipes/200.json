@@ -1,0 +1,87 @@
+{
+  "id": "25b",
+  "number": 200,
+  "style": "Burnished graphite",
+  "title": "Twenty Floors Down",
+  "action": "A window cleaner braces on a swinging cradle as the dark tower behind him suddenly flashes silver.",
+  "mechanism": "Assign each rubbed graphite plane its own stroke tangent and pressure. Reflect the key in a narrow lobe along that tangent, then let the cradle and moving camera carry it across the façade.",
+  "risk": "Thin cables can vanish on bright window frames. Check the upper corners as the cradle swings out.",
+  "poster": 93,
+  "control": "STUDY_CONTROL=1 removes the directional glint from the panes and clothing and retains the pencil grain.",
+  "transfer": "An express train emerges from a cutting beside a lake.",
+  "sha256": "264a82632959e34b2a5d3093063f2561fb22a4b79f0e22d34134f3d699ff2c02",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Tense",
+    "scale": "Street",
+    "camera": "Orbit",
+    "movement": "Reveal",
+    "light": "Reflected",
+    "tags": [
+      "graphite",
+      "lead pencil",
+      "burnishing",
+      "silver",
+      "anisotropy",
+      "high rise",
+      "window cleaner",
+      "cradle",
+      "skyscraper",
+      "reflection"
+    ],
+    "signature": "A dark drawing flashes silver as the eye crosses the direction of the rubbed lead.",
+    "form": "Build the façade from recessed panes with separate mullions. Give each panel its own tangent and subdivide reflective faces into five strips per axis.",
+    "surface": "Use the stroke tangent for both the pencil tooth and the glint. Vary pressure with three overlapping fields across the grain.",
+    "optics": "Project the light and view half vector onto both tangent axes. Give the narrow term a coefficient of 5.2 plus 2.1 times pressure.",
+    "timing": "Swing out by 1.804 units over frames 47 to 104. Let a loose counterweight tip later to show how suddenly the load moved.",
+    "frame": 93,
+    "check": "The dark glass should flash behind the braced worker. Check that the same strokes survive in the unlit comparison and adjust the panel grain.",
+    "bypass": "Directional sheen removed",
+    "source": "lead.hpp Lead::lobe and Lead::flat"
+  },
+  "description": "In this black and white view from above, a window cleaner balances on a platform outside a glass tower.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep pigment.hpp for Paint and the Canvas stroke helpers, passing normalised time to each constructor before its animation runs in frames.",
+    "start": "lead.hpp:288",
+    "keep": "Keep the same stroke tangent for the coordinate projection in flat and the anisotropic glint in lobe so the shine follows the graphite grain.",
+    "change": "Rekey cage and rebuild washer in its local frame, checking the orbit in shoot because the eye and aim both follow the cage."
+  },
+  "visual": {
+    "hue": 369.46,
+    "colour": "Neutral",
+    "brightness": 39.4,
+    "saturation": 1.6,
+    "palette": [
+      "#5c5c5b",
+      "#757470",
+      "#3d3d40",
+      "#9e9c95",
+      "#d6d3c4"
+    ],
+    "motion": 13.662,
+    "place": [
+      0.4545,
+      0.7727
+    ],
+    "path": 385,
+    "near": [
+      "64c",
+      "31c",
+      "77b",
+      "01a",
+      "45b",
+      "152c",
+      "56b",
+      "56a",
+      "52b",
+      "99d"
+    ]
+  },
+  "variant": {
+    "sha256": "03d9404e15dc96bdd41978060ce04e4df429eae57524bb5a05000e3e16b1df7e",
+    "label": "Directional sheen removed"
+  },
+  "simple": false
+}

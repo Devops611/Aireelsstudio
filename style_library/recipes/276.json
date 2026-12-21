@@ -1,0 +1,87 @@
+{
+  "id": "117d",
+  "number": 276,
+  "style": "Frost at the nodes",
+  "title": "A Whistle in the Eaves",
+  "action": "A kettle grows two shelves of ice in the air and shakes them into the washing when its lid jumps.",
+  "mechanism": "Reflect the spout across the sloping roof. Grow faceted sheets on two confocal surfaces of constant path difference, then release each patch with its own pendants and frozen branches.",
+  "risk": "Watch the narrow tips at the sloping roof and where the first shards meet the basket rim.",
+  "poster": 82,
+  "control": "STUDY_CONTROL=1 restricts ice growth to the underside of the two rafters.",
+  "transfer": "A singer suspends pleated sheets of salt above a brine pool.",
+  "sha256": "e29e57c1caf20997767162a88275dbdc4940c3255030ae0bd02822da527403c6",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Science",
+    "mood": "Dreamlike",
+    "scale": "Room",
+    "camera": "Pull back",
+    "movement": "Rupture",
+    "light": "Backlit",
+    "tags": [
+      "ice",
+      "icicles",
+      "whistling kettle",
+      "interference",
+      "standing wave",
+      "hyperboloid",
+      "steam",
+      "snowflake",
+      "frost",
+      "wicker"
+    ],
+    "signature": "An invisible note becomes a pair of hanging crystal shelves, complete with sixfold branches.",
+    "form": "Mirror the source across the reflector. Use the midpoint and half the separation to parameterise two hyperboloids with semi-axes 0.72 and 1.40.",
+    "surface": "Divide each sheet into 30 rigid cells with branching needles at their free edges. Keep the sixfold growth attached during fracture.",
+    "optics": "Trace the nearest ice facets against the opaque room. Move the blue sample 16 percent farther along the refracted offset and catch the cold window.",
+    "timing": "Delay growth by 2.68 frames per bay. At frame 94 run two fractures in opposite directions, delaying the upper sheet by another 4.91 frames.",
+    "frame": 82,
+    "check": "At frame 82 the shelves should diverge towards the basket. At frame 110 the upper stars still read against the wall while the lower sheet lands.",
+    "bypass": "Frost clings to the rafters",
+    "source": "attic.h Node::at, shards and chilled"
+  },
+  "description": "Icicles and white snowflakes hang in two rows above an orange kettle and a wicker laundry basket.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Build geometry on Loom and keep the Print pass order in each render function, since the study returns a finished Frame for the caller to output.",
+    "start": "attic.h:332",
+    "keep": "Build shards separately and run chilled after vapour so the ice refracts the already rendered room.",
+    "change": "Move mouth with the new source in burner and match Node to the roof in room, keeping the normal distance larger than both semi-axes."
+  },
+  "visual": {
+    "hue": 18.78,
+    "colour": "Orange",
+    "brightness": 32.8,
+    "saturation": 16.2,
+    "palette": [
+      "#48372e",
+      "#1b2531",
+      "#587f91",
+      "#b3dce5",
+      "#ac502a"
+    ],
+    "motion": 6.665,
+    "place": [
+      0.5455,
+      0.8182
+    ],
+    "path": 430,
+    "near": [
+      "103d",
+      "103c",
+      "97d",
+      "98a",
+      "17b",
+      "100d",
+      "102b",
+      "105b",
+      "106a",
+      "105a"
+    ]
+  },
+  "variant": {
+    "sha256": "75dfc1ca6b5dd633146244516f55a7d887bc1074387e17adf682c8fbeea44cc5",
+    "label": "Frost clings to the rafters"
+  },
+  "simple": false
+}

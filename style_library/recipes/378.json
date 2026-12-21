@@ -1,0 +1,88 @@
+{
+  "id": "106c",
+  "number": 378,
+  "style": "Tuned mass section",
+  "title": "Swimming at Altitude",
+  "action": "Rain lashes an open skyscraper as a suspended iron weight swings between the offices and a wave subsides in the rooftop pool.",
+  "mechanism": "Couple two damped oscillators to carry the tower and its absorber. Drive hanging lights and a pair of surface waves from the resulting floor acceleration.",
+  "risk": "Watch for cables stretching at maximum travel or the water and structure changing direction together. Keep the horizon independent.",
+  "poster": 54,
+  "control": "STUDY_CONTROL=1 locks the absorber to the crown and adds its inertia to the frame under the same gust.",
+  "transfer": "Watch a violin maker damp the vibration of a workbench with a bucket on a spring.",
+  "sha256": "58b079455b091a93beaa4241f42cd4a5e549fbbc4d3680d0b3eaec5b567e81c3",
+  "collection": "Science",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Tense",
+    "scale": "Monumental",
+    "camera": "Orbit",
+    "movement": "Balance",
+    "light": "Overcast",
+    "tags": [
+      "architecture",
+      "skyscraper",
+      "cutaway",
+      "damper",
+      "oscillator",
+      "rain",
+      "pendulum",
+      "cross section",
+      "structural engineering",
+      "sloshing",
+      "pool"
+    ],
+    "signature": "A calm horizon exposes three different rhythms in the same tower, from the hanging weight to the crest of a wave.",
+    "form": "Leave a four-storey bay open. Stack 21 iron plates on a cradle and recover vertical lift from lateral travel and a 2.604-unit cable.",
+    "surface": "Drive two surface modes from floor acceleration. Continue the displaced top down the transparent walls and use a bright meniscus to reveal the tilt.",
+    "optics": "Orbit across the cutaway with distant towers at six depths. Clip falling rain against geometry and keep it outside the exposed rooms.",
+    "timing": "Use an absorber mass of 21.7% of the frame mass. Step the two oscillators at 0.13 and 0.115 radians per frame with 48 substeps.",
+    "frame": 56,
+    "check": "The absorber should swing left as the tower moves right. Peak tower travel over the last 32 frames fell from 1.044 to 0.165 units.",
+    "bypass": "Absorber locked to tower",
+    "source": "coupled.hpp highrise::State and crown.hpp highrise::damper and cistern"
+  },
+  "description": "A large orange weight hangs between exposed office floors beneath a rooftop pool of turquoise water.",
+  "entry": {
+    "main": "film.cpp:30",
+    "shared": "Assign Stage::method before rasterisation and retain any expose callback in resolve, since it draws moving detail against the opaque depth buffer.",
+    "start": "crown.hpp:376",
+    "keep": "Use State::gap and riseOfBlock together in damper so lateral travel shortens the vertical projection of the suspension.",
+    "change": "Replace architecture on the moving rig in crown, keeping district in world space so the skyline stays still as the structure sways."
+  },
+  "visual": {
+    "hue": 200.53,
+    "colour": "Blue",
+    "brightness": 38.4,
+    "saturation": 17.4,
+    "palette": [
+      "#506b7a",
+      "#2b3b47",
+      "#7499a8",
+      "#765d41",
+      "#bc5f15"
+    ],
+    "motion": 7.937,
+    "place": [
+      1.0,
+      0.4091
+    ],
+    "path": 136,
+    "near": [
+      "54d",
+      "119d",
+      "102a",
+      "12b",
+      "75c",
+      "120a",
+      "01b",
+      "124d",
+      "07d",
+      "75d"
+    ]
+  },
+  "variant": {
+    "sha256": "c545ed9aa140f96d328c821366784f6a4f922b9e8e6530b67ef66d1e1697b4df",
+    "label": "Absorber locked to tower"
+  },
+  "simple": false
+}

@@ -1,0 +1,87 @@
+{
+  "id": "105c",
+  "number": 350,
+  "style": "Dye lamellae",
+  "title": "One Thread Too Many",
+  "action": "Two paddles wind scarlet and indigo bands into a knot, reverse and return every stripe except the thread caught on the left tine.",
+  "mechanism": "Backtrace rays through three reversible radial twists with depth-dependent falloff. Subdivide at strong folds and integrate the concentration profiles before applying spectral absorption.",
+  "risk": "The last scarlet filament must stay with the turning tine while the bands straighten.",
+  "poster": 68,
+  "control": "STUDY_CONTROL=1 uses the front dye colour wherever the ray meets pigment, suppressing absorption through the folds.",
+  "transfer": "Untwist coloured glass in a pair of hot glassworkers’ jacks.",
+  "sha256": "0631f55b7819834b9e0a0d33486aac13ec1120dfc997e891085065727f7de9e6",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Elegant",
+    "scale": "Macro",
+    "camera": "Push in",
+    "movement": "Flow",
+    "light": "Transmitted",
+    "tags": [
+      "dye",
+      "laminar flow",
+      "reversibility",
+      "chaotic advection",
+      "scarlet",
+      "indigo",
+      "absorption",
+      "swirl",
+      "pigment",
+      "stirring"
+    ],
+    "signature": "Broad ribbons separate into fine translucent sheets and draw back into lines when the motion reverses.",
+    "form": "Offset two rotation centres by 1.102 units. Backtrace the three turns in reverse order with a smooth radial decay that varies through the liquid.",
+    "surface": "Tabulate the integral of one stripe period at 2048 samples. Subtract endpoint values to retain thin streaks between samples.",
+    "optics": "Trace six depth intervals per refracted ray. Split the widest folds again and exponentiate their combined absorption against a pale base.",
+    "timing": "Use the smaller of frame and 143 minus frame to reverse the drive. Attach one filament to a hook across frames 116–123.",
+    "frame": 68,
+    "check": "The inner spirals should mix into deep violet. Hard red and blue boundaries indicate the ray stopped at its first pigment.",
+    "bypass": "Front dye only",
+    "source": "c.hpp Mixer::densities and Mixer::rest"
+  },
+  "description": "Two paddles twist red, white and blue stripes into adjoining spirals in a round tray.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Pass for the opaque scene and keep photometry.hpp with darkroom.hpp for the shared windows and metal shading, then let print apply lens effects.",
+    "start": "c.hpp:109",
+    "keep": "Keep the reverse order of undo calls in rest and the stripe integral in densities to resolve narrow dye folds.",
+    "change": "Rechoreograph the two stir calls through Mixer, remembering that held uses forward time even as the three rotations reverse."
+  },
+  "visual": {
+    "hue": 355.24,
+    "colour": "Red",
+    "brightness": 59.4,
+    "saturation": 24.2,
+    "palette": [
+      "#d1c7b1",
+      "#434a9b",
+      "#757590",
+      "#c26470",
+      "#d12e3b"
+    ],
+    "motion": 5.271,
+    "place": [
+      0.5,
+      0.0
+    ],
+    "path": 167,
+    "near": [
+      "109a",
+      "98c",
+      "18b",
+      "102c",
+      "02b",
+      "97a",
+      "24a",
+      "24c",
+      "96d",
+      "100c"
+    ]
+  },
+  "variant": {
+    "sha256": "cfcb9d301c44d05b3bf20167cdbb91d00a88d98022959dd013c669e0da29d48e",
+    "label": "Front dye only"
+  },
+  "simple": false
+}

@@ -1,0 +1,84 @@
+{
+  "id": "16d",
+  "number": 49,
+  "style": "Pearl aerostats",
+  "title": "The Whales Salute Totality",
+  "action": "As the sun disappears, the whale fleet lights its cabins, unfurls blue fins and blows a salute.",
+  "mechanism": "Sweep a fluted shell along a flexing spine and hang a rocking gondola from six pairs of cables. As the shadow crosses the cloudbanks, trace cyan light along the pleats and bring up warm lamps below.",
+  "risk": "Check the tip of the near fin as it curls towards the camera and the silhouette of the far fluke beside the eclipse.",
+  "poster": 124,
+  "control": "STUDY_CONTROL=1 leaves the blue ribs and cabin lights unlit during the eclipse.",
+  "transfer": "An underground railway lights each rib of its tunnels as a train rounds a bend.",
+  "sha256": "f7313ce90bf2caa378690155411918e619b0e2958018934389f555a4e0f61ab5",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Surrealism",
+    "mood": "Dreamlike",
+    "scale": "Landscape",
+    "camera": "Track",
+    "movement": "Transformation",
+    "light": "Backlit",
+    "tags": [
+      "whale",
+      "airship",
+      "eclipse",
+      "gondola",
+      "clouds",
+      "bioluminescence",
+      "steampunk"
+    ],
+    "signature": "An eclipse turns a pale airborne whale into a deep blue lantern.",
+    "form": "Sweep a fluted envelope along a bending spine and suspend a cabin beneath it on paired cables.",
+    "surface": "Carry luminous seams along hull coordinates and continue the stripes onto separately flexing fins.",
+    "optics": "Dim the cloud field under the eclipse while keeping the corona bright and the cabin windows amber.",
+    "timing": "Brighten the lead hull from 43% to 69% with a 23% delay along its length. Start the lower right escort’s cabin lights at 59.9% and carry them aft.",
+    "frame": 108,
+    "check": "Compare the cyan flank to the warm windows. If both darken with the clouds, isolate emitted light from daylight shading.",
+    "bypass": "Unlit hull ribs and cabin windows",
+    "source": "pilgrimage.h mantle and pilgrimage.h cradle"
+  },
+  "description": "A striped blue whale carries a brightly lit cabin beneath its belly against the dark sky of an eclipse.",
+  "entry": {
+    "main": "cinema.cpp:6",
+    "shared": "Reuse Raster and Image from canvas.h, keeping ssq and the final rgb call together so supersampling and output dimensions agree.",
+    "start": "pilgrimage.h:458",
+    "keep": "Preserve the spine in Hull and pass local coordinates through mantle so the seams and attached sails follow each bend.",
+    "change": "Rebuild the suspended platform in cradle or rekey procession, enlarging the visibility test in whale if the new silhouette exceeds its radius."
+  },
+  "visual": {
+    "hue": 201.44,
+    "colour": "Blue",
+    "brightness": 31.5,
+    "saturation": 16.4,
+    "palette": [
+      "#3e5d6c",
+      "#243646",
+      "#698b99",
+      "#735a38",
+      "#b2cbd3"
+    ],
+    "motion": 1.888,
+    "place": [
+      0.7727,
+      0.5455
+    ],
+    "path": 153,
+    "near": [
+      "122b",
+      "143a",
+      "113d",
+      "83b",
+      "146c",
+      "142c",
+      "94b",
+      "92a",
+      "13c",
+      "118a"
+    ]
+  },
+  "variant": {
+    "sha256": "bbd028694dcebb2b4f0b16d78ba4be87282bac096b62375c86f52e32d832bc7c",
+    "label": "Unlit hull ribs and cabin windows"
+  },
+  "simple": false
+}

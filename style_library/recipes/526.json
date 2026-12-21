@@ -1,0 +1,95 @@
+{
+  "id": "132b",
+  "number": 526,
+  "style": "Engineering blueprint",
+  "title": "Engineering blueprint",
+  "action": "A six-spoke flywheel drives a carriage between its end stops while a pointer traces the stroke against a fixed scale.",
+  "mechanism": "Opaque white construction profiles sit over a cobalt grid. Fainter dashed bores, dot-dash centre lines and fine dimension arrows distinguish geometry that can only be measured or inferred.",
+  "risk": "Watch the pointer reverse at each end of the 260 mm scale. Each reversal should occur precisely as the two pins and the main shaft line up.",
+  "poster": 58,
+  "transfer": "Redraw the machine parts and their linkage in Engine, then refit the arrows and centre marks in Draft to the new measured points.",
+  "sha256": "51166838c9e50ef3ec1a3235bfacab012ace6d2585d165faf45e80b8130ae786",
+  "collection": "Print",
+  "recipe": {
+    "family": "Print",
+    "mood": "Kinetic",
+    "scale": "Intimate",
+    "camera": "Locked",
+    "movement": "Turn",
+    "light": "False colour",
+    "tags": [
+      "blueprint",
+      "drafting",
+      "technical drawing",
+      "slider crank",
+      "flywheel",
+      "mechanical",
+      "cobalt",
+      "section hatching",
+      "dimensions",
+      "centre lines",
+      "orthographic",
+      "hidden edges",
+      "cyanotype"
+    ],
+    "signature": "Opaque white construction profiles sit over a cobalt grid. Fainter dashed bores, dot-dash centre lines and fine dimension arrows distinguish geometry that can only be measured or inferred.",
+    "form": "Turn the stepped rims and bearings around their working axes. Connect an offset crankpin to a sliding journal with a rigid 436 mm rod and derive the journal position from the triangle it makes with the rails.",
+    "surface": "Print the assembly on lightly mottled blue stock. Hatch exposed bearing sections, break concealed edges into dashes and reserve the brightest ink for visible boundaries.",
+    "optics": "Hold a slightly elevated orthographic view just left of the crank axis. Project the scale and the witness lines in the machine frame so each dimension stays parallel to the feature it describes.",
+    "timing": "Make two turns in six seconds with a gentle speed change over the cycle. The crosshead eases through both dead centres even as the flywheel keeps turning.",
+    "frame": 58,
+    "check": "Watch the pointer reverse at each end of the 260 mm scale. Each reversal should occur precisely as the two pins and the main shaft line up.",
+    "bypass": "Plain shaded machine without drafting marks",
+    "source": "main.cpp Kinematics, Engine::construct, Draft::annotate and print with linework.hpp Drawing::trace and geometry.hpp Target::draw"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the white line hierarchy, muted grid, true hidden arcs and dimensions laid out in model coordinates.",
+    "change": "Redraw the machine parts and their linkage in Engine, then refit the arrows and centre marks in Draft to the new measured points.",
+    "shared": "One kinematic solution places the crank, rod, bearing sleeves, centre lines and moving scale pointer.",
+    "start": "main.cpp:9",
+    "main": "main.cpp:244"
+  },
+  "buildSha256": "ff0b722fcacd475e06df07d3f543933ee57eeeb120575ebbe7ee0f1e16124431",
+  "description": "A six-spoke flywheel drives a carriage between its end stops while a pointer traces the stroke against a fixed scale.",
+  "visual": {
+    "hue": 212.48,
+    "colour": "Blue",
+    "brightness": 30.0,
+    "saturation": 47.5,
+    "palette": [
+      "#0e488e",
+      "#225c9d",
+      "#4677ac",
+      "#5f8ab5",
+      "#83a6c4"
+    ],
+    "motion": 3.374,
+    "place": [
+      0.96,
+      0.52
+    ],
+    "path": 479,
+    "near": [
+      "136a",
+      "68c",
+      "131a",
+      "99c",
+      "37a",
+      "66a",
+      "13d",
+      "22c",
+      "76b",
+      "133c"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "mechanical drafting",
+    "white on blue",
+    "technical blueprint",
+    "engineering drawing",
+    "kinematic diagram",
+    "cyanotype plan"
+  ]
+}

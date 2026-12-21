@@ -1,0 +1,88 @@
+{
+  "id": "91d",
+  "number": 387,
+  "style": "The bark remembers fire",
+  "title": "After the Burn",
+  "action": "A gust twists a blackened pine until the charred scales spring free and expose a cinnamon spiral.",
+  "mechanism": "Fit a deeply ridged shell around a second cylinder with its own helical grain. Integrate twist along each plate, peel from the lower seam and carry the released shape through a tumble.",
+  "risk": "Loose scales can briefly hide the grain during the last gust. Check the return of the knot as they clear the frame.",
+  "poster": 74,
+  "control": "STUDY_CONTROL=1 flattens the relief, drops the ash lips and removes occlusion between plates while preserving the flight.",
+  "transfer": "Let the heat shield of a reentry capsule split to expose a wound copper lining.",
+  "sha256": "bfb873f8a961245154469f8f4fbac8c25e57cedb60f213977dd67a6b0d53b432",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Tense",
+    "scale": "Intimate",
+    "camera": "Track",
+    "movement": "Rupture",
+    "light": "Sunset",
+    "tags": [
+      "bark",
+      "wood",
+      "pine",
+      "charcoal",
+      "ash",
+      "forest fire",
+      "spiral",
+      "grain",
+      "wind",
+      "peeling",
+      "occlusion"
+    ],
+    "signature": "Nearly vertical coal flakes peel back against the sweep of a bright, twisting grain.",
+    "form": "Divide the shell into 24 crooked columns with staggered breaks. Give each scale a vaulted face, a backing and four ash lips.",
+    "surface": "Run the inner grain through two cycles per turn plus 4.76 radians per unit height. Warp the bands around knots and incise dark seams.",
+    "optics": "Collect plate coverage in a 192 square cylindrical map. Blur twice with different radii to shade tight cracks and the wider area under a lifted edge.",
+    "timing": "Accumulate the difference in twist between the ends per unit length during a gust. Allow 9 to 17 frames for the peeling motion before release.",
+    "frame": 74,
+    "check": "Look under the high plates on the left for shadows tucked into the grain. Bright cracks and thin airborne strips indicate missing thickness or occlusion.",
+    "bypass": "Flat scales without occlusion",
+    "source": "cinder.hpp Cinder::grow, scale, gather, occlude and shader"
+  },
+  "description": "Charred black bark peels away from a pine trunk to reveal twisting bands of golden wood.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Start each Study after initNoise and keep Silver’s own projection and triangle routines when isolating b, since it bypasses the Stage rasteriser.",
+    "start": "cinder.hpp:336",
+    "keep": "Run gather on the outer faces of each flake and occlude before shading so the two blur widths in voids follow the newly exposed core.",
+    "change": "Change the tear pattern in grow and the twist in torsion before constructing Cinder, since the constructor precomputes when each slab comes loose."
+  },
+  "visual": {
+    "hue": 20.28,
+    "colour": "Orange",
+    "brightness": 28.2,
+    "saturation": 22.8,
+    "palette": [
+      "#251e26",
+      "#5c3430",
+      "#a0583c",
+      "#da7a45",
+      "#f0b46e"
+    ],
+    "motion": 9.182,
+    "place": [
+      0.4091,
+      0.7727
+    ],
+    "path": 378,
+    "near": [
+      "11b",
+      "102d",
+      "56d",
+      "62d",
+      "41a",
+      "56a",
+      "17d",
+      "76a",
+      "93d",
+      "62a"
+    ]
+  },
+  "variant": {
+    "sha256": "a64e0b013e2041c7987e52becabfde07c53437ddd8d7fbf0ca9857f9fbf630e9",
+    "label": "Flat scales without occlusion"
+  },
+  "simple": false
+}

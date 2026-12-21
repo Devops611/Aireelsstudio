@@ -1,0 +1,86 @@
+{
+  "id": "36c",
+  "number": 97,
+  "style": "Pierced terracotta",
+  "title": "The Day Jug",
+  "action": "A great hinged ewer tilts and pours a chain of sunlit petals down a harbour street and across the sails.",
+  "mechanism": "Tile a coiled pot’s lip around tapered holes. Slide a coal forward as the yoke turns and test each roof, wave and sample of mist against its moving shadow map.",
+  "risk": "Watch the first light across the water for crawling edges and check the jug still reads against the far hillside.",
+  "poster": 98,
+  "control": "STUDY_CONTROL=1 seals the bores in the light pass, preserving the lit ceramic and the turning yoke.",
+  "transfer": "Run a lantern past a pierced stone arcade to send racing animals across a railway platform.",
+  "sha256": "e318a1ce36bb0db3bb47dc0a23a34ed182947fcc670fa19532f5f8ef98a9f9b8",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Dreamlike",
+    "scale": "Monumental",
+    "camera": "Push in",
+    "movement": "Flow",
+    "light": "Transmitted",
+    "tags": [
+      "pierced clay",
+      "terracotta",
+      "pitcher",
+      "ewer",
+      "perforation",
+      "volumetric light",
+      "harbour",
+      "miniature",
+      "ceramics"
+    ],
+    "signature": "The hole pattern in a ceramic vessel breaks one light into a moving flood of bright ovals.",
+    "form": "Tile each radial sector from an ellipse to its rectangular boundary. Recess the inner edge by six units and shrink it to 88%.",
+    "surface": "Ripple the ceramic radius with a low spiral ridge and attach contrasting slips along lines of latitude.",
+    "optics": "Share a 1568 pixel shadow map between solid receivers and a 34 sample mist integral. Clip the mist at camera depth.",
+    "timing": "Rotate the spout by 2.13 radians over frames 5–91. Keep sliding the source towards the screen through frame 126 to widen the projection.",
+    "frame": 98,
+    "check": "The ring of bright holes should break at every roof edge. If the beam continues in front, stop integration at the first visible surface.",
+    "bypass": "Sealed apertures in the light pass",
+    "source": "ewer.hpp Port::holes and Port::shafts"
+  },
+  "description": "A huge copper jug spills glowing golden petals over the rooftops of a dark harbour town.",
+  "entry": {
+    "main": "main.cpp:8",
+    "shared": "Construct Stage with the integer frame and two samples per axis, then apply finish after any extra light pass so glow and focus include its contribution.",
+    "start": "ewer.hpp:263",
+    "keep": "Keep Port::holes as real openings and run Port::shafts against the same shadow map so their pattern continues into the air.",
+    "change": "Restage Port::kiln and Port::coast around the jug axis and keep reach below cap because their difference sets the beam spread."
+  },
+  "visual": {
+    "hue": 24.61,
+    "colour": "Orange",
+    "brightness": 23.3,
+    "saturation": 15.1,
+    "palette": [
+      "#222a3c",
+      "#574544",
+      "#8e4f2b",
+      "#eba547",
+      "#bc9167"
+    ],
+    "motion": 2.47,
+    "place": [
+      0.3636,
+      0.8636
+    ],
+    "path": 352,
+    "near": [
+      "41a",
+      "15a",
+      "118d",
+      "62c",
+      "109c",
+      "42d",
+      "78d",
+      "36b",
+      "17d",
+      "105d"
+    ]
+  },
+  "variant": {
+    "sha256": "e9e7ed53002858bb7756229d4c1b4039d901e4d6f5969519ab30cd3f3b4e197e",
+    "label": "Sealed apertures in the light pass"
+  },
+  "simple": false
+}

@@ -1,0 +1,86 @@
+{
+  "id": "23b",
+  "number": 144,
+  "style": "Radial street painting",
+  "title": "Bread Run",
+  "action": "A bicycle courier ducks under a baker’s rising bread peel on a tight corner.",
+  "mechanism": "Tessellate the shops and cobbles along a circular street. Convert each vertex to arclength from the rolling front wheel, then fan the local views around that rolling datum.",
+  "risk": "At the sharpest bend a wide wall panel can break away from its neighbour or distort a wheel rim.",
+  "poster": 74,
+  "control": "STUDY_CONTROL=1 switches to a single following perspective camera on the same curved street.",
+  "transfer": "A snowplough chasing a runaway toboggan around a mountain lake.",
+  "sha256": "909e22faaa226d7d0d80156df6b67c892c3091412c1e8e689707668fc1b3608b",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Kinetic",
+    "scale": "Street",
+    "camera": "Follow",
+    "movement": "Pursuit",
+    "light": "Daylight",
+    "tags": [
+      "radial perspective",
+      "bicycle",
+      "courier",
+      "curved street",
+      "bakery",
+      "bread",
+      "awning",
+      "gouache",
+      "tiny planet"
+    ],
+    "signature": "An entire street rolls beneath the front wheel while the shopfronts open like a fan.",
+    "form": "Model a circular road and position each shop along its arc. Divide a façade into 12 strips so adjacent walls share their projected edges.",
+    "surface": "Paint alternating canvas stripes on the awnings, repeating their colours in the clothing. Reserve the darkest marks for spokes, pedals and glazing.",
+    "optics": "Project the longitudinal coordinate as angle and the vertical as radius. Reduce the radius from 2.44 to 1.90 units at the tightest bend.",
+    "timing": "Drive wheel angle from distance divided by 0.351. Duck over frames 67 to 75, then let the obstacle lift over frames 74 to 82.",
+    "frame": 74,
+    "check": "Look for the yellow blade above the helmet against dark glazing. If a tyre slides, project its contact through the same curve as the street.",
+    "bypass": "One following perspective camera",
+    "source": "street.hpp Street::fan and Street::bicycle"
+  },
+  "description": "A cyclist in a yellow helmet ducks under a baker’s long paddle on a sharply curved street.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Reuse Paint from pigment.hpp and call reset on each frame to clear alternate before installing any scene-specific projection.",
+    "start": "street.hpp:256",
+    "keep": "Keep lane and fan using the same curve so the curved road and the alternate projection agree on distance along the street.",
+    "change": "Replace bicycle in the frame returned by lane at s, preserving that shared position because the camera and fan both follow it."
+  },
+  "visual": {
+    "hue": 37.32,
+    "colour": "Orange",
+    "brightness": 45.8,
+    "saturation": 30.1,
+    "palette": [
+      "#1a374f",
+      "#d8c094",
+      "#638575",
+      "#dba532",
+      "#bc3a2e"
+    ],
+    "motion": 25.691,
+    "place": [
+      0.0,
+      0.1364
+    ],
+    "path": 57,
+    "near": [
+      "31d",
+      "27d",
+      "27c",
+      "08d",
+      "31a",
+      "113c",
+      "130c",
+      "35b",
+      "30a",
+      "08a"
+    ]
+  },
+  "variant": {
+    "sha256": "0db10eb80fb099f2f1daf2a082a1bc883b9d1ad5a542c0817a7344ae012a4042",
+    "label": "One following perspective camera"
+  },
+  "simple": false
+}

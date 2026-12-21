@@ -1,0 +1,85 @@
+{
+  "id": "10d",
+  "number": 70,
+  "style": "Airborne resist dye",
+  "title": "First Gust",
+  "action": "A bolt of red cotton comes off the pegs, curls its hems together and fills with air as a carp above the roofs.",
+  "mechanism": "Roll successive rows of the dyed cloth around a bending spine, leading from the bound mouth to the gathered fork of the tail. Keep the scales fixed to the weave and let backlight through a single thickness of cotton.",
+  "risk": "Check the tail as it turns edge on and the cloth tightens near the last peg.",
+  "poster": 91,
+  "control": "STUDY_CONTROL=1 keeps each row straight as the cloth lifts along the same path.",
+  "transfer": "A row of striped awnings rolls into the pipes of a street organ as a gust passes.",
+  "sha256": "983d8840fd50524ccbd3497f80872042b49be640c82286267146beafc91a4d2c",
+  "collection": "Design",
+  "recipe": {
+    "family": "Textile",
+    "mood": "Playful",
+    "scale": "Street",
+    "camera": "Tilt",
+    "movement": "Transformation",
+    "light": "Transmitted",
+    "tags": [
+      "koinobori",
+      "carp",
+      "windsock",
+      "laundry",
+      "cotton",
+      "fish",
+      "dye",
+      "indigo"
+    ],
+    "signature": "A flat printed fish becomes a hollow sleeve in a gust.",
+    "form": "Bend cloth rows around a moving spine and keep a stiff bound opening at the leading end.",
+    "surface": "Draw scales in cloth UV coordinates so their spacing contracts in projection as the fabric rolls.",
+    "optics": "Tilt up from the drying rack into bright sky and transmit light through the thin belly.",
+    "timing": "Begin bending the mouth at 9.3% and the tail at 33.4% to propagate inflation down the length.",
+    "frame": 72,
+    "check": "Check the elliptical mouth against the still broad tail. If both curl together, restore the row delay along the spine.",
+    "bypass": "Straight cloth rows during lift",
+    "source": "rise.hpp Rise::rib and rise.hpp Rise::fabric"
+  },
+  "description": "A red carp windsock with gold scales floats above washing lines hung with blue patterned cloth.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Studio from atelier.hpp for setup, shade, lens and bloom, passing the study’s material IDs and local coordinates through Point into Hit.",
+    "start": "rise.hpp:403",
+    "keep": "Preserve the small-roll branch in skin and pass cloth coordinates to fabric so the print remains continuous from flat to rolled.",
+    "change": "Change middle for the path and sleeve for attachments, calling shape before either the mesh or its ornaments sample the cached ribs."
+  },
+  "visual": {
+    "hue": 190.36,
+    "colour": "Teal",
+    "brightness": 65.2,
+    "saturation": 21.2,
+    "palette": [
+      "#dfe5d1",
+      "#72bcc8",
+      "#566369",
+      "#a97a4b",
+      "#be4c2f"
+    ],
+    "motion": 8.196,
+    "place": [
+      0.9091,
+      0.0909
+    ],
+    "path": 236,
+    "near": [
+      "29b",
+      "42c",
+      "10a",
+      "76c",
+      "43c",
+      "82d",
+      "116b",
+      "15d",
+      "120a",
+      "79a"
+    ]
+  },
+  "variant": {
+    "sha256": "57e8b71a396c534fdbbf1dc3297d0d21246483cd4eb5e6d086050411bda964dd",
+    "label": "Straight cloth rows during lift"
+  },
+  "simple": false
+}

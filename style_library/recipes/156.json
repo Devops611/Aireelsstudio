@@ -1,0 +1,87 @@
+{
+  "id": "83c",
+  "number": 156,
+  "style": "Lightning inside the shelf",
+  "title": "Last Light at the Well",
+  "action": "A wind pump turns faster as a line of lightning runs through a storm over a prairie farm.",
+  "mechanism": "Nine samples along the path from each chamber to its buried discharge determine how much lightning reaches the wet cloud. A second integration brings it to the lens.",
+  "risk": "The silhouette of the curling shelf can disappear under the flash if the upper lobes reach too far forward.",
+  "poster": 69,
+  "control": "STUDY_CONTROL=1 lets the buried light reach every droplet without attenuation and keeps extinction on the way to the lens.",
+  "transfer": "Try a blast of a furnace behind dark curls of rolling smoke.",
+  "sha256": "af310431deed3cfc8682fa59cfbf9b853472a7ede99a014fe2ddecfd3f8c26a1",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Atmosphere",
+    "mood": "Tense",
+    "scale": "Landscape",
+    "camera": "Locked",
+    "movement": "Reveal",
+    "light": "Emissive",
+    "tags": [
+      "shelf cloud",
+      "prairie",
+      "storm",
+      "lightning",
+      "volumetric light",
+      "windmill",
+      "rain",
+      "twilight",
+      "arcus",
+      "weather"
+    ],
+    "signature": "A dark lip of cloud rolls in front of a succession of electric blue chambers.",
+    "form": "Place a curling roll of dense material ahead of softer lobes. Bury three branching light sources at different depths.",
+    "surface": "Warp the density in three dimensions and sample 106 travelling slices with stronger lateral shear at altitude.",
+    "optics": "Cache nine density samples per source path. Apply exponential extinction with coefficient 8.63 before integrating scattered light toward the camera.",
+    "timing": "Peak adjacent sources at frames 60, 65 and 69. Keep a secondary pulse running behind the leading flash.",
+    "check": "At frame 69 the dark hook arches over the wind pump. If it washes white, check extinction from each branch to the droplets.",
+    "bypass": "Unattenuated internal light",
+    "source": "shelf.hpp Shelf::buildCloud and Shelf::march",
+    "frame": 69
+  },
+  "description": "Dark storm clouds hang over a farm windmill and a barn with glowing windows against an orange horizon.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Run initNoise once before constructing the chosen Study and keep relief.hpp for the Relief terrain shared by the saddle and canyon.",
+    "start": "shelf.hpp:65",
+    "keep": "Keep the source extinction cached in buildCloud separate from attenuation along the viewer’s ray in march to preserve depth between flashes.",
+    "change": "Redraw the branches with bolt and retime Current in frames, retaining one signal component per source since illuminate uses the three cached flux channels."
+  },
+  "visual": {
+    "hue": 225.44,
+    "colour": "Blue",
+    "brightness": 32.1,
+    "saturation": 15.2,
+    "palette": [
+      "#262a41",
+      "#47312c",
+      "#696f97",
+      "#b06c63",
+      "#ccd4e8"
+    ],
+    "motion": 1.608,
+    "place": [
+      0.6818,
+      0.2273
+    ],
+    "path": 158,
+    "near": [
+      "83d",
+      "83b",
+      "137d",
+      "147c",
+      "83a",
+      "89c",
+      "12b",
+      "111c",
+      "84b",
+      "12a"
+    ]
+  },
+  "variant": {
+    "sha256": "881a03dce009ab981021ecbe89bc4b09d952bfdb55364f38c84f35faa88428ac",
+    "label": "Unattenuated internal light"
+  },
+  "simple": false
+}

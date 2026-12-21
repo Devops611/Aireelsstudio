@@ -1,0 +1,97 @@
+{
+  "id": "27c",
+  "number": 263,
+  "style": "Post-Impressionism",
+  "title": "A Field With Ears",
+  "action": "A hound bounds out of a wheat field, plants both paws and shakes the harvest out of its ears.",
+  "mechanism": "Build tapered oil ridges down the legs and across the hills. Turn the sky in long arcs around the sun, switch to tight curls around the muzzle and rake the grooves with the same light.",
+  "risk": "Watch for bristle chatter on the ears or stalks covering a paw at landing.",
+  "poster": 68,
+  "control": "STUDY_CONTROL=1 removes the raised strips, the pigment grooves and the dark turning edges.",
+  "transfer": "A ferry labouring through a rip tide on a moonlit evening.",
+  "sha256": "b2a93fe15d413504c149dd68b1ddd8b55250451e7e9a20649c4c0b817377e2e8",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Playful",
+    "scale": "Landscape",
+    "camera": "Follow",
+    "movement": "Flight",
+    "light": "Daylight",
+    "tags": [
+      "Post-Impressionism",
+      "Van Gogh",
+      "impasto",
+      "raised oil",
+      "expressive brushwork",
+      "sun",
+      "wheat",
+      "hound",
+      "dog",
+      "chaff"
+    ],
+    "signature": "Oil rises into spirals behind the horizon and shorter hooks that turn with the hound’s head.",
+    "form": "Build each stroke around a curve on the moving form. Cross its tangent with the local normal and arch the strip to 28% of its half-width.",
+    "surface": "Cut two frequencies of bristle grooves along the strip and warm one edge. Fan the strokes around eyes and run them along muscles.",
+    "optics": "Rake the ridges from upper left. Tilt down through the field first so the horizon expands into view as the subject springs.",
+    "timing": "Centre the jump at 44% and delay the ear tips by 0.057 of the shot. Release grains in the local frame of each toss.",
+    "frame": 68,
+    "check": "The sky should turn around the sun while the chest pulls downward. If the marks follow the camera, resample the curves in local space.",
+    "bypass": "Smooth volumes without oil ridges",
+    "source": "c.hpp impasto and Hound::coat"
+  },
+  "classic": {
+    "tradition": "Post-Impressionism",
+    "category": "Painting",
+    "aliases": [
+      "Post-Impressionist painting",
+      "expressive Post-Impressionism",
+      "postimpressionism"
+    ],
+    "direction": "Give each form a family of directional marks. Let the rhythms of those marks carry the subject’s energy out into the surroundings."
+  },
+  "description": "A floppy-eared hound bounds through golden wheat and red poppies beneath a sky of swirling blue brushstrokes.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Keep the Stage sampling choice in main.cpp when isolating a take, since waltz::run paints at output size while the other three use double resolution on each axis.",
+    "start": "c.hpp:449",
+    "keep": "Use impasto to build raised ribbons along curves on the new form and let Oil::shade light their ridges.",
+    "change": "Swap Hound in harvest::run and pass the new motion to wheat as well as the camera, which rises with the jump."
+  },
+  "visual": {
+    "hue": 38.84,
+    "colour": "Orange",
+    "brightness": 52.5,
+    "saturation": 44.4,
+    "palette": [
+      "#c99c3e",
+      "#996337",
+      "#49a1c3",
+      "#266694",
+      "#8f9367"
+    ],
+    "motion": 13.095,
+    "place": [
+      0.0,
+      0.0
+    ],
+    "path": 0,
+    "near": [
+      "08a",
+      "31d",
+      "30c",
+      "27a",
+      "130c",
+      "35b",
+      "12d",
+      "31a",
+      "23b",
+      "30a"
+    ]
+  },
+  "variant": {
+    "sha256": "0fe412e4f796ebe79136f513e8732f220f05c08b59aa7024b84b9d087768db6c",
+    "label": "Smooth volumes without oil ridges"
+  },
+  "simple": false
+}

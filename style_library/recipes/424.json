@@ -1,0 +1,87 @@
+{
+  "id": "33b",
+  "number": 424,
+  "style": "Cut light portraiture",
+  "title": "The Coast Is Clear",
+  "action": "A watchman tilts the blind with his fingertip, checks the street and winks at us.",
+  "mechanism": "Project each rotating slat along a common light direction and intersect its gap with exposed cheek, hand and eyelid planes. Print the remaining patches in solid cream against petrol blue.",
+  "risk": "Watch the eyelid stay inside the narrowing slit and check the fingertip against the brass edge.",
+  "poster": 119,
+  "control": "STUDY_CONTROL=1 keeps the cast shadows of the man and removes slat clipping.",
+  "transfer": "Track a speeding cyclist past a row of bridge girders.",
+  "sha256": "69c444bfa0ce29d1c47f23f6618355627dd028436f9b0258ea832b1d175ead3d",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Print",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Gesture",
+    "light": "Chiaroscuro",
+    "tags": [
+      "noir",
+      "venetian blinds",
+      "cut light",
+      "silkscreen",
+      "wink",
+      "night watchman",
+      "poster",
+      "shadow",
+      "eyes",
+      "cream"
+    ],
+    "signature": "A moving slit of cream light makes a private signal of one eyelid.",
+    "form": "Build the relief of the socket, both lids and the cheekbone. Bind the fingertip to the end of a rotating 46 mm slat.",
+    "surface": "Give each lit patch a single cream value. Carve the folds in blue black and catch the beam boundary with a thin line of ochre.",
+    "optics": "Project the slat width along the lamp slope of 0.19. Intersect each 47 mm interval with the cast shadow map before filling.",
+    "timing": "Let the hand finish at 68% of the shot, then shut one eyelid between 76% and 80%.",
+    "frame": 119,
+    "check": "The closed lid should stay inside the cream wedge. Shift the slat pivot height if the light misses the lash.",
+    "bypass": "Continuous light through the blind",
+    "source": "watch.hpp run and watchman, player.hpp Player::eye"
+  },
+  "description": "Slivers of light from a blind stripe the moustached watchman's face as he closes one eye.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep atelier.hpp with its local Stage because startTri and endTri restrict shadow casters independently of what the camera sees.",
+    "start": "watch.hpp:93",
+    "keep": "Keep blade as the shadow cutoff and use the same phi for the slats and the projected slit width in watch::run.",
+    "change": "Restage watchman and index before the slat loop, updating the beam formula if you move locator or change the 47-unit spacing."
+  },
+  "visual": {
+    "hue": 33.73,
+    "colour": "Orange",
+    "brightness": 24.9,
+    "saturation": 23.2,
+    "palette": [
+      "#0e1f2c",
+      "#234e56",
+      "#e79b34",
+      "#8e4929",
+      "#c3b58d"
+    ],
+    "motion": 2.136,
+    "place": [
+      0.4091,
+      0.9091
+    ],
+    "path": 419,
+    "near": [
+      "144d",
+      "58a",
+      "26a",
+      "30b",
+      "20a",
+      "34a",
+      "32d",
+      "15a",
+      "28c",
+      "28a"
+    ]
+  },
+  "variant": {
+    "sha256": "925f168d0bd07bc84b11d481b1fd501afd6b6fbf3610e6fa0d3195526052247e",
+    "label": "Continuous light through the blind"
+  },
+  "simple": true
+}

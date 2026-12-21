@@ -1,0 +1,84 @@
+{
+  "id": "14d",
+  "number": 71,
+  "style": "Phosphor contouring",
+  "title": "Tracking Error",
+  "action": "A galloping horse jumps a tear in its own signal and sends a red pulse racing down the other side.",
+  "mechanism": "Sweep luminous bands through the posed body in three dimensions and let each bright edge leave a brief horizontal afterimage. Unravel the same bands at the broken track and light the strands beneath each hoof.",
+  "risk": "The far hooves can merge into the nearer legs as the horse gathers itself before takeoff.",
+  "poster": 74,
+  "control": "STUDY_CONTROL=1 replaces the striped body and afterimages with the underlying shaded sculpture.",
+  "transfer": "Follow a diver coiling on the board, unwinding in the air and taking the bands underwater.",
+  "sha256": "4ba5f52c4fe3d7f1bd9ea3bd73f4f761f46e515616b2a0abe1c9dcf2eeb91e14",
+  "collection": "Design",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Kinetic",
+    "scale": "Landscape",
+    "camera": "Track",
+    "movement": "Flight",
+    "light": "Emissive",
+    "tags": [
+      "horse",
+      "gallop",
+      "scanlines",
+      "neon",
+      "eclipse",
+      "retro",
+      "jump"
+    ],
+    "signature": "Horizontal luminous sections describe a gallop through moving bands of light.",
+    "form": "Articulate the horse in volume. Rotate the upper arm back to keep the loaded foreleg extended as the shoulder sinks, then slice bright bands through the body and limbs.",
+    "surface": "Let each luminous edge trail horizontally while separate fine strands carry the mane and tail.",
+    "optics": "Reflect warm hoof light on the cooler grid and keep the dark eclipse behind the crest.",
+    "timing": "Retime the 19-frame stride from frames 65 to 87. Advance the far forehoof for the first contact at 87, launch the pulse there, then let the shoulders sink before the head.",
+    "frame": 87,
+    "check": "Inspect the stripes wrapping the shoulder as the leg reaches down. Restore band shading if it reads as solid silver.",
+    "bypass": "Plain sculpture without trails",
+    "source": "stallion.hpp Gallop and signal.hpp World"
+  },
+  "description": "A horse made of glowing blue and pink stripes leaps across a gap above purple mountains.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep light.hpp for Canvas, reset it with start for each frame and preserve nested headers such as ladybird.hpp inside the pins namespace.",
+    "start": "signal.hpp:130",
+    "keep": "Keep the depth reconstruction and right-to-left persistence pass in render, using negative red values to exempt individual strands from slicing.",
+    "change": "Replace Horse::draw in stallion.hpp and adapt Gallop, retaining pitch and alt so the light bands move with the subject."
+  },
+  "visual": {
+    "hue": 239.86,
+    "colour": "Blue",
+    "brightness": 21.8,
+    "saturation": 17.9,
+    "palette": [
+      "#22213e",
+      "#5a385f",
+      "#7e9ebb",
+      "#933c4c",
+      "#e95b42"
+    ],
+    "motion": 9.815,
+    "place": [
+      1.0,
+      0.6364
+    ],
+    "path": 141,
+    "near": [
+      "138d",
+      "76b",
+      "140d",
+      "01c",
+      "133a",
+      "15c",
+      "141d",
+      "107b",
+      "125d",
+      "72c"
+    ]
+  },
+  "variant": {
+    "sha256": "3636b698f3bbe68bb3cbfaa2377b454e8c62ad4fefd9d03e4df83530f97d6c0c",
+    "label": "Plain sculpture without trails"
+  },
+  "simple": true
+}

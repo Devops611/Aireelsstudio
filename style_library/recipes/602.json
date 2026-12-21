@@ -1,0 +1,94 @@
+{
+  "id": "151b",
+  "number": 602,
+  "style": "Early home-console 3D",
+  "title": "Early home-console 3D",
+  "action": "A dock robot heaves a crate onto a floor switch, throws up its claws and watches the loading door open onto a blue bay.",
+  "mechanism": "Blocky polygons carry small, sharply sampled textures. As the camera swings, the corners step across a coarse grid and the tiled floor bends along the triangle diagonals.",
+  "risk": "Watch a single joint between floor tiles during the camera move. It should bend along the mesh diagonal while the robot holds the crate steadily, with no full-frame jumps in brightness.",
+  "poster": 37,
+  "transfer": "Replace the cargo action in Dock::draw and choose a camera path that looks along at least one large textured plane.",
+  "sha256": "b44e7332a129ed95b54b2abf18c430f3ebabd3cf2340a9b6f09f67f29150042c",
+  "collection": "Graphics",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Playful",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Impact",
+    "light": "Daylight",
+    "tags": [
+      "early 3D games",
+      "affine texture mapping",
+      "texture wobble",
+      "1990s console",
+      "vertex snapping",
+      "low poly",
+      "dithering",
+      "robot",
+      "physics puzzle",
+      "retro game graphics"
+    ],
+    "signature": "Blocky polygons carry small, sharply sampled textures. As the camera swings, the corners step across a coarse grid and the tiled floor bends along the triangle diagonals.",
+    "form": "Build a cargo robot from hinged boxes and short octagonal axles. Keep its clamp positions tied to the crate until the throw and land the box on a sprung switch.",
+    "surface": "Generate small repeating textures for wood, bolts, steel and hazard paint. Quantise each channel to five bits with a fixed four-by-four dither pattern.",
+    "optics": "Clip before snapping the projected corners. Interpolate texture coordinates linearly in screen space across broad floor triangles, then enlarge the low-resolution frame with nearest sampling.",
+    "timing": "Move round the robot as it marches, crouches and throws. Catch one turn of the crate in the air and make the switch sink before the door rises.",
+    "frame": 37,
+    "check": "Watch a single joint between floor tiles during the camera move. It should bend along the mesh diagonal while the robot holds the crate steadily, with no full-frame jumps in brightness.",
+    "bypass": "Smooth perspective textures on a high-resolution dock",
+    "source": "main.cpp Dock::robot, Dock::crate, Dock::yard and Dock::draw, console.hpp Console::face and Console::output"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep broad textured surfaces near the camera, spare geometry at the joints and a fixed pixel grid for the entire shot.",
+    "change": "Replace the cargo action in Dock::draw and choose a camera path that looks along at least one large textured plane.",
+    "shared": "console.hpp handles clipping, vertex snapping, affine mapping and colour reduction on the triangle engine in film.hpp.",
+    "start": "main.cpp:221",
+    "main": "main.cpp:231"
+  },
+  "buildSha256": "a98423a706da0102eb05ae63094a106178c01be88451ce6779686a1ab5c8e378",
+  "description": "A dock robot heaves a crate onto a floor switch, throws up its claws and watches the loading door open onto a blue bay.",
+  "visual": {
+    "hue": 25.54,
+    "colour": "Orange",
+    "brightness": 31.9,
+    "saturation": 18.3,
+    "palette": [
+      "#434d60",
+      "#78311d",
+      "#71563c",
+      "#ce9a34",
+      "#d74017"
+    ],
+    "motion": 11.567,
+    "place": [
+      0.04,
+      0.56
+    ],
+    "path": 42,
+    "near": [
+      "73a",
+      "21c",
+      "79c",
+      "112d",
+      "133b",
+      "66a",
+      "101a",
+      "134a",
+      "14d",
+      "107b"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "PS1 style",
+    "early polygon games",
+    "PlayStation era",
+    "retro 3D game",
+    "affine warp",
+    "32-bit console",
+    "low res 3D",
+    "texture swimming"
+  ]
+}

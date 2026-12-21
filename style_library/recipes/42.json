@@ -1,0 +1,86 @@
+{
+  "id": "01c",
+  "number": 42,
+  "style": "Prismatic lantern glass",
+  "title": "Current to the Crown",
+  "action": "A filament lift climbs a darkening tower, touches the roof socket and opens a flower of light above the flats.",
+  "mechanism": "Rasterise the furnished rooms and the cut glass into separate depth buffers. Offset the three transmitted colours by different distances at each bevel, then carry the contact pulse along the petal ribs.",
+  "risk": "Watch the thin ribs at full spread and the white coil as the car passes the brightest rooms.",
+  "poster": 131,
+  "control": "STUDY_CONTROL=1 removes the refracting panes while retaining the rooms, lamps and wire structure.",
+  "transfer": "Film a beaded theatre curtain sweeping across a lit orchestra pit.",
+  "sha256": "a99886e27cf47c1e0b5d3baf899dc498fc333db74e554be8556b1d9aa125e557",
+  "collection": "Design",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Dreamlike",
+    "scale": "Monumental",
+    "camera": "Pull back",
+    "movement": "Unfold",
+    "light": "Emissive",
+    "tags": [
+      "glass",
+      "prism",
+      "lift",
+      "flower",
+      "neon",
+      "refraction",
+      "tower",
+      "faceted glass",
+      "refracted light"
+    ],
+    "signature": "A travelling filament lights a cut glass bloom from below.",
+    "form": "Build furnished cells behind a separate depth layer of faceted panes and wrap them around a tower.",
+    "surface": "Sample the opaque scene at separate colour offsets through visible facets and add narrow reflected streaks.",
+    "optics": "Keep the lifting shoe visible from below, then crane over the roof and widen the horizontal field by 12.4 degrees during the handover.",
+    "timing": "Dock at 53.4% and send a white pulse up two copper rails. Unfold each petal over 25.4% of the shot, with the inner tier starting 1.6% later.",
+    "frame": 82,
+    "check": "Check for overlapping cyan facets above the lift. If they look opaque, inspect the depth comparison before compositing.",
+    "bypass": "Rooms and wires without glass",
+    "source": "crystal.h lift and crystal.h roof"
+  },
+  "description": "A glowing flower with pink and gold petals crowns a cylindrical tower covered in hexagonal windows.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use studio.h for Scene geometry and Raster depth, with develop for single surfaces and Crystal's own print for layered glass.",
+    "start": "crystal.h:364",
+    "keep": "Keep print drawing panes into a second Raster so only glass in front of the opaque scene bends the colour samples.",
+    "change": "Replace lift and roof in build, using height for the moving subject and arrival to cue the handover as the camera rises."
+  },
+  "visual": {
+    "hue": 216.07,
+    "colour": "Blue",
+    "brightness": 21.7,
+    "saturation": 14.0,
+    "palette": [
+      "#1c2437",
+      "#424e52",
+      "#a26865",
+      "#d6905a",
+      "#d7c793"
+    ],
+    "motion": 16.043,
+    "place": [
+      0.9545,
+      0.7273
+    ],
+    "path": 497,
+    "near": [
+      "72c",
+      "96b",
+      "73b",
+      "125d",
+      "125b",
+      "90b",
+      "110a",
+      "74d",
+      "55c",
+      "73d"
+    ]
+  },
+  "variant": {
+    "sha256": "093517192d2d7fbf8cb98c81cd76f50d65bab1d4882044a43a7478eb092c86c6",
+    "label": "Rooms and wires without glass"
+  },
+  "simple": false
+}

@@ -1,0 +1,99 @@
+{
+  "id": "71c",
+  "number": 239,
+  "style": "Psychedelic poster",
+  "title": "One Breath Wide",
+  "action": "A player bends back into a note that swells her horn into WOW and draws us down the bell.",
+  "mechanism": "Sweep orange enamel around two hand-drawn W shapes. Inflate their low turns against a ruffled violet stage, inlay red and yellow countercurves and carry the camera through the flared O.",
+  "risk": "Keep the player’s fingertips on the stops and the two narrow violet counters open when the tube swells.",
+  "poster": 98,
+  "control": "STUDY_CONTROL=1 winds both letter strokes into regular coils with the same travelling pulse and central bell.",
+  "transfer": "Three winding slides at a night fair spell out the last word of a song.",
+  "sha256": "4e0c12de09e3babcc25f4d74020ffc20f52cb80dcbee9415fce82f01619774f9",
+  "collection": "Design",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Kinetic",
+    "scale": "Room",
+    "camera": "Fly through",
+    "movement": "Transformation",
+    "light": "Studio",
+    "tags": [
+      "Psychedelic poster",
+      "acid rock",
+      "concert poster",
+      "psychedelic lettering",
+      "sixties",
+      "horn",
+      "music",
+      "complementary colours",
+      "letterforms",
+      "flower power",
+      "WOW"
+    ],
+    "signature": "A rolling breath turns the brasswork into swollen orange lettering. Every purple gap becomes a second contour.",
+    "form": "Plot each W through 17 uneven stations. Scoop out the two valleys, pinch the return strokes and connect their high ends behind a flared bell.",
+    "surface": "Raise two ribbons along each tube, shifting their angular positions with the bends. Compress stage reflections into stripes of gold, vermilion and violet.",
+    "optics": "Start beside the player’s cheek. Pull back until both outer curves clear the frame, then widen to about 82 degrees inside the bell.",
+    "timing": "Start the pressure front at frame 25. Swell each station from a radius of 0.051 over 13 frames, with a brief overshoot before it settles.",
+    "frame": 98,
+    "check": "Read WOW at thumbnail size. If the middle strokes fuse, narrow their returning sides while keeping the bottom curves heavy.",
+    "bypass": "Regular coils around the same bell",
+    "source": "breath.hpp Concert::section, Concert::coil and Concert::bell"
+  },
+  "classic": {
+    "tradition": "Psychedelic poster",
+    "category": "Design",
+    "aliases": [
+      "Psychedelic concert poster",
+      "Psychedelic lettering",
+      "Acid rock poster",
+      "Sixties psychedelia"
+    ],
+    "direction": "Swell the lettering until the narrow spaces between strokes form a second image. Move both contours together so the words stay recoverable."
+  },
+  "description": "A musician in purple plays a bright orange horn whose tubing spells WOW against a floral backdrop.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Keep forms.hpp and studio.h together and use each scene’s print method for the finishing pass after develop.",
+    "start": "breath.hpp:177",
+    "keep": "Keep coil sweeping its two contours on the same rings and synchronise the travelling pressure in state with the overshoot in section.",
+    "change": "Redraw left in Concert and reconnect the ends to bell, allowing for center mirroring the path on the other side."
+  },
+  "visual": {
+    "hue": 273.27,
+    "colour": "Violet",
+    "brightness": 24.0,
+    "saturation": 50.8,
+    "palette": [
+      "#69199b",
+      "#3e0f70",
+      "#ea5a18",
+      "#dc8a1f",
+      "#705150"
+    ],
+    "motion": 18.275,
+    "place": [
+      1.0,
+      0.5455
+    ],
+    "path": 140,
+    "near": [
+      "131a",
+      "76b",
+      "140d",
+      "107b",
+      "70a",
+      "14d",
+      "66a",
+      "133a",
+      "79c",
+      "68c"
+    ]
+  },
+  "variant": {
+    "sha256": "12d76eb58e9958a4dbd5f45acd6b9e713e274387f870938c2714dbf765539162",
+    "label": "Regular coils around the same bell"
+  },
+  "simple": false
+}

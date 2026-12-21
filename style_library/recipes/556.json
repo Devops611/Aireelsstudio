@@ -1,0 +1,90 @@
+{
+  "id": "139d",
+  "number": 556,
+  "style": "Knolling",
+  "title": "Knolling",
+  "action": "Three pencils swing off a notebook, a set square trades corners with a tape roll and the scissors close the last gap.",
+  "mechanism": "Loose tools square up in groups. Three graphite points, a notebook edge and the ends of the handles all come close to one line.",
+  "risk": "Follow the equal gaps between the pencils during their turn. If the tips cut across one another, rotate the spacing vector with the bundle.",
+  "poster": 139,
+  "transfer": "Replace the objects in Desk::build and adjust their individual resting coordinates in settle or pairPose.",
+  "sha256": "7b88e2216b709f90c4f5fd87728cc6a851392c5b87bd33e34e8ad44eb7f04325",
+  "collection": "Graphics",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Overhead",
+    "movement": "Assembly",
+    "light": "Studio",
+    "tags": [
+      "knolling",
+      "orthogonal flat lay",
+      "overhead still life",
+      "stationery",
+      "organised objects",
+      "scissors",
+      "pencil",
+      "drawing kit",
+      "grid arrangement",
+      "stop motion layout"
+    ],
+    "signature": "Loose tools square up in groups. Three graphite points, a notebook edge and the ends of the handles all come close to one line.",
+    "form": "Pack genuine three-dimensional objects into adjoining rectangular footprints. Leave the triangular space beside a set square available to a round accessory.",
+    "surface": "Repeat one red across the tape, handles and clip. Give the steel a narrow reflected stripe and bring the texture of the notebook forward only in the dark blue areas.",
+    "optics": "Hold the lens almost directly overhead. Use a single upper-left lamp so the lengths of the cast shadows show which pieces have left the desk.",
+    "timing": "Lift the three pencils together, delay their landings and send the paired tools through a half turn. Save the last few degrees of rotation for the scissors.",
+    "frame": 139,
+    "check": "Follow the equal gaps between the pencils during their turn. If the tips cut across one another, rotate the spacing vector with the bundle.",
+    "bypass": "A scattered arrangement without common edges",
+    "source": "main.cpp uses Desk::build, Desk::pencil and Desk::scissors with Light::shadow for the moving contacts."
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the overhead camera and the measured gutters between tools, including when two share a larger footprint.",
+    "change": "Replace the objects in Desk::build and adjust their individual resting coordinates in settle or pairPose.",
+    "shared": "Stage in studio.hpp projects the same rounded solids into the lens and the light camera.",
+    "start": "main.cpp:178",
+    "main": "main.cpp:234"
+  },
+  "buildSha256": "9858e4a2c46a289dd4f8b9d670a71b6503c22e91ef1980c7096f7a535835d0c6",
+  "description": "Three pencils swing off a notebook, a set square trades corners with a tape roll and the scissors close the last gap.",
+  "visual": {
+    "hue": 199.01,
+    "colour": "Blue",
+    "brightness": 67.0,
+    "saturation": 16.9,
+    "palette": [
+      "#c4cfd1",
+      "#537f85",
+      "#173966",
+      "#e0af34",
+      "#f05840"
+    ],
+    "motion": 1.963,
+    "place": [
+      0.92,
+      0.08
+    ],
+    "path": 151,
+    "near": [
+      "135d",
+      "155c",
+      "101b",
+      "155a",
+      "131b",
+      "141c",
+      "157d",
+      "131c",
+      "132a",
+      "135a"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "flat lay organisation",
+    "things organised neatly",
+    "objects in neat rows",
+    "overhead knolling"
+  ]
+}

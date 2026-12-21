@@ -1,0 +1,87 @@
+{
+  "id": "110a",
+  "number": 476,
+  "style": "Structured-light repair",
+  "title": "Comedy Restored",
+  "action": "Cold stripes buckle across a crumpled theatre mask until three padded fingers press a smile back into its cheek.",
+  "mechanism": "Triangulate phase samples along a projected grating against a second aperture. Use the largest measured departure from the undamaged surface to place the servo and constrain each fingertip against the changing shell.",
+  "risk": "The side view can hide the front of the dent, so return to three quarters before the last crease relaxes.",
+  "poster": 38,
+  "control": "STUDY_CONTROL=1 suppresses the projected grating while replaying the same measured press.",
+  "transfer": "Guide a shipyard ram to the deepest crease in a copper hull.",
+  "sha256": "7cb512ce2cd4063b9f2870523fe4265c6c9e5213295d2d1f080e6d98032024b3",
+  "collection": "Science",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Eerie",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Transformation",
+    "light": "Emissive",
+    "tags": [
+      "structured light",
+      "fringe projection",
+      "machine vision",
+      "triangulation",
+      "stripes",
+      "porcelain",
+      "theatre mask",
+      "robot repair",
+      "gold leaf",
+      "masquerade"
+    ],
+    "signature": "The same bright band takes a jagged path over a crushed cheek and a long smooth curve over the restored smile.",
+    "form": "Fold a thin shell in material coordinates. Tie painted marks, openings and raised trim to the same coordinates through the deformation.",
+    "surface": "Project bands at pitch 0.156, emphasise every fourth and give odd bands a satellite. Test visibility from the projector to leave real shadows.",
+    "optics": "Separate parallel apertures by 2.06 at a distance of 5.2. Quantise stripe phase to sixteenths and triangulate the deepest visible crease.",
+    "timing": "Turn towards profile as the fingers find the dent. Press from frames 62 to 93 and swing back early enough to see the surface unfold.",
+    "frame": 38,
+    "check": "Compare both cheeks. If both sides show parallel bands, compute phase after deforming the mesh and divide by depth from the projector.",
+    "bypass": "Projected grating off",
+    "source": "a.hpp measure, Theatre::hand and Theatre::glow"
+  },
+  "description": "Blue lines bend across the dented cheek of a silver theatre mask beside three mechanical fingers.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Build a fresh Stage per frame and leave the static caches in place so the sensing passes can reuse their measurements across the shot.",
+    "start": "a.hpp:301",
+    "keep": "Keep project between mask and hand, using phase and clear in glow so the projected bands stop where the projector cannot see.",
+    "change": "Reshape face and move the search window in measure with the new dent, since hand aims at the cached deepest reading."
+  },
+  "visual": {
+    "hue": 196.79,
+    "colour": "Blue",
+    "brightness": 15.2,
+    "saturation": 9.2,
+    "palette": [
+      "#1b0a0f",
+      "#363f47",
+      "#757877",
+      "#3f7b96",
+      "#98bac0"
+    ],
+    "motion": 6.462,
+    "place": [
+      0.8636,
+      0.8182
+    ],
+    "path": 493,
+    "near": [
+      "96b",
+      "72c",
+      "125d",
+      "55c",
+      "109d",
+      "110d",
+      "108b",
+      "01c",
+      "88d",
+      "77d"
+    ]
+  },
+  "variant": {
+    "sha256": "a8f28be6de5eedcb8c3398dc3ebbf781c41a4f154f57e9d25191e4b17c6c0e1f",
+    "label": "Projected grating off"
+  },
+  "simple": false
+}

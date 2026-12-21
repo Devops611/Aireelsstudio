@@ -1,0 +1,92 @@
+{
+  "id": "155b",
+  "number": 618,
+  "style": "Levitating food photography",
+  "title": "Levitating food photography",
+  "action": "Six floating layers of a cheeseburger drop together in order. The cheddar drapes over the patty and the sesame bun bounces once.",
+  "mechanism": "A full sandwich hangs in the air in six distinct bands. The space between them closes from the bottom up.",
+  "risk": "Watch the two slices above the patty. Their outlines must stay separate until the cheese falls and its corners fold over the meat.",
+  "poster": 41,
+  "transfer": "Replace the burger layers with the components of a dessert and adjust the thicknesses and order of contact.",
+  "sha256": "f5fc9beb13b915e824740a1274331d228d80f168e4e0dec2efc3ed175b69b431",
+  "collection": "Cinematography",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Assembly",
+    "light": "Studio",
+    "tags": [
+      "food photography",
+      "burger",
+      "levitation",
+      "food advertising",
+      "ingredients",
+      "exploded view",
+      "floating layers",
+      "cheese",
+      "sesame",
+      "tabletop"
+    ],
+    "signature": "A full sandwich hangs in the air in six distinct bands. The space between them closes from the bottom up.",
+    "form": "Stack each ingredient in its own moving frame. A lower landing carries every layer above it, with a separate squash for bread and a changing bend for the corners of the cheese.",
+    "surface": "Wrap tiny tilted sesame seeds around the tangent plane of the crown. Let the lettuce edge flutter while the grilled crust stays rough.",
+    "optics": "Orbit at bun level with just enough elevation to catch the tomato flesh. Keep the amber sweep clear and tighten the lens as the stack shortens.",
+    "timing": "Open out by frame 40, close each gap about half a second after the last and give the lid ten frames to rebound.",
+    "frame": 41,
+    "check": "Watch the two slices above the patty. Their outlines must stay separate until the cheese falls and its corners fold over the meat.",
+    "bypass": "Assemble all layers at once without air gaps",
+    "source": "main.cpp Stack::bread, Stack::lettuce and Stack::cheddar"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep the gaps independent and let every contact move the rest of the stack.",
+    "change": "Replace the burger layers with the components of a dessert and adjust the thicknesses and order of contact.",
+    "shared": "Both the camera and the ingredient frames use the same six landing times.",
+    "start": "main.cpp:24",
+    "main": "main.cpp:252"
+  },
+  "buildSha256": "4d923e8f500a7116a2f2f87133fb8935ce529ceebe8f2fd9de629a774f4560dc",
+  "description": "Six floating layers of a cheeseburger drop together in order. The cheddar drapes over the patty and the sesame bun bounces once.",
+  "visual": {
+    "hue": 40.45,
+    "colour": "Gold",
+    "brightness": 75.3,
+    "saturation": 65.4,
+    "palette": [
+      "#fdc752",
+      "#d9883c",
+      "#703e1d",
+      "#709829",
+      "#ef401e"
+    ],
+    "motion": 1.646,
+    "place": [
+      0.44,
+      0.08
+    ],
+    "path": 297,
+    "near": [
+      "147d",
+      "149c",
+      "130a",
+      "148a",
+      "155d",
+      "63b",
+      "127d",
+      "156b",
+      "140a",
+      "143b"
+    ]
+  },
+  "simple": true,
+  "styleAliases": [
+    "food photography",
+    "Suspended food",
+    "Flying ingredients",
+    "Burger advert",
+    "Exploded sandwich",
+    "Ingredient drop"
+  ]
+}

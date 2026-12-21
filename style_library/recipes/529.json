@@ -1,0 +1,98 @@
+{
+  "id": "133a",
+  "number": 529,
+  "style": "Kinetic action anime",
+  "title": "Kinetic action anime",
+  "action": "A fox-masked swordswoman springs from a lake, draws a blue crescent over the sunset and lands in a fan of spray.",
+  "mechanism": "Compress the body hard before takeoff, hold the airborne silhouette and spend the fastest drawings on one luminous sweep. Hair and silk describe the movement a beat later.",
+  "risk": "Scrub through the top of the sweep and watch the leading edge meet the sword. Check the opposite end of the pose for a boot leaving the water before its splash.",
+  "poster": 76,
+  "transfer": "Repose the wrists and ankles for another athlete, replace the sword with a new prop and put the distant silhouette in a contrasting hue.",
+  "sha256": "7fa01f25208178bc87efecff0463625db4fa4f11acaa7df237787b5ed34c9075",
+  "collection": "Graphics",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Kinetic",
+    "scale": "Street",
+    "camera": "Follow",
+    "movement": "Flight",
+    "light": "Sunset",
+    "tags": [
+      "anime",
+      "sword",
+      "action",
+      "leap",
+      "crescent",
+      "fox mask",
+      "cel shading",
+      "rim light",
+      "speed lines",
+      "water splash",
+      "scarf",
+      "pagoda"
+    ],
+    "signature": "Compress the body hard before takeoff, hold the airborne silhouette and spend the fastest drawings on one luminous sweep. Hair and silk describe the movement a beat later.",
+    "form": "Solve two-segment legs against the lake, then pose the two arms against the opposite twist of the ribs. Sample the real blade tip back through time to build the crescent and its fine trailing filaments.",
+    "surface": "Give the mask a warm ivory shadow and the hair two indigo highlight bands. Thicken contours on the underside of the actual occluding surfaces and use vermilion for the longest flowing shapes.",
+    "optics": "Roll towards the swing as the lens widens to admit the arc. Stage a pale sun behind the dark silhouette and keep the distant eaves in softer violet tiers.",
+    "timing": "Load through frame 26 and extend the support leg at 34. Slow the middle of the leap, sweep overhead from 62 to 83, then stagger the two landing splashes by six frames.",
+    "frame": 76,
+    "check": "Scrub through the top of the sweep and watch the leading edge meet the sword. Check the opposite end of the pose for a boot leaving the water before its splash.",
+    "bypass": "Uniform speed and no blade trace",
+    "source": "fox.hpp pose, blade and perform, water.hpp spray, main.cpp Stage::run"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Retain the compressed takeoff, suspended middle and fast streak built from a moving contact point.",
+    "change": "Repose the wrists and ankles for another athlete, replace the sword with a new prop and put the distant silhouette in a contrasting hue.",
+    "shared": "The same pose function drives the moving camera, living figure, blade history and reflected mesh.",
+    "start": "fox.hpp:7",
+    "main": "main.cpp:105"
+  },
+  "buildSha256": "129cf7d260d725756ee21796a40c6b11bbcadd1dee94ce899c0535b331ac4055",
+  "description": "A fox-masked swordswoman springs from a lake, draws a blue crescent over the sunset and lands in a fan of spray.",
+  "visual": {
+    "hue": 350.58,
+    "colour": "Red",
+    "brightness": 35.4,
+    "saturation": 29.9,
+    "palette": [
+      "#48305f",
+      "#893f5a",
+      "#ce7162",
+      "#dc5467",
+      "#c8e8e3"
+    ],
+    "motion": 8.634,
+    "place": [
+      0.0,
+      0.64
+    ],
+    "path": 47,
+    "near": [
+      "138d",
+      "112d",
+      "14d",
+      "70a",
+      "43a",
+      "07c",
+      "151b",
+      "118b",
+      "71c",
+      "128a"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "anime action",
+    "anime",
+    "anime fight",
+    "sword fight",
+    "action anime",
+    "sword arc",
+    "anime fight choreography",
+    "cel animation",
+    "sakuga",
+    "cel shaded character"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "84a",
+  "number": 170,
+  "style": "Load-bearing silhouettes",
+  "title": "Nine Across",
+  "action": "Five leaf carriers cross a living bridge of ants while three rescuers cling beneath its sagging centre.",
+  "mechanism": "Solve a pinned string under the moving carriers and articulate one insect between each pair of nodes. Cast the colony through the load from behind and below.",
+  "risk": "Two tiers of shadows nearly merge when the load reaches the lowest point.",
+  "poster": 69,
+  "control": "STUDY_CONTROL=1 fixes the unloaded arch while the ants cross in the same order.",
+  "transfer": "Carry a lit festival dragon across a bridge of linked acrobats.",
+  "sha256": "02d032f94e8a1247114048aadd765b5dabd65a815389923706376f7ac650a143",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Tense",
+    "scale": "Macro",
+    "camera": "Track",
+    "movement": "Balance",
+    "light": "Transmitted",
+    "tags": [
+      "ants",
+      "leafcutter",
+      "living bridge",
+      "silhouette",
+      "load sharing",
+      "insect colony",
+      "grass",
+      "tension",
+      "translucency"
+    ],
+    "signature": "One procession bows beneath another, with both ranks visible as shadows through their cargo.",
+    "form": "Pin the two ends of a nine-link chain. Iterate the weighted average of neighbouring heights 96 times, then orient a body along each segment.",
+    "surface": "Drape a serrated membrane over the carriers. Warm the margins and preserve a raised longitudinal vein.",
+    "optics": "Backlight from below at a vertical slope of 0.889 and limit the shadow map to the procession and its load.",
+    "timing": "Launch three helpers seven frames apart. Reduce the deflection by 26 percent as they hook beneath the span.",
+    "frame": 69,
+    "check": "The silhouettes should follow the sag in two tiers. If distant trees black out the load, exclude them from its shadow pass.",
+    "bypass": "Rigid unloaded arch",
+    "source": "sceneA.hpp Chasm::Chain and Chasm::blade"
+  },
+  "description": "Ants form a sagging bridge across a gap beneath a bright green leaf patterned with their shadows.",
+  "entry": {
+    "main": "studio.cpp:15",
+    "shared": "When extracting Stage::run, keep Fiddlers::mirror between raster passes for d and Pharos::scatter between resolve and print for b.",
+    "start": "sceneA.hpp:55",
+    "keep": "Reuse the pinned relaxation in Chain and sample deck at both ends of a rider to orient it along the changing slope.",
+    "change": "Change the cargo in blade and its load path in Chain, aligning the rescue reduction in weight with helper arrivals in bridge."
+  },
+  "visual": {
+    "hue": 50.18,
+    "colour": "Gold",
+    "brightness": 49.8,
+    "saturation": 51.6,
+    "palette": [
+      "#ac5e24",
+      "#e5de37",
+      "#552b15",
+      "#7d8415",
+      "#cd380f"
+    ],
+    "motion": 6.834,
+    "place": [
+      0.2727,
+      0.2727
+    ],
+    "path": 265,
+    "near": [
+      "82b",
+      "93a",
+      "82c",
+      "86b",
+      "84d",
+      "85b",
+      "84c",
+      "40d",
+      "85d",
+      "92d"
+    ]
+  },
+  "variant": {
+    "sha256": "3c7d6c63433feb8ba3a545edc6840ebb6f824f2cf86d73e5c9c0d2151cbcc5bc",
+    "label": "Rigid unloaded arch"
+  },
+  "simple": false
+}

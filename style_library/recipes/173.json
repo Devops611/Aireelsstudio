@@ -1,0 +1,86 @@
+{
+  "id": "54b",
+  "number": 173,
+  "style": "Barbershop silver",
+  "title": "Still Awake?",
+  "action": "A barber tips a ruined mirror until the sleeping client’s eye fills an island of silver and snaps open.",
+  "mechanism": "Render the barber directly through bare glass and the client from a camera reflected in the moving plate. Use a ragged corrosion field to alternate transmission, opaque stains and clean reflection.",
+  "risk": "The open eye needs a clear patch of silver as the startled barber recoils.",
+  "poster": 95,
+  "control": "STUDY_CONTROL=1 restores a continuous reflective backing.",
+  "transfer": "Catch two generations exchanging glances through a foxed railway carriage mirror.",
+  "sha256": "f403115132fb8f6fabfb4c7662a6dab4c27c2f07d6e20c7ad302038c44a91e8c",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Eerie",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Reveal",
+    "light": "Reflected",
+    "tags": [
+      "barber",
+      "foxed mirror",
+      "silver",
+      "corrosion",
+      "reflection",
+      "transmission",
+      "eye",
+      "portrait",
+      "patina"
+    ],
+    "signature": "A warm face seen through missing silver and a cold face in the reflection appear to look straight at one another.",
+    "form": "Use two complete heads on opposite sides of an oval plate. Reflect both the camera origin and all three axes through its plane.",
+    "surface": "Break the backing with a noisy distance field in plate coordinates. Keep a 24 mm island for the eye and darken the corroded margins.",
+    "optics": "Light the transmitted face in amber and the reflected face in steel blue. Reserve bright turquoise for the reflected iris.",
+    "timing": "Turn the plate through 0.54 radians before opening the lid over six frames. Let the barber react two frames later.",
+    "frame": 95,
+    "check": "Both gazes should share the glass. If the barber vanishes in the main version, check the transmission mask against the full silver control.",
+    "bypass": "Continuous silver backing",
+    "source": "backing.hpp shoot and sitter"
+  },
+  "description": "A scratched mirror shows a startled barber in gold spectacles beside a single bright turquoise eye.",
+  "entry": {
+    "main": "main.cpp:7",
+    "shared": "Include atelier.hpp then player.hpp before the scenes and retain the local Stage::imagePoint hook for the projection in Cap.",
+    "start": "backing.hpp:148",
+    "keep": "Reflect all three camera axes as well as the eye through Act::glass and compute silver in the inverse plate frame.",
+    "change": "Restage both sitter calls on opposite sides of the plate and relocate the coast mask in shoot to preserve a sightline through the worn backing."
+  },
+  "visual": {
+    "hue": 19.31,
+    "colour": "Orange",
+    "brightness": 36.3,
+    "saturation": 26.1,
+    "palette": [
+      "#3d212d",
+      "#814239",
+      "#667885",
+      "#d5774b",
+      "#e9b877"
+    ],
+    "motion": 8.552,
+    "place": [
+      0.3182,
+      0.5
+    ],
+    "path": 298,
+    "near": [
+      "49a",
+      "64a",
+      "54c",
+      "54a",
+      "127a",
+      "77d",
+      "63a",
+      "49d",
+      "73d",
+      "65c"
+    ]
+  },
+  "variant": {
+    "sha256": "48f2d330c2ae876b3bbc157eaf7f2e15437fb15f42f5dfc923a091d988297511",
+    "label": "Continuous silver backing"
+  },
+  "simple": false
+}

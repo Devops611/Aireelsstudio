@@ -1,0 +1,84 @@
+{
+  "id": "13d",
+  "number": 61,
+  "style": "Lapis filigree",
+  "title": "Give Way",
+  "action": "As the bows close, the red cutter swings its boom and swerves past the ivory boat, leaving a hooked gold wake.",
+  "mechanism": "Set the silk panels to fill on the opposite side as the helm goes over. Use the changing heading to lay gold wire along the turn, keeping the curls attached to the engraved lapis plate.",
+  "risk": "At two seconds the gold tips of the bows pass close to the central compass inlay.",
+  "poster": 48,
+  "control": "STUDY_CONTROL=1 removes the wire wakes without changing the course or the turning dial.",
+  "transfer": "Trace two pairs of skaters weaving a figure eight across a silver music box.",
+  "sha256": "2b1cedf55b9fe6d5d93a5409f38dae9c05ef17e016eb644638000fe790fdbbad",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Tense",
+    "scale": "Macro",
+    "camera": "Overhead",
+    "movement": "Turn",
+    "light": "Reflected",
+    "tags": [
+      "lapis lazuli",
+      "filigree",
+      "sailboats",
+      "compass",
+      "gold",
+      "wire",
+      "regatta"
+    ],
+    "signature": "Two silk sails draw their near miss in gold wire across polished lapis.",
+    "form": "Build hulls in a moving local basis and allow the billowed sail panels to cross independently of heel.",
+    "surface": "Trace past headings on the dial with paired wires of 0.0116 and 0.0069 nominal width, adding curls behind.",
+    "optics": "Use an oblique overhead view and cast the sails onto mottled blue stone to separate the models from engraved lines.",
+    "timing": "Reverse the red sail’s billow between 34.4 and 41.3 percent. Start filling it back at 48.7 percent as the helm brings the boat around.",
+    "frame": 63,
+    "check": "Follow both wakes back beyond the compass. If curls swivel with the boats, resample historical headings in plate coordinates.",
+    "bypass": "Engraved dial without wire wakes",
+    "source": "regatta.h wake and regatta.h sails"
+  },
+  "description": "Two wooden boats with red and ivory sails meet over a gold compass rose on a deep blue chart.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Use Film from ocean.h and preserve each render loop’s paired jitter offsets and read weights, which accumulate the exposures before glow and print.",
+    "start": "regatta.h:24",
+    "keep": "Keep wake sampling earlier headings and applying the difference in spin so old wire trails stay fixed on the turning dial.",
+    "change": "Rewrite track for each boat ID and tune heel in Boat, avoiding stationary stretches because heading comes from a short difference along track."
+  },
+  "visual": {
+    "hue": 208.87,
+    "colour": "Blue",
+    "brightness": 25.8,
+    "saturation": 31.3,
+    "palette": [
+      "#123f68",
+      "#333536",
+      "#9a6d35",
+      "#a69a7a",
+      "#ba331d"
+    ],
+    "motion": 7.299,
+    "place": [
+      0.9545,
+      0.4545
+    ],
+    "path": 131,
+    "near": [
+      "59b",
+      "74c",
+      "59c",
+      "97c",
+      "64c",
+      "152c",
+      "105b",
+      "102d",
+      "56c",
+      "25b"
+    ]
+  },
+  "variant": {
+    "sha256": "13769e1aa9f7132a4920344f11b90d8eb33a3c23b01d8b4918acb9a9dc8e1264",
+    "label": "Engraved dial without wire wakes"
+  },
+  "simple": false
+}

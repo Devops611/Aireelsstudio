@@ -1,0 +1,99 @@
+{
+  "id": "46b",
+  "number": 370,
+  "style": "Claymation",
+  "title": "A Fez Too Far",
+  "action": "One biceps collapses, crawls under a strongman’s moustache and heaves his fez into the circus roof from the other side.",
+  "mechanism": "Roll overlapping waxy slabs onto an articulated arm and skew their creases as the mass changes sides. Lift each moustache curl when the travelling lump passes underneath.",
+  "risk": "The moustache can hide the lump if the raised cheek and downward glance fall out of step.",
+  "poster": 118,
+  "control": "STUDY_CONTROL=1 draws the same flex with smooth elastic muscles, removing the pressed slabs and their tool marks.",
+  "transfer": "Pull a tantrum from a baker’s heel to the top of a towering chef’s hat.",
+  "sha256": "ccf5b5e09a1d1ff321a1e55e48c6877577a6b5f796fee82fa74d04715c86c45b",
+  "collection": "Animation",
+  "recipe": {
+    "family": "Puppetry",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Tilt",
+    "movement": "Transformation",
+    "light": "Studio",
+    "tags": [
+      "travelling volume",
+      "clay animation",
+      "plasticine animation",
+      "clay stop motion",
+      "circus",
+      "strongman",
+      "moustache",
+      "fez",
+      "plasticine",
+      "fingerprints",
+      "comedy"
+    ],
+    "signature": "A bulge travels through a clay figure in lumps, catching the light on a newly pressed edge with every shove.",
+    "form": "Roll three overlapping slabs round an upper arm. Stagger their centres and rotate the outside pair in opposite directions as the elbow rises.",
+    "surface": "Truncate the top 4.4 percent of each signed-power profile above its centre. Embed paired scrapes across the lip and use a waxy broad highlight.",
+    "optics": "Aim through the dressing mirror frame. Raise the lens target by 0.87 units towards the roof so the compressed hat stays visible.",
+    "timing": "Transfer the lump across the face on twos from frames 43 to 80. Lead the swelling arm with the eyes and delay the cap until frame 92.",
+    "frame": 118,
+    "check": "Look for three flattened ridges bearing the cap. A single bright patch means the slabs have merged, so stagger their depths before polishing.",
+    "bypass": "One elastic muscle",
+    "source": "circus.hpp arm, slab and clown"
+  },
+  "classic": {
+    "tradition": "Claymation",
+    "category": "Animation",
+    "aliases": [
+      "clay animation",
+      "plasticine animation",
+      "clay stop motion",
+      "stop motion clay"
+    ],
+    "direction": "Move a lump from one part of the body to another in hand-sized increments. Track a crease with it so we can see where the mass has gone."
+  },
+  "description": "A moustached circus strongman looks up at a tiny red fez perched on his enormous upper arm.",
+  "entry": {
+    "main": "studio.cpp:20",
+    "shared": "Keep the frame cache in Stage::run to hold poses for two exposures, including its exception for take c in control mode.",
+    "start": "circus.hpp:254",
+    "keep": "Reuse slab for the clipped surfaces and pass local WAX coordinates through the bulging forms in arm to retain the finger marks.",
+    "change": "Replace clown and restage both calls to arm in circusScene, preserving the side sign that selects which arm loses volume."
+  },
+  "visual": {
+    "hue": 23.77,
+    "colour": "Orange",
+    "brightness": 35.1,
+    "saturation": 31.2,
+    "palette": [
+      "#6f3935",
+      "#201d2d",
+      "#e6914c",
+      "#ad5233",
+      "#ecd890"
+    ],
+    "motion": 3.444,
+    "place": [
+      0.0455,
+      0.9091
+    ],
+    "path": 323,
+    "near": [
+      "46c",
+      "39a",
+      "04b",
+      "46d",
+      "04d",
+      "04c",
+      "41a",
+      "04a",
+      "133d",
+      "39b"
+    ]
+  },
+  "variant": {
+    "sha256": "ca247c6e0c34dc994f33f08d28882a22681a58d3beb6bdd9f4d0d00bf34038f5",
+    "label": "One elastic muscle"
+  },
+  "simple": false
+}

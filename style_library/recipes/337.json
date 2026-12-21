@@ -1,0 +1,98 @@
+{
+  "id": "75a",
+  "number": 337,
+  "style": "Gothic",
+  "title": "Matins",
+  "action": "A novice pulls a bell rope and is lifted into a shaft of coloured light as the bell swings high above.",
+  "mechanism": "Carry bundles of shafts into pointed ribs and nest lancets under the arches. Cut a rose into the head wall and project its petals across the moving bronze.",
+  "risk": "The rose can compete with the bell if both fill the same patch of sky.",
+  "poster": 106,
+  "control": "STUDY_CONTROL=1 replaces the ribs and clustered piers with lintels and plain posts and removes the tracery and coloured projection.",
+  "transfer": "Follow a flight of swifts into a winter garden where the ribs reach down into the trees.",
+  "sha256": "fbf24f41beb73ad753141c340f21e21913137510ba22df592b14549093380cd7",
+  "collection": "Design",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Awe",
+    "scale": "Monumental",
+    "camera": "Fly through",
+    "movement": "Reveal",
+    "light": "Transmitted",
+    "tags": [
+      "Gothic tracery and projected colour",
+      "Gothic",
+      "cathedral",
+      "rose window",
+      "rib vault",
+      "stained glass",
+      "bell",
+      "ringer",
+      "pointed arch",
+      "tracery",
+      "lancet"
+    ],
+    "signature": "A single vertical pull ties fluted stone, the lobes of a rose and a pendulum of bronze together.",
+    "form": "Bundle twelve shafts about each pier. Bring two 60 degree circular arcs to a point and branch paired lancets below them.",
+    "surface": "Turn the hollow bronze profile with a thick lip and raise tiny leaf ribs around it. Keep the twelve radial lights in building coordinates.",
+    "optics": "Project the glass from the nave side as well as showing the far rose. Modulate the coloured patches by surface incidence.",
+    "timing": "Drive the rope from the wheel radius of 2.17 times the axle angle. Accelerate the camera after the ringer leaves the floor.",
+    "frame": 106,
+    "check": "The leftward bell should carry blue and gold light across its relief. Keep the arch edges dark against the bright glass.",
+    "bypass": "Plain openings and lintels",
+    "source": "a.hpp Cathedral::lancet and Sunlight::surface"
+  },
+  "classic": {
+    "tradition": "Gothic",
+    "category": "Design",
+    "aliases": [
+      "Gothic architecture",
+      "Pointed architecture",
+      "Gothic cathedral"
+    ],
+    "direction": "Trace the path of a load through a pointed arch, clustered shafts and fine tracery. Project the window colours over a raised edge to reveal the depth."
+  },
+  "description": "A large bronze bell hangs at an angle in front of a circular stained glass window.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Pass normalised time to shot and retain optics.hpp for expose and finish, capturing any reflected views before adding the surfaces that receive them.",
+    "start": "a.hpp:373",
+    "keep": "Reuse glass in Sunlight::surface for both the rose and its projected colour, keeping the window pattern tied to building coordinates.",
+    "change": "Rechoreograph carillon and novice from angle in shot, matching the rope displacement to wheel times angle and passing that same rotation to Sunlight."
+  },
+  "visual": {
+    "hue": 24.06,
+    "colour": "Orange",
+    "brightness": 33.8,
+    "saturation": 15.1,
+    "palette": [
+      "#4a3d3d",
+      "#c6ae88",
+      "#5b9cb2",
+      "#d97f4a",
+      "#64448b"
+    ],
+    "motion": 15.455,
+    "place": [
+      0.5,
+      0.6818
+    ],
+    "path": 478,
+    "near": [
+      "69b",
+      "104b",
+      "80c",
+      "09a",
+      "45d",
+      "75d",
+      "149d",
+      "54d",
+      "45a",
+      "123b"
+    ]
+  },
+  "variant": {
+    "sha256": "7f4b700eb9e36eb5b6d7ce8a05b2ef4f888c9439fe6d4b5dc9c59fea25823159",
+    "label": "Plain openings and lintels"
+  },
+  "simple": false
+}

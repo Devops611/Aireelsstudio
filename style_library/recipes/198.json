@@ -1,0 +1,87 @@
+{
+  "id": "85a",
+  "number": 198,
+  "style": "A hanging slab of blue snow",
+  "title": "The Mountain Opens",
+  "action": "A crack races uphill through windblown snow and the slope falls away to expose a blue wall.",
+  "mechanism": "Cut the snowpack into matching irregular solids above a weak layer. Delay each release across the slope and colour the exposed ice by depth below its original snow surface.",
+  "risk": "Bright flakes can hide the advancing seam. Check the left edge of the crown as the first slabs leave.",
+  "poster": 121,
+  "control": "STUDY_CONTROL=1 applies the windblown surface material to all broken faces and keeps the same failures and powder.",
+  "transfer": "Let the crust of a salt flat buckle to expose translucent orange seams.",
+  "sha256": "c4bed910eac6f9863daa97a576d05ceef4f718dcfc00d7d64d7c2cddb2bb19c3",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Awe",
+    "scale": "Landscape",
+    "camera": "Track",
+    "movement": "Rupture",
+    "light": "Daylight",
+    "tags": [
+      "avalanche",
+      "slab fracture",
+      "blue ice",
+      "wind slab",
+      "crown crack",
+      "snow",
+      "subsurface scattering",
+      "mountain",
+      "alpine",
+      "powder"
+    ],
+    "signature": "A white slope tears open in stages and leaves turquoise layers suspended above the rubble.",
+    "form": "Share the boundaries of 18 columns and five rows of warped blocks. Tilt the weak layer 0.46 metres per metre of run.",
+    "surface": "Carry original coordinates through each rigid motion. Evaluate the white skin and buried veins at a fixed fractional depth in the slab.",
+    "optics": "Place the brightest blue 19% below the skin. Use an exponential falloff of 2.67 per full thickness and darken sheltered contacts.",
+    "timing": "Start each successive downhill row 7.11 frames earlier. Drive the blocks downhill quadratically while the crack propagates upslope.",
+    "check": "At frame 121 the stationary crown and moving blocks should share the same blue band. Sliding texture means the shading coordinates changed.",
+    "bypass": "Windblown snow on broken faces",
+    "source": "crown.hpp Crown::block, Crown::release and Crown::material",
+    "frame": 121
+  },
+  "description": "Blocks of snow and ice lie beneath a vivid blue ice wall, with jagged mountains in the distance.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Reuse the Study across increasing frame numbers, but recreate Slip on a backward seek because advance only moves its grain simulation forward.",
+    "start": "crown.hpp:301",
+    "keep": "Keep block as the common coordinate map for adjacent faces and use release for both the slab motion and the birth of debris.",
+    "change": "Reshape crack and edit the propagation in onset, checking the row offset in release since higher row indices start falling earlier."
+  },
+  "visual": {
+    "hue": 204.49,
+    "colour": "Blue",
+    "brightness": 53.6,
+    "saturation": 26.2,
+    "palette": [
+      "#50789e",
+      "#2b547a",
+      "#c5cbd4",
+      "#859db7",
+      "#47acc7"
+    ],
+    "motion": 4.259,
+    "place": [
+      0.7273,
+      0.2727
+    ],
+    "path": 257,
+    "near": [
+      "88b",
+      "85c",
+      "91b",
+      "95a",
+      "13a",
+      "06a",
+      "100a",
+      "120c",
+      "149a",
+      "82a"
+    ]
+  },
+  "variant": {
+    "sha256": "014649ad0cee89d98c903cd536edd48a9a6d12d4958eee39f81ad24edd6563d0",
+    "label": "Windblown snow on broken faces"
+  },
+  "simple": false
+}

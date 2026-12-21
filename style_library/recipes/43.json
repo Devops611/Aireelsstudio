@@ -1,0 +1,84 @@
+{
+  "id": "18a",
+  "number": 43,
+  "style": "Fluted moon silk",
+  "title": "The Night Watch",
+  "action": "A passionflower peels back its green casing, unwinds a violet fringe and shakes pollen off five golden paddles.",
+  "mechanism": "Roll each fluted sheet along a changing arc and wrap its edges around the bud. Let cool light bleed into the long veins under the cast shadows, then uncoil the finer rings on separate clocks.",
+  "risk": "The first green tips can intersect as the bud stretches. Watch for a shimmer in the purple hairs as they spread.",
+  "poster": 119,
+  "control": "STUDY_CONTROL=1 removes vein transmission and the bright selvedge from the same pleated geometry.",
+  "transfer": "Raise a theatre curtain over a miniature orchestra with a single work light behind it.",
+  "sha256": "834c1535370afd8d6436b08f1ffe0df1f0dfaecc2bafe63d0ed372ad8328dec2",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Dreamlike",
+    "scale": "Macro",
+    "camera": "Orbit",
+    "movement": "Unfold",
+    "light": "Transmitted",
+    "tags": [
+      "passionflower",
+      "flower",
+      "bloom",
+      "time lapse",
+      "petal",
+      "botany",
+      "filament"
+    ],
+    "signature": "Cool light runs along pleats as successive whorls turn towards the lens.",
+    "form": "Wrap sheet edges around a bud and bend the midline on a changing arc.",
+    "surface": "Blend midrib, vein, hair and fine thread in weights of 50, 23, 17 and 10 percent.",
+    "optics": "Raise transmission from 0.38 by half the reversed light cosine. Attenuate overlapping white tips with the shadow and ambient occlusion before compressing highlights.",
+    "timing": "Start fringe release at 24 percent and hold the central pollen lift until 43 percent.",
+    "frame": 96,
+    "check": "Follow a white petal from base to point. If only folds survive, restore the phase stripes in transmitted light.",
+    "bypass": "Pleats without luminous veins",
+    "source": "corona.hpp bud and corona.hpp shoot"
+  },
+  "description": "A passionflower has pale ribbed petals and a dense violet fringe around five golden stamens.",
+  "entry": {
+    "main": "botanical.cpp:6",
+    "shared": "Reuse Image and write from shared.hpp, with Mesh and Film for the solid studies and Slide accumulating optical channels directly for the cell.",
+    "start": "corona.hpp:48",
+    "keep": "Preserve the shared phase for mid, vein, hair and thread in shoot so all four scales of the relief turn across a petal together.",
+    "change": "Change whorl counts and delays in bud, retaining the Sepal and Petal assignments so the outer and inner layers shade correctly."
+  },
+  "visual": {
+    "hue": 194.78,
+    "colour": "Teal",
+    "brightness": 25.9,
+    "saturation": 15.2,
+    "palette": [
+      "#091c25",
+      "#8a8fb2",
+      "#2a6260",
+      "#7660ad",
+      "#c9cab4"
+    ],
+    "motion": 2.706,
+    "place": [
+      0.7727,
+      0.4545
+    ],
+    "path": 219,
+    "near": [
+      "94c",
+      "86a",
+      "95a",
+      "88a",
+      "87c",
+      "92a",
+      "87d",
+      "06a",
+      "89b",
+      "154a"
+    ]
+  },
+  "variant": {
+    "sha256": "af559300706dd5b4c6d1d6b8b508271a108ea812d76df79400a34976615297fb",
+    "label": "Pleats without luminous veins"
+  },
+  "simple": false
+}

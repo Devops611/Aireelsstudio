@@ -1,0 +1,618 @@
+{
+  "version": "2.1.0",
+  "result": "passed",
+  "provider_evidence": "SIMULATED PROVIDERS ONLY",
+  "live_platform_verification": false,
+  "external_network_calls": 0,
+  "scope": "Real gateway HTTP, role-bound approval, FFprobe, SQLite durable queue, real adapters and transport; fixture provider responses.",
+  "source": {
+    "file": "demo/AI-Reels-Studio-v2.1-Demo.mp4",
+    "rendered_during_rehearsal": false,
+    "sha256": "b885d855f3a62e1bad54ff4de6a8205490142d7bda40c24686a28f86d576fea2",
+    "size": 1854656,
+    "duration": 7.942993,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "format": "mp4",
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "pixel_format": "yuv420p",
+    "field_order": "progressive",
+    "audio_profile": "LC",
+    "audio_sample_rate": 44100,
+    "audio_channels": 1,
+    "audio_bit_rate": 70075
+  },
+  "multi_platform_idempotency": "Repeated request returned the same four job IDs.",
+  "durable_approvals": 4,
+  "encrypted_checkpoints": 4,
+  "checkpoints_decrypted_and_validated": 4,
+  "poll_clock": "Fixture next_poll timestamps advanced locally; no provider sleeps or write retries.",
+  "queue_transitions": [
+    {
+      "youtube": "queued",
+      "facebook": "queued",
+      "instagram": "processing",
+      "linkedin": "queued"
+    },
+    {
+      "youtube": "queued",
+      "facebook": "queued",
+      "instagram": "processing",
+      "linkedin": "queued"
+    },
+    {
+      "youtube": "queued",
+      "facebook": "queued",
+      "instagram": "published",
+      "linkedin": "queued"
+    },
+    {
+      "youtube": "queued",
+      "facebook": "queued",
+      "instagram": "published",
+      "linkedin": "processing"
+    },
+    {
+      "youtube": "queued",
+      "facebook": "queued",
+      "instagram": "published",
+      "linkedin": "published"
+    },
+    {
+      "youtube": "processing",
+      "facebook": "queued",
+      "instagram": "published",
+      "linkedin": "published"
+    },
+    {
+      "youtube": "uploaded_private",
+      "facebook": "queued",
+      "instagram": "published",
+      "linkedin": "published"
+    },
+    {
+      "youtube": "uploaded_private",
+      "facebook": "processing",
+      "instagram": "published",
+      "linkedin": "published"
+    },
+    {
+      "youtube": "uploaded_private",
+      "facebook": "published",
+      "instagram": "published",
+      "linkedin": "published"
+    }
+  ],
+  "jobs": [
+    {
+      "provider": "facebook",
+      "simulated_state": "published",
+      "simulated_remote_id": "99001",
+      "simulated_review_url": "https://www.facebook.com/reel/99001/",
+      "detail": "Facebook confirmed publication"
+    },
+    {
+      "provider": "youtube",
+      "simulated_state": "uploaded_private",
+      "simulated_remote_id": "SimVideo001",
+      "simulated_review_url": "https://www.youtube.com/watch?v=SimVideo001",
+      "detail": "YouTube processing succeeded; actual audience: private."
+    },
+    {
+      "provider": "linkedin",
+      "simulated_state": "published",
+      "simulated_remote_id": "urn:li:ugcPost:900000000001",
+      "simulated_review_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:900000000001/",
+      "detail": "LinkedIn accepted the post; public visibility has not been read back."
+    },
+    {
+      "provider": "instagram",
+      "simulated_state": "published",
+      "simulated_remote_id": "77001",
+      "simulated_review_url": "https://www.instagram.com/reel/SIMULATED_PILOT/",
+      "detail": "Instagram returned the published reel and its permalink"
+    }
+  ],
+  "prepared_media": {
+    "instagram": {
+      "sha256": "9b697ec2bb6b233d6a6f3342421ffa23b60555fa813b2f65c92bf4e80cc417c2",
+      "size": 655151,
+      "duration": 7.943,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "format": "mp4",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "pixel_format": "yuv420p",
+      "field_order": "progressive",
+      "audio_profile": "LC",
+      "audio_sample_rate": 48000,
+      "audio_channels": 2,
+      "audio_bit_rate": 192055
+    },
+    "linkedin": {
+      "sha256": "b885d855f3a62e1bad54ff4de6a8205490142d7bda40c24686a28f86d576fea2",
+      "size": 1854656,
+      "duration": 7.942993,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "format": "mp4",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "pixel_format": "yuv420p",
+      "field_order": "progressive",
+      "audio_profile": "LC",
+      "audio_sample_rate": 44100,
+      "audio_channels": 1,
+      "audio_bit_rate": 70075
+    },
+    "youtube": {
+      "sha256": "b885d855f3a62e1bad54ff4de6a8205490142d7bda40c24686a28f86d576fea2",
+      "size": 1854656,
+      "duration": 7.942993,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "format": "mp4",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "pixel_format": "yuv420p",
+      "field_order": "progressive",
+      "audio_profile": "LC",
+      "audio_sample_rate": 44100,
+      "audio_channels": 1,
+      "audio_bit_rate": 70075
+    },
+    "facebook": {
+      "sha256": "9b697ec2bb6b233d6a6f3342421ffa23b60555fa813b2f65c92bf4e80cc417c2",
+      "size": 655151,
+      "duration": 7.943,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "format": "mp4",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "pixel_format": "yuv420p",
+      "field_order": "progressive",
+      "audio_profile": "LC",
+      "audio_sample_rate": 48000,
+      "audio_channels": 2,
+      "audio_bit_rate": 192055
+    }
+  },
+  "uploads": [
+    {
+      "provider": "instagram",
+      "method": "POST",
+      "host": "rupload.facebook.com",
+      "path": "/ig-api-upload/v27.0/88001",
+      "query_fields": [],
+      "authorization_supplied": true,
+      "bytes": 655151,
+      "sha256": "9b697ec2bb6b233d6a6f3342421ffa23b60555fa813b2f65c92bf4e80cc417c2"
+    },
+    {
+      "provider": "linkedin",
+      "method": "PUT",
+      "host": "www.linkedin.com",
+      "path": "/dms-uploads/fixture/part-1",
+      "query_fields": [
+        "signature"
+      ],
+      "authorization_supplied": false,
+      "bytes": 927328,
+      "sha256": "7c287f076d57d932e062b06463158900302db0d8c421231f39042689839a02e1"
+    },
+    {
+      "provider": "linkedin",
+      "method": "PUT",
+      "host": "www.linkedin.com",
+      "path": "/dms-uploads/fixture/part-2",
+      "query_fields": [
+        "signature"
+      ],
+      "authorization_supplied": false,
+      "bytes": 927328,
+      "sha256": "b9a5857b35d441dfb2531974338b9fa415b0508bab6d5f4a63282bceae845a4f"
+    },
+    {
+      "provider": "youtube",
+      "method": "PUT",
+      "host": "www.googleapis.com",
+      "path": "/upload/youtube/v3/videos",
+      "query_fields": [
+        "upload_id"
+      ],
+      "authorization_supplied": true,
+      "bytes": 1854656,
+      "sha256": "b885d855f3a62e1bad54ff4de6a8205490142d7bda40c24686a28f86d576fea2"
+    },
+    {
+      "provider": "facebook",
+      "method": "POST",
+      "host": "rupload.facebook.com",
+      "path": "/video-upload/v27.0/99001",
+      "query_fields": [],
+      "authorization_supplied": true,
+      "bytes": 655151,
+      "sha256": "9b697ec2bb6b233d6a6f3342421ffa23b60555fa813b2f65c92bf4e80cc417c2"
+    }
+  ],
+  "provider_calls": [
+    {
+      "provider": "youtube",
+      "method": "GET",
+      "host": "www.googleapis.com",
+      "path": "/youtube/v3/channels",
+      "query_fields": [
+        "maxResults",
+        "mine",
+        "part"
+      ],
+      "authorization_supplied": true
+    },
+    {
+      "provider": "facebook",
+      "method": "GET",
+      "host": "graph.facebook.com",
+      "path": "/v27.0/me/accounts",
+      "query_fields": [
+        "fields",
+        "limit"
+      ],
+      "authorization_supplied": true
+    },
+    {
+      "provider": "instagram",
+      "method": "GET",
+      "host": "graph.facebook.com",
+      "path": "/v27.0/me/accounts",
+      "query_fields": [
+        "fields",
+        "limit"
+      ],
+      "authorization_supplied": true
+    },
+    {
+      "provider": "linkedin",
+      "method": "GET",
+      "host": "api.linkedin.com",
+      "path": "/v2/userinfo",
+      "query_fields": [],
+      "authorization_supplied": true
+    },
+    {
+      "provider": "instagram",
+      "method": "POST",
+      "host": "graph.facebook.com",
+      "path": "/v27.0/17840001/media",
+      "query_fields": [],
+      "authorization_supplied": true,
+      "payload": {
+        "media_type": "REELS",
+        "upload_type": "resumable",
+        "caption": "Simulated studio reel\n\nControlled provider fixture.\n\n#Studio",
+        "share_to_feed": false,
+        "is_ai_generated": true
+      }
+    },
+    {
+      "provider": "instagram",
+      "method": "POST",
+      "host": "rupload.facebook.com",
+      "path": "/ig-api-upload/v27.0/88001",
+      "query_fields": [],
+      "authorization_supplied": true,
+      "bytes": 655151,
+      "sha256": "9b697ec2bb6b233d6a6f3342421ffa23b60555fa813b2f65c92bf4e80cc417c2"
+    },
+    {
+      "provider": "instagram",
+      "method": "GET",
+      "host": "graph.facebook.com",
+      "path": "/v27.0/88001",
+      "query_fields": [
+        "fields"
+      ],
+      "authorization_supplied": true
+    },
+    {
+      "provider": "instagram",
+      "method": "POST",
+      "host": "graph.facebook.com",
+      "path": "/v27.0/17840001/media_publish",
+      "query_fields": [],
+      "authorization_supplied": true,
+      "payload": {
+        "creation_id": "88001"
+      }
+    },
+    {
+      "provider": "instagram",
+      "method": "GET",
+      "host": "graph.facebook.com",
+      "path": "/v27.0/77001",
+      "query_fields": [
+        "fields"
+      ],
+      "authorization_supplied": true
+    },
+    {
+      "provider": "linkedin",
+      "method": "POST",
+      "host": "api.linkedin.com",
+      "path": "/rest/videos",
+      "query_fields": [
+        "action"
+      ],
+      "authorization_supplied": true,
+      "payload": {
+        "initializeUploadRequest": {
+          "owner": "urn:li:person:simulated_member",
+          "fileSizeBytes": 1854656,
+          "uploadCaptions": false,
+          "uploadThumbnail": false
+        }
+      }
+    },
+    {
+      "provider": "linkedin",
+      "method": "PUT",
+      "host": "www.linkedin.com",
+      "path": "/dms-uploads/fixture/part-1",
+      "query_fields": [
+        "signature"
+      ],
+      "authorization_supplied": false,
+      "bytes": 927328,
+      "sha256": "7c287f076d57d932e062b06463158900302db0d8c421231f39042689839a02e1"
+    },
+    {
+      "provider": "linkedin",
+      "method": "PUT",
+      "host": "www.linkedin.com",
+      "path": "/dms-uploads/fixture/part-2",
+      "query_fields": [
+        "signature"
+      ],
+      "authorization_supplied": false,
+      "bytes": 927328,
+      "sha256": "b9a5857b35d441dfb2531974338b9fa415b0508bab6d5f4a63282bceae845a4f"
+    },
+    {
+      "provider": "linkedin",
+      "method": "POST",
+      "host": "api.linkedin.com",
+      "path": "/rest/videos",
+      "query_fields": [
+        "action"
+      ],
+      "authorization_supplied": true,
+      "payload": {
+        "finalizeUploadRequest": {
+          "video": "urn:li:video:simulated_video",
+          "uploadToken": "[fixture secret redacted]",
+          "uploadedPartIds": [
+            "fixture-part-1",
+            "fixture-part-2"
+          ]
+        }
+      }
+    },
+    {
+      "provider": "linkedin",
+      "method": "GET",
+      "host": "api.linkedin.com",
+      "path": "/rest/videos/urn%3Ali%3Avideo%3Asimulated_video",
+      "query_fields": [],
+      "authorization_supplied": true
+    },
+    {
+      "provider": "linkedin",
+      "method": "POST",
+      "host": "api.linkedin.com",
+      "path": "/rest/posts",
+      "query_fields": [],
+      "authorization_supplied": true,
+      "payload": {
+        "author": "urn:li:person:simulated_member",
+        "commentary": "Controlled provider fixture.\n\n{hashtag|\\#|Studio}",
+        "visibility": "CONNECTIONS",
+        "distribution": {
+          "feedDistribution": "MAIN_FEED",
+          "targetEntities": [],
+          "thirdPartyDistributionChannels": []
+        },
+        "content": {
+          "media": {
+            "title": "Simulated studio publishing rehearsal",
+            "id": "urn:li:video:simulated_video"
+          }
+        },
+        "lifecycleState": "PUBLISHED",
+        "isReshareDisabledByAuthor": false
+      }
+    },
+    {
+      "provider": "youtube",
+      "method": "GET",
+      "host": "www.googleapis.com",
+      "path": "/youtube/v3/channels",
+      "query_fields": [
+        "maxResults",
+        "mine",
+        "part"
+      ],
+      "authorization_supplied": true
+    },
+    {
+      "provider": "youtube",
+      "method": "POST",
+      "host": "www.googleapis.com",
+      "path": "/upload/youtube/v3/videos",
+      "query_fields": [
+        "part",
+        "uploadType"
+      ],
+      "authorization_supplied": true,
+      "payload": {
+        "snippet": {
+          "title": "Simulated studio publishing rehearsal",
+          "description": "Controlled provider fixture.\n#Studio"
+        },
+        "status": {
+          "privacyStatus": "private",
+          "selfDeclaredMadeForKids": false,
+          "containsSyntheticMedia": true
+        }
+      }
+    },
+    {
+      "provider": "youtube",
+      "method": "PUT",
+      "host": "www.googleapis.com",
+      "path": "/upload/youtube/v3/videos",
+      "query_fields": [
+        "upload_id"
+      ],
+      "authorization_supplied": true,
+      "bytes": 1854656,
+      "sha256": "b885d855f3a62e1bad54ff4de6a8205490142d7bda40c24686a28f86d576fea2"
+    },
+    {
+      "provider": "youtube",
+      "method": "GET",
+      "host": "www.googleapis.com",
+      "path": "/youtube/v3/videos",
+      "query_fields": [
+        "id",
+        "part"
+      ],
+      "authorization_supplied": true
+    },
+    {
+      "provider": "facebook",
+      "method": "POST",
+      "host": "graph.facebook.com",
+      "path": "/v27.0/12001/video_reels",
+      "query_fields": [],
+      "authorization_supplied": true,
+      "payload": {
+        "upload_phase": "start"
+      }
+    },
+    {
+      "provider": "facebook",
+      "method": "POST",
+      "host": "rupload.facebook.com",
+      "path": "/video-upload/v27.0/99001",
+      "query_fields": [],
+      "authorization_supplied": true,
+      "bytes": 655151,
+      "sha256": "9b697ec2bb6b233d6a6f3342421ffa23b60555fa813b2f65c92bf4e80cc417c2"
+    },
+    {
+      "provider": "facebook",
+      "method": "POST",
+      "host": "graph.facebook.com",
+      "path": "/v27.0/12001/video_reels",
+      "query_fields": [],
+      "authorization_supplied": true,
+      "payload": {
+        "video_id": "99001",
+        "upload_phase": "finish",
+        "video_state": "PUBLISHED",
+        "title": "Simulated studio reel",
+        "description": "Controlled provider fixture.\n\n#Studio",
+        "is_ai_generated": true
+      }
+    },
+    {
+      "provider": "facebook",
+      "method": "GET",
+      "host": "graph.facebook.com",
+      "path": "/v27.0/99001",
+      "query_fields": [
+        "fields"
+      ],
+      "authorization_supplied": true
+    }
+  ],
+  "http_requests": [
+    {
+      "path": "/readyz",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/auth/register",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/workspaces/create",
+      "method": "POST",
+      "status": 201
+    },
+    {
+      "path": "/api/workspaces/switch",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/social/discover",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/social/discover",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/social/discover",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/social/discover",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/publish/preflight",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/publish",
+      "method": "POST",
+      "status": 201
+    },
+    {
+      "path": "/api/publish",
+      "method": "POST",
+      "status": 201
+    },
+    {
+      "path": "/api/publish",
+      "method": "GET",
+      "status": 200
+    }
+  ],
+  "limitations": [
+    "No real OAuth consent, application approval, quota or live provider response was tested.",
+    "LinkedIn post acceptance is simulated; public visibility is not read back.",
+    "The source is a previously rendered 1080p demo, checked by the installed FFprobe."
+  ]
+}

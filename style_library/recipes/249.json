@@ -1,0 +1,118 @@
+{
+  "id": "27a",
+  "number": 249,
+  "style": "Impressionism",
+  "title": "The First Dry Minute",
+  "action": "The sun comes out for two barefoot newlyweds turning on a rain-soaked terrace above the river.",
+  "mechanism": "Anchor short filbert marks to moving triangles and lay lilac and butter yellow side by side as the key crosses the canopy. Mirror the camera under the terrace and pull the reflected strokes sideways through each expanding footfall.",
+  "risk": "Watch the joined hands against the faces at half turn and the lifted heel as the skirt settles.",
+  "poster": 137,
+  "control": "STUDY_CONTROL=1 shows the continuous shading beneath the broken paint.",
+  "transfer": "An orchard picker tips a ladder through the alternating heat and shade of a peach tree.",
+  "sha256": "ef44196bc579d09c9ccc3fcb7bef8bd0b94d8e2b964d21ebcf4e9a310a61b544",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Tender",
+    "scale": "Landscape",
+    "camera": "Push in",
+    "movement": "Turn",
+    "light": "Daylight",
+    "tags": [
+      "Impressionism",
+      "French Impressionism",
+      "plein air",
+      "broken colour",
+      "filbert",
+      "wet reflections",
+      "waltz",
+      "wedding",
+      "river",
+      "oil painting"
+    ],
+    "signature": "A butter-yellow shaft crosses lilac shadows and the same turning skirt breaks into horizontal touches underfoot.",
+    "form": "Shape an arch and five tapered toe pads. Stagger the final plants by 11 cm, mirror the camera and break a dark stroke under each loaded sole.",
+    "surface": "Seed each triangle with filbert marks in its own tangent direction. Bend the bristle edge, then scatter warm and cool neighbours through the half tones.",
+    "optics": "Make the facial brush 38% of the foliage brush. Stretch puddle touches by 1.63 and squeeze their width to 69% under a low lens.",
+    "timing": "Open the key from 7.5% to 42% of the turn. Launch a ripple from each planted foot using the same step clock.",
+    "frame": 137,
+    "check": "At the dip three planted feet should separate against cool contact strokes. If heels merge, widen the final footholds before shortening the brush.",
+    "bypass": "Continuous local shading",
+    "source": "a.hpp Sunbreak::paint and paint.hpp filbert"
+  },
+  "classic": {
+    "tradition": "Impressionism",
+    "category": "Painting",
+    "aliases": [
+      "French Impressionism",
+      "Impressionist painting",
+      "plein air Impressionism",
+      "Impressionist",
+      "French Impressionist",
+      "Impressionist brushwork"
+    ],
+    "direction": "Set short, broken touches of warm and cool colour side by side. Let a passing patch of light change the shapes you can see."
+  },
+  "description": "Barefoot newlyweds dance on a gleaming wet terrace with sailing boats on the river behind them.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Keep the Stage sampling choice in main.cpp when isolating a take, since waltz::run paints at output size while the other three use double resolution on each axis.",
+    "start": "a.hpp:190",
+    "keep": "Run Sunbreak::underpaint before Sunbreak::paint so the depth-tested filbert strokes pick up the broken reflection.",
+    "change": "Replace dance in waltz::run and rebuild the foot contacts in Sunbreak from your new steps, or the old couple will still leave ripples."
+  },
+  "visual": {
+    "hue": 44.85,
+    "colour": "Gold",
+    "brightness": 68.7,
+    "saturation": 13.0,
+    "palette": [
+      "#e9e7cf",
+      "#a7b0a7",
+      "#98a2bc",
+      "#9b7070",
+      "#4c4761"
+    ],
+    "motion": 6.352,
+    "place": [
+      0.6364,
+      0.0909
+    ],
+    "path": 119,
+    "near": [
+      "112a",
+      "35a",
+      "30c",
+      "27c",
+      "30a",
+      "21a",
+      "25c",
+      "12d",
+      "08d",
+      "27b"
+    ]
+  },
+  "variant": {
+    "sha256": "9eb826f6024dda4c7a3e48cee1bd539ef13c367a36aeaa90caaaf779724fff51",
+    "label": "Continuous local shading"
+  },
+  "other": {
+    "title": "A parasol in the harbour",
+    "note": "Follow the streaks of red paint as the loose oar cuts through a reflection.",
+    "file": "examples/27a.mp4",
+    "sha256": "a7df0738c43070018e6c59c76d22d5575662a727dcecc9bf8083056e467ec4ce",
+    "frames": 144,
+    "terms": [
+      "parasol",
+      "harbour",
+      "harbor",
+      "rowing boat",
+      "oar"
+    ],
+    "tile": "examples/27a-72.webp",
+    "poster": 72,
+    "code": "examples/27a.zip",
+    "sourceSha256": "08c3c28e271bc2cbac8add3da72a8f158a8ab185abf78593aaf709a93c1f4802"
+  },
+  "simple": false
+}

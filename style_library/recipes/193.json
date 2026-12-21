@@ -1,0 +1,87 @@
+{
+  "id": "25a",
+  "number": 193,
+  "style": "Three chalks on grey",
+  "title": "One Hand Standing",
+  "action": "A strongwoman strains to lift her little partner, then grins as he stands on her palm and bows.",
+  "mechanism": "Stretch crosswise fields of red, black and white chalk across the muscle sections. Bind both small shoes to one hand frame and let the legs unfold from those fixed contacts.",
+  "risk": "Look at the raised thumb and the small feet as the arm recovers from the top of the lift.",
+  "poster": 114,
+  "control": "STUDY_CONTROL=1 collapses all three chalk fields into one smooth tonal wash.",
+  "transfer": "A rider trying to stand on a horse at the canter.",
+  "sha256": "0c1de37eab5b4bcdadd1520d98eb207a6f94139a960b91f0c7d5efad74dc96bd",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Tender",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Balance",
+    "light": "Studio",
+    "tags": [
+      "three chalks",
+      "trois crayons",
+      "sanguine",
+      "chalk",
+      "grey paper",
+      "circus",
+      "strongwoman",
+      "acrobat",
+      "muscle",
+      "drawing"
+    ],
+    "signature": "Sanguine builds the muscle, compressed black holds the loaded joint and white chalk catches each raised knuckle.",
+    "form": "Fit varying radial sections around the load path. Bind the smaller subject's feet to the support before solving the knees.",
+    "surface": "Cross a broad red field with black strokes at 112 cycles per unit. Turn the white stick diagonally and let a finer grain interrupt it.",
+    "optics": "Use an upper left key and keep paper at middle grey. Catch the outer edge with an interrupted contour at 1.009 times the radius.",
+    "timing": "Finish the main lift on frame 76. Wait one frame before transferring the effort to the partner, who stands over the next 29 frames.",
+    "frame": 114,
+    "check": "Inspect the raised forearm. White fragments should cross broad red planes while the bent elbow retains its dark weight.",
+    "bypass": "Single tonal wash",
+    "source": "chalk.hpp Chalk::marks and Chalk::assistant"
+  },
+  "description": "A smiling strongwoman in a red costume holds a tiny performer aloft on her open palm.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep pigment.hpp for Paint and the Canvas stroke helpers, passing normalised time to each constructor before its animation runs in frames.",
+    "start": "chalk.hpp:250",
+    "keep": "Pass scaled local coordinates and the normal’s light response through surface to marks so each chalk direction stays attached to the volume.",
+    "change": "Repose palm in shoot and rebuild assistant relative to it because the waist and both planted feet use that frame."
+  },
+  "visual": {
+    "hue": 15.83,
+    "colour": "Orange",
+    "brightness": 46.1,
+    "saturation": 10.4,
+    "palette": [
+      "#78746f",
+      "#c0785d",
+      "#b04835",
+      "#513a36",
+      "#debb9f"
+    ],
+    "motion": 1.447,
+    "place": [
+      0.6364,
+      0.1364
+    ],
+    "path": 117,
+    "near": [
+      "25c",
+      "32c",
+      "32b",
+      "30a",
+      "136b",
+      "30c",
+      "35d",
+      "32d",
+      "05d",
+      "136c"
+    ]
+  },
+  "variant": {
+    "sha256": "b332f5d2f67063cc6c2d7edd234196d2b60129503b77e7b65ada6e62147af6ad",
+    "label": "Single tonal wash"
+  },
+  "simple": true
+}

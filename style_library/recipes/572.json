@@ -1,0 +1,90 @@
+{
+  "id": "143d",
+  "number": 572,
+  "style": "Reflected infrared photography",
+  "title": "Reflected infrared photography",
+  "action": "A black sloop comes through white reeds, swings its boom across and slips behind the other bank.",
+  "mechanism": "Sunlit leaves and reed blades glow almost white against a black sky. Dark fabric and bark retain their texture, even when they share the same sunlight.",
+  "risk": "Compare sunlit reeds with the dark cattail heads on the same stems. If both are white, the reflectance assignment has lost its material distinction.",
+  "poster": 53,
+  "transfer": "Substitute a new dark moving subject and adjust the nearer bank to reveal its silhouette against luminous vegetation.",
+  "sha256": "43d929da8027d3e8729d3c186bfaa2946df9ee073b518f31575183cad9faadb4",
+  "collection": "Cinematography",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Dreamlike",
+    "scale": "Landscape",
+    "camera": "Track",
+    "movement": "Turn",
+    "light": "Daylight",
+    "tags": [
+      "infrared",
+      "near infrared",
+      "sailing",
+      "white leaves",
+      "black sky",
+      "reeds",
+      "lake",
+      "reflections",
+      "monochrome",
+      "daylight"
+    ],
+    "signature": "Sunlit leaves and reed blades glow almost white against a black sky. Dark fabric and bark retain their texture, even when they share the same sunlight.",
+    "form": "Scatter irregular leaf clusters along a folded shoreline. Sway the reed blades independently, then hinge and belly two sails around their changing sheets.",
+    "surface": "Assign near-infrared reflectance by material. Add transmitted sunlight to the backs of leaves, keep bark and sailcloth dark and retain cast shadows through the brightest bank.",
+    "optics": "Track low beside the moving boat. Mirror the camera and its axes under the water, then break the reflected image with wind ripples and a spreading bow wave.",
+    "timing": "Let the hull emerge from one bank before swinging the boom across. Stagger the filling of the two sails, heel to the opposite side and slide behind the next stand of reeds.",
+    "frame": 53,
+    "check": "Compare sunlit reeds with the dark cattail heads on the same stems. If both are white, the reflectance assignment has lost its material distinction.",
+    "bypass": "Ordinary panchromatic daylight on the lake",
+    "source": "main.cpp sloop, shore, reeds, Stage::material and Stage::run with geometry in stage.hpp"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Retain the independent infrared response of foliage, fabric, water and sky under the same directional sun.",
+    "change": "Substitute a new dark moving subject and adjust the nearer bank to reveal its silhouette against luminous vegetation.",
+    "shared": "The main view and mirrored entrance pupil use the same moving meshes, shadow map and near-infrared material response.",
+    "start": "main.cpp:5",
+    "main": "stage.hpp:314"
+  },
+  "buildSha256": "83c44712ff24407d681fc4359a6030ffb56e482647733034a2c6b8b736d2dc95",
+  "description": "A black sloop comes through white reeds, swings its boom across and slips behind the other bank.",
+  "visual": {
+    "hue": 369.12,
+    "colour": "Neutral",
+    "brightness": 38.0,
+    "saturation": 0.0,
+    "palette": [
+      "#111111",
+      "#949494",
+      "#cacaca",
+      "#666666",
+      "#343434"
+    ],
+    "motion": 6.431,
+    "place": [
+      0.64,
+      0.72
+    ],
+    "path": 432,
+    "near": [
+      "126c",
+      "143a",
+      "153d",
+      "15b",
+      "144b",
+      "143c",
+      "154c",
+      "57a",
+      "146d",
+      "139c"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "near-infrared film",
+    "monochrome infrared",
+    "white foliage",
+    "Wood effect"
+  ]
+}

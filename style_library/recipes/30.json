@@ -1,0 +1,84 @@
+{
+  "id": "11b",
+  "number": 30,
+  "style": "Broken gilt",
+  "title": "One Hole",
+  "action": "A second arrow drives through the red arrow in the bull and sheds the old fletching in three pieces.",
+  "mechanism": "Put leaf seams and hammered facets beneath a moving warm reflection. Bend each strip of the original shaft around the advancing point, then release it with its curved feather barbs intact.",
+  "risk": "The nearest red strip briefly crosses the green shaft and can hide the point during the split.",
+  "poster": 45,
+  "control": "STUDY_CONTROL=1 evens out the gold leaf and removes the lacquer’s reflected windows.",
+  "transfer": "Lift the lid of a lacquered bowl and let the gilt dragon on it pass through a stripe of window light.",
+  "sha256": "8e47c0fd2d0c01705909221493c1eef389f74eaa9c1c187d2ae6461c7aac801f",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Materials",
+    "mood": "Tense",
+    "scale": "Macro",
+    "camera": "Track",
+    "movement": "Rupture",
+    "light": "Reflected",
+    "tags": [
+      "gold leaf",
+      "lacquer",
+      "archery",
+      "arrow",
+      "feather",
+      "splinters",
+      "gilding"
+    ],
+    "signature": "A gold point opens lacquered wood into curling feathered strips.",
+    "form": "Partition the shaft lengthwise and carry feather barbs on the same bending strips as the split advances.",
+    "surface": "Warp foil seams by wrinkles and grit, reducing brightness by up to 26% along the joints.",
+    "optics": "Reflect a broad window in the lacquer. Put a dark reflection under the point between the bright bevel and the gold collar.",
+    "timing": "Strike at frame 47 and stop at 98, tracking the point down a shaft 0.75 units long.",
+    "frame": 48,
+    "check": "Watch the collar open around the point. If the feather slides across the cut, bind its root to the strip.",
+    "bypass": "Even foil without window reflections",
+    "source": "gild.hpp split and gild.hpp surface"
+  },
+  "description": "A gold arrowhead points straight at the tail of a red arrow with striped orange and black feathers.",
+  "entry": {
+    "main": "render.cpp:7",
+    "shared": "Keep Lens and Film from lens.hpp for tagged geometry and output, plus aperture.hpp when isolating gild or ringer for their depth blur.",
+    "start": "gild.hpp:219",
+    "keep": "Retain surface and its Wall, Target and Leaf tags so the world-space foil grid breaks into wrinkled seams under the light.",
+    "change": "Rebuild the strips in split and rekey their bend in stave, where free tests for frames after 80 independently of STRIKE and STOP."
+  },
+  "visual": {
+    "hue": 34.35,
+    "colour": "Orange",
+    "brightness": 31.0,
+    "saturation": 26.9,
+    "palette": [
+      "#795d2b",
+      "#434728",
+      "#1e2a1d",
+      "#dc461a",
+      "#952911"
+    ],
+    "motion": 13.561,
+    "place": [
+      0.3636,
+      0.6818
+    ],
+    "path": 379,
+    "near": [
+      "01a",
+      "91d",
+      "02a",
+      "44d",
+      "102d",
+      "52b",
+      "62d",
+      "62c",
+      "42d",
+      "02d"
+    ]
+  },
+  "variant": {
+    "sha256": "0b95ea1ea20f211b7dca65caa05e1c16ed9ba9907b51e43a71ea7540c7740eb0",
+    "label": "Even foil without window reflections"
+  },
+  "simple": false
+}

@@ -1,0 +1,96 @@
+{
+  "id": "63a",
+  "number": 418,
+  "style": "Camera obscura",
+  "title": "Reveille for One",
+  "action": "An upside-down parade marches over a sleeper’s pillow and across his nose until he yanks the blind cord.",
+  "mechanism": "Render a marching band from the aperture and project the inverted image onto the room using receiver depth and visibility from that same hole. Spread the shutter light across the folds as the cord drops.",
+  "risk": "If the projection is too bright, the first opening eye disappears behind the horn.",
+  "poster": 72,
+  "control": "STUDY_CONTROL=1 seals the pinhole and retains the moving slatted sunlight.",
+  "transfer": "Let an inverted harbour cross an unfinished marble sculpture as a ship docks.",
+  "sha256": "5fcb6fe2969363fa69a409437f3f2b6697933817f4574b83b2c3194efbdf2e3d",
+  "collection": "Cinema",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Pan",
+    "movement": "Reveal",
+    "light": "Transmitted",
+    "tags": [
+      "pinhole projection",
+      "pinhole camera",
+      "dark chamber",
+      "camera obscura",
+      "inverted image",
+      "marching band",
+      "linen",
+      "shutters",
+      "bedroom"
+    ],
+    "signature": "An upside-down world folds over the features of a second scene and vanishes in direct sun.",
+    "form": "Model the exterior in a separate perspective pass. Build the receiving scene with deep folds and a projecting profile to break the image.",
+    "surface": "Sample the exterior at reversed aperture coordinates on each visible surface. Multiply squared radiance by incident cosine and inverse squared receiver distance.",
+    "optics": "Align the pinhole with a 1232-pixel shadow map. Soften the 1410-pixel source by one texel before sampling to simulate a finite aperture.",
+    "timing": "Track one outside subject across the room. Open the eye over frames 59–72 and spread shutter light over frames 106–132.",
+    "frame": 72,
+    "check": "The horn should cross the nose while one eye opens. If the player floats over the profile, check occlusion from the aperture.",
+    "bypass": "Pinhole sealed",
+    "source": "chamber.hpp parade and Bedroom::expose"
+  },
+  "classic": {
+    "tradition": "Camera obscura",
+    "category": "Cinematography",
+    "aliases": [
+      "pinhole projection",
+      "pinhole camera",
+      "dark chamber"
+    ],
+    "direction": "Admit a bright exterior through a small aperture. Keep its inverted projection continuous over an irregular interior surface."
+  },
+  "description": "An upside-down parade of red uniforms stretches across the face of a man lying on his side.",
+  "entry": {
+    "main": "main.cpp:8",
+    "shared": "Include cast.hpp for the geometry and lighting helpers and pass Stage::t in frames because the factor of 143 in main cancels the earlier division.",
+    "start": "chamber.hpp:209",
+    "keep": "Keep pin and fieldWidth common to the exterior camera and the shadow map, using the reversed read coordinates in Bedroom::expose.",
+    "change": "Replace the projected scene in parade or change furniture and sleeper in run, keeping the receiving surfaces in view of pin."
+  },
+  "visual": {
+    "hue": 25.37,
+    "colour": "Orange",
+    "brightness": 37.4,
+    "saturation": 22.7,
+    "palette": [
+      "#31302b",
+      "#74482f",
+      "#7e9579",
+      "#bb5f35",
+      "#e8b868"
+    ],
+    "motion": 13.397,
+    "place": [
+      0.2727,
+      0.4545
+    ],
+    "path": 301,
+    "near": [
+      "54c",
+      "65c",
+      "49a",
+      "91a",
+      "54b",
+      "57d",
+      "106b",
+      "117a",
+      "65a",
+      "127a"
+    ]
+  },
+  "variant": {
+    "sha256": "5087a05f3a2a624cab2bf2fafb2234ff54a63bebeccedbdb590342eb2ac472df",
+    "label": "Pinhole sealed"
+  },
+  "simple": false
+}

@@ -1,0 +1,87 @@
+{
+  "id": "15d",
+  "number": 51,
+  "style": "Venetian latticino",
+  "title": "Who Wore It Better?",
+  "action": "A gust lifts a woman's sunhat, and she follows it all the way to the dog who ends up wearing it.",
+  "mechanism": "Wind clear glass canes around curls, sleeves and a flexible brim with a twisted colour thread inside each one. Refract the solid forms behind the rods and project coloured light from their sunlit facets onto nearby surfaces.",
+  "risk": "Watch the rim against the clouds and the dog's eyes as he lifts the hat.",
+  "poster": 130,
+  "control": "STUDY_CONTROL=1 removes the glass canes, their attached ornaments and coloured highlights, leaving the supporting shapes.",
+  "transfer": "An icebreaker pushes through a frozen canal at dawn.",
+  "sha256": "76a1190b5ba51a4be3c11306461f2aae87b8edb762d2baf8d13f103f1e27aae4",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Follow",
+    "movement": "Flight",
+    "light": "Daylight",
+    "tags": [
+      "latticino",
+      "glass",
+      "cane",
+      "poodle",
+      "hat",
+      "wind",
+      "seaside",
+      "filigree",
+      "glass cane",
+      "filigree glass"
+    ],
+    "signature": "Coloured glass threads wind around a hat and reappear as the curls of its new owner.",
+    "form": "Sweep circular sections along curl paths and carry the previous transverse axis into each new section.",
+    "surface": "Accumulate distance along each rod to guide the twisted core through bends and wrap separate rods around the brim.",
+    "optics": "Refract the backing forms through clear rods and let sunlit strands cast coloured highlights onto nearby surfaces.",
+    "timing": "Lift the hat over frames 23–50, compress the curls and flex the brim by 99, then let the dog peek out over 108–125.",
+    "frame": 96,
+    "check": "Follow a bright loop around the brim. If its core flips, carry the section frame forward and reset near parallel tangents.",
+    "bypass": "Base forms without glass canes",
+    "source": "latticino.hpp Scene::cane and latticino.hpp Scene::hat"
+  },
+  "description": "A red-haired woman smiles at a curly white dog wearing a pink sunhat with a blue ribbon.",
+  "entry": {
+    "main": "main.cpp:5",
+    "shared": "Build Stage through player.hpp with t in frame units from 0 to 143, and retain the study’s own print pass for final colour and depth effects.",
+    "start": "latticino.hpp:12",
+    "keep": "Retain cane and the SILK partition in expose so lightCane can refract the opaque image through the twisted rods.",
+    "change": "Replace hat in cap coordinates and retarget the two child frames in Scene, matching squash to the new landing time."
+  },
+  "visual": {
+    "hue": 174.89,
+    "colour": "Teal",
+    "brightness": 65.0,
+    "saturation": 25.3,
+    "palette": [
+      "#91d4ca",
+      "#d0c5a9",
+      "#4b8288",
+      "#c66e5f",
+      "#765453"
+    ],
+    "motion": 5.653,
+    "place": [
+      0.9545,
+      0.1364
+    ],
+    "path": 107,
+    "near": [
+      "145b",
+      "46a",
+      "116b",
+      "120a",
+      "137a",
+      "27b",
+      "58d",
+      "123a",
+      "144c",
+      "01b"
+    ]
+  },
+  "variant": {
+    "sha256": "e091c714cd78f8f76849c4aa87295bd3e87fec6001f4f26f34434937e99e7c1a",
+    "label": "Base forms without glass canes"
+  },
+  "simple": false
+}

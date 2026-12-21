@@ -1,0 +1,88 @@
+{
+  "id": "64b",
+  "number": 453,
+  "style": "Peeling picture house",
+  "title": "The Last Double Bill",
+  "action": "A worker pulls three rain-soaked posters off a cinema wall before a passing light casts the first lovers’ pose on the bricks.",
+  "mechanism": "Light three original casts and map their printed portraits onto glued sheets. Drive each peeling front from the local water content, curl the backing towards the lens and project a final pair of silhouettes onto the bare masonry.",
+  "risk": "If the sheets release together, the middle casts disappear before their expressions register.",
+  "poster": 17,
+  "control": "STUDY_CONTROL=1 gives the buried sheets the first sheet’s bond strength, stripping all three together.",
+  "transfer": "A restorer uncovers three generations of wallpaper during a house clearance.",
+  "sha256": "69b0af5d696b67652630ba19c8124a7547096846346a66eb1a7b6823589690e1",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Paper",
+    "mood": "Tender",
+    "scale": "Street",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Night",
+    "tags": [
+      "movie posters",
+      "cinema",
+      "wheatpaste",
+      "bill posting",
+      "peeling paper",
+      "wet paper",
+      "screen print",
+      "marquee",
+      "rain",
+      "shadow play",
+      "lovers"
+    ],
+    "signature": "Curling strips of paste and wet fibres expose successive pairs of lovers until their shadows take over the wall.",
+    "form": "Fit three printed portraits to separate 209 by 118 meshes. Roll each freed length around a half-circle before letting the tail hang.",
+    "surface": "Use the water field to weaken glue and raise the paper. Draw wet highlights on the ink and shade the reverse as raw fibres.",
+    "optics": "Give each printed cast its own lighting and colour separations. Project the last pose from a moving point light onto the masonry.",
+    "timing": "Start the first pull at frame 6. Separate subsequent releases by 39 frames and stagger each front across the width.",
+    "frame": 65,
+    "check": "Look for round glasses above the torn edge and a dark coat below it. If brick fills the frame, separate the bond thresholds.",
+    "bypass": "All sheets release together",
+    "source": "pictures.cpp Bill::expose and Tear::point"
+  },
+  "description": "A hand peels back a torn cinema poster showing two faces almost touching in red and blue.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep Stage::t in frames from 0 to 143 and compile each take separately, removing the unused calls in main.cpp before linking a single renderer.",
+    "start": "pictures.cpp:277",
+    "keep": "Use soak in both release and paper so the wet patches in the print also alter where Tear::point starts curling the sheet.",
+    "change": "Restage the three prints in Bill::sit and redraw silhouettes separately because the last pair is projected from a second stage."
+  },
+  "visual": {
+    "hue": 9.5,
+    "colour": "Red",
+    "brightness": 37.4,
+    "saturation": 23.8,
+    "palette": [
+      "#35202b",
+      "#c8b29a",
+      "#922c30",
+      "#936139",
+      "#537a86"
+    ],
+    "motion": 13.671,
+    "place": [
+      0.1818,
+      0.6818
+    ],
+    "path": 348,
+    "near": [
+      "53c",
+      "03c",
+      "43d",
+      "43a",
+      "45d",
+      "54b",
+      "61b",
+      "48b",
+      "19d",
+      "28a"
+    ]
+  },
+  "variant": {
+    "sha256": "5a58eaadf641cd44f6c4a2e0dc78877200bd3e16e588a87dec8b61d8f0a32530",
+    "label": "All sheets release together"
+  },
+  "simple": false
+}

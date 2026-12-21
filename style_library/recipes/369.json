@@ -1,0 +1,87 @@
+{
+  "id": "61b",
+  "number": 369,
+  "style": "Ballroom tide",
+  "title": "Something Red",
+  "action": "The wedding fog spills down the orchestra steps as the groom rolls his weight onto the toe of a red trainer.",
+  "mechanism": "Carry a low bank around the planting feet and over the steps. Integrate white scattering to each visible surface and drain the foreground before the heel rises.",
+  "risk": "Check the rear heel lifts first, the lead toe stays fixed and its contact shadow touches the rubber.",
+  "poster": 126,
+  "control": "STUDY_CONTROL=1 shuts off the outflow over the steps, keeping fog around the shoes.",
+  "transfer": "Low cloud spills across a tiled roof to uncover a cat edging along the gutter.",
+  "sha256": "609a01d963f0e454202b948fd819101c1f3b75121e62193b7f7086336b5d378e",
+  "collection": "Everyday life",
+  "recipe": {
+    "family": "Atmosphere",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Push in",
+    "movement": "Reveal",
+    "light": "Studio",
+    "tags": [
+      "dry ice",
+      "fog",
+      "waltz",
+      "wedding",
+      "red trainers",
+      "sneakers",
+      "ballroom",
+      "stairs",
+      "volume scattering",
+      "eddy"
+    ],
+    "signature": "A tide of white fog rolls off the stage in time to expose a flash of scarlet under the groom’s tails.",
+    "form": "Store fog height on a 46 mm grid. Advect around the foot plants and over each 148 mm riser, draining the first tread before the second.",
+    "surface": "Add rolling noise to the top of the bank. Curl its coordinates vertically at the edge of each tread to form soft breaking waves.",
+    "optics": "Integrate 69 depth slices to the visible surface. Reveal a soft reflected shoe and a sharper contact shadow as the air clears.",
+    "timing": "Open the outflow at frame 33. Plant the front heel at 99 and the toe at 106, then raise the rear foot.",
+    "frame": 122,
+    "check": "The rear shoe should hang above the boards while the front toe touches its shadow. If both seem airborne, clear the low foreground layer sooner.",
+    "bypass": "Downhill flow closed",
+    "source": "waltz.hpp Bank, spill, foot and reflection, air.hpp Mist::transport"
+  },
+  "description": "The groom balances on the toe of a bright red trainer beside the gold trim of a long dress.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include air.hpp for Film and Mist and keep the camera fixed through each volume pass because sampled scatter is indexed by screen position and depth.",
+    "start": "waltz.hpp:379",
+    "keep": "Retain Bank::thickness and the tread lookup in spill, compositing fog after reflection so the mirror clears with the floor.",
+    "change": "Rechoreograph couple through foot and adjust the three sampled plants in Bank if another foot should disturb the flow."
+  },
+  "visual": {
+    "hue": 6.22,
+    "colour": "Red",
+    "brightness": 37.6,
+    "saturation": 27.4,
+    "palette": [
+      "#a15546",
+      "#302028",
+      "#bca59c",
+      "#d31619",
+      "#e3ae67"
+    ],
+    "motion": 11.763,
+    "place": [
+      0.1364,
+      0.7273
+    ],
+    "path": 310,
+    "near": [
+      "61d",
+      "52c",
+      "45c",
+      "54b",
+      "65c",
+      "80c",
+      "57c",
+      "116a",
+      "116d",
+      "119b"
+    ]
+  },
+  "variant": {
+    "sha256": "beaee2d0153e59582bc961310f47908e27ad2980f563786da90547bd2ddd6bbe",
+    "label": "Downhill flow closed"
+  },
+  "simple": true
+}

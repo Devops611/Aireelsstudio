@@ -1,0 +1,87 @@
+{
+  "id": "68d",
+  "number": 162,
+  "style": "Confectionery in register",
+  "title": "The Last Stripe",
+  "action": "A drawer slides out of a black confectionery sleeve and its stripes tumble onto the counter until a single painted one remains.",
+  "mechanism": "Pair slanted die-cut windows with matching spiral sugar rods and one disguised print. Drive the support edge and release clock together, then swing each stick over its landed tip.",
+  "risk": "A high opening angle gives away the printed stripe before the first rod drops.",
+  "poster": 69,
+  "control": "STUDY_CONTROL=1 replaces the die-cut windows with solid printed stock while every stick still falls.",
+  "transfer": "A striped theatre canopy releases its stripes as a descending set of colourful acrobats.",
+  "sha256": "4b1e84081d8d16c30a97d281e384f8e3b3671c4dac51ebcdcef12c0121c77f19",
+  "collection": "Design",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Pull back",
+    "movement": "Release",
+    "light": "Studio",
+    "tags": [
+      "peppermint",
+      "candy",
+      "stripes",
+      "sugar",
+      "confectionery",
+      "die cutting",
+      "registration",
+      "packaging",
+      "optical illusion",
+      "cascade"
+    ],
+    "signature": "A printed diagonal and eight sticks of candy share a pattern until gravity sorts the paper from the sugar.",
+    "form": "Open slanted windows of half width 0.136 over rods of radius 0.171. Tilt every axis by the same horizontal component of 0.319.",
+    "surface": "Wind the stripe 2.282 turns along each stick. Reconstruct azimuth with an arcsine on the flat print and correct the phase for the slope.",
+    "optics": "Begin nearly square to the package, then move high and right to reveal the fallen lengths and their broken reflections.",
+    "timing": "Move the support by one 0.571 pitch every 9.31 frames. Drop each tip for 15.18 frames before rotating the shaft onto the counter.",
+    "frame": 69,
+    "check": "Empty slots should stay dark behind the falling stripes. If the first stripe gives away the game, match its phase to the visible half turn.",
+    "bypass": "Nine printed stripes",
+    "source": "sugar.hpp packet, candy, sugar and surface"
+  },
+  "description": "Red and white striped sweets tumble from a long black box onto a pink counter.",
+  "entry": {
+    "main": "main.cpp:23",
+    "shared": "Load kit.hpp first for Local transforms and keep the same id in Stage::run and Stage::material when extracting one scene.",
+    "start": "sugar.hpp:124",
+    "keep": "Use sugar for both surfaces and retain the arcsine and slant correction on STRIPE to match the cylindrical wrap through each opening.",
+    "change": "Place the windows in packet with station and retime candy by changing both elapsed and the matching 9.31 frame interval in the sliding support."
+  },
+  "visual": {
+    "hue": 348.43,
+    "colour": "Red",
+    "brightness": 51.5,
+    "saturation": 28.5,
+    "palette": [
+      "#ec9daf",
+      "#1a111b",
+      "#ea314f",
+      "#e9d2c5",
+      "#945a58"
+    ],
+    "motion": 5.16,
+    "place": [
+      0.0,
+      0.5455
+    ],
+    "path": 337,
+    "near": [
+      "79c",
+      "101a",
+      "70a",
+      "131b",
+      "21b",
+      "157a",
+      "78b",
+      "72b",
+      "67d",
+      "135d"
+    ]
+  },
+  "variant": {
+    "sha256": "46e5246aca19c074ccd0bc4ef9353dfbc409d6b59c68092759546da1e9152578",
+    "label": "Nine printed stripes"
+  },
+  "simple": false
+}

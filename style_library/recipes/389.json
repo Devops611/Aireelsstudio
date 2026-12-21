@@ -1,0 +1,97 @@
+{
+  "id": "32a",
+  "number": 389,
+  "style": "Northern Renaissance",
+  "title": "The Other End",
+  "action": "A tailor cannot pull his stitch through the velvet and the brass behind him shows who is pulling back.",
+  "mechanism": "Project a reverse view of the working room into a convex brass pan. Glaze the crimson cloth over a pale ground and cut small casement lights into distant metal, hair and thread.",
+  "risk": "Watch the needle between the thumb and forefinger and the kitten’s reflected jaw at each tug.",
+  "poster": 107,
+  "control": "STUDY_CONTROL=1 uses broad opaque modelling while retaining the reflection.",
+  "transfer": "A watchmaker spots a visitor in the polished cover of a pocket watch.",
+  "sha256": "e8d88093ebccbe4165423141340d85f775597e34d4436408f728f700be5d2bf3",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Daylight",
+    "tags": [
+      "Flemish Renaissance",
+      "Early Netherlandish painting",
+      "convex mirror",
+      "red lake",
+      "brass",
+      "kitten",
+      "tailor",
+      "sewing",
+      "leaded window",
+      "velvet"
+    ],
+    "signature": "A second view in polished brass rewards the same close scrutiny as the glint at the eye of the needle.",
+    "form": "Build both sides of the room. Reflect the viewing ray at each point on a spherical cap of radius 2010 and diameter 524.",
+    "surface": "Mix red lake with a pale ground through the half-tones. Pick out separate threads, fur tips and small window lights on polished edges.",
+    "optics": "Render the reverse room from the brass pole. Match each reflected ray to this view at the hidden subject’s depth and filter between adjacent samples.",
+    "timing": "Tighten both halves of the stitch together on frames 55 and 76. Lead the head turn with the eyes at frame 77.",
+    "frame": 107,
+    "check": "The reflected kitten and near thread should remain legible together. If the animal slides sideways, calibrate the reverse projection at its muzzle.",
+    "bypass": "Broad opaque modelling",
+    "source": "goldeneye.hpp Shop::develop and Shop::model"
+  },
+  "classic": {
+    "tradition": "Northern Renaissance",
+    "category": "Painting",
+    "aliases": [
+      "Early Netherlandish painting",
+      "Northern Renaissance painting",
+      "Flemish Renaissance"
+    ],
+    "direction": "Plant a second event inside a tiny reflective surface. Give the distant and the intimate enough precision to survive a very close look."
+  },
+  "description": "A bearded tailor sews red velvet while a round mirror reveals a ginger kitten tugging the thread.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Pass frame numbers to Stage and link the selected lettered .cpp with main.cpp after removing the other switch cases.",
+    "start": "goldeneye.hpp:222",
+    "keep": "Keep Shop::develop rendering the room before adding the brass cap and use Shop::model for both views so their colours agree.",
+    "change": "Replace cat and journeyman in Shop::build, then update the z = 734 plane in Shop::develop to the new reflected subject depth."
+  },
+  "visual": {
+    "hue": 15.68,
+    "colour": "Orange",
+    "brightness": 28.7,
+    "saturation": 30.0,
+    "palette": [
+      "#5a2b18",
+      "#a96a35",
+      "#303121",
+      "#b22b26",
+      "#74836a"
+    ],
+    "motion": 3.058,
+    "place": [
+      0.0909,
+      0.0455
+    ],
+    "path": 4,
+    "near": [
+      "34a",
+      "32c",
+      "23c",
+      "30a",
+      "30b",
+      "35d",
+      "35b",
+      "35c",
+      "05d",
+      "138b"
+    ]
+  },
+  "variant": {
+    "sha256": "113ecefb3918ecb03a83d8eb8d6bfc5ea960f5e1a60149ca19d1297b882da3cd",
+    "label": "Broad opaque modelling"
+  },
+  "simple": false
+}

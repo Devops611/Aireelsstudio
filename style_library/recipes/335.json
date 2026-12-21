@@ -1,0 +1,98 @@
+{
+  "id": "45a",
+  "number": 335,
+  "style": "Islamic geometric pattern",
+  "title": "The Last Patch of Sun",
+  "action": "A brass orchard shade locks into a tenfold star, waking a puppy in the last patch of sunlight.",
+  "mechanism": "Hinge ten sectors carrying regular decagons with matching side edges. Interlace turquoise and brass straps by raising alternate crossings, then descend through the star to its shadow.",
+  "risk": "Check the star points as the late sectors meet and the first eyelid starts to lift.",
+  "poster": 51,
+  "control": "STUDY_CONTROL=1 substitutes five radial slats per sector with widths estimated from the woven coverage.",
+  "transfer": "Use interlocking pierced screens to direct afternoon light over a tiled fountain.",
+  "sha256": "6409a85238c274ed186614381e04179bdeeaaae3c32db059ca4ce14dc031d10a",
+  "collection": "Craft",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Elegant",
+    "scale": "Room",
+    "camera": "Fly through",
+    "movement": "Assembly",
+    "light": "Daylight",
+    "tags": [
+      "Islamic geometric pattern",
+      "girih",
+      "tenfold star",
+      "strapwork",
+      "Persian tiling",
+      "brass",
+      "interlace",
+      "dog",
+      "orchard",
+      "courtyard"
+    ],
+    "signature": "Raised crossings link ten brass bays around a sharp star of sunlight that lands intact on the floor.",
+    "form": "Rotate a 36 degree sector ten times. Set each decagon radius to its centre distance times tan(18 degrees) so neighbouring edges coincide.",
+    "surface": "Join every third vertex with a bevelled strap. Sort the intersections along each chord and alternate the height by 0.047 units at each crossing.",
+    "optics": "Use a high, distant key near the rosette axis. Travel through the opening into the matching shadow before lowering the lens towards the subject.",
+    "timing": "Delay successive hinges by about three frames and give each one a small rebound. Keep the interior still until the final interlace settles.",
+    "frame": 51,
+    "check": "Follow a turquoise strap through a complete rosette. Broken tips indicate inconsistent sector angles or the wrong phase of the outer decagon.",
+    "bypass": "Radial slats with similar coverage",
+    "source": "girih.hpp Shade::pattern and Shade::strip"
+  },
+  "classic": {
+    "tradition": "Islamic geometric pattern",
+    "category": "World traditions",
+    "aliases": [
+      "Girih",
+      "Islamic geometric art",
+      "Islamic strapwork",
+      "Persian geometric tiling"
+    ],
+    "direction": "Choose a repeatable construction around a centre. Continue each strap across a boundary and alternate its height at the crossings."
+  },
+  "description": "Seen from above, a puppy rests in a star of sunlight framed by intricate brass and turquoise latticework.",
+  "entry": {
+    "main": "run.cpp:6",
+    "shared": "Keep Stage from loom.hpp in frame units and preserve the order of shadow setup, develop and any layers pass before the lens effects.",
+    "start": "girih.hpp:98",
+    "keep": "Keep the sorted intersections in Shade::pattern and the alternating lifts in Shade::strip so the straps weave through one another.",
+    "change": "Redraw one bay in Shade::pattern and retime the hinges in Shade::build, matching the ten repeats to the angular step da."
+  },
+  "visual": {
+    "hue": 36.72,
+    "colour": "Orange",
+    "brightness": 44.6,
+    "saturation": 28.8,
+    "palette": [
+      "#7a663a",
+      "#578b68",
+      "#ad7438",
+      "#2e3328",
+      "#d9c06d"
+    ],
+    "motion": 15.343,
+    "place": [
+      0.0909,
+      0.3182
+    ],
+    "path": 68,
+    "near": [
+      "49c",
+      "104d",
+      "44b",
+      "44a",
+      "115a",
+      "122a",
+      "01a",
+      "117b",
+      "75a",
+      "45d"
+    ]
+  },
+  "variant": {
+    "sha256": "3036ebdbddc4b014f53170c3b88b21c61b1e8694fa120032b4ca834e01a92ddf",
+    "label": "Radial slats with similar coverage"
+  },
+  "simple": false
+}

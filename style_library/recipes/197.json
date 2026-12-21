@@ -1,0 +1,87 @@
+{
+  "id": "70a",
+  "number": 197,
+  "style": "Variable width race numerals",
+  "title": "Eight on the Bend",
+  "action": "As the rider climbs out of the saddle, a white eight swells and leans up the ribs of a scarlet jersey.",
+  "mechanism": "Wrap two independently weighted loops around a twisting back. Couple their widths and slant to the opposing shoulder and hip angles while the track and cranks share a distance clock.",
+  "risk": "At maximum effort the top loop can disappear over the shoulder. Reserve a narrow red margin inside the piping.",
+  "poster": 89,
+  "control": "STUDY_CONTROL=1 fixes the dimensions and slant of the printed eight while retaining the body motion and knit deformation.",
+  "transfer": "Let the counter of a foundry stamp open and close with the swing of a bellows.",
+  "sha256": "7f8a6ca59cd857ec340e32247ed207110f2193d4bdbeb3c6cabc61c17ef4fd15",
+  "collection": "Design",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Kinetic",
+    "scale": "Intimate",
+    "camera": "Follow",
+    "movement": "Transformation",
+    "light": "Studio",
+    "tags": [
+      "cycling",
+      "typography",
+      "variable font",
+      "sports",
+      "race numbers",
+      "italic",
+      "jersey",
+      "velodrome",
+      "knit",
+      "bicycle"
+    ],
+    "signature": "A racing numeral takes the rider’s effort into its strokes, swelling and pitching forward with every twist.",
+    "form": "Loft the jersey between hip and shoulder sections rotating in opposition. Carry the angle and the fraction along the spine as print coordinates.",
+    "surface": "Union two outer quartic loops and cut elliptical counters. Increase the lower loop’s stroke width from 0.082 to 0.121 as the effort builds.",
+    "optics": "Sweep from a 3.399 unit side view into a 1.302 unit overhead close-up and keep the rib weave visible through the white ink.",
+    "timing": "Ramp effort from frame 35 to 59 and lift the eight by 0.12 of the back length. Modulate the slant with crank phase.",
+    "frame": 89,
+    "check": "Both counters must remain open with a red margin below the collar. If the top loop crosses the piping, reduce the phase-dependent shear.",
+    "bypass": "Fixed eight on moving fabric",
+    "source": "cadence.hpp stroke, number, loop and athlete"
+  },
+  "description": "A large white eight fills the back of a cyclist’s scarlet jersey above a wooden track.",
+  "entry": {
+    "main": "main.cpp:23",
+    "shared": "Keep kit.hpp and both Stage dispatches in main.cpp when extracting a take, including the separate Question::background branch for the harbour sky.",
+    "start": "cadence.hpp:158",
+    "keep": "Carry angular position and spine fraction in the RIB vertices so number follows the jersey twist and surface can shade the weave beneath the ink.",
+    "change": "Redraw number with loop and tune stroke, keeping run initialised before athlete so the cranks and lettering use one phase."
+  },
+  "visual": {
+    "hue": 14.2,
+    "colour": "Red",
+    "brightness": 42.6,
+    "saturation": 35.9,
+    "palette": [
+      "#845838",
+      "#348b9f",
+      "#dd271b",
+      "#e6e1d1",
+      "#1a2237"
+    ],
+    "motion": 9.182,
+    "place": [
+      0.4091,
+      0.1818
+    ],
+    "path": 80,
+    "near": [
+      "78b",
+      "70d",
+      "68d",
+      "133a",
+      "76d",
+      "79b",
+      "72b",
+      "101a",
+      "71c",
+      "128a"
+    ]
+  },
+  "variant": {
+    "sha256": "a27374a3f43931f67860728f03ef0573d6f02c5f111012554c234d05e68c093a",
+    "label": "Fixed eight on moving fabric"
+  },
+  "simple": true
+}

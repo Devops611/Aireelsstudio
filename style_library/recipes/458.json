@@ -1,0 +1,88 @@
+{
+  "id": "124b",
+  "number": 458,
+  "style": "Sleepy masonry",
+  "title": "Half Awake for the Milk",
+  "action": "Two tunnels squint shut at daybreak until a milk lorry’s horn persuades one to open just enough.",
+  "mechanism": "Slide stone courses from above and below along an elliptical bore, leaving a curved seam. Mirror all moving geometry beneath wet asphalt and break its reflection with passing ripples.",
+  "risk": "The lower lid must be flush with the road before the first tyre crosses it.",
+  "poster": 95,
+  "control": "STUDY_CONTROL=1 keeps both bores open during the lorry’s stop, horn and departure.",
+  "transfer": "A pair of Venetian canal gates lets one early gondola under a drowsy bridge.",
+  "sha256": "fa75ee500129b0466445e156ad5cc0166b0e863b50ef8fd11de5dd107832c5e1",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Quiet",
+    "scale": "Street",
+    "camera": "Track",
+    "movement": "Gesture",
+    "light": "Backlit",
+    "tags": [
+      "tunnel",
+      "eyes",
+      "blinking",
+      "masonry",
+      "sunrise",
+      "truck",
+      "milk",
+      "wet road",
+      "reflection",
+      "arch",
+      "stone"
+    ],
+    "signature": "Coursed masonry closes like a lid over a row of diminishing tunnel lamps and cuts off their wet reflections.",
+    "form": "Map five upper and three lower courses between an elliptical barrel and a curved seam. Support a separate hinge line for the bottom courses.",
+    "surface": "Round each moving stone in its own coordinates. Run a continuous cornice around the aperture to keep the opening intact between blocks.",
+    "optics": "Reflect the set across the asphalt. Distort that image along the road with low ripples and attenuate the headlamp pool by the aperture.",
+    "timing": "Bounce the horn at frames 52, 59 and 65. Retract the lower courses below 0.68 closure so the wheels clear a half-open arch.",
+    "frame": 95,
+    "check": "One bore stays shut while three bulbs peer over the lorry. Check for a clear road at tyre height and a reflection of the tail lamps.",
+    "bypass": "Both bores stay open",
+    "source": "b.hpp FilmB::portal, milk and finish"
+  },
+  "description": "A red milk lorry emerges from one of two stone tunnels with entrances shaped like eyelids.",
+  "entry": {
+    "main": "studio.cpp:11",
+    "shared": "Build the scene in direct and preserve the order in Stage::run because resolve invokes mist before lens blur and print invokes finish afterwards.",
+    "start": "b.hpp:248",
+    "keep": "Keep the reflected positions and normals built in direct and the depth test in finish so the wet road mirrors only what remains visible.",
+    "change": "Change milk and the two blink curves together, checking wheel clearance when the lower courses of portal rise past the closure threshold."
+  },
+  "visual": {
+    "hue": 28.0,
+    "colour": "Orange",
+    "brightness": 41.7,
+    "saturation": 22.4,
+    "palette": [
+      "#473e37",
+      "#815d40",
+      "#be7c47",
+      "#b7ac86",
+      "#f9f7e9"
+    ],
+    "motion": 1.965,
+    "place": [
+      0.1364,
+      0.1818
+    ],
+    "path": 74,
+    "near": [
+      "75c",
+      "117b",
+      "124c",
+      "44b",
+      "14b",
+      "104d",
+      "149d",
+      "44a",
+      "54d",
+      "53d"
+    ]
+  },
+  "variant": {
+    "sha256": "4f8e1c6e08414f521d205b67d634e387f26222e4864cc491af531fce254a128f",
+    "label": "Both bores stay open"
+  },
+  "simple": false
+}

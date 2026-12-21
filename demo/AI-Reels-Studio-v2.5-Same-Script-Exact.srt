@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:01,295
+Connection ready.
+
+2
+00:00:01,295 --> 00:00:02,589
+Turn one clear idea
+
+3
+00:00:02,589 --> 00:00:03,480
+into a video.
+
+4
+00:00:08,900 --> 00:00:10,624
+Choose your own model and keep
+
+5
+00:00:10,624 --> 00:00:12,072
+the complete narration.

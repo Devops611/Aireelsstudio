@@ -1,0 +1,86 @@
+{
+  "id": "88b",
+  "number": 289,
+  "style": "Travertine spillways",
+  "title": "Borrowed Blue",
+  "action": "Mineral builds up in a spring’s first outlet and sends the water over a succession of empty white steps.",
+  "mechanism": "Integrate head and discharge in a chain of basins. Add precipitate to the sill after each step and colour the water by its local depth over the rippled floor.",
+  "risk": "Check the first change of outlet and whether spray meets the lower pool at each step.",
+  "poster": 112,
+  "control": "STUDY_CONTROL=1 fixes every sill at its initial height while the spring continues to run.",
+  "transfer": "Route molten wax down a bank of candles as its cooling rims redirect the pour.",
+  "sha256": "75f13aeb7aa3f59f426cadb324ce806d2099dda4c5a4b212f924c006d0496a75",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Nature",
+    "mood": "Awe",
+    "scale": "Landscape",
+    "camera": "Track",
+    "movement": "Flow",
+    "light": "Daylight",
+    "tags": [
+      "travertine",
+      "limestone",
+      "spring",
+      "turquoise",
+      "waterfalls",
+      "terraces",
+      "precipitation",
+      "cascades",
+      "thermal pools"
+    ],
+    "signature": "A shelf grows into the old spillway and a chain of white basins turns blue downhill.",
+    "form": "Warp the upstream and downstream edges of a mesh strip independently. Lift the bed towards both rims over roughly one tenth of the strip.",
+    "surface": "Colour wet points by depth over the same bed. Stretch the wall texture vertically and vary its sun exposure across short grooves.",
+    "optics": "An oblique key grazes the rims from behind. Follow the water diagonally, rising enough to keep the next empty pool in view.",
+    "timing": "Use 640 steps for the shot. Raise the first sill by 0.64 times discharged volume and feed only the second outlet downstream.",
+    "frame": 78,
+    "check": "A blue staircase should reach the partly filled pool near the bottom. If the bypass still floods it, check which outlet feeds the next basin.",
+    "bypass": "Fixed mineral sills",
+    "source": "spring.hpp Run and terrace"
+  },
+  "description": "Small waterfalls spill over white mineral terraces into pools of deep blue and turquoise water.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include lens.hpp for Stage and its scene.hpp dependencies, call initNoise once and pass an integer frame to the chosen namespace’s take.",
+    "start": "spring.hpp:120",
+    "keep": "Keep Run integrating from the start to the requested time so raised rims change which outlet supplies the next basin.",
+    "change": "Move the pools with start and wall and align curtain with each spillway, preserving the extra outlet on basin zero that drains outside the chain."
+  },
+  "visual": {
+    "hue": 189.85,
+    "colour": "Teal",
+    "brightness": 58.2,
+    "saturation": 20.1,
+    "palette": [
+      "#7d898f",
+      "#d1d1c5",
+      "#4293a0",
+      "#61bbb7",
+      "#2a7198"
+    ],
+    "motion": 11.742,
+    "place": [
+      0.7273,
+      0.3182
+    ],
+    "path": 255,
+    "near": [
+      "91b",
+      "100a",
+      "85a",
+      "92c",
+      "95a",
+      "13a",
+      "85c",
+      "81d",
+      "14a",
+      "87c"
+    ]
+  },
+  "variant": {
+    "sha256": "3547b2a52b992eed43265919a2669c502f2e04ac417066a01fecadda2ae57ad6",
+    "label": "Fixed mineral sills"
+  },
+  "simple": false
+}

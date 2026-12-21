@@ -1,0 +1,171 @@
+{
+  "completed_checks": [
+    "manifest_keeps_requested_ceiling_and_actual_frame_boundaries_separate",
+    "identical_complete_pcm_samples_and_caption_words_in_both_modes",
+    "real_natural_one_second_floor_under_240_second_selected_ceiling",
+    "real_exact_150_frames_vs_natural_108_frames_with_same_narration"
+  ],
+  "external_provider_calls": 0,
+  "ffmpeg_version": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "natural_floor": {
+    "actual_durations": [
+      1.0
+    ],
+    "actual_frames": 30,
+    "added_hold_seconds": 0.9,
+    "caption_mode": "plain",
+    "container_duration": 1.0,
+    "duration": 1.0,
+    "fps": 30,
+    "music": false,
+    "narration_seconds": 0.1,
+    "pacing_mode": "natural",
+    "scene_timing": [
+      {
+        "added_hold_seconds": 0.9,
+        "duration": 1.0,
+        "frames": 30,
+        "narration_seconds": 0.1,
+        "scene": 1
+      }
+    ],
+    "scenes": [
+      "Hi"
+    ],
+    "sfx": false,
+    "storyboard": [],
+    "style": "minimal",
+    "target_seconds": 240,
+    "timing_mode": "natural",
+    "unused_target_seconds": 239.0
+  },
+  "projects": {
+    "exact": {
+      "actual_durations": [
+        2.2,
+        1.8666666666666667,
+        0.9333333333333333
+      ],
+      "actual_frames": 150,
+      "added_hold_seconds": 3.59,
+      "caption_mode": "karaoke",
+      "container_duration": 5.0,
+      "duration": 5.0,
+      "fps": 30,
+      "language": "en",
+      "music": true,
+      "music_volume": 0.3,
+      "narration_seconds": 1.41,
+      "pacing_mode": "exact",
+      "scene_timing": [
+        {
+          "added_hold_seconds": 1.77,
+          "duration": 2.2,
+          "frames": 66,
+          "narration_seconds": 0.43,
+          "scene": 1
+        },
+        {
+          "added_hold_seconds": 1.1966666666666668,
+          "duration": 1.8666666666666667,
+          "frames": 56,
+          "narration_seconds": 0.67,
+          "scene": 2
+        },
+        {
+          "added_hold_seconds": 0.6233333333333333,
+          "duration": 0.9333333333333333,
+          "frames": 28,
+          "narration_seconds": 0.31,
+          "scene": 3
+        }
+      ],
+      "scenes": [
+        "First complete sentence.",
+        "Second complete sentence.",
+        "Final complete sentence."
+      ],
+      "sfx": true,
+      "storyboard": [
+        {
+          "duration": 1.5
+        },
+        {
+          "duration": 0
+        },
+        {
+          "duration": 0
+        }
+      ],
+      "style": "minimal",
+      "target_seconds": 5,
+      "timing_mode": "target",
+      "unused_target_seconds": 0.0
+    },
+    "natural": {
+      "actual_durations": [
+        1.5,
+        1.2333333333333334,
+        0.8666666666666667
+      ],
+      "actual_frames": 108,
+      "added_hold_seconds": 2.19,
+      "caption_mode": "karaoke",
+      "container_duration": 3.6,
+      "duration": 3.6,
+      "fps": 30,
+      "language": "en",
+      "music": true,
+      "music_volume": 0.3,
+      "narration_seconds": 1.41,
+      "pacing_mode": "natural",
+      "scene_timing": [
+        {
+          "added_hold_seconds": 1.07,
+          "duration": 1.5,
+          "frames": 45,
+          "narration_seconds": 0.43,
+          "scene": 1
+        },
+        {
+          "added_hold_seconds": 0.5633333333333334,
+          "duration": 1.2333333333333334,
+          "frames": 37,
+          "narration_seconds": 0.67,
+          "scene": 2
+        },
+        {
+          "added_hold_seconds": 0.5566666666666666,
+          "duration": 0.8666666666666667,
+          "frames": 26,
+          "narration_seconds": 0.31,
+          "scene": 3
+        }
+      ],
+      "scenes": [
+        "First complete sentence.",
+        "Second complete sentence.",
+        "Final complete sentence."
+      ],
+      "sfx": true,
+      "storyboard": [
+        {
+          "duration": 1.5
+        },
+        {
+          "duration": 0
+        },
+        {
+          "duration": 0
+        }
+      ],
+      "style": "minimal",
+      "target_seconds": 5,
+      "timing_mode": "natural",
+      "unused_target_seconds": 1.4
+    }
+  },
+  "scope": "Real local FFmpeg exact/natural comparison with identical generated PCM narration and a manual scene minimum",
+  "successful": true,
+  "validated_at": "2026-12-14T19:38:09.328314+00:00"
+}

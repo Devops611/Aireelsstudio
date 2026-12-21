@@ -1,0 +1,95 @@
+{
+  "id": "127a",
+  "number": 505,
+  "style": "Reflections in a train window",
+  "title": "Reflections in a train window",
+  "action": "As a train goes into a tunnel, an Alpine lake gives way to a sleeping tabby in the glass. Sunlight returns over a stone viaduct.",
+  "mechanism": "A lamp stays in the glass as a whole valley rushes through it. The passing tunnel wall makes a dim travelling companion visible.",
+  "risk": "Follow the lamp chain through the mouth of the tunnel. It should stay with the carriage while individual trees and the dark edge rush through it at different speeds.",
+  "poster": 51,
+  "transfer": "Swap Cabin::tabby for a different subject beside the reading lamp and rebuild Valley::country for the passing view.",
+  "sha256": "de349aedada36ce0423f39974a818b765dc7dbf74ba0984c0833b01547035fb1",
+  "collection": "Optics",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Quiet",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Reflected",
+    "tags": [
+      "reflection",
+      "glass",
+      "train",
+      "railway",
+      "tunnel",
+      "window",
+      "Fresnel",
+      "parallax",
+      "alpine lake",
+      "cat",
+      "lamp",
+      "double glazing"
+    ],
+    "signature": "A lamp stays in the glass as a whole valley rushes through it. The passing tunnel wall makes a dim travelling companion visible.",
+    "form": "Place the near subject behind the observer in a lit compartment. Move the observer and compartment together along a lake, passing a dark wall close enough to sweep quickly across the view.",
+    "surface": "Separate two 4 mm panes by 9.5 mm of air. Use the depth of each reflected surface to displace its fainter duplicate and keep the small marks on the glass itself.",
+    "optics": "Reflect the lens position and axes in the two panes. Use the angle of each ray to weight the four returns by Fresnel reflection and add the transmitted daylight before adjusting exposure.",
+    "timing": "Approach in daylight for two seconds, let the wall move over the glass and allow time for the eye to adjust. Let the next burst of sun catch the lens before it settles.",
+    "frame": 51,
+    "check": "Follow the lamp chain through the mouth of the tunnel. It should stay with the carriage while individual trees and the dark edge rush through it at different speeds.",
+    "bypass": "Clear view of the passing landscape alone",
+    "source": "lens.hpp Glass::reflected and mirror, main.cpp Journey::outside and Journey::expose, compartment.hpp Cabin::tabby and valley.hpp Valley::country"
+  },
+  "extension": true,
+  "entry": {
+    "keep": "Keep both mirrored cameras in Journey::expose and combine the reflected and transmitted light before printing.",
+    "change": "Swap Cabin::tabby for a different subject beside the reading lamp and rebuild Valley::country for the passing view.",
+    "shared": "film.hpp handles camera projection and depth, while lens.hpp holds the dimensions of the window and the moving route.",
+    "start": "compartment.hpp:182",
+    "main": "main.cpp:169"
+  },
+  "buildSha256": "09acc4f2c3ffaf8af37d5388d61722128bed536cba6446c97b3adc7b67774a0d",
+  "description": "As a train goes into a tunnel, an Alpine lake gives way to a sleeping tabby in the glass. Sunlight returns over a stone viaduct.",
+  "visual": {
+    "hue": 29.07,
+    "colour": "Orange",
+    "brightness": 30.3,
+    "saturation": 14.2,
+    "palette": [
+      "#201d17",
+      "#5b3014",
+      "#c1c7be",
+      "#939348",
+      "#758979"
+    ],
+    "motion": 6.555,
+    "place": [
+      0.4,
+      0.56
+    ],
+    "path": 348,
+    "near": [
+      "73d",
+      "87a",
+      "54b",
+      "51a",
+      "108d",
+      "77d",
+      "49a",
+      "09a",
+      "54c",
+      "103b"
+    ]
+  },
+  "simple": false,
+  "styleAliases": [
+    "train window reflection",
+    "double glazing",
+    "interior reflected in glass",
+    "seeing through a window",
+    "Fresnel glass",
+    "travel photography",
+    "rail journey"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "90a",
+  "number": 338,
+  "style": "Light through a molehill",
+  "title": "Room for One",
+  "action": "Two digging paws push apart a plug of red clay and a mole blinks as the tunnel fills with daylight.",
+  "mechanism": "Sample the changing opening from probes on the earthen vault. Reuse its projected area to bring grass colour to the tunnel walls and catch light on the fur.",
+  "risk": "Check that the wrists stay attached through each stroke and daylight reaches the roots before the mole looks up.",
+  "poster": 116,
+  "control": "STUDY_CONTROL=1 holds the indirect illumination at the first pinhole while the claws still widen the opening.",
+  "transfer": "Open a storm cellar to reveal a snowstorm and let reflected snow light climb the stairs.",
+  "sha256": "d0a878c2554c0033dd0e880af99738d98aa25c8e926aa2c6af92553ad6d84bcf",
+  "collection": "Nature",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Reveal",
+    "light": "Backlit",
+    "tags": [
+      "mole",
+      "clay",
+      "digging",
+      "tunnel",
+      "daylight",
+      "reflected light",
+      "indirect lighting",
+      "grass",
+      "fur",
+      "blink"
+    ],
+    "signature": "The widening exit lights the room before the digger arrives.",
+    "form": "Drive the two banks of earth with separate stroke curves. Seat clods in both surfaces and release debris with each moving hand.",
+    "surface": "Comb individual hairs back from the muzzle along the tapered head mesh. Carry the opening’s brightness to the outer fibres.",
+    "optics": "Place 48 by 12 probes on the vault and integrate 32 sectors of projected aperture from each. Interpolate the result around the wall.",
+    "timing": "Finish the wider right stroke at 54 percent. Bring the head through the new light and blink twice before looking aside.",
+    "frame": 116,
+    "check": "Compare the fur beside the eyes with the bypass. If it stays dark as the opening grows, couple the front fill to exposed area.",
+    "bypass": "Light held at the first opening",
+    "source": "burrow.hpp Exit::probe and burrow.hpp Mole::groom"
+  },
+  "description": "A furry brown mole peers into a tunnel with pink paws braced against the sides.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Call the chosen take with a frame index and preserve its Stage::resolve boundary, since several takes add fine details directly to the shaded image.",
+    "start": "burrow.hpp:228",
+    "keep": "Keep Exit::mouth driving both the excavated mesh and the projected area sampled by probe so widening the hole lights the walls.",
+    "change": "Rebuild Mole::model and hands around the two push curves in Exit, matching the wall probe ellipse to the new tunnel dimensions."
+  },
+  "visual": {
+    "hue": 29.81,
+    "colour": "Orange",
+    "brightness": 51.0,
+    "saturation": 33.0,
+    "palette": [
+      "#664530",
+      "#a56a23",
+      "#f2f3d2",
+      "#cdd978",
+      "#d0775c"
+    ],
+    "motion": 3.385,
+    "place": [
+      0.4091,
+      0.2727
+    ],
+    "path": 191,
+    "near": [
+      "90d",
+      "143b",
+      "51c",
+      "92d",
+      "51b",
+      "148a",
+      "147d",
+      "137c",
+      "130b",
+      "154b"
+    ]
+  },
+  "variant": {
+    "sha256": "d359ddb278daf2d0eaa608ff611124628f47340fee5567e7e025e033b06f7c88",
+    "label": "Light held at the first opening"
+  },
+  "simple": false
+}

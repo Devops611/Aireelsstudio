@@ -1,0 +1,89 @@
+{
+  "id": "22d",
+  "number": 130,
+  "style": "Wet dragged portrait",
+  "title": "After the Last Dance",
+  "action": "A woman draws a gold pin from her hair and the uncoiling locks pull the window bars sideways.",
+  "mechanism": "Sweep the projected velocity of individual locks into a damp displacement grid on the curtains, upholstery and glazing. Drag their vertices and pigment together and let the ground slowly recover.",
+  "risk": "Check the clear space under the nose on the recoil and the straightening of the window at the end.",
+  "poster": 84,
+  "control": "STUDY_CONTROL=1 keeps the wet ground stationary during the same swing of the hair.",
+  "transfer": "A red train drags a wet-painted station platform into its wake.",
+  "sha256": "f67ce914018008aaa74fd1c0d49ff3f8ddaefee61ad75d986aca393d40218a25",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Dreamlike",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Release",
+    "light": "Backlit",
+    "tags": [
+      "portrait",
+      "wet paint",
+      "dragged oil",
+      "brushwork",
+      "hair",
+      "movement",
+      "hairpin",
+      "window",
+      "jewellery",
+      "auburn",
+      "wet oils",
+      "brush marks"
+    ],
+    "signature": "The fast brush of hair pulls a slowly recovering kink into the painted room.",
+    "form": "Keep free lock velocity for the wet paint. Constrain the returning fibres behind the neck until they pass below the jaw.",
+    "surface": "Project nine locks onto a 79 by 55 grid. Average velocities locally before dragging the receiving vertices and darkening their paint.",
+    "optics": "Backlight the curls against pale patterned glazing and keep a row of dark mullions visible above the hair.",
+    "timing": "Delay the tips by 13 frames. Rebuild the previous 30 frames of wet motion in two-frame steps, retaining 82.1 percent each time.",
+    "frame": 87,
+    "check": "The windows bow above the left shoulder as the locks return beneath the chin. Lower the recoil if a curl touches the mouth.",
+    "bypass": "Static paint on the room",
+    "source": "lacquer.hpp Wet and lacquer.hpp curl"
+  },
+  "description": "A woman closes her eyes as her long auburn hair fans out across a patterned window.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Include atelier.hpp before the scene header and initialise Stage with normalised time, since draw converts it to frames before sampling earlier poses.",
+    "start": "lacquer.hpp:24",
+    "keep": "Reuse Wet and displacement to turn locally averaged strand velocities into a decaying shift of the room vertices.",
+    "change": "Redraw curl and rekey Pose, updating Wet if you change the lock indices because it samples every third one from zero through 24."
+  },
+  "visual": {
+    "hue": 9.6,
+    "colour": "Red",
+    "brightness": 35.6,
+    "saturation": 25.0,
+    "palette": [
+      "#5f2c27",
+      "#ada988",
+      "#9f3325",
+      "#383d3f",
+      "#be8a56"
+    ],
+    "motion": 12.069,
+    "place": [
+      0.0909,
+      0.0909
+    ],
+    "path": 45,
+    "near": [
+      "45c",
+      "20a",
+      "32c",
+      "33d",
+      "34b",
+      "116d",
+      "35d",
+      "30a",
+      "138b",
+      "30d"
+    ]
+  },
+  "variant": {
+    "sha256": "e6851c888ee97745c69fbeeb20587b66d46e8096e6bddc76e44251a66306f5d8",
+    "label": "Static paint on the room"
+  },
+  "simple": false
+}

@@ -1,0 +1,102 @@
+{
+  "id": "50a",
+  "number": 475,
+  "style": "Hand-inked cel animation",
+  "title": "Something Borrowed",
+  "action": "A sleeping uncle tips a wedding pew, launches two silk hats and wakes in time to catch the bouquet in his own.",
+  "mechanism": "Rebuild the jowls on held poses with one elongated smear. Ink visible contours under varying pressure and put rust and mulberry accents over opaque cel colours.",
+  "risk": "Check the underside of the jaw against the shirt at the wake and the reach of each gloved hand as the hat turns.",
+  "poster": 79,
+  "control": "STUDY_CONTROL=1 draws constant fine outlines and narrow interior strokes over the same colours and motion.",
+  "transfer": "Send a sleepy pelican careening through a formal regatta and weight the pen under its stretching bill.",
+  "sha256": "e5158679b319360d91fde90940620f57d22c54e1fd75077873f2526e2c32dbe2",
+  "collection": "Animation",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Mischievous",
+    "scale": "Room",
+    "camera": "Push in",
+    "movement": "Gesture",
+    "light": "Daylight",
+    "tags": [
+      "traditional cel animation",
+      "ink and paint",
+      "theatrical cartoons",
+      "hand drawn animation",
+      "smear frame",
+      "held poses",
+      "facial smears",
+      "wedding",
+      "top hats",
+      "flowers",
+      "bouquet",
+      "line weight"
+    ],
+    "signature": "A dark line swells under the sleeping face, chases an elastic jaw and thins again along the lit crown.",
+    "form": "Push the lower half of a sculpted head sideways with a bell curve centred at local height −0.418. Carry the mouth and moustache on that surface.",
+    "surface": "Trace occlusions at twice output resolution. Weight the pen towards downward normals and give the underside of the jaw up to 5.79 extra pixels.",
+    "optics": "Use a sharp directional shadow and one opaque shadow colour per paint. Sample visible neighbours around grazing edges to keep the pen direction steady.",
+    "timing": "Hold the first bows on twos. Change to ones for the launch and pull the cheek 0.728 units sideways for frame 75 alone.",
+    "frame": 75,
+    "check": "Follow the dark sweep under the stretched cheek. If the line breaks into beads, orient pressure from the contour neighbourhood before drawing each stroke.",
+    "bypass": "Uniform fine outlines",
+    "source": "nib.hpp Stage::contours and wedding.hpp Head::at with uncle"
+  },
+  "classic": {
+    "tradition": "Hand-inked cel animation",
+    "category": "Animation",
+    "aliases": [
+      "traditional cel animation",
+      "theatrical cartoons",
+      "ink and paint",
+      "hand drawn animation",
+      "Cel animation",
+      "Hand drawn animation"
+    ],
+    "direction": "Vary line weight with pressure and pose. Let the contour redraw itself around a held expression and then chase the fastest part of the action."
+  },
+  "description": "A top hat hangs above a startled wedding guest as the bride holds up a red bouquet.",
+  "entry": {
+    "main": "studio.cpp:17",
+    "shared": "Keep all four scene headers before light.hpp or trim both Stage::background and Stage::material, since they reference the balcony horizon and all four paint functions.",
+    "start": "wedding.hpp:391",
+    "keep": "Keep Stage::contours and tag the lower face CHIN so pen pressure increases at its silhouette while Head::at deforms the cheek.",
+    "change": "Restage uncle and the pew in wedding::perform and keep the smear frame inside a single-exposure interval or the odd frame will be skipped."
+  },
+  "visual": {
+    "hue": 30.36,
+    "colour": "Orange",
+    "brightness": 48.8,
+    "saturation": 21.1,
+    "palette": [
+      "#67787c",
+      "#382846",
+      "#c2c7b2",
+      "#e1c788",
+      "#b35649"
+    ],
+    "motion": 10.788,
+    "place": [
+      0.0909,
+      0.1364
+    ],
+    "path": 53,
+    "near": [
+      "50c",
+      "31a",
+      "116d",
+      "130c",
+      "30a",
+      "33d",
+      "112a",
+      "08d",
+      "46d",
+      "35d"
+    ]
+  },
+  "variant": {
+    "sha256": "a8bc17bfddd6e1688f9beddb4a0752fc7b2d246d693a53509c58d66c8364f0ea",
+    "label": "Uniform fine outlines"
+  },
+  "simple": false
+}

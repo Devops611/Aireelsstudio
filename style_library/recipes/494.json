@@ -1,0 +1,98 @@
+{
+  "id": "35d",
+  "number": 494,
+  "style": "Mexican muralism",
+  "title": "One More Heave",
+  "action": "Three dock workers dig in together as a torn bronze propeller swings towards the viewer and past their pulley.",
+  "mechanism": "Build the hull, linked arms and sloping dock in one painted relief. Fold two low views around a common pulley so outsize knuckles, cable and blade carry one diagonal through the frame.",
+  "risk": "A sudden change of perspective at the cable can split hands from their grips. Keep both in the same continuous projection.",
+  "poster": 49,
+  "control": "STUDY_CONTROL=1 keeps the fresco pigment and physical action under a single perspective camera.",
+  "transfer": "Follow a line of harvesters loading cane into a passing rail wagon.",
+  "sha256": "6ad3f147c4e4109ea6402640a58d6f8f6b0e6aaac60cf5eaa747ed8a8310c621",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Tense",
+    "scale": "Monumental",
+    "camera": "Push in",
+    "movement": "Release",
+    "light": "Daylight",
+    "tags": [
+      "Mexican muralism",
+      "muralismo mexicano",
+      "polyangular mural",
+      "fresco",
+      "plaster",
+      "industrial labour",
+      "shipyard",
+      "workers",
+      "propeller",
+      "rope",
+      "foreshortening"
+    ],
+    "signature": "A bent horizon drives the pull through six closed hands and around a brass pulley into the sweep of a broken blade.",
+    "form": "Plant each boot on the inclined dock. Lock curled knuckles to the same rope helix and solve elbows back to the rocking shoulders.",
+    "surface": "Break ochre and iron oxides into angular value steps. Score irregular plaster joints across the dock, walls and hull in world coordinates.",
+    "optics": "Place two low vanishing points around the fairlead. Blend their views at 84.8% over the main perspective and retain one depth buffer.",
+    "timing": "Offset each heave by 4.2% of the shot. Let the blade pass within 0.75 units of the lens near frame 90 before the crew recovers.",
+    "frame": 49,
+    "check": "All six fists should meet the same rising line. Compare the kink in the foreground deck against the straight edge in the control.",
+    "bypass": "One perspective on the fresco",
+    "source": "winch.hpp cameras, Haul::wheel, worker and paint"
+  },
+  "classic": {
+    "tradition": "Mexican muralism",
+    "category": "World traditions",
+    "aliases": [
+      "Muralismo mexicano",
+      "Mexican mural movement",
+      "Polyangular mural"
+    ],
+    "direction": "Join monumental bodies into a single public gesture. Make the composition continue across a real architectural corner as the observer passes."
+  },
+  "description": "Three dock workers haul on a thick rope attached to a large bronze propeller.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep the local Stage::warp hook even when changing the camera, since the room and dock projections bend screen positions while retaining camera depth.",
+    "start": "winch.hpp:451",
+    "keep": "Keep cameras aligned at Haul::fairlead and let paint turn the lighting into bands across the two folded views.",
+    "change": "Swap screw in winch::run and change its path in Haul::wheel, keeping worker and the rope on the same heave clock."
+  },
+  "visual": {
+    "hue": 25.03,
+    "colour": "Orange",
+    "brightness": 40.4,
+    "saturation": 24.4,
+    "palette": [
+      "#434748",
+      "#7d7663",
+      "#a04128",
+      "#e5b763",
+      "#b27e4c"
+    ],
+    "motion": 5.102,
+    "place": [
+      0.1364,
+      0.0909
+    ],
+    "path": 43,
+    "near": [
+      "12d",
+      "32c",
+      "05d",
+      "30a",
+      "32a",
+      "31a",
+      "35b",
+      "45c",
+      "34b",
+      "35c"
+    ]
+  },
+  "variant": {
+    "sha256": "9a8b5d8ed1dc8ad3c8c66e0421d63aa064ae50ca5bb7342f7a5e223141aea36b",
+    "label": "One perspective on the fresco"
+  },
+  "simple": false
+}

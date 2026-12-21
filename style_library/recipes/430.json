@@ -1,0 +1,88 @@
+{
+  "id": "123b",
+  "number": 430,
+  "style": "A skyline with a bite",
+  "title": "The Gold Filling",
+  "action": "A neon grin snaps shut and two rows of office towers bite through the expressway.",
+  "mechanism": "Match six pairs of towers to the tooth rows. At contact, buckle the road up along the lane markings in successive bays and throw off the severed slabs.",
+  "risk": "A low camera hides the shearing under the white roofs. Keep the marked road above them as it buckles.",
+  "poster": 57,
+  "control": "STUDY_CONTROL=1 locks the tower foundations and keeps the bridge intact through the sign’s bite.",
+  "transfer": "A picket fence clacks in time with piano hammers and flips a passing bicycle.",
+  "sha256": "99a3ec2525d190c3bac1978c1ca3fe084b9e53907f4327a59d3ea6987d1225b6",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Mischievous",
+    "scale": "Street",
+    "camera": "Handheld",
+    "movement": "Collision",
+    "light": "Night",
+    "tags": [
+      "towers",
+      "teeth",
+      "neon",
+      "lips",
+      "road",
+      "grin",
+      "articulated buildings",
+      "bridge",
+      "city",
+      "office lights",
+      "demolition"
+    ],
+    "signature": "Paired blocks close like teeth, flashing through rows of windows on impact. One gold crown on each scale makes the correspondence readable.",
+    "form": "Match six moving pieces per side. Convert each closing fraction to a rotation around the foot, using a 4.04 unit lever to solve clearance.",
+    "surface": "Bevel the crowns, keep the panes in tower coordinates and light each window by an integer hash of row, column and building.",
+    "optics": "Raise the handheld view by 0.94 units before contact. Keep road markings and illuminated curbs in view above the white roofs.",
+    "timing": "Close over frames 39–58 with a 3.2 frame lag per bay from the centre. Fold each pair of road halves for eight frames.",
+    "frame": 57,
+    "check": "Two lane markings should meet at an elevated seam while the outer towers still approach. Raise the deck or the camera if roofs hide that seam.",
+    "bypass": "Rigid towers and intact road",
+    "source": "b.hpp FilmB::bite, teeth and bridge"
+  },
+  "description": "Giant neon pink lips grin above a buckled roadway between skyscrapers with brightly lit windows.",
+  "entry": {
+    "main": "studio.cpp:11",
+    "shared": "Keep the chosen Stage subclass intact because direct builds the frame and light.hpp routes material IDs starting at SPECIAL to its custom shader.",
+    "start": "b.hpp:231",
+    "keep": "Keep bite indexed from the centre and match the delay in bridge so the deck clears each opposing pair of towers.",
+    "change": "Rebuild smile and teeth together, revising the pivot lever and six active bridge bays if the size or number of pieces changes."
+  },
+  "visual": {
+    "hue": 343.43,
+    "colour": "Red",
+    "brightness": 27.0,
+    "saturation": 20.0,
+    "palette": [
+      "#21283c",
+      "#563a6b",
+      "#beacbb",
+      "#dd2351",
+      "#9d764e"
+    ],
+    "motion": 8.169,
+    "place": [
+      0.5,
+      0.7273
+    ],
+    "path": 475,
+    "near": [
+      "120b",
+      "54d",
+      "104b",
+      "124a",
+      "107d",
+      "75a",
+      "20c",
+      "69a",
+      "69b",
+      "150c"
+    ]
+  },
+  "variant": {
+    "sha256": "d3c72d85d34287d3b1b29ed33c594e67dd97f1e55e0a2bc3409d51cec2147d31",
+    "label": "Rigid towers and intact road"
+  },
+  "simple": false
+}

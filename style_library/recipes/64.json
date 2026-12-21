@@ -1,0 +1,85 @@
+{
+  "id": "08d",
+  "number": 64,
+  "style": "Faceted gouache",
+  "title": "A Question of Scales",
+  "action": "A mackerel slaps the balance with its tail and trades pans with a tumbling lemon.",
+  "mechanism": "Bend short planes of saturated colour around the spine and fins, breaking their edges with a dry brush anchored to the mesh. Print the shadows in ultramarine and the glancing contours in broken indigo.",
+  "risk": "Watch the citrus leaves skim the pan on takeoff and the high tail pass beneath the awning.",
+  "poster": 69,
+  "control": "STUDY_CONTROL=1 restores smooth normals and removes the painted planes and indigo edges.",
+  "transfer": "Send a yellow funicular up a street of leaning blue apartment blocks.",
+  "sha256": "9ae4b32951b4bd60d7801aee954dc814d5beb8dfa498d3b41dd1d37c3bef197e",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Mischievous",
+    "scale": "Street",
+    "camera": "Track",
+    "movement": "Balance",
+    "light": "Daylight",
+    "tags": [
+      "market",
+      "mackerel",
+      "fish",
+      "lemon",
+      "scale",
+      "balance",
+      "gouache",
+      "dry brush"
+    ],
+    "signature": "Broken indigo contours hold bright painted planes together through a leap.",
+    "form": "Bend the fish around the spine. Solve the support height from the tail, flanks and both moving pectoral fins on the curved tray.",
+    "surface": "Attach scuffed pigment patches to the moving facets and pick out glancing edges in broken indigo.",
+    "optics": "Keep daylight shadows ultramarine and leave room above the pans for two separate arcs.",
+    "timing": "Give the fish 1.742 units of lift. Roll the belly into view, sweep the fins clear for contact and let a damped pointer follow the beam.",
+    "frame": 93,
+    "check": "Check for separate blue facets on the flank beside the orange tail. Restore face normals if they blend together.",
+    "bypass": "Smooth shading without painted edges",
+    "source": "scales.hpp mackerel and scales.hpp pigment"
+  },
+  "description": "A blue mackerel and a bright yellow lemon hang in mid-air above a pair of harbourside scales.",
+  "entry": {
+    "main": "frames.cpp:6",
+    "shared": "Create a fresh Screen from media.hpp per frame and pass material IDs and surface coordinates through Sample for the study’s own print callback.",
+    "start": "scales.hpp:190",
+    "keep": "Keep facets enabled and feed stable patch coordinates through Brush and pigment so the scuffs turn with the planes.",
+    "change": "Reshape mackerel using the spine in Fish and retime jump in draw separately because its camera arc has its own start and duration."
+  },
+  "visual": {
+    "hue": 30.05,
+    "colour": "Orange",
+    "brightness": 59.9,
+    "saturation": 30.2,
+    "palette": [
+      "#6bb4b3",
+      "#d7b88b",
+      "#71596a",
+      "#df653b",
+      "#38376a"
+    ],
+    "motion": 5.252,
+    "place": [
+      0.2273,
+      0.0909
+    ],
+    "path": 39,
+    "near": [
+      "35c",
+      "30a",
+      "24a",
+      "28d",
+      "112a",
+      "12d",
+      "27a",
+      "50a",
+      "08a",
+      "130c"
+    ]
+  },
+  "variant": {
+    "sha256": "8be9065e91a15f6156eb430d867a13cb9119f590ff8e8f392aea18ce6c469509",
+    "label": "Smooth shading without painted edges"
+  },
+  "simple": false
+}

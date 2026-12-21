@@ -1,0 +1,88 @@
+{
+  "id": "121b",
+  "number": 374,
+  "style": "Emptiness under pressure",
+  "title": "A Pump for the Piazza",
+  "action": "A fruit seller pumps up a bicycle tyre until the pavement opens and a buried fish fountain starts to play.",
+  "mechanism": "Raise a tiled membrane above a circular pit, compress its inner wall and refract the arcade through the thin crown. Curl each sector back at the rim as the fountain rises.",
+  "risk": "Watch for side walls showing through the thinning shell and for cropped water at the top of the jet.",
+  "poster": 118,
+  "control": "STUDY_CONTROL=1 inflates an opaque, unbroken mound with the same strokes and camera move.",
+  "transfer": "A keyboard swells under a held note and peels back to reveal an orchestra.",
+  "sha256": "22a596f1a0595f66e562ad81fe76a778487fd8680cf67f20d5b7c73729d959b0",
+  "collection": "Surrealism",
+  "recipe": {
+    "family": "Surrealism",
+    "mood": "Mischievous",
+    "scale": "Street",
+    "camera": "Pull back",
+    "movement": "Rupture",
+    "light": "Daylight",
+    "tags": [
+      "pavement",
+      "pressure",
+      "bubble",
+      "bicycle",
+      "pump",
+      "fountain",
+      "fish",
+      "tiles",
+      "arcade",
+      "water",
+      "street vendor"
+    ],
+    "signature": "A paving pattern stretches over a growing pocket of air and curls into a stone flower.",
+    "form": "Split a 1.808-unit circular cap into 16 sectors. Build top skins and undersides, then bridge the cut edges as each gap opens.",
+    "surface": "Anchor the tessellation to the undeformed radial coordinates. Narrow the crown from 0.083 to 0.021 units before splitting it.",
+    "optics": "Render the lit arcade first. Sample it through the dome with a normal offset of 1.8 percent of frame width at peak pressure.",
+    "timing": "Let three strokes add 21, 32.6 and 46.4 percent of the lift. Open the nearest seams first to clear the reveal.",
+    "frame": 65,
+    "check": "The gold fish and arches should show through the paving. If they disappear, check that the thin crown transmits about 80 percent.",
+    "bypass": "Closed opaque pavement",
+    "source": "piazza.h Petal::rind, Act and Plaza::surface"
+  },
+  "description": "A fruit seller stands beside his bicycle as a golden fish fountain sprays water across the paving stones.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep mirror.h for Shape and Print and include solid.h through cravat.h when extracting the study that uses Negative for volume subtraction.",
+    "start": "piazza.h:455",
+    "keep": "Generate the skin, underside and side strips through Petal::rind so their shared edges meet throughout the fold.",
+    "change": "Replace fountain inside render and time its lift against Act and the delayed cut on each sector so it clears the rim."
+  },
+  "visual": {
+    "hue": 28.69,
+    "colour": "Orange",
+    "brightness": 56.2,
+    "saturation": 28.5,
+    "palette": [
+      "#cfa77e",
+      "#3e524d",
+      "#826f50",
+      "#4d9c97",
+      "#b85933"
+    ],
+    "motion": 7.855,
+    "place": [
+      0.2273,
+      0.4091
+    ],
+    "path": 342,
+    "near": [
+      "113c",
+      "115a",
+      "113a",
+      "114b",
+      "125a",
+      "28d",
+      "72b",
+      "119c",
+      "123d",
+      "114d"
+    ]
+  },
+  "variant": {
+    "sha256": "cf81eb6748eef9dc985c894b9b09b1a3f7558e10507c47e10622d1ce35b6c551",
+    "label": "Closed opaque pavement"
+  },
+  "simple": false
+}

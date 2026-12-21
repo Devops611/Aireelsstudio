@@ -1,0 +1,87 @@
+{
+  "id": "97b",
+  "number": 119,
+  "style": "Chronophotographic ranks",
+  "title": "The Last Stride",
+  "action": "A sprinter leaves plaster casts on the runway, plants her pole and swings upside down over the bar.",
+  "mechanism": "Pose a second athlete at nine-frame intervals along the run. Retain full three-dimensional plaster poses in the sun pass while the live jumper rides a pole bent to a circular arc of constant length.",
+  "risk": "Watch the plant and the hand release against the far upright.",
+  "poster": 69,
+  "control": "STUDY_CONTROL=1 drops the previous poses and their shadows.",
+  "transfer": "Keep a glassblower’s changing hand positions around a turning vessel.",
+  "sha256": "629cc9f2355759f715899f12d27a25cbbde2184bbe530efc92f732b96b5f2ae5",
+  "collection": "Science",
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Kinetic",
+    "scale": "Street",
+    "camera": "Track",
+    "movement": "Flight",
+    "light": "Sunset",
+    "tags": [
+      "chronophotography",
+      "multiple exposure",
+      "plaster",
+      "pole vault",
+      "stadium",
+      "athlete",
+      "sports",
+      "motion study",
+      "sprint",
+      "sculpture"
+    ],
+    "signature": "Sunlit casts hold each stride at its original spot, opening a clear stretch of air for the jumper.",
+    "form": "Rebuild the runner at fixed sample times with the same joint solver. Give knees, calves and shoulders separate elliptical sections.",
+    "surface": "Replace live clothing and skin colours with warm plaster. Retain the hair, shoe soles and seams so the pose survives at long range.",
+    "optics": "Include each cast in the shared directional shadow map. Pull away from the track past 26 frames to show the full pole bend.",
+    "timing": "Sample every 9 frames against a 20-frame stride cycle. The uneven phase shows a different stage of push-off on each cast.",
+    "frame": 69,
+    "check": "Three distinct strides should lead towards a single red torso in the air. Stop sampling at take-off if the silhouettes crowd the jump.",
+    "bypass": "Live athlete alone",
+    "source": "ranks.hpp Ranks::jump and Ranks::Pole, athlete.hpp Athlete::leg"
+  },
+  "description": "A pole vaulter hangs from a bending yellow pole, with three white running figures behind her under floodlights.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Pass normalised time to the selected Lab subclass and let its constructor call shoot once, including athlete.hpp explicitly if you separate Rink from ranks.hpp.",
+    "start": "ranks.hpp:18",
+    "keep": "Use jump for both the live pose and frozen casts, toggling only cast so all poses use the same Athlete proportions and joint solver.",
+    "change": "Rekey jump and edit the sampling loop in Ranks, allowing negative frame values because the first cast predates the camera move."
+  },
+  "visual": {
+    "hue": 205.57,
+    "colour": "Blue",
+    "brightness": 20.5,
+    "saturation": 11.8,
+    "palette": [
+      "#1a2532",
+      "#573438",
+      "#5f6c71",
+      "#b6aea0",
+      "#a05232"
+    ],
+    "motion": 13.664,
+    "place": [
+      0.7273,
+      0.7273
+    ],
+    "path": 396,
+    "near": [
+      "55b",
+      "144b",
+      "55d",
+      "63d",
+      "143c",
+      "51b",
+      "139c",
+      "57a",
+      "106d",
+      "126c"
+    ]
+  },
+  "variant": {
+    "sha256": "f9cd468cc2146843fe21a83166977da9afb4d804bbcb636922a9cfccae340b7e",
+    "label": "Live athlete alone"
+  },
+  "simple": false
+}

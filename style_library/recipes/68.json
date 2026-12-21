@@ -1,0 +1,84 @@
+{
+  "id": "17b",
+  "number": 68,
+  "style": "Crossed polarisers",
+  "title": "The weight of light",
+  "action": "Two steel rams squeeze a clear disc until the holes split apart and a wave of colour drains from both halves.",
+  "mechanism": "Solve a planar spring network around nine bores and integrate its stress tensor along refracted rays. Use white light interference to colour the plate. Compress the highest fringe orders and increase spectral sampling where the bands crowd together.",
+  "risk": "The fracture and release wave are staged. Look for an abrupt jump where the crack reaches the top and bottom holes.",
+  "poster": 101,
+  "control": "STUDY_CONTROL=1 holds the optical delay constant while keeping refraction, pressure, fracture and camera movement.",
+  "transfer": "Follow the load through a transparent running shoe as a heel lands on uneven paving.",
+  "sha256": "1ab47fc5dfe7ec8697bc237e3aebfba9faa8d7fdca0caf067d109dbb54c33bfc",
+  "collection": "Science",
+  "recipe": {
+    "family": "Science",
+    "mood": "Tense",
+    "scale": "Macro",
+    "camera": "Push in",
+    "movement": "Rupture",
+    "light": "Transmitted",
+    "tags": [
+      "photoelasticity",
+      "stress",
+      "polarisation",
+      "fracture",
+      "plastic",
+      "press",
+      "rainbow"
+    ],
+    "signature": "Stress bands crowd around holes and vanish when the load releases.",
+    "form": "Build a perforated disc with a planar spring network around nine bores and split along the loaded diameter.",
+    "surface": "Integrate the stress tensor along refracted paths. Scale the principal difference by 9.21, compress orders above 2.93 and sample the spectrum more densely where the retardation gradient is steep.",
+    "optics": "Frame the specimen against a dark field with narrow bright metal reflections defining the load axis.",
+    "timing": "Add the main 0.715 load increment from 20.4% to 61%. Open the seam between 51.3% and 65.7% with the upper crack leading the lower one.",
+    "frame": 96,
+    "check": "Check for curved bands hugging the bores. Increase samples near the contact points if they collapse into grey.",
+    "bypass": "Constant optical delay",
+    "source": "platen.hpp Elastic and fracture.hpp photo"
+  },
+  "description": "Rainbow bands ripple around the holes in a clear disc split between two steel plates.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Keep bench.hpp and its lens.hpp dependency for Shop geometry, Raster depth and Img optics, with each take’s additional headers for its optical effect.",
+    "start": "b.hpp:46",
+    "keep": "Retain photo and the Elastic tensor lookup so each refracted segment contributes stress before the spectrum is sampled.",
+    "change": "Repose the Plate pair and ram calls in frame, keeping the split in count aligned with the onset of u so separation and unloading agree."
+  },
+  "visual": {
+    "hue": 214.95,
+    "colour": "Blue",
+    "brightness": 28.0,
+    "saturation": 17.7,
+    "palette": [
+      "#1d2538",
+      "#7998ad",
+      "#9ca163",
+      "#924479",
+      "#3b3eb6"
+    ],
+    "motion": 6.564,
+    "place": [
+      0.8182,
+      0.8636
+    ],
+    "path": 459,
+    "near": [
+      "07d",
+      "98d",
+      "103d",
+      "109b",
+      "106a",
+      "105a",
+      "97c",
+      "141a",
+      "105b",
+      "102b"
+    ]
+  },
+  "variant": {
+    "sha256": "6cc20584ed1f3988d0d4a6fb704d6edd313f9b0bec9be972d76289389a0a40b9",
+    "label": "Constant optical delay"
+  },
+  "simple": false
+}

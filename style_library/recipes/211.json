@@ -1,0 +1,86 @@
+{
+  "id": "70c",
+  "number": 211,
+  "style": "Fluted slab serifs",
+  "title": "The Gutter Regatta",
+  "action": "A scarlet bath duck rounds both bowls of a rooftop g and springs from its curled foot into a striped pool.",
+  "mechanism": "Sweep a banked open channel down a graded double-storey g. Widen the upright strokes and set square slab ends on the ear and the launch lip.",
+  "risk": "The entrance needs enough clearance for the sailor’s cap as the duck crosses under it.",
+  "poster": 54,
+  "control": "STUDY_CONTROL=1 keeps the grade and replaces the letter strokes with an unbanked channel of constant width.",
+  "transfer": "Route a night train through snow on a trestle shaped like a seven.",
+  "sha256": "0c436a5b78361ed5cd4a317a1468bc9cd8c3bc04fc71fcee5509939450bab4c7",
+  "collection": "Design",
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Playful",
+    "scale": "Street",
+    "camera": "Overhead",
+    "movement": "Flow",
+    "light": "Overcast",
+    "tags": [
+      "typography",
+      "slab serif",
+      "letter g",
+      "water slide",
+      "duck",
+      "rain",
+      "rooftop",
+      "pool",
+      "splash"
+    ],
+    "signature": "The walls of a waterslide draw a lowercase g, with its ear catching rain and its foot curling into a jump.",
+    "form": "Sweep a double-storey letter in 422 sections. Start with a half-width of 0.336 and add 0.194 times the squared upright tangent component.",
+    "surface": "Bank the walls and water together. Drive the white wake from distance along the channel and pile it against both rails.",
+    "optics": "Start beside the rider, rise to a 12.742-unit overhead view and drop to eye level at the apex of the jump.",
+    "timing": "Move by arc length through frame 97. Give the rider 25 frames in free flight and start the splash on contact.",
+    "frame": 54,
+    "check": "The upper ear should finish in a blunt slab and the vertical strokes should outweigh the link. Compare the constant-width channel.",
+    "bypass": "Constant-width channel",
+    "source": "gutter.hpp at, course, channels and set"
+  },
+  "description": "A red bath duck floats in a blue water slide shaped like a lower-case g beside a round pool.",
+  "entry": {
+    "main": "main.cpp:23",
+    "shared": "Keep kit.hpp and both Stage dispatches in main.cpp when extracting a take, including the separate Question::background branch for the harbour sky.",
+    "start": "gutter.hpp:30",
+    "keep": "Use Gutter::at for the shared bank and width of each Section and run course before channels to populate path with cumulative arc distances.",
+    "change": "Redraw spine and relocate basin together, adjusting the jump tangent in course to match the new exit direction."
+  },
+  "visual": {
+    "hue": 193.0,
+    "colour": "Teal",
+    "brightness": 42.4,
+    "saturation": 31.3,
+    "palette": [
+      "#285668",
+      "#25a9bc",
+      "#c0cac1",
+      "#d5bd5c",
+      "#d23131"
+    ],
+    "motion": 24.47,
+    "place": [
+      1.0,
+      0.4545
+    ],
+    "path": 138,
+    "near": [
+      "66a",
+      "116b",
+      "76b",
+      "122c",
+      "107b",
+      "140d",
+      "96c",
+      "106c",
+      "133b",
+      "128b"
+    ]
+  },
+  "variant": {
+    "sha256": "c00758366b1c96efdcac64f19f98d0de37dcf0f06cf26a18027737eec217ff88",
+    "label": "Constant-width channel"
+  },
+  "simple": false
+}

@@ -1,0 +1,85 @@
+{
+  "id": "18d",
+  "number": 76,
+  "style": "Canopy gouache",
+  "title": "The Sleeping Gate",
+  "action": "Fig roots pry loose a carved brow, split the stone face and reveal a sunlit path to a temple.",
+  "mechanism": "Cut a second fault through one eyebrow and let the relief hinge out as the roots part the stone. Bind dry brush grain to each carved fragment and wash distant layers with warm mist.",
+  "risk": "The small root tips can disappear in the mottled brow before the stone gives way. Watch the narrow gap for a clear view of the spire.",
+  "poster": 79,
+  "control": "STUDY_CONTROL=1 removes the broken paint values and bristle grain from the near surfaces.",
+  "transfer": "Have the roof of an opera house peel open to expose a packed balcony to a thunderstorm.",
+  "sha256": "da495e9f297da623ad71450db704a482b78a2dd1967cf446279c5badc24ffb6c",
+  "collection": "Fine art",
+  "recipe": {
+    "family": "Painting",
+    "mood": "Awe",
+    "scale": "Monumental",
+    "camera": "Push in",
+    "movement": "Rupture",
+    "light": "Sunset",
+    "tags": [
+      "jungle",
+      "temple",
+      "sandstone",
+      "ruins",
+      "roots",
+      "relief",
+      "painting",
+      "fracture"
+    ],
+    "signature": "A painted stone portrait splits to frame a distant sunlit sanctuary.",
+    "form": "Displace the stone face in relief and cut the slabs along a shared fracture. Split triangles at a second fault over one brow and keep matching surfaces on the loose fragment and its socket.",
+    "surface": "Anchor dry bristles to each moving surface and break the canopy shadows into broad paint values.",
+    "optics": "Wash the distant spires with warm haze and hold dark green foliage against the lit opening.",
+    "timing": "Pry the carved brow out from 30.3 percent and release it at 42.4 percent. Separate the slabs unevenly and advance down the sunlit path from 61 percent.",
+    "frame": 69,
+    "check": "Check the cheeks for interrupted gold strokes. Smooth cheeks require restoring the surface grain before atmospheric fading.",
+    "bypass": "Smooth near surfaces",
+    "source": "sanctuary.hpp carving, Shot::looseBrow and ink"
+  },
+  "description": "Roots grip both halves of a split stone face, framing a temple against a low golden sun.",
+  "entry": {
+    "main": "botanical.cpp:6",
+    "shared": "Reuse Image and write from shared.hpp, with Mesh and Film for the solid studies and Slide accumulating optical channels directly for the cell.",
+    "start": "sanctuary.hpp:74",
+    "keep": "Preserve the surface coordinates through motion and looseBrow so ink can break the shading into fixed brush marks.",
+    "change": "Reshape carving and panel together, relocating the hinge and centre in looseBrow because the cut belongs specifically to the negative side."
+  },
+  "visual": {
+    "hue": 30.66,
+    "colour": "Orange",
+    "brightness": 29.7,
+    "saturation": 19.1,
+    "palette": [
+      "#273534",
+      "#295537",
+      "#8d5f3d",
+      "#e0973e",
+      "#f3f1a5"
+    ],
+    "motion": 5.469,
+    "place": [
+      0.5,
+      0.8636
+    ],
+    "path": 426,
+    "near": [
+      "34a",
+      "30d",
+      "32d",
+      "20a",
+      "30b",
+      "35d",
+      "05d",
+      "34b",
+      "30a",
+      "136c"
+    ]
+  },
+  "variant": {
+    "sha256": "4171ff785d891c5724f091d50ddc7e9ad5ef206735180681bbcb3c5529176ce8",
+    "label": "Smooth near surfaces"
+  },
+  "simple": false
+}

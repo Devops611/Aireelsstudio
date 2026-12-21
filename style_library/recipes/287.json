@@ -1,0 +1,87 @@
+{
+  "id": "103b",
+  "number": 287,
+  "style": "Air-gap interference",
+  "title": "A Grain Under Glass",
+  "action": "A knurled wheel screws a ruby probe into a rocking watch crystal and splits the rings beside a tiny inclusion.",
+  "mechanism": "Compute the two reflected paths in the air wedge between a loaded glass shell and its optical flat. Integrate three narrow spectral bands at the local viewing angle.",
+  "risk": "Watch for the ruby meeting the glass before the second whorl opens.",
+  "poster": 102,
+  "control": "STUDY_CONTROL=1 adds the reflected powers incoherently while retaining the front surface and the moving clamp.",
+  "transfer": "Two translucent pages meet under a bookbinder’s press.",
+  "sha256": "bd8dbb18c14e193ea96c931d2ad610127b13b7aaf9c11b5655b3d123a173ee8f",
+  "collection": "Science",
+  "recipe": {
+    "family": "Optics",
+    "mood": "Elegant",
+    "scale": "Macro",
+    "camera": "Tilt",
+    "movement": "Transformation",
+    "light": "Reflected",
+    "tags": [
+      "thin film",
+      "Newton rings",
+      "air wedge",
+      "iridescence",
+      "interference",
+      "rainbow",
+      "polished glass",
+      "micrometer",
+      "brass",
+      "watch crystal"
+    ],
+    "signature": "The slightest shift between two clear surfaces pulls a sequence of spectral rings out of round.",
+    "form": "Support a curved shell above a polished plane. Combine a quadratic gap in micrometres with a local rise and a neighbouring depression.",
+    "surface": "Scale the gap profile by 0.686 to widen the fringes. Reverse phase at one interface and use twice the gap times the incidence cosine.",
+    "optics": "Sample bands at 642, 540 and 451 nanometres with neighbours offset by 2.75 percent. Keep front reflections separate.",
+    "timing": "Lower the camera to the lead screw for frames 48–72. Let its crossbar turn 9.85 radians, then rise to reveal the pressure pattern.",
+    "frame": 102,
+    "check": "The second eye should touch the ruby. Compare the control for bare glass under the same fully visible screw.",
+    "bypass": "Incoherent reflections",
+    "source": "b.hpp Cell::gap and Cell::fringes"
+  },
+  "description": "Rainbow rings bend around the red tip of a brass probe touching a circular watch glass.",
+  "entry": {
+    "main": "main.cpp:6",
+    "shared": "Each scene sets the lens and light before submitting geometry to Pass, supplies its own materials to develop and leaves optics to print.",
+    "start": "b.hpp:44",
+    "keep": "Keep fringes evaluating the spectral bands from the signed gap in micrometres and the viewing incidence.",
+    "change": "Change the load in Cell and the inclusion in gap, tying theta and pinch to press so the screw and optical pattern agree."
+  },
+  "visual": {
+    "hue": 38.5,
+    "colour": "Orange",
+    "brightness": 36.5,
+    "saturation": 18.3,
+    "palette": [
+      "#1c2f31",
+      "#97784f",
+      "#8fa5ad",
+      "#a1dc87",
+      "#b06ec8"
+    ],
+    "motion": 8.023,
+    "place": [
+      0.3636,
+      0.5909
+    ],
+    "path": 284,
+    "near": [
+      "109d",
+      "108d",
+      "77d",
+      "87a",
+      "64a",
+      "49d",
+      "127a",
+      "73d",
+      "54b",
+      "111b"
+    ]
+  },
+  "variant": {
+    "sha256": "7952d39b8a0fd689f54205acafcfa2256e33003251d02c9b9252621be207929a",
+    "label": "Incoherent reflections"
+  },
+  "simple": false
+}
