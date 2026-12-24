@@ -1,4 +1,5 @@
 """Caption regressions: real pauses, provenance, complete script and safe pixels."""
+import os
 from pathlib import Path
 import math
 import re
@@ -14,6 +15,17 @@ from unittest.mock import patch
 import numpy as np
 
 import voice
+
+
+_DEJAVU_FONT_CANDIDATES = (
+    Path('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'),
+    Path('/usr/share/fonts/dejavu-sans-fonts/DejaVuSans.ttf'),
+    Path('/usr/share/fonts/TTF/DejaVuSans.ttf'),
+)
+
+
+def _find_dejavu_font():
+    return next((path for path in _DEJAVU_FONT_CANDIDATES if path.is_file()), None)
 
 
 class Capture:
@@ -207,9 +219,100 @@ class CaptionSync(unittest.TestCase):
         self.assertEqual(words.source, 'estimated_duration')
         self.assertEqual(' '.join(cue[2] for cue in words), 'Original story.')
 
+    def test_whisper_model_is_cached_and_cpu_threads_bounded(self):
+        init_calls = []
+        recognized = [SimpleNamespace(start=0., end=.4, word='Original'),
+                      SimpleNamespace(start=.5, end=.9, word='story.')]
 
-@unittest.skipUnless(shutil.which('ffmpeg') and
-                     Path('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf').is_file(),
+        class FakeWhisperModel:
+            def __init__(self, *args, **kwargs):
+                init_calls.append((args, kwargs))
+
+            def transcribe(self, *args, **kwargs):
+                return [SimpleNamespace(words=recognized)], None
+
+        module = SimpleNamespace(WhisperModel=FakeWhisperModel)
+        with tempfile.TemporaryDirectory() as directory:
+            with patch.object(voice.shutil, 'which', return_value='/usr/bin/espeak'), \
+                    patch.object(voice.subprocess, 'run'), \
+                    patch.dict(sys.modules, {'faster_whisper': module}), \
+                    patch.dict(os.environ, {'WHISPER_MODEL': 'base'}):
+                _, first = voice.synthesize('Original story.', Path(directory) / 's1.wav',
+                                            {'alignment': 'whisper'}, lambda _: 1.)
+                _, second = voice.synthesize('Original story.', Path(directory) / 's2.wav',
+                                             {'alignment': 'whisper'}, lambda _: 1.)
+        self.assertEqual(len(init_calls), 1)
+        kwargs = init_calls[0][1]
+        self.assertEqual(kwargs.get('device'), 'cpu')
+        self.assertEqual(kwargs.get('compute_type'), 'int8')
+        self.assertIn('cpu_threads', kwargs)
+        self.assertGreaterEqual(kwargs['cpu_threads'], 1)
+        self.assertLessEqual(kwargs['cpu_threads'], 2)
+        self.assertEqual(first.source, 'whisper_transcription')
+        self.assertEqual(second.source, 'whisper_transcription')
+
+    def test_edge_tts_retry_clears_partial_word_boundaries(self):
+        attempts = {'count': 0}
+
+        class FlakyCommunicate:
+            def __init__(self, text, voice_name, rate='+0%', boundary='WordBoundary'):
+                self.text = text
+
+            async def stream(self):
+                attempts['count'] += 1
+                yield {'type': 'audio', 'data': b'ID3-partial'}
+                yield {'type': 'WordBoundary', 'offset': 0, 'duration': 2000000, 'text': 'Keep'}
+                if attempts['count'] == 1:
+                    raise RuntimeError('transient edge websocket error')
+                yield {'type': 'WordBoundary', 'offset': 3000000, 'duration': 4000000, 'text': 'word.'}
+
+        module = SimpleNamespace(Communicate=FlakyCommunicate)
+        with tempfile.TemporaryDirectory() as directory:
+            wav = Path(directory) / 'edge.wav'
+            with patch.object(voice.subprocess, 'run') as run, \
+                    patch.dict(sys.modules, {'edge_tts': module}):
+                length, words = voice.synthesize(
+                    'Keep word.', wav, {'voice_provider': 'edge', 'language': 'en'}, lambda _: 1.0)
+        self.assertEqual(attempts['count'], 2)
+        self.assertEqual(length, 1.0)
+        self.assertEqual(words.source, 'edge_word_boundary')
+        self.assertEqual([cue[2] for cue in words], ['Keep', 'word.'])
+        self.assertEqual(run.call_count, 1)
+
+    def test_whisper_decodes_existing_wav_to_float32_ndarray(self):
+        transcribe_calls = []
+        recognized = [SimpleNamespace(start=0., end=.4, word='Original'),
+                      SimpleNamespace(start=.5, end=.9, word='story.')]
+
+        class FakeWhisperModel:
+            def __init__(self, *args, **kwargs):
+                pass
+
+            def transcribe(self, audio, *args, **kwargs):
+                transcribe_calls.append((audio, kwargs))
+                return [SimpleNamespace(words=recognized)], None
+
+        pcm_f32 = np.array([0.1, -0.2, 0.3, -0.4], dtype=np.float32).tobytes()
+        module = SimpleNamespace(WhisperModel=FakeWhisperModel)
+        with tempfile.TemporaryDirectory() as directory:
+            wav = Path(directory) / 'voice.wav'
+            wav.write_bytes(b'RIFF-stub')
+            with patch.object(voice.shutil, 'which', return_value='/usr/bin/espeak'), \
+                    patch.object(voice.subprocess, 'run'), \
+                    patch.object(voice.subprocess, 'check_output', return_value=pcm_f32) as check_out, \
+                    patch.dict(sys.modules, {'faster_whisper': module}):
+                _, words = voice.synthesize('Original story.', wav, {'alignment': 'whisper'}, lambda _: 1.)
+        self.assertEqual(check_out.call_count, 1)
+        self.assertEqual(len(transcribe_calls), 1)
+        audio_arg, _ = transcribe_calls[0]
+        self.assertIsInstance(audio_arg, np.ndarray)
+        self.assertEqual(audio_arg.dtype, np.float32)
+        self.assertEqual(audio_arg.ndim, 1)
+        self.assertEqual(len(audio_arg), 4)
+        self.assertEqual(words.source, 'whisper_transcription')
+
+
+@unittest.skipUnless(shutil.which('ffmpeg') and _find_dejavu_font() is not None,
                      'FFmpeg/libass and the deployed caption font are required')
 class RealCaptionPixels(unittest.TestCase):
     def render(self, root, time):

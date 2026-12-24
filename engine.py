@@ -2,6 +2,7 @@
 from voice import synthesize, captions, stamp
 import subprocess as sp
 import math
+import os
 import unicodedata
 import wave
 from pathlib import Path
@@ -132,6 +133,38 @@ def headline_color(background):
         ink = luminance(color)
         return (max(bg, ink) + .05) / (min(bg, ink) + .05)
     return max(('182335', 'F7F8FC'), key=contrast)
+
+
+_EN_FONT_CANDIDATES = (
+    '/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',
+    '/usr/share/fonts/dejavu-sans-fonts/DejaVuSans.ttf',
+    '/usr/share/fonts/TTF/DejaVuSans.ttf',
+    'C:/Windows/Fonts/arial.ttf',
+)
+
+_BN_FONT_CANDIDATES = (
+    '/usr/share/fonts/truetype/noto/NotoSansBengali-Regular.ttf',
+    '/usr/share/fonts/google-noto/NotoSansBengali-Regular.ttf',
+    '/usr/share/fonts/google-noto-sans-bengali/NotoSansBengali-Regular.ttf',
+    '/usr/share/fonts/noto/NotoSansBengali-Regular.ttf',
+    'C:/Windows/Fonts/Nirmala.ttf',
+    'C:/Windows/Fonts/Vrinda.ttf',
+)
+
+
+def _escape_ffmpeg_filter_path(path):
+    """Escape backslashes and colons for FFmpeg filtergraph option values."""
+    return str(path).replace('\\', '\\\\').replace(':', '\\:')
+
+
+def _resolve_font_arg(language):
+    """Return a drawtext fontfile=<escaped> or fallback font='...' argument."""
+    is_bn = language == 'bn'
+    candidates = _BN_FONT_CANDIDATES if is_bn else _EN_FONT_CANDIDATES
+    for candidate in candidates:
+        if Path(candidate).is_file():
+            return f"fontfile={_escape_ffmpeg_filter_path(candidate)}"
+    return "font='Noto Sans Bengali'" if is_bn else "font='DejaVu Sans'"
 
 
 def run(args, cwd):
@@ -336,6 +369,8 @@ def render_video(p, d, styles, progress):
     base_bg, base_fg = styles[p['style']]
     ref = p.get('reference_style') or {}
     base_bg, base_fg = ref.get('background', base_bg), ref.get('foreground', base_fg)
+    font_arg = _resolve_font_arg(p.get('language'))
+    preset = os.getenv('FFMPEG_PRESET', 'veryfast').strip() or 'veryfast'
     clips, cuts, subtitles, records, caption_warnings = [], [], [], [], []
     elapsed_frames = 0
     for i, (text, scene, count, words) in enumerate(zip(scenes, metadata, plan.scene_frames, timings)):
@@ -388,40 +423,42 @@ def render_video(p, d, styles, progress):
             source = ['-i', f'{i}-visual.mp4']
         text_color = 'F7F8FC' if imported else headline_color(bg)
         label_color = 'F7F8FC' if imported else fg
-        font = ('/usr/share/fonts/truetype/noto/NotoSansBengali-Regular.ttf'
-                if p.get('language') == 'bn' else '/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf')
-        # Dynamic alternating camera motion behind crisp stationary headline & captions
-        cam_mode = i % 4
-        if cam_mode == 0:
-            # Slow cinematic push-in (1.00 -> 1.09)
-            z_expr = f"1+0.09*min(on/{max(1, count)},1)"
-            x_expr = "iw/2-(iw/zoom/2)"
-            y_expr = "ih/2-(ih/zoom/2)"
-        elif cam_mode == 1:
-            # Subtle pan left -> right with 1.06x crop
-            z_expr = "1.06"
-            x_expr = f"(iw-iw/zoom)*min(on/{max(1, count)},1)"
-            y_expr = "ih/2-(ih/zoom/2)"
-        elif cam_mode == 2:
-            # Dramatic slow pull-out (1.09 -> 1.00)
-            z_expr = f"1.09-0.09*min(on/{max(1, count)},1)"
-            x_expr = "iw/2-(iw/zoom/2)"
-            y_expr = "ih/2-(ih/zoom/2)"
+        if imported and media['kind'] == 'video':
+            # Preserve imported video framing and frozen tail frames without zoompan drift.
+            motion_filter = "eq=contrast=1.06:saturation=1.10,vignette=angle=PI/5"
         else:
-            # Subtle pan right -> left with 1.06x crop
-            z_expr = "1.06"
-            x_expr = f"(iw-iw/zoom)*(1-min(on/{max(1, count)},1))"
-            y_expr = "ih/2-(ih/zoom/2)"
-        motion_filter = (
-            f"zoompan=z='{z_expr}':x='{x_expr}':y='{y_expr}':d=1:s=1080x1920:fps={FPS},"
-            "eq=contrast=1.06:saturation=1.10,"
-            "vignette=angle=PI/5"
-        )
+            # Dynamic alternating camera motion behind crisp stationary headline & captions
+            cam_mode = i % 4
+            if cam_mode == 0:
+                # Slow cinematic push-in (1.00 -> 1.09)
+                z_expr = f"1+0.09*min(on/{max(1, count)},1)"
+                x_expr = "iw/2-(iw/zoom/2)"
+                y_expr = "ih/2-(ih/zoom/2)"
+            elif cam_mode == 1:
+                # Subtle pan left -> right with 1.06x crop
+                z_expr = "1.06"
+                x_expr = f"(iw-iw/zoom)*min(on/{max(1, count)},1)"
+                y_expr = "ih/2-(ih/zoom/2)"
+            elif cam_mode == 2:
+                # Dramatic slow pull-out (1.09 -> 1.00)
+                z_expr = f"1.09-0.09*min(on/{max(1, count)},1)"
+                x_expr = "iw/2-(iw/zoom/2)"
+                y_expr = "ih/2-(ih/zoom/2)"
+            else:
+                # Subtle pan right -> left with 1.06x crop
+                z_expr = "1.06"
+                x_expr = f"(iw-iw/zoom)*(1-min(on/{max(1, count)},1))"
+                y_expr = "ih/2-(ih/zoom/2)"
+            motion_filter = (
+                f"zoompan=z='{z_expr}':x='{x_expr}':y='{y_expr}':d=1:s=1080x1920:fps={FPS},"
+                "eq=contrast=1.06:saturation=1.10,"
+                "vignette=angle=PI/5"
+            )
         vf = (f"{source_filter},{motion_filter},drawtext=font='DejaVu Sans':text='REELS STUDIO':"
               f"fontcolor=0x{label_color}:fontsize=28:x=100:y=110,"
               f"drawtext=font='DejaVu Sans':text='{i+1:02d} / {len(scenes):02d}':"
               f"fontcolor=0x{label_color}:fontsize=28:x=w-tw-100:y=110,"
-              f"drawtext=fontfile={font}:textfile={i}.txt:expansion=none:"
+              f"drawtext={font_arg}:textfile={i}.txt:expansion=none:"
               f"fontcolor=0x{text_color}:fontsize={layout['font_size']}:"
               f"line_spacing={layout['line_spacing']}:x=(w-tw)/2:y=270+(280-th)/2")
         if caption['effective_mode'] != 'off':
@@ -437,7 +474,7 @@ def render_video(p, d, styles, progress):
         # Closed GOPs are at most two seconds; scene boundaries also start an IDR.
         run(['ffmpeg', '-nostdin', '-y', '-v', 'error', *source, '-vf', vf,
              '-an', '-frames:v', str(count), '-r', str(FPS), '-fps_mode', 'cfr',
-             '-c:v', 'libx264', '-threads', '2', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p',
+             '-c:v', 'libx264', '-threads', '2', '-preset', preset, '-crf', '18', '-pix_fmt', 'yuv420p',
              '-bf', '0', '-g', str(FPS * 2), '-keyint_min', str(FPS * 2), '-sc_threshold', '0',
              '-flags', '+cgop', '-x264-params', 'open-gop=0', '-video_track_timescale', '30000', clip], directory)
         clips.append(clip)
@@ -479,7 +516,7 @@ def render_video(p, d, styles, progress):
         )
         run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', 'joined.mp4', '-i', 'narration.wav',
              '-i', 'sound.wav', '-filter_complex', reframe + mix, '-map', '[vout]', '-map', '[a]',
-             '-c:v', 'libx264', '-preset', 'veryfast', '-pix_fmt', 'yuv420p',
+             '-c:v', 'libx264', '-threads', '2', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p',
              '-video_track_timescale', '30000', '-movie_timescale', str(SAMPLE_RATE),
              '-c:a', 'aac', '-profile:a', 'aac_low',
              '-ar', str(SAMPLE_RATE), '-ac', '2', '-b:a', '192k', '-movflags', '+faststart', 'video.mp4'], directory)

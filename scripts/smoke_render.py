@@ -123,7 +123,7 @@ def run(state, output=None, postgres_url=None):
             assert (video_stream['codec_name'], video_stream['width'], video_stream['height'], video_stream['r_frame_rate']) == ('h264', 1080, 1920, '30/1')
             assert any(s['codec_name'] == 'aac' for s in probe['streams'])
             # Earlier features now use the same account and metered queue.
-            brand, _ = ok('/api/brands', {'name':'Demo Studio', 'client':'Internal demo', 'color':'#A78BFA', 'topic':'Storytelling'}, expected=201)
+            brand, _ = ok('/api/brands', {'name':'Demo Studio', 'client':'Internal demo', 'color':'#A78BFA', 'topic':'Storytelling', 'audience':'Short-form video creators'}, expected=201)
             campaign, _ = ok('/api/campaign', {'name':'Product launch', 'goal':'Awareness', 'topic':'Storytelling',
                             'start':'2026-12-15', 'days':1, 'limit':1, 'providers':['youtube'], 'brand_id':brand['id']}, expected=201)
             ok('/api/campaign/action', {'id':campaign['id'],'action':'dispatch'})

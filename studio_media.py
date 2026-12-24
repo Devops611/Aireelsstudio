@@ -318,9 +318,12 @@ def render_source(project, scene, directory):
     filename = Path(directory) / staged_name(source)
     if filename.is_symlink() or not filename.is_file() or filename.stat().st_size != source['bytes']:
         raise ValueError('Selected media is missing from the render attempt')
+    digest = hashlib.sha256()
     with filename.open('rb') as uploaded:
-        if hashlib.file_digest(uploaded, 'sha256').hexdigest() != source['sha256']:
-            raise ValueError('Selected media failed its render integrity check')
+        for block in iter(lambda: uploaded.read(1024 * 1024), b''):
+            digest.update(block)
+    if digest.hexdigest() != source['sha256']:
+        raise ValueError('Selected media failed its render integrity check')
     return source, filename
 
 

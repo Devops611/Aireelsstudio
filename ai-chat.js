@@ -27,6 +27,7 @@
   };
 
   let creatorRecipes = [];
+  let pendingPrepare = null;
 
   function loadSaved() {
     try {
@@ -166,7 +167,25 @@
     return ctx;
   }
 
-  function applyEdits(edits) {
+  async function syncPreparedStoryboard() {
+    if (pendingPrepare) {
+      try { await pendingPrepare; } catch (_) {}
+    }
+    const creator = window.StudioCreator;
+    if (!creator || typeof creator.action !== 'function') return null;
+    const snap = creator.snapshot?.();
+    if (!snap?.canEdit || snap?.blocked || snap?.loading || snap?.busy) return null;
+    if (!String($('s')?.value || '').trim()) return null;
+    const task = Promise.resolve().then(() => creator.action('prepare')).catch(() => null);
+    pendingPrepare = task;
+    try {
+      return await task;
+    } finally {
+      if (pendingPrepare === task) pendingPrepare = null;
+    }
+  }
+
+  function applyEdits(edits, options = {}) {
     if (!edits || typeof edits !== 'object') return;
     const fire = (el) => {
       if (!el) return;
@@ -197,61 +216,108 @@
     if (typeof edits.music === 'boolean' && $('music')) { $('music').checked = edits.music; fire($('music')); }
     if (typeof edits.sfx === 'boolean' && $('sfx')) { $('sfx').checked = edits.sfx; fire($('sfx')); }
     appendMessage('system', 'Applied pro edits to Studio project.');
+    if (!options.skipPrepare) {
+      syncPreparedStoryboard();
+    }
   }
 
   async function triggerRealRender(edits, btn) {
-    applyEdits(edits);
-    const lines = String(edits.script || $('s')?.value || '')
-      .split(/\r?\n/)
-      .map((l) => l.trim())
-      .filter(Boolean);
-    if (!lines.length) {
-      appendMessage('assistant', 'Cannot render: script is empty.');
-      return;
-    }
-    const wordCount = lines.join(' ').split(/\s+/).filter(Boolean).length;
-    const requestedDur = Number.isInteger(edits.duration) ? edits.duration : (Number($('target-seconds')?.value) || 30);
-    const speed = Number.isInteger(edits.speed) ? edits.speed : (Number($('speed')?.value) || 0);
-    const wps = 2.15 * (1 + speed / 100);
-    const minSafeDur = Math.max(5, Math.min(240, Math.ceil(wordCount / Math.max(1.2, wps) + lines.length * 0.9 + 4)));
-    const targetSeconds = Math.min(240, Math.max(requestedDur, minSafeDur));
-    if (targetSeconds > requestedDur) {
-      if ($('target-seconds')) {
-        $('target-seconds').value = String(targetSeconds);
-        $('target-seconds').dispatchEvent(new Event('change', { bubbles: true }));
-      }
-      appendMessage('system', `Auto-adjusted max duration from ${requestedDur}s to ${targetSeconds}s so complete narration fits without cutting.`);
-    }
-    const spec = {
-      title: String(edits.title || $('t')?.value || 'AI Studio Video').slice(0, 100),
-      script: lines.join('\n'),
-      style: edits.style || $('style')?.value || 'cinematic',
-      language: edits.language || $('language')?.value || 'en',
-      target_seconds: targetSeconds,
-      pacing_mode: $('pacing-mode')?.value || 'natural',
-      speed,
-      voice_provider: edits.voice_provider || $('voice_provider')?.value || 'edge',
-      voice_gender: edits.voice_gender || $('voice_gender')?.value || 'female',
-      voice_name: edits.voice_name || $('voice_name')?.value || '',
-      caption_mode: (edits.captions === 'phrase' ? 'plain' : edits.captions) || $('caption_mode')?.value || 'karaoke',
-      aspect_ratio: edits.aspect_ratio || $('aspect_ratio')?.value || '9:16',
-      music_mood: edits.music_mood || $('music_mood')?.value || 'cinematic',
-      music: typeof edits.music === 'boolean' ? edits.music : ($('music')?.checked !== false),
-      sfx: typeof edits.sfx === 'boolean' ? edits.sfx : ($('sfx')?.checked !== false),
-      scenes: lines,
-      storyboard: lines.map((narration) => ({
-        narration,
-        transition: $('transition')?.value || 'fade',
-        visual: 'orbit',
-        duration: 0,
-      })),
-    };
+    const cleanEdits = edits && typeof edits === 'object' ? edits : {};
     btn.disabled = true;
     try {
+      if (pendingPrepare) {
+        try { await pendingPrepare; } catch (_) {}
+      }
+      applyEdits(cleanEdits, { skipPrepare: true });
+      const lines = String(cleanEdits.script || $('s')?.value || '')
+        .split(/\r?\n/)
+        .map((l) => l.trim())
+        .filter(Boolean);
+      if (!lines.length) {
+        appendMessage('assistant', 'Cannot render: script is empty.');
+        return;
+      }
+      const wordCount = lines.join(' ').split(/\s+/).filter(Boolean).length;
+      const requestedDur = Number.isInteger(cleanEdits.duration) ? cleanEdits.duration : (Number($('target-seconds')?.value) || 30);
+      const speed = Number.isInteger(cleanEdits.speed) ? cleanEdits.speed : (Number($('speed')?.value) || 0);
+      const wps = 2.15 * (1 + speed / 100);
+      const minSafeDur = Math.max(5, Math.min(240, Math.ceil(wordCount / Math.max(1.2, wps) + lines.length * 0.9 + 4)));
+      const targetSeconds = Math.min(240, Math.max(requestedDur, minSafeDur));
+      if (targetSeconds > requestedDur) {
+        if ($('target-seconds')) {
+          $('target-seconds').value = String(targetSeconds);
+          $('target-seconds').dispatchEvent(new Event('input', { bubbles: true }));
+          $('target-seconds').dispatchEvent(new Event('change', { bubbles: true }));
+        }
+        appendMessage('system', `Auto-adjusted max duration from ${requestedDur}s to ${targetSeconds}s so complete narration fits without cutting.`);
+      }
+      await syncPreparedStoryboard();
+      const snap = window.StudioCreator?.snapshot?.();
+      const settings = snap?.document?.settings || {};
+      const rawScript = lines.join('\n');
+      const hasAlignedPrepared = Boolean(
+        snap?.prepared &&
+        Array.isArray(snap.scenes) &&
+        snap.scenes.length > 0 &&
+        (!window.StudioVideo?.aligned || window.StudioVideo.aligned(rawScript, snap.scenes))
+      );
+      const storyboard = hasAlignedPrepared
+        ? snap.scenes.map((scene) => ({
+            narration: scene.narration,
+            transition: scene.transition || settings.transition || $('transition')?.value || 'fade',
+            visual: scene.visual || 'orbit',
+            duration: Number.isFinite(Number(scene.duration)) ? Number(scene.duration) : 0,
+            ...(scene.visual_kind !== undefined ? { visual_kind: scene.visual_kind } : {}),
+            ...(scene.headline !== undefined ? { headline: scene.headline } : {}),
+            ...(scene.style_recipe_id !== undefined ? {
+              style_recipe_id: scene.style_recipe_id,
+              style_recipe_mode: scene.style_recipe_mode || 'reference',
+            } : {}),
+            ...(scene.media_asset_id !== undefined ? {
+              media_asset_id: scene.media_asset_id,
+              media_fit: scene.media_fit || 'cover',
+              media_start: Number.isFinite(Number(scene.media_start)) ? Number(scene.media_start) : 0,
+            } : {}),
+          }))
+        : lines.map((narration) => ({
+            narration,
+            transition: settings.transition || $('transition')?.value || 'fade',
+            visual: 'orbit',
+            duration: 0,
+          }));
+      const voiceVol = Number(settings.voice_volume ?? $('voice_volume')?.value ?? 1);
+      const musicVol = Number(settings.music_volume ?? $('music_volume')?.value ?? 1);
+      const spec = {
+        title: String(cleanEdits.title || settings.title || $('t')?.value || 'AI Studio Video').slice(0, 100),
+        script: storyboard.map((scene) => scene.narration).join('\n'),
+        style: cleanEdits.style || settings.style || $('style')?.value || 'cinematic',
+        transition: settings.transition || $('transition')?.value || 'fade',
+        language: cleanEdits.language || settings.language || $('language')?.value || 'en',
+        reference_style: settings.reference_style ?? ($('refstyle')?.value || ''),
+        target_seconds: targetSeconds,
+        pacing_mode: settings.pacing_mode || $('pacing-mode')?.value || 'natural',
+        speed,
+        voice_provider: cleanEdits.voice_provider || settings.voice_provider || $('voice_provider')?.value || 'edge',
+        voice_gender: cleanEdits.voice_gender || settings.voice_gender || $('voice_gender')?.value || 'female',
+        voice_name: cleanEdits.voice_name || settings.voice_name || $('voice_name')?.value || '',
+        alignment: settings.alignment || $('alignment')?.value || 'native',
+        caption_mode: (cleanEdits.captions === 'phrase' ? 'plain' : cleanEdits.captions) || settings.caption_mode || $('caption_mode')?.value || 'karaoke',
+        aspect_ratio: cleanEdits.aspect_ratio || settings.aspect_ratio || $('aspect_ratio')?.value || '9:16',
+        music_mood: cleanEdits.music_mood || settings.music_mood || $('music_mood')?.value || 'cinematic',
+        voice_volume: Number.isFinite(voiceVol) ? voiceVol : 1,
+        music_volume: Number.isFinite(musicVol) ? musicVol : 1,
+        music: typeof cleanEdits.music === 'boolean' ? cleanEdits.music : (typeof settings.music === 'boolean' ? settings.music : ($('music')?.checked !== false)),
+        sfx: typeof cleanEdits.sfx === 'boolean' ? cleanEdits.sfx : (typeof settings.sfx === 'boolean' ? settings.sfx : ($('sfx')?.checked !== false)),
+        scenes: storyboard.map((scene) => scene.narration),
+        storyboard,
+      };
       const res = await postJson('/api/director/create-video', spec);
-      const jobId = res.job?.id || '';
+      const jobId = typeof res.job?.id === 'string' ? res.job.id : '';
       appendMessage('system', `Video render queued (${jobId.slice(0, 8)}). Watch live % progress in the center Composition screen!`);
-      window.StudioCreator?.refresh?.();
+      await window.StudioCreator?.refresh?.({ force: true });
+      if (/^[a-f0-9]{32}$/.test(jobId)) {
+        window.StudioCreator?.viewProject?.(jobId);
+      }
     } catch (err) {
       appendMessage('assistant', 'Render error: ' + (err.message || 'Could not queue render.'));
     } finally {

@@ -492,7 +492,7 @@
     const project = await api('/api/projects',body,{headers:{'Idempotency-Key':state.renderKey}});
     state.active = project.id; if (project.id && project.status) previousProjectStatuses.set(project.id,project.status);
     state.renderKey = ''; state.renderFingerprint = ''; state.quotes.invalidate();
-    await refreshProjects();
+    await refreshProjects({force:true});
     try { const balance = await api('/api/billing'); state.balance = Number.isFinite(Number(balance.available)) ? Number(balance.available) : null; } catch (_) { state.balance = null; }
     setText('quote-cost','Render queued'); setText('quote-detail','Get a fresh quote if you want to queue another version.');
     message('Queued “' + body.title + '” with a ' + body.target_seconds + '-second ' + (body.pacing_mode === 'natural' ? 'maximum and natural narration.' : 'exact target.') + ' Progress below comes from the render worker.');
@@ -578,19 +578,33 @@
     }
     updatePreview(resetLiveMode);
   }
-  async function refreshProjects() {
-    if (state.refreshing) return;
-    state.refreshing = true;
-    try {
-      const nextProjects = await api('/api/projects');
-      const activePrev = state.active ? previousProjectStatuses.get(state.active) : null;
-      state.projects = nextProjects;
-      const activeNext = state.active ? nextProjects.find(item => item.id === state.active) : null;
-      const transitionedToReady = Boolean(activeNext && activeNext.status === 'ready' && ['queued','rendering','running'].includes(activePrev));
-      for (const item of nextProjects) if (item?.id && item?.status) previousProjectStatuses.set(item.id,item.status);
-      renderProjects(transitionedToReady);
+  let refreshPromise = null, refreshTrailing = false;
+  async function refreshProjects(options={}) {
+    const force = Boolean(options && options.force);
+    if (refreshPromise) {
+      if (force) refreshTrailing = true;
+      try { await refreshPromise; return; }
+      catch (error) { if (!force) throw error; }
+      if (refreshPromise) return refreshPromise;
     }
-    finally { state.refreshing = false; update(); }
+    const runLoop = async () => {
+      state.refreshing = true;
+      try {
+        do {
+          refreshTrailing = false;
+          const nextProjects = await api('/api/projects');
+          const activePrev = state.active ? previousProjectStatuses.get(state.active) : null;
+          state.projects = nextProjects;
+          const activeNext = state.active ? nextProjects.find(item => item.id === state.active) : null;
+          const transitionedToReady = Boolean(activeNext && activeNext.status === 'ready' && ['queued','rendering','running'].includes(activePrev));
+          for (const item of nextProjects) if (item?.id && item?.status) previousProjectStatuses.set(item.id,item.status);
+          renderProjects(transitionedToReady);
+        } while (refreshTrailing);
+      }
+      finally { refreshTrailing = false; state.refreshing = false; refreshPromise = null; update(); }
+    };
+    refreshPromise = runLoop();
+    return refreshPromise;
   }
   async function requestProjectEdit(project) {
     if (projectEditPending || state.busy || state.blocked || !canEdit()) return false;
@@ -684,7 +698,7 @@
     },
     jobAction(id,action) {
       if (!['retry','cancel'].includes(action) || !state.projects.some(item => item.id === id)) return;
-      return run(async () => { await api('/api/jobs/action',{id,action}); await refreshProjects(); message(action === 'cancel' ? 'Render cancelled.' : 'Render retry queued.'); });
+      return run(async () => { await api('/api/jobs/action',{id,action}); await refreshProjects({force:true}); message(action === 'cancel' ? 'Render cancelled.' : 'Render retry queued.'); });
     },
     action(action) {
       const actions = {prepare:() => prepareScenes(true,true),quote:() => quoteRender(true),render:queueRender,director:generatePlan};

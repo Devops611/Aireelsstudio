@@ -8,9 +8,11 @@ from __future__ import annotations
 
 import asyncio
 import math
+import os
 import re
 import shutil
 import subprocess
+import threading
 import unicodedata
 from pathlib import Path
 
@@ -163,6 +165,32 @@ def resolve_edge_voice(lang, gender, requested=None):
             ('bn', 'female'): 'bn-BD-NabanitaNeural', ('bn', 'male'): 'bn-BD-PradeepNeural'}[lang, gender]
 
 
+_WHISPER_LOCK = threading.Lock()
+_WHISPER_CACHE = {}
+_WHISPER_MODELS = frozenset(('tiny', 'base', 'small'))
+
+
+def _get_whisper_model(whisper_model_cls):
+    model_size = (os.getenv('WHISPER_MODEL') or 'base').strip().lower() or 'base'
+    if model_size not in _WHISPER_MODELS:
+        model_size = 'base'
+    compute_type = 'int8'
+    cpu_threads = max(1, min(2, os.cpu_count() or 2))
+    key = (whisper_model_cls, model_size, compute_type, cpu_threads)
+    with _WHISPER_LOCK:
+        model = _WHISPER_CACHE.get(key)
+        if model is None:
+            model = whisper_model_cls(
+                model_size,
+                device='cpu',
+                compute_type=compute_type,
+                cpu_threads=cpu_threads,
+                num_workers=1,
+            )
+            _WHISPER_CACHE[key] = model
+        return model
+
+
 def synthesize(text, wav, p, duration):
     lang = p.get('language', 'en')
     speed = p.get('speed', 0)
@@ -173,21 +201,36 @@ def synthesize(text, wav, p, duration):
     if provider == 'edge':
         import edge_tts
         voice = resolve_edge_voice(lang, gender, p.get('voice_name') or p.get('voice'))
+        mp3 = wav.with_suffix('.mp3')
 
         async def go():
-            mp3 = wav.with_suffix('.mp3')
-            with mp3.open('wb') as audio:
-                async for chunk in edge_tts.Communicate(
-                        text, voice, rate=f'{speed:+d}%', boundary='WordBoundary').stream():
-                    if chunk['type'] == 'audio':
-                        audio.write(chunk['data'])
-                    elif chunk['type'] == 'WordBoundary':
-                        words.append((chunk['offset'] / 1e7,
-                                      (chunk['offset'] + chunk['duration']) / 1e7,
-                                      chunk['text']))
-            subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', str(mp3), str(wav)], check=True)
+            for attempt in range(3):
+                words.clear()
+                try:
+                    with mp3.open('wb') as audio:
+                        async for chunk in edge_tts.Communicate(
+                                text, voice, rate=f'{speed:+d}%', boundary='WordBoundary').stream():
+                            if chunk['type'] == 'audio':
+                                audio.write(chunk['data'])
+                            elif chunk['type'] == 'WordBoundary':
+                                words.append((chunk['offset'] / 1e7,
+                                              (chunk['offset'] + chunk['duration']) / 1e7,
+                                              chunk['text']))
+                    if not mp3.is_file() or mp3.stat().st_size == 0:
+                        raise RuntimeError('Edge TTS produced an empty audio file')
+                    return
+                except Exception:
+                    if attempt >= 2:
+                        raise
+                    await asyncio.sleep(0.5 * (attempt + 1))
 
         asyncio.run(go())
+        if not mp3.is_file() or mp3.stat().st_size == 0:
+            raise RuntimeError('Edge TTS produced an empty audio file')
+        subprocess.run(
+            ['ffmpeg', '-nostdin', '-y', '-v', 'error', '-threads', '1', '-i', str(mp3), str(wav)],
+            check=True,
+        )
         source = 'edge_word_boundary'
     else:
         speech = shutil.which('espeak') or shutil.which('espeak-ng')
@@ -205,8 +248,18 @@ def synthesize(text, wav, p, duration):
     length = duration(wav)
     if p.get('alignment') == 'whisper':
         from faster_whisper import WhisperModel
-        model = WhisperModel('base', device='cpu', compute_type='int8')
-        segments, _ = model.transcribe(str(wav), language=lang, word_timestamps=True)
+        model = _get_whisper_model(WhisperModel)
+        if wav.is_file():
+            import numpy as np
+            raw = subprocess.check_output([
+                'ffmpeg', '-nostdin', '-v', 'error', '-threads', '1',
+                '-i', str(wav), '-ar', '16000', '-ac', '1',
+                '-f', 'f32le', '-c:a', 'pcm_f32le', 'pipe:1',
+            ])
+            audio_input = np.frombuffer(raw, dtype='<f4').copy()
+        else:
+            audio_input = str(wav)
+        segments, _ = model.transcribe(audio_input, language=lang, word_timestamps=True)
         words = [(word.start, word.end, word.word.strip())
                  for segment in segments for word in (segment.words or [])]
         source = 'whisper_transcription'

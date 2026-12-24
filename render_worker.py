@@ -135,11 +135,21 @@ def run_job(db, state_root, job, stop_event=None):
         from studio_media import stage
         stage(state_root, job['uid'], job['spec'], directory)
         _write_json(spec_path, job['spec'])
+        child_env = os.environ.copy()
+        for var, default in (
+            ('OMP_NUM_THREADS', '2'),
+            ('OPENBLAS_NUM_THREADS', '2'),
+            ('MKL_NUM_THREADS', '2'),
+            ('NUMEXPR_NUM_THREADS', '2'),
+            ('CT2_INTER_THREADS', '1'),
+            ('CT2_INTRA_THREADS', '2'),
+        ):
+            child_env.setdefault(var, default)
         with log_path.open('wb') as logfile:
             process = subprocess.Popen(
                 [sys.executable, str(Path(__file__).resolve()), '--render-job', str(spec_path), str(directory)],
                 stdin=subprocess.DEVNULL, stdout=logfile, stderr=logfile,
-                start_new_session=(os.name == 'posix'), close_fds=True,
+                env=child_env, start_new_session=(os.name == 'posix'), close_fds=True,
             )
             while True:
                 if stop_event.is_set():

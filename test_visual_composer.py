@@ -255,5 +255,53 @@ class IllustrationMediaTests(unittest.TestCase):
                 capture.release()
 
 
+class RenderVideoExportSettingsTests(unittest.TestCase):
+    @staticmethod
+    def _has_flag(args, flag, value):
+        return any(args[idx] == flag and idx + 1 < len(args) and args[idx + 1] == value
+                   for idx in range(len(args)))
+
+    def test_render_video_passes_crf18_yuv420p_faststart_192k_and_bounded_threads(self):
+        import engine
+        import voice
+
+        for aspect in ('9:16', '16:9'):
+            with self.subTest(aspect=aspect), tempfile.TemporaryDirectory() as directory:
+                recorded = []
+                payload = {
+                    'style': 'editorial',
+                    'scenes': ['One clear idea.'],
+                    'aspect_ratio': aspect,
+                    'language': 'en',
+                    'caption_mode': 'plain',
+                }
+                styles = {'editorial': ('101124', 'A78BFA')}
+                words = voice.estimated_word_timings('One clear idea.', 1.0)
+                with patch.object(engine, 'synthesize', return_value=(1.0, words)), \
+                        patch.object(engine, 'pcm_samples', return_value=48000), \
+                        patch.object(engine, 'assemble_narration'), \
+                        patch.object(engine, 'narration_envelope', return_value=[0.5] * 45), \
+                        patch.object(engine, 'render_scene_base'), \
+                        patch.object(engine, 'soundtrack'), \
+                        patch.object(engine, 'verify_output', return_value={'duration': 1.5}), \
+                        patch.object(engine, 'run', side_effect=lambda args, cwd: recorded.append(list(args))):
+                    engine.render_video(payload, directory, styles, lambda *_: None)
+
+                scene_cmd = next(cmd for cmd in recorded if cmd[-1] == '0.mp4')
+                self.assertTrue(self._has_flag(scene_cmd, '-crf', '18'))
+                self.assertTrue(self._has_flag(scene_cmd, '-pix_fmt', 'yuv420p'))
+                self.assertTrue(self._has_flag(scene_cmd, '-threads', '2'))
+
+                mux_cmd = next(cmd for cmd in recorded if cmd[-1] == 'video.mp4')
+                self.assertTrue(self._has_flag(mux_cmd, '-movflags', '+faststart'))
+                self.assertTrue(self._has_flag(mux_cmd, '-b:a', '192k'))
+                if aspect == '9:16':
+                    self.assertTrue(self._has_flag(mux_cmd, '-c:v', 'copy'))
+                else:
+                    self.assertTrue(self._has_flag(mux_cmd, '-crf', '18'))
+                    self.assertTrue(self._has_flag(mux_cmd, '-pix_fmt', 'yuv420p'))
+                    self.assertTrue(self._has_flag(mux_cmd, '-threads', '2'))
+
+
 if __name__ == '__main__':
     unittest.main()
