@@ -145,8 +145,27 @@ def duration(path):
                                   'format=duration', '-of', 'csv=p=0', str(path)]))
 
 
-def soundtrack(path, length, cuts, music, sfx):
-    """Generate bounded PCM chunks, including only effects near each chunk."""
+ASPECT_RATIOS = {
+    '9:16': (1080, 1920),
+    '16:9': (1920, 1080),
+    '21:9': (1920, 820),
+    '1:1': (1080, 1080),
+    '4:5': (1080, 1350),
+}
+
+_MUSIC_MOODS = {
+    'cinematic': ((110.0, 164.81, 220.0), 0.25, 0.036),
+    'epic': ((73.42, 110.0, 146.83, 220.0), 0.8, 0.044),
+    'upbeat': ((220.0, 277.18, 329.63, 440.0), 2.5, 0.030),
+    'lofi': ((146.83, 174.61, 220.0, 261.63), 0.4, 0.028),
+    'corporate': ((196.0, 246.94, 293.66, 392.0), 1.0, 0.026),
+    'documentary': ((98.0, 146.83, 196.0), 0.18, 0.032),
+}
+
+
+def soundtrack(path, length, cuts, music, sfx, mood='cinematic'):
+    """Generate bounded PCM chunks with mood-specific harmony and cut SFX."""
+    freqs, pulse_hz, gain = _MUSIC_MOODS.get(mood, _MUSIC_MOODS['cinematic'])
     samples = round(length * SAMPLE_RATE)
     with wave.open(str(path), 'wb') as audio:
         audio.setparams((1, 2, SAMPLE_RATE, 0, 'NONE', 'not compressed'))
@@ -155,9 +174,17 @@ def soundtrack(path, length, cuts, music, sfx):
             t = np.arange(start, end, dtype=np.float64) / SAMPLE_RATE
             value = np.zeros(end - start, dtype=np.float64)
             if music:
-                for frequency in (110, 164.81, 220):
-                    value += np.sin(2 * np.pi * frequency * t)
-                value *= 0.035 * (0.65 + 0.35 * np.sin(np.pi * t))
+                for idx, frequency in enumerate(freqs):
+                    if mood == 'upbeat':
+                        gate = 0.55 + 0.45 * np.sin(2 * np.pi * (pulse_hz + idx * 0.25) * t)
+                        value += np.sin(2 * np.pi * frequency * t) * gate
+                    elif mood == 'epic':
+                        thump = 0.55 + 0.45 * np.maximum(0.0, np.sin(2 * np.pi * pulse_hz * t)) ** 2
+                        value += np.sin(2 * np.pi * frequency * t) * thump
+                    else:
+                        value += np.sin(2 * np.pi * frequency * t)
+                norm = max(1.0, len(freqs) / 3.0)
+                value *= (gain / norm) * (0.68 + 0.32 * np.sin(np.pi * t * pulse_hz * 2))
             if sfx:
                 for cut in cuts:
                     if cut >= end / SAMPLE_RATE or cut + 0.24 <= start / SAMPLE_RATE:
@@ -302,17 +329,36 @@ def render_video(p, d, styles, progress):
          '-an', '-c:v', 'copy', '-bsf:v', 'setts=pts=N*1000:dts=N*1000:duration=1000:time_base=1/30000',
          '-video_track_timescale', '30000', 'joined.mp4'], directory)
     progress(total_steps - 2, total_steps)
-    soundtrack(directory / 'sound.wav', plan.total_frames / FPS, cuts, p.get('music', True), p.get('sfx', True))
+    soundtrack(directory / 'sound.wav', plan.total_frames / FPS, cuts,
+               p.get('music', True), p.get('sfx', True), p.get('music_mood', 'cinematic'))
+    aspect = p.get('aspect_ratio', '9:16')
+    target_w, target_h = ASPECT_RATIOS.get(aspect, (1080, 1920))
     # Both PCM inputs already have the exact planned sample count. Encode AAC
     # once; no -shortest, -t or speech trimming is used to force a target to fit.
     mix = (f"[1:a]volume={p.get('voice_volume', 1)}[speech];"
            f"[2:a]volume={p.get('music_volume', 1)},aformat=channel_layouts=stereo[bed];"
            '[speech][bed]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95:latency=1[a]')
-    run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', 'joined.mp4', '-i', 'narration.wav',
-         '-i', 'sound.wav', '-filter_complex', mix, '-map', '0:v:0', '-map', '[a]',
-         '-c:v', 'copy', '-video_track_timescale', '30000', '-movie_timescale', str(SAMPLE_RATE),
-         '-c:a', 'aac', '-profile:a', 'aac_low',
-         '-ar', str(SAMPLE_RATE), '-ac', '2', '-b:a', '192k', '-movflags', '+faststart', 'video.mp4'], directory)
+    if (target_w, target_h) != (1080, 1920):
+        # Clean cinema blurred-backdrop framing for YouTube 16:9, Scope 21:9, Square 1:1, Feed 4:5
+        reframe = (
+            f"[0:v]split=2[bg][fg];"
+            f"[bg]scale={target_w}:{target_h}:force_original_aspect_ratio=increase,"
+            f"crop={target_w}:{target_h},boxblur=24:6,eq=brightness=-0.16[bg2];"
+            f"[fg]scale=-2:{target_h}:force_original_aspect_ratio=decrease[fg2];"
+            f"[bg2][fg2]overlay=(W-w)/2:(H-h)/2,setsar=1[vout];"
+        )
+        run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', 'joined.mp4', '-i', 'narration.wav',
+             '-i', 'sound.wav', '-filter_complex', reframe + mix, '-map', '[vout]', '-map', '[a]',
+             '-c:v', 'libx264', '-preset', 'veryfast', '-pix_fmt', 'yuv420p',
+             '-video_track_timescale', '30000', '-movie_timescale', str(SAMPLE_RATE),
+             '-c:a', 'aac', '-profile:a', 'aac_low',
+             '-ar', str(SAMPLE_RATE), '-ac', '2', '-b:a', '192k', '-movflags', '+faststart', 'video.mp4'], directory)
+    else:
+        run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', 'joined.mp4', '-i', 'narration.wav',
+             '-i', 'sound.wav', '-filter_complex', mix, '-map', '0:v:0', '-map', '[a]',
+             '-c:v', 'copy', '-video_track_timescale', '30000', '-movie_timescale', str(SAMPLE_RATE),
+             '-c:a', 'aac', '-profile:a', 'aac_low',
+             '-ar', str(SAMPLE_RATE), '-ac', '2', '-b:a', '192k', '-movflags', '+faststart', 'video.mp4'], directory)
     progress(total_steps - 1, total_steps)
     p.update(verify_output(directory / 'video.mp4', plan.total_frames, target, pacing_mode))
     progress(total_steps, total_steps)

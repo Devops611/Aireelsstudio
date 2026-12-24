@@ -224,7 +224,7 @@ CAPTIONS: list[dict] = [
     {
         "id": "clean_phrase",
         "title": "Clean Phrase (Documentary)",
-        "caption_mode": "phrase",
+        "caption_mode": "plain",
         "note": "Steady full-phrase subtitles ideal for calm long-form videos.",
     },
     {

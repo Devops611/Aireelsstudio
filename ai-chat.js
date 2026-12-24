@@ -180,9 +180,15 @@
     if (typeof edits.language === 'string') setVal('language', edits.language);
     if (Number.isInteger(edits.duration)) setVal('target-seconds', edits.duration);
     if (Number.isInteger(edits.speed)) setVal('speed', edits.speed);
-    if (typeof edits.voice_provider === 'string') setVal('voice-provider', edits.voice_provider);
-    if (typeof edits.voice_gender === 'string') setVal('voice-gender', edits.voice_gender);
-    if (typeof edits.captions === 'string') setVal('caption-mode', edits.captions);
+    if (typeof edits.voice_provider === 'string') setVal('voice_provider', edits.voice_provider);
+    if (typeof edits.voice_gender === 'string') setVal('voice_gender', edits.voice_gender);
+    if (typeof edits.voice_name === 'string') setVal('voice_name', edits.voice_name);
+    if (typeof edits.aspect_ratio === 'string') setVal('aspect_ratio', edits.aspect_ratio);
+    if (typeof edits.music_mood === 'string') setVal('music_mood', edits.music_mood);
+    if (typeof edits.captions === 'string') {
+      const mapped = edits.captions === 'phrase' ? 'plain' : edits.captions;
+      setVal('caption_mode', mapped);
+    }
     if (typeof edits.music === 'boolean' && $('music')) { $('music').checked = edits.music; fire($('music')); }
     if (typeof edits.sfx === 'boolean' && $('sfx')) { $('sfx').checked = edits.sfx; fire($('sfx')); }
     appendMessage('system', 'Applied pro edits to Studio project.');

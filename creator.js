@@ -9,6 +9,7 @@
   const subscribers = new Set();
   let projectEditGuard = null, projectEditPending = false;
   const draftSettings = ['title','script','target_seconds','pacing_mode','style','transition','language','reference_style','voice_provider','voice_gender','speed','alignment','caption_mode','voice_volume','music_volume','music','sfx'];
+  const optionalDraftDefaults = {voice_name:'',aspect_ratio:'9:16',music_mood:'cinematic'};
   const authoredSceneKeys = ['narration','duration','transition','visual','visual_kind','headline','style_recipe_id','style_recipe_mode','media_asset_id','media_fit','media_start'];
   const copy = value => JSON.parse(JSON.stringify(value));
   function draftDocument() {
@@ -16,6 +17,10 @@
     for (const key of draftSettings) {
       const control = $(({title:'t',script:'s',reference_style:'refstyle',target_seconds:'target-seconds',pacing_mode:'pacing-mode'})[key] || key);
       settings[key] = ['music','sfx'].includes(key) ? control.checked : ['target_seconds','speed','voice_volume','music_volume'].includes(key) ? (control.value === '' ? null : Number(control.value)) : control.value;
+    }
+    for (const [key, fallback] of Object.entries(optionalDraftDefaults)) {
+      const control = $(key);
+      settings[key] = control ? (control.value || fallback) : fallback;
     }
     return {settings,scenes:state.scenes.map(scene => Object.fromEntries(authoredSceneKeys.filter(key => scene[key] !== undefined).map(key => [key,scene[key]])))};
   }
@@ -72,6 +77,7 @@
     return {title,script:V.script($('s').value,limits()),target_seconds:V.target($('target-seconds').value,limits()),pacing_mode:V.pacingMode($('pacing-mode').value),
       style:$('style').value,transition:$('transition').value,language:$('language').value,
       reference_style:$('refstyle').value,voice_provider:$('voice_provider').value,voice_gender:$('voice_gender').value,
+      voice_name:$('voice_name')?.value || '',aspect_ratio:$('aspect_ratio')?.value || '9:16',music_mood:$('music_mood')?.value || 'cinematic',
       speed,alignment:$('alignment').value,caption_mode:$('caption_mode').value,voice_volume:voice,music_volume:music,
       music:$('music').checked,sfx:$('sfx').checked};
   }
@@ -522,8 +528,8 @@
   function loadProject(project) {
     state.projectEditEpoch++;
     state.modelSource = null; state.modelScript = '';
-    const mode = V.copyPacing(project), defaults = {style:'cinematic',transition:'fade',language:'en',voice_provider:'offline',voice_gender:'female',speed:0,alignment:'native',caption_mode:'karaoke',voice_volume:1,music_volume:1};
-    for (const [key,value] of Object.entries(defaults)) $(key).value = project[key] ?? value;
+    const mode = V.copyPacing(project), defaults = {style:'cinematic',transition:'fade',language:'en',voice_provider:'offline',voice_gender:'female',voice_name:'',aspect_ratio:'9:16',music_mood:'cinematic',speed:0,alignment:'native',caption_mode:'karaoke',voice_volume:1,music_volume:1};
+    for (const [key,value] of Object.entries(defaults)) if ($(key)) $(key).value = project[key] ?? value;
     $('pacing-mode').value = mode;
     $('t').value = project.title || 'Edited video';
     $('music').checked = project.music !== false; $('sfx').checked = project.sfx !== false;
@@ -547,6 +553,10 @@
       if (key === 'reference_style' && document.settings[key] && !Array.from(control.options).some(option => option.value === document.settings[key])) { const missing = node('option','Saved reference unavailable'); missing.value = document.settings[key]; control.append(missing); }
       if (['music','sfx'].includes(key)) control.checked = document.settings[key];
       else control.value = document.settings[key] ?? '';
+    }
+    for (const [key, fallback] of Object.entries(optionalDraftDefaults)) {
+      const control = $(key);
+      if (control) control.value = document.settings[key] ?? fallback;
     }
     state.scenes = document.scenes.map(scene => Object.fromEntries(authoredSceneKeys.filter(key => scene[key] !== undefined).map(key => [key,scene[key]])));
     state.modelSource = null; state.modelScript = ''; state.estimate = null; state.warnings = [];
@@ -623,7 +633,7 @@
   $('target-seconds').addEventListener('input',() => { syncPreset(); invalidate(); });
   $('pacing-mode').addEventListener('change',invalidate);
   $('s').addEventListener('input',() => { state.modelSource = null; state.modelScript = ''; invalidate(); });
-  for (const id of ['t','style','transition','language','voice_provider','voice_gender','speed','alignment','caption_mode','voice_volume','music_volume','music','sfx']) $(id).addEventListener(['t','speed','voice_volume','music_volume'].includes(id) ? 'input' : 'change',invalidate);
+  for (const id of ['t','style','transition','language','voice_provider','voice_gender','voice_name','aspect_ratio','music_mood','speed','alignment','caption_mode','voice_volume','music_volume','music','sfx']) if ($(id)) $(id).addEventListener(['t','speed','voice_volume','music_volume'].includes(id) ? 'input' : 'change',invalidate);
   $('refstyle').onchange = () => { showReference(); invalidate(); };
   $('prepare').onclick = () => run(() => prepareScenes(true,true)); $('reprepare').onclick = () => run(() => prepareScenes(true,true)); $('quote').onclick = () => run(() => quoteRender(true));
   $('generate').onclick = () => run(generatePlan); $('analyze').onclick = () => run(analyzeReference);

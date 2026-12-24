@@ -29,9 +29,10 @@ _SETTINGS_DEFAULTS = {
     'title': 'Untitled project', 'script': '', 'target_seconds': 30,
     'pacing_mode': 'natural', 'style': 'cinematic', 'transition': 'fade',
     'language': 'en', 'reference_style': '', 'voice_provider': 'offline',
-    'voice_gender': 'female', 'speed': 0, 'alignment': 'native',
+    'voice_gender': 'female', 'voice_name': '', 'speed': 0, 'alignment': 'native',
     'caption_mode': 'plain', 'voice_volume': 1, 'music_volume': 1,
     'music': True, 'sfx': True,
+    'aspect_ratio': '9:16', 'music_mood': 'cinematic',
 }
 _CHOICES = {
     'pacing_mode': ('exact', 'natural'),
@@ -40,6 +41,12 @@ _CHOICES = {
     'language': ('en', 'bn'), 'voice_provider': ('offline', 'edge'),
     'voice_gender': ('female', 'male'), 'alignment': ('native', 'whisper'),
     'caption_mode': ('karaoke', 'plain', 'off'),
+    'aspect_ratio': ('9:16', '16:9', '21:9', '1:1', '4:5'),
+    'music_mood': ('cinematic', 'epic', 'upbeat', 'lofi', 'corporate', 'documentary'),
+    'voice_name': ('', 'en-US-JennyNeural', 'en-US-AriaNeural', 'en-US-EmmaNeural',
+                   'en-US-GuyNeural', 'en-US-AndrewNeural', 'en-GB-SoniaNeural',
+                   'bn-BD-NabanitaNeural', 'bn-BD-PradeepNeural',
+                   'bn-IN-TanishaaNeural', 'bn-IN-BashkarNeural'),
 }
 _SCENE_FIELDS = {
     'narration', 'duration', 'transition', 'visual', 'visual_kind', 'headline',

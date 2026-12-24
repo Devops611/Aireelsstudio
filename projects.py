@@ -150,11 +150,21 @@ def validate(root, uid, x):
         p['media_assets'] = selected_media
     choices = {"language": ("en", "bn"), "transition": ("fade", "slide", "zoom"),
                "voice_provider": ("offline", "edge"), "voice_gender": ("female", "male"),
-               "alignment": ("native", "whisper"), "caption_mode": ("karaoke", "plain", "off")}
+               "alignment": ("native", "whisper"), "caption_mode": ("karaoke", "plain", "off"),
+               "aspect_ratio": ("9:16", "16:9", "21:9", "1:1", "4:5"),
+               "music_mood": ("cinematic", "epic", "upbeat", "lofi", "corporate", "documentary")}
     for key, values in choices.items():
         p[key] = x.get(key, values[0])
         if p[key] not in values:
             raise ValueError("Unsupported " + key.replace("_", " "))
+    voice_name = x.get("voice_name")
+    if voice_name:
+        import voice as voice_mod
+        if voice_name not in voice_mod.NEURAL_VOICES:
+            raise ValueError("Unsupported voice_name")
+        p["voice_name"] = voice_name
+    else:
+        p["voice_name"] = ""
     p["speed"] = validate_speed(x.get('speed', 0))
     for flag in ("music", "sfx"):
         p[flag] = x.get(flag, True)

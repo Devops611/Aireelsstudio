@@ -19,7 +19,7 @@ class CreatorLibraryTests(unittest.TestCase):
             edits = recipe["edits"]
             self.assertIn(edits["style"], projects.STYLES)
             self.assertIn(edits["language"], ("en", "bn"))
-            self.assertIn(edits["captions"], ("karaoke", "phrase", "off"))
+            self.assertIn(edits["captions"], ("karaoke", "plain", "off"))
             self.assertIn(edits["voice_name"], voice.NEURAL_VOICES)
             self.assertGreaterEqual(edits["speed"], -30)
             self.assertLessEqual(edits["speed"], 30)

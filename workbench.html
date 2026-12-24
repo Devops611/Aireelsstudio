@@ -61,7 +61,13 @@
   <div class="wb-top-actions">
     <span id="wb-save-state" class="wb-save-state" role="status" aria-live="polite">Unsaved draft</span>
     <button id="wb-save-draft" type="button" class="wb-quiet"><svg class="icon"><use href="#i-save"/></svg><span>Save draft</span></button>
-    <span class="wb-format" title="Full HD portrait export"><span class="wb-portrait-icon" aria-hidden="true"></span>9:16 <span class="wb-hd">1080p</span></span>
+    <select id="aspect_ratio" class="wb-format-select" aria-label="Video platform frame size" title="Choose platform frame size">
+      <option value="9:16">9:16 · Reels / Shorts / TikTok</option>
+      <option value="16:9">16:9 · YouTube / Facebook</option>
+      <option value="21:9">21:9 · Cinema Scope</option>
+      <option value="1:1">1:1 · IG / FB Square</option>
+      <option value="4:5">4:5 · IG / FB Portrait</option>
+    </select>
     <button id="wb-export" class="primary" type="button">Export <svg class="icon"><use href="#i-arrow-right"/></svg></button>
     <a class="wb-account" href="/account.html" aria-label="Account settings"><svg class="icon"><use href="#i-settings"/></svg></a>
   </div>
@@ -159,8 +165,35 @@
       <div class="wb-panel-heading"><h2 id="voice-heading">Voice &amp; sound</h2><span class="wb-step">04 / AUDIO</span></div>
       <div class="wb-panel-scroll">
         <p class="wb-intro">Keep the narration clear. Set the atmosphere around it.</p>
-        <div class="field"><label for="voice_provider">Voice engine</label><select id="voice_provider"><option value="offline">Offline speech</option><option value="edge">Edge neural · optional</option></select></div>
-        <div class="fields"><div><label for="voice_gender">Voice</label><select id="voice_gender"><option value="female">Female</option><option value="male">Male</option></select></div><div><label for="speed">Speed · percent</label><input id="speed" type="number" min="-30" max="30" step="1" value="0"></div></div>
+        <div class="field"><label for="voice_provider">Voice engine</label><select id="voice_provider"><option value="offline">Offline speech</option><option value="edge">Edge neural · studio human voice</option></select></div>
+        <div class="field"><label for="voice_name">Voice category &amp; speaker</label><select id="voice_name">
+          <option value="">Auto (match language &amp; gender)</option>
+          <optgroup label="Documentary &amp; Cinema">
+            <option value="en-US-AndrewNeural">Andrew — Deep Cinematic (EN Male)</option>
+            <option value="en-GB-SoniaNeural">Sonia — British Documentary (EN Female)</option>
+            <option value="bn-BD-PradeepNeural">Pradeep — Documentary (BN-BD Male)</option>
+          </optgroup>
+          <optgroup label="Storytelling &amp; Podcast">
+            <option value="en-US-AriaNeural">Aria — Expressive Storyteller (EN Female)</option>
+            <option value="en-US-EmmaNeural">Emma — Warm Conversational (EN Female)</option>
+            <option value="bn-IN-TanishaaNeural">Tanishaa — Storyteller (BN-IN Female)</option>
+          </optgroup>
+          <optgroup label="Energetic &amp; Commercial">
+            <option value="en-US-GuyNeural">Guy — Crisp Viral Narrator (EN Male)</option>
+            <option value="en-US-JennyNeural">Jenny — Clear Commercial (EN Female)</option>
+            <option value="bn-BD-NabanitaNeural">Nabanita — Natural Pro (BN-BD Female)</option>
+            <option value="bn-IN-BashkarNeural">Bashkar — Warm Commercial (BN-IN Male)</option>
+          </optgroup>
+        </select></div>
+        <div class="fields"><div><label for="voice_gender">Gender fallback</label><select id="voice_gender"><option value="female">Female</option><option value="male">Male</option></select></div><div><label for="speed">Speed · percent</label><input id="speed" type="number" min="-30" max="30" step="1" value="0"></div></div>
+        <div class="field"><label for="music_mood">Sound &amp; music mood</label><select id="music_mood">
+          <option value="cinematic">Cinematic · Warm Ambient</option>
+          <option value="epic">Epic · Dramatic Pulse</option>
+          <option value="upbeat">Upbeat · Energetic Tech</option>
+          <option value="lofi">Lo-Fi · Mellow Chill</option>
+          <option value="corporate">Corporate · Clean Modern</option>
+          <option value="documentary">Documentary · Subtle Tension</option>
+        </select></div>
         <div class="wb-mixer-control"><label for="voice_volume"><span>Narration</span><output id="voice-volume-label">1.0×</output></label><input id="voice_volume" type="range" min="0" max="2" step="0.1" value="1"></div>
         <div class="wb-mixer-control"><label for="music_volume"><span>Music &amp; effects</span><output id="music-volume-label">1.0×</output></label><input id="music_volume" type="range" min="0" max="2" step="0.1" value="1"></div>
         <label class="check-line"><input id="music" type="checkbox" checked><span><strong>Background music</strong><small>Generated instrumental bed</small></span></label>
@@ -279,8 +312,17 @@
     </aside>
 
   <section class="wb-preview" aria-labelledby="selected">
-    <header class="wb-preview-heading"><div><p class="eyebrow">COMPOSITION</p><h2 id="selected">Your story, in the frame.</h2></div><span class="wb-preview-spec">9:16 <span aria-hidden="true">·</span> 1080p</span></header>
+    <header class="wb-preview-heading"><div><p class="eyebrow">COMPOSITION</p><h2 id="selected">Your story, in the frame.</h2></div><span id="wb-preview-spec" class="wb-preview-spec">9:16 <span aria-hidden="true">·</span> 1080×1920</span></header>
     <div class="wb-stage">
+      <div id="wb-live-render" class="wb-live-render" hidden role="status" aria-live="polite">
+        <div class="wb-live-pulse" aria-hidden="true"></div>
+        <p class="eyebrow" id="wb-live-stage-label">LIVE RENDERING</p>
+        <h3 id="wb-live-title">Rendering your video…</h3>
+        <div id="wb-live-pct" class="wb-live-pct">0%</div>
+        <div class="wb-live-bar"><span id="wb-live-bar-fill"></span></div>
+        <p id="wb-live-detail" class="muted-note">Preparing voice narration, scenes, and audio mix…</p>
+        <div class="row"><button id="wb-live-cancel" type="button" hidden>Cancel</button><button id="wb-live-queue" type="button">View queue</button></div>
+      </div>
       <div id="wb-preview-empty" class="wb-preview-empty"><div class="wb-empty-frame"><svg class="icon"><use href="#i-scenes"/></svg><span>PREVIEW</span></div><h3>Start with a story.</h3><p>Prepare a script, choose your visuals,<br>then render a preview with sound.</p><button type="button" data-panel="script" class="wb-stage-button">Open script <svg class="icon"><use href="#i-arrow-right"/></svg></button></div>
       <video id="v" class="preview-video" controls playsinline preload="metadata" hidden></video>
     </div>
@@ -293,7 +335,7 @@
     <div class="wb-right-tabs" aria-label="Assistant and export panels"><button type="button" data-right-tab="director" aria-pressed="false">AI Director</button><button type="button" data-right-tab="review" class="active" aria-pressed="true">Review &amp; export</button><span class="wb-live-dot" title="Workspace tools" aria-hidden="true"></span></div>
     <div class="wb-panel-scroll">
       <section id="studio-review" class="studio-review"><p class="eyebrow">PRODUCTION CHECKS</p><h2 id="studio-review-heading">Ready for the final frame?</h2><span id="studio-review-state" class="badge stale">Loading checks</span><ol id="studio-checks" class="studio-checks"></ol><p id="studio-review-note" class="footnote"></p></section>
-      <section class="wb-export-card" aria-labelledby="wb-export-heading"><h3 id="wb-export-heading">Render this version</h3><div class="render-specs"><span>1080 × 1920</span><span>30 FPS</span><span>Up to 4 min</span></div><div id="quote-cost" class="quote-cost">No quote yet</div><p id="quote-detail" class="quote-detail">Prepare your scenes for a render quote.</p><p id="balance" class="quote-detail"></p><div id="fit-summary" class="pacing-panel" role="status" aria-live="polite"></div><div class="render-actions"><button id="quote" type="button" disabled>Refresh quote</button><button id="render" type="submit" class="primary" disabled>Queue Full HD render</button></div><p id="render-gate" class="muted-note">Loading video capabilities…</p><p class="footnote">If the complete voice cannot fit, the render reports the issue so you can adjust the script or duration.</p></section>
+      <section class="wb-export-card" aria-labelledby="wb-export-heading"><h3 id="wb-export-heading">Render this version</h3><div class="render-specs"><span id="wb-render-dims">1080 × 1920</span><span>30 FPS</span><span>Up to 4 min</span></div><div id="quote-cost" class="quote-cost">No quote yet</div><p id="quote-detail" class="quote-detail">Prepare your scenes for a render quote.</p><p id="balance" class="quote-detail"></p><div id="fit-summary" class="pacing-panel" role="status" aria-live="polite"></div><div class="render-actions"><button id="quote" type="button" disabled>Refresh quote</button><button id="render" type="submit" class="primary" disabled>Queue Full HD render</button></div><p id="render-gate" class="muted-note">Loading video capabilities…</p><p class="footnote">If the complete voice cannot fit, the render reports the issue so you can adjust the script or duration.</p></section>
     </div>
   </aside>
 

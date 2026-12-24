@@ -151,9 +151,46 @@
     } catch (error) { say(error.message+' Refresh the media library before repeating an import.',true); }
     finally { importing = false; $('wb-upload').value = ''; $('wb-import').disabled = !editable(); lastLibrary = ''; renderAssets(); }
   }
+  function renderLiveOverlay(tasks) {
+    const box = $('wb-live-render');
+    if (!box) return;
+    const active = tasks.find(t => ['queued', 'rendering', 'running'].includes(t.status));
+    if (!active) {
+      box.hidden = true;
+      return;
+    }
+    box.hidden = false;
+    $('wb-preview-empty').hidden = true;
+    const pct = typeof active.progress === 'number' && Number.isFinite(active.progress)
+      ? Math.max(0, Math.min(100, Math.round(active.progress))) : 0;
+    const stageText = active.status === 'queued'
+      ? 'QUEUED FOR WORKER'
+      : pct < 40 ? 'SYNTHESIZING VOICE' : pct < 85 ? 'RENDERING SCENES' : 'MIXING AUDIO & FINALIZING';
+    $('wb-live-stage-label').textContent = stageText;
+    $('wb-live-title').textContent = active.title || 'Rendering video…';
+    $('wb-live-pct').textContent = active.status === 'queued' ? 'Queued' : pct + '%';
+    $('wb-live-bar-fill').style.width = (active.status === 'queued' ? 8 : Math.max(6, pct)) + '%';
+    $('wb-live-detail').textContent = active.label || 'Processing on studio worker…';
+    const cancelBtn = $('wb-live-cancel');
+    if (cancelBtn) {
+      cancelBtn.hidden = !active.cancel;
+      cancelBtn.disabled = !editable();
+      cancelBtn.onclick = () => C.jobAction(active.id, 'cancel');
+    }
+    const qBtn = $('wb-live-queue');
+    if (qBtn) qBtn.onclick = () => { showPanel('library'); libraryTab('projects'); };
+  }
+  function updateFrameLabel() {
+    const map = {'9:16':'1080 × 1920','16:9':'1920 × 1080','21:9':'1920 × 820','1:1':'1080 × 1080','4:5':'1080 × 1350'};
+    const ratio = $('aspect_ratio')?.value || '9:16';
+    const dims = map[ratio] || '1080 × 1920';
+    if ($('wb-preview-spec')) $('wb-preview-spec').textContent = ratio + ' · ' + dims.replace(/\s+/g, '');
+    if ($('wb-render-dims')) $('wb-render-dims').textContent = dims;
+  }
   function renderActivity() {
     const tasks = (current?.projects || []).map(B.task).filter(Boolean).slice(0,8);
     const identity = V.stable({tasks,canEdit:editable()}); if (identity === lastActivity) return; lastActivity = identity;
+    renderLiveOverlay(tasks);
     const host = $('wb-activity'); host.replaceChildren();
     for (const task of tasks) {
       const item = node('article',undefined,'wb-job '+task.status); item.append(node('h4',task.title),node('p',task.label));
@@ -263,6 +300,8 @@
   }
   $('wb-export').onclick = () => showRight('review');
   $('wb-import').onclick = () => { if (editable()) $('wb-upload').click(); };
+  $('aspect_ratio')?.addEventListener('change', updateFrameLabel);
+  updateFrameLabel();
   $('wb-upload').onchange = importMedia;
   $('wb-library-search').oninput = renderAssets; $('wb-library-filter').onchange = renderAssets;
   const refreshMedia = button('Refresh library',refreshAssets,'wb-text-button'); refreshMedia.id = 'wb-refresh-assets'; $('wb-assets-status').after(refreshMedia);
