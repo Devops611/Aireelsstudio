@@ -142,6 +142,27 @@ def source_word_timings(text, length, words, source):
                        duration_seconds=float(length), original_text=text)
 
 
+NEURAL_VOICES = {
+    'en-US-JennyNeural': ('en', 'female', 'Jenny — Clear US female'),
+    'en-US-AriaNeural': ('en', 'female', 'Aria — Expressive US storyteller'),
+    'en-US-EmmaNeural': ('en', 'female', 'Emma — Warm conversational US female'),
+    'en-US-GuyNeural': ('en', 'male', 'Guy — Crisp US narrator'),
+    'en-US-AndrewNeural': ('en', 'male', 'Andrew — Deep cinematic US male'),
+    'en-GB-SoniaNeural': ('en', 'female', 'Sonia — British documentary female'),
+    'bn-BD-NabanitaNeural': ('bn', 'female', 'Nabanita — Natural Bangladesh female'),
+    'bn-BD-PradeepNeural': ('bn', 'male', 'Pradeep — Natural Bangladesh male'),
+    'bn-IN-TanishaaNeural': ('bn', 'female', 'Tanishaa — Expressive Bengali female'),
+    'bn-IN-BashkarNeural': ('bn', 'male', 'Bashkar — Warm Bengali male'),
+}
+
+
+def resolve_edge_voice(lang, gender, requested=None):
+    if isinstance(requested, str) and requested in NEURAL_VOICES:
+        return requested
+    return {('en', 'female'): 'en-US-JennyNeural', ('en', 'male'): 'en-US-GuyNeural',
+            ('bn', 'female'): 'bn-BD-NabanitaNeural', ('bn', 'male'): 'bn-BD-PradeepNeural'}[lang, gender]
+
+
 def synthesize(text, wav, p, duration):
     lang = p.get('language', 'en')
     speed = p.get('speed', 0)
@@ -151,8 +172,7 @@ def synthesize(text, wav, p, duration):
     source = 'estimated_duration'
     if provider == 'edge':
         import edge_tts
-        voice = {('en', 'female'): 'en-US-JennyNeural', ('en', 'male'): 'en-US-GuyNeural',
-                 ('bn', 'female'): 'bn-BD-NabanitaNeural', ('bn', 'male'): 'bn-BD-PradeepNeural'}[lang, gender]
+        voice = resolve_edge_voice(lang, gender, p.get('voice_name') or p.get('voice'))
 
         async def go():
             mp3 = wav.with_suffix('.mp3')

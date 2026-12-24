@@ -210,6 +210,24 @@
             </div>
             <p id="ai-detect-status" class="ai-detect-status">Supports OpenAI, OpenRouter, Gemini, Groq, Ollama, vLLM &amp; Wan 2.2 tunnel URLs.</p>
           </div>
+          <div class="ai-pro-row">
+            <select id="ai-category-select" aria-label="Video specialist category">
+              <option value="cinematic_reel">Category: Cinematic Reel</option>
+              <option value="documentary">Category: Documentary</option>
+              <option value="product_ad">Category: Product Ad</option>
+              <option value="tech_explainer">Category: Tech / AI Explainer</option>
+              <option value="storytelling">Category: Storytelling</option>
+              <option value="tutorial">Category: Step-by-Step Tutorial</option>
+              <option value="news_brief">Category: News Brief</option>
+              <option value="podcast_clip">Category: Podcast Highlight</option>
+            </select>
+          </div>
+          <div class="ai-chips" aria-label="Quick specialist actions">
+            <button type="button" class="ai-chip" data-ai-prompt="Rewrite line 1 with a bold scroll-stopping 3-second hook and tighten the pacing for higher retention.">Viral Hook</button>
+            <button type="button" class="ai-chip" data-ai-prompt="Polish the whole script like a senior video editor: short spoken lines, natural pauses, strong ending CTA, and recommend best voice & style.">Pro Polish</button>
+            <button type="button" class="ai-chip" data-ai-prompt="Translate and naturally adapt the complete script into conversational Bengali (bn) keeping it punchy for voiceover.">Bangla</button>
+            <button type="button" class="ai-chip" data-ai-prompt="Generate detailed photorealistic Wan 2.2 cinematic video prompts (camera motion, lens, lighting, mood) for every scene in wan_prompts.">Wan Prompts</button>
+          </div>
           <div id="ai-chat-log" class="ai-chat-log" role="log" aria-live="polite">
             <div class="ai-msg system">Paste your model URL above, then chat here to write, translate, or edit scenes.</div>
           </div>

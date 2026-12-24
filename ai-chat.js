@@ -95,11 +95,13 @@
     const styleEl = $('style');
     const langEl = $('language');
     const durEl = $('target-seconds');
+    const catEl = $('ai-category-select');
     if (titleEl && titleEl.value) ctx.title = titleEl.value;
     if (scriptEl && scriptEl.value) ctx.script = scriptEl.value.slice(0, 3000);
     if (styleEl && styleEl.value) ctx.style = styleEl.value;
     if (langEl && langEl.value) ctx.language = langEl.value;
     if (durEl && durEl.value) ctx.duration = Number(durEl.value) || 30;
+    if (catEl && catEl.value) ctx.category = catEl.value;
     return ctx;
   }
 
@@ -110,27 +112,24 @@
       el.dispatchEvent(new Event('input', { bubbles: true }));
       el.dispatchEvent(new Event('change', { bubbles: true }));
     };
-    if (typeof edits.title === 'string' && $('t')) {
-      $('t').value = edits.title;
-      fire($('t'));
-    }
-    if (typeof edits.script === 'string' && $('s')) {
-      $('s').value = edits.script;
-      fire($('s'));
-    }
-    if (typeof edits.style === 'string' && $('style')) {
-      $('style').value = edits.style;
-      fire($('style'));
-    }
-    if (typeof edits.language === 'string' && $('language')) {
-      $('language').value = edits.language;
-      fire($('language'));
-    }
-    if (Number.isInteger(edits.duration) && $('target-seconds')) {
-      $('target-seconds').value = String(edits.duration);
-      fire($('target-seconds'));
-    }
-    appendMessage('system', 'Applied edits to Studio project.');
+    const setVal = (id, val) => {
+      const el = $(id);
+      if (!el || val === undefined || val === null) return;
+      el.value = String(val);
+      fire(el);
+    };
+    if (typeof edits.title === 'string') setVal('t', edits.title);
+    if (typeof edits.script === 'string') setVal('s', edits.script);
+    if (typeof edits.style === 'string') setVal('style', edits.style);
+    if (typeof edits.language === 'string') setVal('language', edits.language);
+    if (Number.isInteger(edits.duration)) setVal('target-seconds', edits.duration);
+    if (Number.isInteger(edits.speed)) setVal('speed', edits.speed);
+    if (typeof edits.voice_provider === 'string') setVal('voice-provider', edits.voice_provider);
+    if (typeof edits.voice_gender === 'string') setVal('voice-gender', edits.voice_gender);
+    if (typeof edits.captions === 'string') setVal('caption-mode', edits.captions);
+    if (typeof edits.music === 'boolean' && $('music')) { $('music').checked = edits.music; fire($('music')); }
+    if (typeof edits.sfx === 'boolean' && $('sfx')) { $('sfx').checked = edits.sfx; fire($('sfx')); }
+    appendMessage('system', 'Applied pro edits to Studio project.');
   }
 
   function appendMessage(role, text, extra) {
@@ -148,6 +147,18 @@
       btn.textContent = 'Apply edits to Studio';
       btn.addEventListener('click', () => applyEdits(extra.edits));
       actions.appendChild(btn);
+      if (Array.isArray(extra.edits.wan_prompts) && extra.edits.wan_prompts.length) {
+        const copyBtn = document.createElement('button');
+        copyBtn.type = 'button';
+        copyBtn.className = 'ai-apply-btn';
+        copyBtn.textContent = `Copy ${extra.edits.wan_prompts.length} Wan Prompts`;
+        copyBtn.addEventListener('click', async () => {
+          const text = extra.edits.wan_prompts.join('\n');
+          try { await navigator.clipboard.writeText(text); copyBtn.textContent = 'Copied!'; }
+          catch (_) { appendMessage('system', text); }
+        });
+        actions.appendChild(copyBtn);
+      }
       box.appendChild(actions);
     }
     if (extra && extra.video_job && extra.video_job.server_url) {
@@ -278,6 +289,14 @@
         e.preventDefault();
         handleSend();
       }
+    });
+    document.querySelectorAll('.ai-chip[data-ai-prompt]').forEach((chip) => {
+      chip.addEventListener('click', () => {
+        const input = $('ai-chat-input');
+        if (!input) return;
+        input.value = chip.getAttribute('data-ai-prompt') || '';
+        input.focus();
+      });
     });
   }
 

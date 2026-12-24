@@ -198,3 +198,35 @@
   border-radius: 8px;
   cursor: pointer;
 }
+
+.ai-pro-row select {
+  width: 100%;
+  box-sizing: border-box;
+  font-size: 11px;
+  padding: 6px 8px;
+  border-radius: 7px;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  background: rgba(9, 12, 20, 0.9);
+  color: #e2e8f0;
+}
+
+.ai-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.ai-chip {
+  font-size: 10px;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  background: rgba(56, 189, 248, 0.08);
+  color: #bae6fd;
+  cursor: pointer;
+}
+
+.ai-chip:hover {
+  background: rgba(56, 189, 248, 0.2);
+}

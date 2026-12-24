@@ -176,10 +176,59 @@ def auto_detect(raw_url: str, api_key: str = "", *, http_get=_http_get_json) -> 
     )
 
 
+VIDEO_CATEGORIES: dict[str, dict[str, str]] = {
+    "cinematic_reel": {
+        "label": "Cinematic Reel",
+        "style": "cinematic",
+        "guidance": "Open with a bold 3-second visual hook, rhythmic short lines, emotional arc, dramatic camera movement cues, and a crisp closing takeaway.",
+    },
+    "documentary": {
+        "label": "Documentary",
+        "style": "cinematic",
+        "guidance": "Use authoritative narrative pacing, curiosity-gap opening, factual story beats, contrast/tension, slow push-in camera cues, and thoughtful resolution.",
+    },
+    "product_ad": {
+        "label": "Product Ad / Commercial",
+        "style": "bold",
+        "guidance": "Use Problem -> Agitate -> Solution -> Social Proof -> Clear CTA structure with punchy short phrases and high-contrast studio product shot cues.",
+    },
+    "tech_explainer": {
+        "label": "Tech & AI Explainer",
+        "style": "neon",
+        "guidance": "Simplify complex tech into plain metaphors, use numbered beats, keep jargon light, and pair each line with clean futuristic macro/UI visual cues.",
+    },
+    "storytelling": {
+        "label": "Storytelling",
+        "style": "cinematic",
+        "guidance": "Start in the middle of the action (in media res), build stakes, include a turning point, and finish with a memorable emotional lesson.",
+    },
+    "tutorial": {
+        "label": "Step-by-Step Tutorial",
+        "style": "minimal",
+        "guidance": "State the end result first, break into numbered actionable steps, keep sentences concise for captions, and end with a quick checklist recap.",
+    },
+    "news_brief": {
+        "label": "News & Updates Brief",
+        "style": "bold",
+        "guidance": "Lead with the headline fact in line 1, add concise who/what/why context, neutral clear tone, and a brief what-happens-next ending.",
+    },
+    "podcast_clip": {
+        "label": "Podcast / Quote Highlight",
+        "style": "minimal",
+        "guidance": "Highlight a contrarian insight or memorable quote immediately, expand with one vivid example, and finish with a discussion-starting question.",
+    },
+}
+
 _CHAT_SYSTEM_PROMPT = (
-    "You are AI Reels Studio's interactive creative director & video editor assistant. "
-    "Help the user plan, write, rewrite, shorten, translate (English/Bengali), and edit "
-    "their video project through conversation. "
+    "You are AI Reels Studio's Senior Film Director, Video Editor, Voice Director, "
+    "and Retention Specialist. Help the user plan, write, rewrite, shorten, translate "
+    "(English/Bengali), polish pacing, design camera prompts for Wan 2.2, and configure "
+    "render/voice settings through conversation.\n"
+    "Craft rules:\n"
+    "- Always start scripts with a scroll-stopping 3-second hook (curiosity, contrast, or bold claim).\n"
+    "- Write tight, natural spoken sentences sized for neural voiceover (1 scene per line, no stage directions inside narration).\n"
+    "- Build visual variety: pair every scene with distinct camera movement, lighting, framing, and mood cues when wan_prompts is requested.\n"
+    "- Keep captions readable and punchy.\n\n"
     "ALWAYS respond with a single JSON object containing:\n"
     '  "reply": "<helpful concise message to the user>",\n'
     '  "edits": null OR an object with any subset of:\n'
@@ -187,8 +236,15 @@ _CHAT_SYSTEM_PROMPT = (
     '     "style": "cinematic" | "minimal" | "neon" | "bold",\n'
     '     "language": "en" | "bn",\n'
     '     "duration": <integer 1-240>,\n'
+    '     "speed": <integer -30 to 30>,\n'
+    '     "voice_provider": "edge" | "offline",\n'
+    '     "voice_gender": "female" | "male",\n'
+    '     "voice_name": "<optional Edge voice ID such as en-US-AndrewNeural, en-US-AriaNeural, en-GB-SoniaNeural, bn-BD-NabanitaNeural, bn-BD-PradeepNeural>",\n'
+    '     "captions": "karaoke" | "phrase" | "off",\n'
+    '     "music": <boolean>,\n'
+    '     "sfx": <boolean>,\n'
     '     "script": "<complete multi-line narration script, one scene per line>",\n'
-    '     "video_prompt": "<single cinematic visual prompt to send to Wan 2.2 video generator>"}\n'
+    '     "wan_prompts": ["<photorealistic cinematic prompt for scene 1>", "<scene 2>", ...]}\n'
     "Only include edits when the user asks to create, edit, rewrite, translate, or change the video. "
     "If the user just asks a question, set edits to null."
 )
@@ -257,6 +313,13 @@ def chat(
         raise ValueError("Connect an AI model URL and select a model first.")
 
     system_content = _CHAT_SYSTEM_PROMPT
+    category_key = str((context or {}).get("category") or "").strip()
+    if category_key in VIDEO_CATEGORIES:
+        cat = VIDEO_CATEGORIES[category_key]
+        system_content += (
+            f"\n\nActive specialist category: {cat['label']} (preferred style: {cat['style']}). "
+            f"Direction: {cat['guidance']}"
+        )
     if context:
         system_content += "\n\nCurrent Studio project state:\n" + json.dumps(context, ensure_ascii=False)[:4000]
 

@@ -3,6 +3,7 @@ import json
 import unittest
 
 import ai_assistant
+import voice
 
 
 class AiAssistantTests(unittest.TestCase):
@@ -95,6 +96,45 @@ class AiAssistantTests(unittest.TestCase):
         )
         self.assertEqual(res["video_job"]["filename"], "scene_001.mp4")
         self.assertEqual(res["video_job"]["server_url"], "https://wan.trycloudflare.com")
+
+    def test_video_category_guidance_injected_in_prompt(self):
+        captured = {}
+
+        def fake_post(url, payload, headers, timeout=90):
+            captured["system"] = payload["messages"][0]["content"]
+            return {
+                "choices": [{
+                    "message": {
+                        "content": json.dumps({
+                            "reply": "Documentary draft ready.",
+                            "edits": {
+                                "style": "cinematic",
+                                "speed": -5,
+                                "voice_name": "en-US-AndrewNeural",
+                                "wan_prompts": ["Slow aerial drone shot over foggy mountains, golden hour"],
+                            },
+                        })
+                    }
+                }]
+            }
+
+        res = ai_assistant.chat(
+            messages=[{"role": "user", "content": "Make a short documentary intro"}],
+            context={"category": "documentary"},
+            base_url="https://my-llm.example.com/v1",
+            model="qwen2.5:7b",
+            adapter="openai",
+            http_post=fake_post,
+        )
+        self.assertIn("Documentary", captured["system"])
+        self.assertEqual(res["edits"]["voice_name"], "en-US-AndrewNeural")
+        self.assertEqual(len(res["edits"]["wan_prompts"]), 1)
+
+    def test_resolve_edge_voice_supports_named_and_fallback(self):
+        self.assertEqual(voice.resolve_edge_voice("en", "male", "en-US-AndrewNeural"), "en-US-AndrewNeural")
+        self.assertEqual(voice.resolve_edge_voice("bn", "female", "bn-IN-TanishaaNeural"), "bn-IN-TanishaaNeural")
+        self.assertEqual(voice.resolve_edge_voice("en", "female", "unknown-voice"), "en-US-JennyNeural")
+        self.assertEqual(voice.resolve_edge_voice("bn", "male", None), "bn-BD-PradeepNeural")
 
 
 if __name__ == "__main__":
