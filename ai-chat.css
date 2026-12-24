@@ -206,6 +206,43 @@
   padding: 7px 12px;
   border-radius: 8px;
   cursor: pointer;
+  background: linear-gradient(135deg, #22d3ee, #3b82f6) !important;
+  color: #04101d !important;
+  border: 0 !important;
+}
+
+.ai-job-live {
+  margin-top: 6px;
+  padding: 7px 9px;
+  border-radius: 8px;
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  font-size: 11px;
+  color: #cbd5e1;
+}
+
+.ai-job-live video {
+  width: 100%;
+  max-height: 220px;
+  border-radius: 7px;
+  margin-top: 6px;
+  background: #000;
+}
+
+.ai-mode-hint {
+  margin: 0;
+  font-size: 11px;
+  padding: 5px 8px;
+  border-radius: 7px;
+  background: rgba(56, 189, 248, 0.1);
+  color: #bae6fd;
+  border: 1px solid rgba(56, 189, 248, 0.22);
+}
+
+.ai-mode-hint.video {
+  background: rgba(245, 158, 11, 0.12);
+  color: #fde68a;
+  border-color: rgba(245, 158, 11, 0.3);
 }
 
 .ai-pro-row select {

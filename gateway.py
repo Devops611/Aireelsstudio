@@ -701,6 +701,13 @@ class Handler(BaseHTTPRequestHandler):
                     pass
                 import creator_library
                 return self.js(200, creator_library.catalog())
+            if path == '/api/wan/status' and read:
+                with scope('read')():
+                    pass
+                import ai_assistant
+                from urllib.parse import parse_qs
+                wan_url = (parse_qs(url.query).get('url') or [''])[0]
+                return self.js(200, ai_assistant.wan_status(wan_url))
             if path == '/api/models/auto-detect' and post:
                 with scope('read')():
                     pass

@@ -266,6 +266,39 @@ _CHAT_SYSTEM_PROMPT = (
 )
 
 
+def wan_status(raw_url: str, *, http_get=_http_get_json) -> dict:
+    """Fetch live health & jobs list from a connected Wan 2.2 video server."""
+    base = _normalize_url(raw_url)
+    base = re.sub(r"/(chat/completions|models|api/tags|health|generate|jobs)$", "", base, flags=re.IGNORECASE)
+    headers = _auth_headers("", base)
+    health = http_get(base + "/health", headers, timeout=6) or {}
+    # /jobs returns a JSON list; urllib helper handles dict so read directly if needed
+    jobs = []
+    if http_get is _http_get_json:
+        try:
+            req = urllib.request.Request(base + "/jobs", headers=headers, method="GET")
+            with urllib.request.urlopen(req, timeout=8) as resp:
+                raw = resp.read(MAX_PROBE_BYTES + 1)
+                parsed = json.loads(raw.decode("utf-8"))
+                if isinstance(parsed, list):
+                    jobs = parsed[:25]
+        except Exception:
+            jobs = []
+    else:
+        parsed = http_get(base + "/jobs", headers, timeout=8)
+        if isinstance(parsed, list):
+            jobs = parsed[:25]
+    return {
+        "ok": bool(health.get("ok")),
+        "ready": bool(health.get("ready")),
+        "model": str(health.get("model") or ""),
+        "gpus": int(health.get("gpus") or 0),
+        "error": str(health.get("error") or ""),
+        "server_url": base,
+        "jobs": jobs,
+    }
+
+
 def _extract_json_reply(raw_text: str) -> dict:
     cleaned = raw_text.strip()
     fenced = re.fullmatch(r"```(?:json)?\s*\n([\s\S]+?)\n```", cleaned, re.IGNORECASE)

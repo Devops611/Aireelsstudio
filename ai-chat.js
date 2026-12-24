@@ -55,14 +55,28 @@
 
   function updateBadge() {
     const badge = $('ai-conn-badge');
-    if (!badge) return;
-    if (state.connected && state.model) {
-      badge.textContent = (state.kind === 'video' ? 'Wan: ' : '') + state.model;
-      badge.className = 'ai-conn-badge ' + (state.kind === 'video' ? 'video' : 'connected');
-      badge.title = `${state.adapter} · ${state.base_url}`;
-    } else {
-      badge.textContent = 'Not connected';
-      badge.className = 'ai-conn-badge';
+    if (badge) {
+      if (state.connected && state.model) {
+        badge.textContent = (state.kind === 'video' ? 'Wan: ' : 'LLM: ') + state.model;
+        badge.className = 'ai-conn-badge ' + (state.kind === 'video' ? 'video' : 'connected');
+        badge.title = `${state.adapter} · ${state.base_url}`;
+      } else {
+        badge.textContent = 'Not connected';
+        badge.className = 'ai-conn-badge';
+      }
+    }
+    const hint = $('ai-mode-hint');
+    if (hint) {
+      if (state.connected && state.kind === 'video') {
+        hint.className = 'ai-mode-hint video';
+        hint.textContent = 'VIDEO MODE (Wan 2.2): Type a visual camera prompt here. To write scripts/edit scenes, connect a Text LLM or click Apply Recipe.';
+      } else if (state.connected) {
+        hint.className = 'ai-mode-hint';
+        hint.textContent = 'SCRIPT & EDIT MODE (LLM): Ask AI to write scripts, translate, or edit scenes, then click Apply edits to Studio.';
+      } else {
+        hint.className = 'ai-mode-hint';
+        hint.textContent = 'Connect OpenRouter/Gemini/Groq to write scripts, OR connect Wan 2.2 URL to render video clips.';
+      }
     }
   }
 
@@ -162,6 +176,11 @@
       box.appendChild(actions);
     }
     if (extra && extra.video_job && extra.video_job.server_url) {
+      const liveBox = document.createElement('div');
+      liveBox.className = 'ai-job-live';
+      const label = document.createElement('div');
+      label.textContent = `⏳ Queued: ${extra.video_job.filename} — checking Kaggle GPU…`;
+      liveBox.appendChild(label);
       const actions = document.createElement('div');
       actions.className = 'ai-edit-actions';
       const link = document.createElement('a');
@@ -172,10 +191,60 @@
       link.style.textDecoration = 'none';
       link.textContent = 'Open Wan 2.2 Queue & Download ↗';
       actions.appendChild(link);
-      box.appendChild(actions);
+      liveBox.appendChild(actions);
+      box.appendChild(liveBox);
+      pollWanJob(extra.video_job.server_url, extra.video_job.filename, label, liveBox);
     }
     log.appendChild(box);
     log.scrollTop = log.scrollHeight;
+  }
+
+  function pollWanJob(serverUrl, filename, labelEl, containerEl) {
+    let attempts = 0;
+    const tick = async () => {
+      attempts += 1;
+      if (attempts > 180) return;
+      try {
+        const res = await fetch('/api/wan/status?url=' + encodeURIComponent(serverUrl), { credentials: 'same-origin' });
+        const data = await res.json();
+        const job = (data.jobs || []).find((j) => j.filename === filename);
+        if (!job) {
+          labelEl.textContent = data.ready
+            ? `Waiting for ${filename} in queue…`
+            : `Loading Wan 2.2 model on GPU (${data.gpus || 0} GPUs)…`;
+          setTimeout(tick, 5000);
+          return;
+        }
+        if (job.status === 'done' && job.url) {
+          const dlUrl = serverUrl.replace(/\/$/, '') + job.url;
+          labelEl.textContent = `✅ Ready: ${filename}`;
+          const vid = document.createElement('video');
+          vid.src = dlUrl;
+          vid.controls = true;
+          containerEl.appendChild(vid);
+          const dl = document.createElement('a');
+          dl.href = dlUrl;
+          dl.download = filename;
+          dl.className = 'ai-apply-btn';
+          dl.style.cssText = 'display:inline-block;margin-top:6px;text-decoration:none';
+          dl.textContent = 'Download MP4 ↓';
+          containerEl.appendChild(dl);
+          return;
+        }
+        if (job.status === 'error') {
+          labelEl.style.color = '#fca5a5';
+          labelEl.textContent = `❌ Failed (${filename}): ${job.error || 'Unknown error'}`;
+          return;
+        }
+        labelEl.textContent = job.status === 'running'
+          ? `🎬 Rendering ${filename} on Kaggle GPU…`
+          : `⏳ Queued ${filename} — waiting on GPU…`;
+        setTimeout(tick, 5000);
+      } catch (_) {
+        setTimeout(tick, 6000);
+      }
+    };
+    setTimeout(tick, 2500);
   }
 
   async function postJson(url, body) {
