@@ -155,21 +155,45 @@
 }
 
 .ai-edit-actions {
-  margin-top: 6px;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
+  margin-top: 8px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 5px;
 }
 
 .ai-apply-btn {
   font-size: 11px;
-  font-weight: 700;
-  padding: 5px 10px;
-  border-radius: 6px;
-  border: 0;
-  background: linear-gradient(135deg, #22d3ee, #3b82f6);
-  color: #04101d;
+  font-weight: 650;
+  padding: 6px 8px;
+  border-radius: 7px;
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  background: rgba(56, 189, 248, 0.14);
+  color: #e0f2fe;
   cursor: pointer;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ai-apply-btn:hover {
+  background: rgba(56, 189, 248, 0.28);
+}
+
+.ai-apply-btn.ai-btn-render {
+  border-color: rgba(124, 107, 255, 0.6);
+  background: linear-gradient(135deg, #7c6bff, #5b4be0);
+  color: #fff;
+}
+
+.ai-apply-btn.ai-btn-yt {
+  border-color: rgba(251, 113, 133, 0.5);
+  background: rgba(225, 29, 72, 0.22);
+  color: #ffe4e6;
+}
+
+.ai-apply-btn.ai-btn-yt:hover {
+  background: rgba(225, 29, 72, 0.38);
 }
 
 .ai-chat-input-row {
@@ -287,29 +311,39 @@
   background: rgba(34, 211, 238, 0.05);
 }
 
-/* Kling AI-style sleek, calm, uncluttered chat composer */
+/* Kling AI-style sleek, calm, uncluttered chat composer (zero overlap) */
 .wb-chat-panel-scroll {
   padding: 10px !important;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
+  display: block !important;
+  flex: 1 1 auto;
   min-height: 0;
-  height: 100%;
+  height: auto !important;
   box-sizing: border-box;
   overflow-y: auto;
+  overflow-x: hidden;
 }
 
 .kling-chat {
-  border: 1px solid rgba(148, 163, 184, 0.14);
+  border: 1px solid rgba(148, 163, 184, 0.16);
   background: linear-gradient(180deg, rgba(16, 20, 30, 0.96), rgba(11, 14, 22, 0.98));
   border-radius: 14px;
   padding: 10px;
   gap: 8px;
   box-shadow: 0 8px 28px rgba(0, 0, 0, 0.28);
-  flex: 1 1 auto;
-  min-height: 280px;
   display: flex;
   flex-direction: column;
+  flex: none;
+  margin-bottom: 12px;
+  position: relative;
+  z-index: 1;
+}
+
+.wb-classic-director,
+.wb-chat-panel-scroll .wb-section-head,
+.wb-chat-panel-scroll .wb-activity {
+  position: relative;
+  z-index: 1;
+  margin-top: 10px;
 }
 
 .ai-brand-row {
@@ -353,14 +387,14 @@
 }
 
 .kling-log {
-  flex: 1 1 auto;
-  min-height: 120px;
-  max-height: none;
+  flex: none;
+  min-height: 150px;
+  max-height: 250px;
   overflow-y: auto;
-  padding: 10px;
+  padding: 9px;
   border-radius: 12px;
-  background: rgba(5, 8, 14, 0.55);
-  border: 1px solid rgba(255, 255, 255, 0.05);
+  background: rgba(5, 8, 14, 0.62);
+  border: 1px solid rgba(255, 255, 255, 0.06);
 }
 
 .ai-composer {

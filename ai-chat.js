@@ -209,14 +209,27 @@
       appendMessage('assistant', 'Cannot render: script is empty.');
       return;
     }
+    const wordCount = lines.join(' ').split(/\s+/).filter(Boolean).length;
+    const requestedDur = Number.isInteger(edits.duration) ? edits.duration : (Number($('target-seconds')?.value) || 30);
+    const speed = Number.isInteger(edits.speed) ? edits.speed : (Number($('speed')?.value) || 0);
+    const wps = 2.15 * (1 + speed / 100);
+    const minSafeDur = Math.max(5, Math.min(240, Math.ceil(wordCount / Math.max(1.2, wps) + lines.length * 0.9 + 4)));
+    const targetSeconds = Math.min(240, Math.max(requestedDur, minSafeDur));
+    if (targetSeconds > requestedDur) {
+      if ($('target-seconds')) {
+        $('target-seconds').value = String(targetSeconds);
+        $('target-seconds').dispatchEvent(new Event('change', { bubbles: true }));
+      }
+      appendMessage('system', `Auto-adjusted max duration from ${requestedDur}s to ${targetSeconds}s so complete narration fits without cutting.`);
+    }
     const spec = {
       title: String(edits.title || $('t')?.value || 'AI Studio Video').slice(0, 100),
       script: lines.join('\n'),
       style: edits.style || $('style')?.value || 'cinematic',
       language: edits.language || $('language')?.value || 'en',
-      target_seconds: Number.isInteger(edits.duration) ? edits.duration : (Number($('target-seconds')?.value) || 30),
+      target_seconds: targetSeconds,
       pacing_mode: $('pacing-mode')?.value || 'natural',
-      speed: Number.isInteger(edits.speed) ? edits.speed : (Number($('speed')?.value) || 0),
+      speed,
       voice_provider: edits.voice_provider || $('voice_provider')?.value || 'edge',
       voice_gender: edits.voice_gender || $('voice_gender')?.value || 'female',
       voice_name: edits.voice_name || $('voice_name')?.value || '',
@@ -405,8 +418,8 @@
       if (typeof extra.edits.script === 'string' && extra.edits.script.trim()) {
         const renderNowBtn = document.createElement('button');
         renderNowBtn.type = 'button';
-        renderNowBtn.className = 'ai-apply-btn';
-        renderNowBtn.textContent = 'Render Video Now';
+        renderNowBtn.className = 'ai-apply-btn ai-btn-render';
+        renderNowBtn.textContent = 'Render Now';
         renderNowBtn.addEventListener('click', () => triggerRealRender(extra.edits, renderNowBtn));
         actions.appendChild(renderNowBtn);
       }
@@ -414,8 +427,8 @@
       if (extra.edits.youtube || (typeof extra.edits.script === 'string' && extra.edits.script.trim())) {
         const ytBtn = document.createElement('button');
         ytBtn.type = 'button';
-        ytBtn.className = 'ai-apply-btn';
-        ytBtn.textContent = 'Schedule YouTube';
+        ytBtn.className = 'ai-apply-btn ai-btn-yt';
+        ytBtn.textContent = 'YouTube';
         ytBtn.addEventListener('click', () => triggerYouTubeSchedule(extra.edits, ytBtn));
         actions.appendChild(ytBtn);
       }
@@ -424,7 +437,8 @@
         const renderBtn = document.createElement('button');
         renderBtn.type = 'button';
         renderBtn.className = 'ai-apply-btn';
-        renderBtn.textContent = `Render ${extra.edits.wan_prompts.length} Clip(s) on Wan 2.2`;
+        renderBtn.textContent = `Wan (${extra.edits.wan_prompts.length})`;
+        renderBtn.title = `Render ${extra.edits.wan_prompts.length} clip(s) on Wan 2.2`;
         renderBtn.addEventListener('click', () => queueWanPrompts(extra.edits.wan_prompts));
         actions.appendChild(renderBtn);
 
