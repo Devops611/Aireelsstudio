@@ -64,8 +64,11 @@ def ensure_tunnel(port: int, log_path: Path) -> str:
     log_file = log_path.open("w")
     subprocess.Popen(
         ["cloudflared", "tunnel", "--no-autoupdate", "--url", f"http://127.0.0.1:{port}"],
+        stdin=subprocess.DEVNULL,
         stdout=log_file,
         stderr=subprocess.STDOUT,
+        start_new_session=True,
+        close_fds=True,
     )
     for _ in range(35):
         time.sleep(1)
@@ -105,9 +108,22 @@ def install_deps() -> None:
         )
 
 
+def wait_for_port(port: int, timeout_s: int = 12) -> bool:
+    import socket
+
+    deadline = time.time() + timeout_s
+    while time.time() < deadline:
+        try:
+            with socket.create_connection(("127.0.0.1", port), timeout=1):
+                return True
+        except OSError:
+            time.sleep(0.5)
+    return False
+
+
 def start_studio(studio_url: str, *, live_publish: bool = False) -> None:
-    subprocess.run("pkill -f 'python3 gateway.py' || true", shell=True)
-    time.sleep(1)
+    subprocess.run("pkill -f '[g]ateway.py' || true", shell=True)
+    time.sleep(1.5)
     env = os.environ.copy()
     env.update({
         "STUDIO_STATE": "/kaggle/working/studio_state" if Path("/kaggle/working").is_dir() else str(SOURCE_ROOT / "state"),
@@ -124,13 +140,21 @@ def start_studio(studio_url: str, *, live_publish: bool = False) -> None:
         [sys.executable, "gateway.py"],
         env=env,
         cwd=str(SOURCE_ROOT),
+        stdin=subprocess.DEVNULL,
         stdout=STUDIO_LOG.open("w"),
         stderr=subprocess.STDOUT,
+        start_new_session=True,
+        close_fds=True,
     )
+    if not wait_for_port(8000, timeout_s=15):
+        print("[ERROR] Studio gateway did NOT open port 8000! Last log lines:", flush=True)
+        if STUDIO_LOG.exists():
+            print("\n".join(STUDIO_LOG.read_text(errors="ignore").splitlines()[-30:]), flush=True)
+        raise RuntimeError("Studio gateway failed to start — see /tmp/studio.log above.")
 
 
 def start_wan(model: str, offload: str) -> None:
-    subprocess.run("pkill -f 'wan_video_server.py' || true", shell=True)
+    subprocess.run("pkill -f '[w]an_video_server.py' || true", shell=True)
     time.sleep(1)
     clips_dir = "/kaggle/working/scene_clips" if Path("/kaggle/working").is_dir() else str(SOURCE_ROOT / "scene_clips")
     subprocess.Popen(
@@ -143,8 +167,11 @@ def start_wan(model: str, offload: str) -> None:
             "--output-dir", clips_dir,
         ],
         cwd=str(SOURCE_ROOT),
+        stdin=subprocess.DEVNULL,
         stdout=WAN_LOG.open("w"),
         stderr=subprocess.STDOUT,
+        start_new_session=True,
+        close_fds=True,
     )
 
 
