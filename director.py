@@ -140,16 +140,27 @@ def _ai(topic, language, audience, seconds, count, word_budget, speed=0, pacing_
         # to retry an inference that may have already run.
         content = generate(messages, max_output_tokens=8192)
     else:
-        key, model = os.getenv('OPENAI_API_KEY'), os.getenv('OPENAI_MODEL')
-        if not key or not model:
+        base_url = (os.getenv('OPENAI_BASE_URL') or 'https://api.openai.com/v1').strip().rstrip('/')
+        key = os.getenv('OPENAI_API_KEY') or ''
+        model = os.getenv('OPENAI_MODEL') or os.getenv('AI_MODEL') or ''
+        is_default_openai = base_url.lower() == 'https://api.openai.com/v1'
+        if not model or (is_default_openai and not key):
             raise ValueError('Set OPENAI_API_KEY and OPENAI_MODEL on the server')
+        endpoint = base_url if base_url.endswith('/chat/completions') else base_url + '/chat/completions'
+        headers = {'Content-Type': 'application/json'}
+        if key:
+            headers['Authorization'] = 'Bearer ' + key
+        payload = {'model': model, 'messages': messages}
+        # Default OpenAI and most modern APIs support JSON mode; local servers
+        # can still comply via the system prompt if response_format is optional.
+        if is_default_openai or os.getenv('OPENAI_JSON_MODE', '1') != '0':
+            payload['response_format'] = {'type': 'json_object'}
         request = urllib.request.Request(
-            'https://api.openai.com/v1/chat/completions',
-            data=json.dumps({'model': model, 'response_format': {'type': 'json_object'},
-                             'messages': messages}).encode(),
-            headers={'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json'},
+            endpoint,
+            data=json.dumps(payload).encode(),
+            headers=headers,
         )
-        with urllib.request.urlopen(request, timeout=45) as response:
+        with urllib.request.urlopen(request, timeout=90) as response:
             body = response.read(MAX_AI_RESPONSE_BYTES + 1)
         try:
             if len(body) > MAX_AI_RESPONSE_BYTES:
