@@ -119,24 +119,44 @@ label,.wb-panel-scroll label,.wb-right-panel label{color:#b4bdd0}
 .badge.stale{background:#332714;border-color:#634a1f;color:#fcd34d}
 .badge.queued,.badge.rendering{background:#1b2342;border-color:#32437d;color:#93c5fd}
 
-/* Laptop viewport overflow fix + editable platform frame selector + live render stage */
-html,body{max-width:100vw;overflow-x:hidden}
-.wb-shell,.wb-layout,.wb-topbar,.wb-left-panel,.wb-right-panel,.wb-preview,.wb-timeline{min-width:0;max-width:100%;box-sizing:border-box}
-.wb-topbar{padding:0 12px;gap:8px;overflow:hidden}
+/* Laptop viewport overflow fix + strict 100dvh lock + editable platform frame + live render stage + resizable splitters */
+html,body{height:100vh;height:100dvh;margin:0;padding:0;max-width:100vw;overflow:hidden;display:flex;flex-direction:column}
+.wb-shell{flex:1 1 auto;min-height:0;min-width:0;max-width:100%;overflow:hidden;display:flex;flex-direction:column}
+.wb-layout{flex:1 1 auto;height:100%;min-height:0;min-width:0;max-width:100%;position:relative;grid-template-rows:minmax(0,1fr) var(--wb-timeline);overflow:hidden}
+.wb-topbar,.wb-left-panel,.wb-right-panel,.wb-preview,.wb-timeline{min-width:0;min-height:0;max-width:100%;box-sizing:border-box}
+.wb-preview{display:flex;flex-direction:column;overflow:hidden}
+.wb-stage{flex:1 1 auto;min-height:0 !important}
+.wb-timeline{display:flex;flex-direction:column;overflow:hidden}
+.wb-timeline-scroll{flex:1 1 auto;min-height:0;overflow:auto}
+.wb-right-panel{position:relative;overflow:hidden}
+.wb-left-panel{position:relative;overflow:hidden}
+.wb-left-panel>.wb-panel-scroll,.wb-right-panel>.wb-panel-scroll{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden}
+.wb-topbar{padding:0 12px;gap:8px;overflow:hidden;flex:none}
 .wb-top-actions{gap:6px;min-width:0;flex-shrink:0}
 .wb-format-select{background:#161b28;color:#e2e8f5;border:1px solid #2b354d;border-radius:8px;padding:5px 8px;font-size:11px;font-weight:600;max-width:195px;min-height:32px;cursor:pointer}
 .wb-format-select:focus{border-color:#7c6bff;outline:none}
 @media(max-width:1440px){
-  :root{--wb-rail:56px;--wb-left:266px;--wb-right:294px;--wb-timeline:228px}
-  .wb-layout{grid-template-columns:var(--wb-rail) var(--wb-left) minmax(200px,1fr) var(--wb-right)}
+  :root{--wb-rail:56px;--wb-left:266px;--wb-right:294px;--wb-timeline:200px}
+  .wb-layout{grid-template-columns:var(--wb-rail) var(--wb-left) minmax(180px,1fr) var(--wb-right);grid-template-rows:minmax(0,1fr) var(--wb-timeline)}
   .wb-format-select{max-width:155px;font-size:10px}
   .wb-save-state{display:none}
   .wb-panel-scroll{padding:12px}
 }
 @media(max-width:1180px){
-  :root{--wb-rail:52px;--wb-left:236px;--wb-right:268px;--wb-timeline:210px}
+  :root{--wb-rail:52px;--wb-left:236px;--wb-right:268px;--wb-timeline:185px}
   .wb-top-actions .wb-quiet span{display:none}
 }
+@media(max-width:1020px){
+  html,body{height:auto;min-height:100vh;overflow:auto}
+  .wb-shell,.wb-layout{overflow:visible}
+}
+/* Smooth drag-to-resize split handles (VS Code / Premiere Pro style) */
+.wb-resizer{position:absolute;z-index:40;touch-action:none;user-select:none;transition:background .12s ease}
+.wb-resizer-left{top:0;right:-3px;width:6px;height:100%;cursor:col-resize}
+.wb-resizer-right{top:0;left:-3px;width:6px;height:100%;cursor:col-resize}
+.wb-resizer-timeline{top:-3px;left:0;width:100%;height:6px;cursor:row-resize}
+.wb-resizer:hover,.wb-resizer.dragging{background:rgba(124,107,255,.78)}
+@media(max-width:1020px){.wb-resizer{display:none}}
 .wb-live-render{
   display:flex;flex-direction:column;align-items:center;justify-content:center;
   text-align:center;gap:8px;padding:24px;width:100%;max-width:380px;

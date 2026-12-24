@@ -332,6 +332,65 @@
     else if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'y') { event.preventDefault(); stepHistory('redo'); }
     else if (event.code === 'Space' && !event.ctrlKey && !event.metaKey && !event.altKey && !['BUTTON','A'].includes(event.target.tagName)) { event.preventDefault(); $('wb-play').click(); }
   });
+  function installPanelResizers() {
+    const KEY = 'studio_panel_sizes_v1';
+    const root = document.documentElement;
+    if (!root?.style?.setProperty || !document.createElement) return;
+    const apply = (sizes) => {
+      if (!sizes) return;
+      if (sizes.left) root.style.setProperty('--wb-left', sizes.left + 'px');
+      if (sizes.right) root.style.setProperty('--wb-right', sizes.right + 'px');
+      if (sizes.timeline) root.style.setProperty('--wb-timeline', sizes.timeline + 'px');
+    };
+    let saved = {};
+    try { saved = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; apply(saved); } catch (_) {}
+    const save = () => { try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (_) {} };
+    const attach = (host, cls, title, onDrag, onReset) => {
+      if (!host) return;
+      const handle = document.createElement('div');
+      handle.className = 'wb-resizer ' + cls;
+      handle.title = title + ' (drag to resize · double-click to reset)';
+      handle.setAttribute('aria-hidden', 'true');
+      host.appendChild(handle);
+      handle.addEventListener('dblclick', () => { onReset(); save(); });
+      handle.addEventListener('pointerdown', (startEvent) => {
+        if (window.innerWidth <= 1020) return;
+        startEvent.preventDefault();
+        handle.classList.add('dragging');
+        handle.setPointerCapture?.(startEvent.pointerId);
+        const startX = startEvent.clientX, startY = startEvent.clientY;
+        const rect = host.getBoundingClientRect();
+        const move = (ev) => onDrag(ev.clientX - startX, ev.clientY - startY, rect);
+        const up = () => {
+          handle.classList.remove('dragging');
+          window.removeEventListener('pointermove', move);
+          window.removeEventListener('pointerup', up);
+          save();
+        };
+        window.addEventListener('pointermove', move);
+        window.addEventListener('pointerup', up);
+      });
+    };
+    const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, Math.round(v)));
+    // Left panels share grid column 2 — attach handle to each left panel
+    for (const panel of all('.wb-left-panel')) {
+      attach(panel, 'wb-resizer-left', 'Resize left panel', (dx, _dy, rect) => {
+        const w = clamp(rect.width + dx, 200, Math.min(520, window.innerWidth * 0.42));
+        saved.left = w; root.style.setProperty('--wb-left', w + 'px');
+      }, () => { delete saved.left; root.style.removeProperty('--wb-left'); });
+    }
+    for (const panel of all('.wb-right-panel')) {
+      attach(panel, 'wb-resizer-right', 'Resize AI panel', (dx, _dy, rect) => {
+        const w = clamp(rect.width - dx, 230, Math.min(520, window.innerWidth * 0.44));
+        saved.right = w; root.style.setProperty('--wb-right', w + 'px');
+      }, () => { delete saved.right; root.style.removeProperty('--wb-right'); });
+    }
+    attach($('wb-timeline'), 'wb-resizer-timeline', 'Resize timeline', (_dx, dy, rect) => {
+      const h = clamp(rect.height - dy, 110, Math.min(440, window.innerHeight * 0.55));
+      saved.timeline = h; root.style.setProperty('--wb-timeline', h + 'px');
+    }, () => { delete saved.timeline; root.style.removeProperty('--wb-timeline'); });
+  }
+  installPanelResizers();
   window.addEventListener('beforeunload',event => { if (current?.canEdit && initialized && dirty() && (currentDraft || history.canUndo)) { event.preventDefault(); event.returnValue = ''; } });
   // Exported only for controlled integration tests and support diagnostics.
   window.StudioWorkbenchUI = Object.freeze({showPanel,showRight,selectScene,refreshAssets,saveDraft,loadDraft,newDraft,get selected(){return selected;},get draft(){return currentDraft ? {...currentDraft} : null;}});
