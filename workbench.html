@@ -186,73 +186,83 @@
 
     <aside id="wb-right-director" class="wb-right-panel" aria-labelledby="wb-director-heading">
       <div class="wb-right-tabs" aria-label="Assistant and export panels"><button type="button" data-right-tab="director" class="active" aria-pressed="true">AI Director</button><button type="button" data-right-tab="review" aria-pressed="false">Review &amp; export</button><span class="wb-live-dot" title="Workspace tools" aria-hidden="true"></span></div>
-      <div class="wb-panel-scroll">
-        <section id="ai-chat-card" class="ai-chat-card" aria-label="AI Director chat and model auto-connect">
+      <div class="wb-panel-scroll wb-chat-panel-scroll">
+        <section id="ai-chat-card" class="ai-chat-card kling-chat" aria-label="AI Director chat and model auto-connect">
           <div class="ai-chat-head">
-            <h3>AI Chat &amp; Editor</h3>
-            <span id="ai-conn-badge" class="ai-conn-badge">No LLM</span>
-          </div>
-          <div class="ai-connect-box">
-            <div class="ai-slot-label">1. Brain / Script LLM (writes &amp; edits)</div>
-            <input id="ai-custom-url" type="url" placeholder="OpenRouter / Kilo / OpenCode / Gemini / Ollama URL…">
-            <input id="ai-custom-key" type="password" placeholder="API key (optional for local)" autocomplete="off">
-            <button id="ai-detect-btn" type="button" class="primary ai-detect-full">Auto-Detect &amp; Connect</button>
-            <select id="ai-model-select" disabled><option value="">Auto-detected model</option></select>
-            <input id="ai-model-manual" type="text" placeholder="Or type Model ID manually (e.g. openai/gpt-4o-mini)">
-            <p id="ai-detect-status" class="ai-detect-status">Supports OpenRouter, Kilo Code, OpenCode, Gemini, Groq, OpenAI, Ollama &amp; vLLM.</p>
-          </div>
-          <div class="ai-connect-box ai-wan-box">
-            <div class="ai-chat-head">
-              <span class="ai-slot-label">2. Wan 2.2 Video Engine (optional)</span>
-              <span id="ai-wan-badge" class="ai-conn-badge">No GPU</span>
+            <div class="ai-brand-row">
+              <h3>AI Director</h3>
+              <span id="ai-conn-badge" class="ai-conn-badge" title="Script LLM status">No LLM</span>
+              <span id="ai-wan-badge" class="ai-conn-badge" title="Wan 2.2 GPU status">No GPU</span>
             </div>
-            <div class="ai-connect-row">
-              <input id="ai-wan-url" type="url" placeholder="https://xxxx.trycloudflare.com">
-              <button id="ai-wan-connect-btn" type="button">Connect</button>
-            </div>
-            <p id="ai-wan-status" class="ai-detect-status">Connect your Kaggle Wan 2.2 tunnel link here without replacing your Script LLM.</p>
+            <button id="ai-settings-toggle" type="button" class="ai-icon-btn" title="Connections &amp; presets" aria-expanded="false">⚙ Setup</button>
           </div>
-          <div class="ai-connect-box ai-library-box">
-            <div class="ai-connect-row">
-              <select id="ai-recipe-select" aria-label="Senior Creator Library recipe">
-                <option value="">Loading Creator Library…</option>
+
+          <div id="ai-settings-drawer" class="ai-settings-drawer" hidden>
+            <div class="ai-connect-box">
+              <div class="ai-slot-label">1. Brain / Script LLM</div>
+              <input id="ai-custom-url" type="url" placeholder="OpenRouter / Kilo / OpenCode / Gemini / Ollama URL…">
+              <input id="ai-custom-key" type="password" placeholder="API key (optional for local)" autocomplete="off">
+              <button id="ai-detect-btn" type="button" class="primary ai-detect-full">Auto-Detect &amp; Connect</button>
+              <select id="ai-model-select" disabled><option value="">Auto-detected model</option></select>
+              <input id="ai-model-manual" type="text" placeholder="Or type Model ID manually">
+              <p id="ai-detect-status" class="ai-detect-status">Supports OpenRouter, Kilo Code, OpenCode, Gemini, Groq, OpenAI, Ollama &amp; vLLM.</p>
+            </div>
+
+            <div class="ai-connect-box ai-wan-box">
+              <div class="ai-slot-label">2. Wan 2.2 Video Engine (optional)</div>
+              <div class="ai-connect-row">
+                <input id="ai-wan-url" type="url" placeholder="https://xxxx.trycloudflare.com">
+                <button id="ai-wan-connect-btn" type="button">Connect</button>
+              </div>
+              <p id="ai-wan-status" class="ai-detect-status">Connect Kaggle Wan 2.2 tunnel link here.</p>
+            </div>
+
+            <div class="ai-connect-box ai-library-box">
+              <div class="ai-slot-label">Creator Library Preset</div>
+              <div class="ai-connect-row">
+                <select id="ai-recipe-select" aria-label="Senior Creator Library recipe">
+                  <option value="">Loading Library…</option>
+                </select>
+                <button id="ai-apply-recipe-btn" type="button">Apply</button>
+              </div>
+              <p id="ai-recipe-note" class="ai-detect-status">One-click Script + Scene + Look + Sound + Caption.</p>
+              <select id="ai-category-select" aria-label="Video specialist category">
+                <option value="cinematic_reel">Category: Cinematic Reel</option>
+                <option value="documentary">Category: Documentary</option>
+                <option value="product_ad">Category: Product Ad</option>
+                <option value="tech_explainer">Category: Tech / AI Explainer</option>
+                <option value="storytelling">Category: Storytelling</option>
+                <option value="tutorial">Category: Step-by-Step Tutorial</option>
+                <option value="news_brief">Category: News Brief</option>
+                <option value="podcast_clip">Category: Podcast Highlight</option>
               </select>
-              <button id="ai-apply-recipe-btn" type="button">Apply Recipe</button>
             </div>
-            <p id="ai-recipe-note" class="ai-detect-status">One-click Script + Scene + Look + Sound + Caption pro presets.</p>
           </div>
-          <div class="ai-pro-row">
-            <select id="ai-category-select" aria-label="Video specialist category">
-              <option value="cinematic_reel">Category: Cinematic Reel</option>
-              <option value="documentary">Category: Documentary</option>
-              <option value="product_ad">Category: Product Ad</option>
-              <option value="tech_explainer">Category: Tech / AI Explainer</option>
-              <option value="storytelling">Category: Storytelling</option>
-              <option value="tutorial">Category: Step-by-Step Tutorial</option>
-              <option value="news_brief">Category: News Brief</option>
-              <option value="podcast_clip">Category: Podcast Highlight</option>
-            </select>
+
+          <p id="ai-mode-hint" class="ai-mode-hint">Click <strong>⚙ Setup</strong> to connect OpenRouter / Wan 2.2 or apply a recipe.</p>
+
+          <div id="ai-chat-log" class="ai-chat-log kling-log" role="log" aria-live="polite">
+            <div class="ai-msg system">Ask anything — write a script, polish pacing, translate to Bangla, or generate Wan 2.2 shots.</div>
           </div>
-          <div class="ai-chips" aria-label="Quick specialist actions">
+
+          <div class="ai-chips" aria-label="Quick actions">
             <button type="button" class="ai-chip" data-ai-prompt="Rewrite line 1 with a bold scroll-stopping 3-second hook and tighten the pacing for higher retention.">Viral Hook</button>
             <button type="button" class="ai-chip" data-ai-prompt="Polish the whole script like a senior video editor: short spoken lines, natural pauses, strong ending CTA, and recommend best voice & style.">Pro Polish</button>
             <button type="button" class="ai-chip" data-ai-prompt="Translate and naturally adapt the complete script into conversational Bengali (bn) keeping it punchy for voiceover.">Bangla</button>
             <button type="button" class="ai-chip" data-ai-prompt="Generate detailed photorealistic Wan 2.2 cinematic video prompts (camera motion, lens, lighting, mood) for every scene in wan_prompts.">Wan Prompts</button>
           </div>
-          <p id="ai-mode-hint" class="ai-mode-hint">Connect OpenRouter/Gemini/Groq to write scripts, OR connect Wan 2.2 URL to render video clips.</p>
-          <div id="ai-chat-log" class="ai-chat-log" role="log" aria-live="polite">
-            <div class="ai-msg system">Paste your model URL above, then chat here to write, translate, or edit scenes.</div>
-          </div>
-          <div class="ai-chat-input-row">
-            <textarea id="ai-chat-input" rows="2" placeholder="Type message to AI… e.g. Write a 5-scene cinematic reel in Bengali"></textarea>
-            <div class="ai-chat-send-row">
-              <button id="ai-chat-clear" type="button">Clear</button>
-              <button id="ai-chat-send" type="button" class="primary ai-send">Send Message</button>
+
+          <div class="ai-composer">
+            <textarea id="ai-chat-input" rows="2" placeholder="Describe your video or edit request…"></textarea>
+            <div class="ai-composer-bar">
+              <button id="ai-chat-clear" type="button" class="ai-ghost-btn">Clear</button>
+              <button id="ai-chat-send" type="button" class="ai-send-pill">Send ↑</button>
             </div>
           </div>
         </section>
-        <details class="wb-details wb-classic-director" open>
-          <summary>Quick storyboard generator</summary>
+
+        <details class="wb-details wb-classic-director">
+          <summary>Classic storyboard form</summary>
           <div class="wb-director-welcome"><div class="wb-director-icon"><svg class="icon"><use href="#i-spark"/></svg></div><p class="eyebrow">YOUR CREATIVE WORKSPACE</p><h2 id="wb-director-heading">Give your story a direction.</h2><p id="wb-director-note">Describe the idea and audience. Director drafts scenes for your selected video length.</p></div>
           <fieldset id="wb-director-controls" class="wb-director-controls" disabled><legend class="visually-hidden">Storyboard generator settings</legend>
           <div class="field"><label for="topic">What are we creating?</label><input id="topic" value="Creative storytelling" maxlength="150" placeholder="A story, a product, an idea…"></div>

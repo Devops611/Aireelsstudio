@@ -521,6 +521,14 @@
 
     $('ai-detect-btn')?.addEventListener('click', handleAutoDetectLlm);
     $('ai-wan-connect-btn')?.addEventListener('click', handleConnectWan);
+    $('ai-settings-toggle')?.addEventListener('click', () => {
+      const drawer = $('ai-settings-drawer');
+      const toggle = $('ai-settings-toggle');
+      if (!drawer || !toggle) return;
+      const open = drawer.hidden;
+      drawer.hidden = !open;
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
     $('ai-model-select')?.addEventListener('change', (e) => {
       state.llm.model = e.target.value;
       state.llm.connected = Boolean(state.llm.base_url && state.llm.model);
