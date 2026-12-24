@@ -436,7 +436,7 @@ class Handler(BaseHTTPRequestHandler):
                              '/creator.js', '/production.js', '/video-duration.js', '/models.js', '/model-route.js',
                              '/style-library.js', '/style-library.css', '/style-library-client.js',
                              '/workbench.js', '/workbench.css', '/workbench-model.js',
-                             '/ai-chat.js', '/ai-chat.css')
+                             '/ai-chat.js', '/ai-chat.css', '/live-preview.js')
             if read and path in public_assets:
                 return self.file(ROOT / path.lstrip('/'))
             if read and path in ('/account/verify', '/account/reset', '/invite.html'):
