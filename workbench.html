@@ -187,15 +187,6 @@
     <aside id="wb-right-director" class="wb-right-panel" aria-labelledby="wb-director-heading">
       <div class="wb-right-tabs" aria-label="Assistant and export panels"><button type="button" data-right-tab="director" class="active" aria-pressed="true">AI Director</button><button type="button" data-right-tab="review" aria-pressed="false">Review &amp; export</button><span class="wb-live-dot" title="Workspace tools" aria-hidden="true"></span></div>
       <div class="wb-panel-scroll">
-        <div class="wb-director-welcome"><div class="wb-director-icon"><svg class="icon"><use href="#i-spark"/></svg></div><p class="eyebrow">YOUR CREATIVE WORKSPACE</p><h2 id="wb-director-heading">Give your story a direction.</h2><p id="wb-director-note">Describe the idea and audience. Director drafts scenes for your selected video length.</p></div>
-        <fieldset id="wb-director-controls" class="wb-director-controls" disabled><legend class="visually-hidden">Storyboard generator settings</legend>
-        <div class="field"><label for="topic">What are we creating?</label><input id="topic" value="Creative storytelling" maxlength="150" placeholder="A story, a product, an idea…"></div>
-        <div class="field"><label for="audience">Who is it for?</label><input id="audience" value="General audience" maxlength="100"></div>
-        <div class="field"><label for="provider">Director mode</label><select id="provider"><option value="template">Offline template</option><option value="connection" disabled>Workspace text model</option><option value="ai" disabled hidden>Server default AI</option></select></div>
-        <button id="generate" type="button" class="primary wb-full-button"><svg class="icon"><use href="#i-spark"/></svg>Generate storyboard</button>
-        <p id="planstatus" class="plan-summary" role="status" aria-live="polite"></p>
-        <details class="wb-details"><summary>Model connection</summary><p id="model-route-status" class="muted-note">Loading workspace text-model settings…</p><div class="row"><button id="refresh-models" type="button">Refresh</button><a href="/models">Manage connections ↗</a></div><p class="muted-note">Model usage is billed by your provider. A timeout is not retried automatically.</p></details>
-        </fieldset>
         <section id="ai-chat-card" class="ai-chat-card" aria-label="AI Director chat and model auto-connect">
           <div class="ai-chat-head">
             <h3>AI Chat &amp; Editor</h3>
@@ -241,13 +232,25 @@
             <div class="ai-msg system">Paste your model URL above, then chat here to write, translate, or edit scenes.</div>
           </div>
           <div class="ai-chat-input-row">
-            <textarea id="ai-chat-input" placeholder="e.g. Write a 5-scene cinematic reel about AI tools in Bengali…"></textarea>
+            <textarea id="ai-chat-input" rows="2" placeholder="Type message to AI… e.g. Write a 5-scene cinematic reel in Bengali"></textarea>
             <div class="ai-chat-send-row">
               <button id="ai-chat-clear" type="button">Clear</button>
-              <button id="ai-chat-send" type="button" class="primary ai-send">Send</button>
+              <button id="ai-chat-send" type="button" class="primary ai-send">Send Message</button>
             </div>
           </div>
         </section>
+        <details class="wb-details wb-classic-director" open>
+          <summary>Quick storyboard generator</summary>
+          <div class="wb-director-welcome"><div class="wb-director-icon"><svg class="icon"><use href="#i-spark"/></svg></div><p class="eyebrow">YOUR CREATIVE WORKSPACE</p><h2 id="wb-director-heading">Give your story a direction.</h2><p id="wb-director-note">Describe the idea and audience. Director drafts scenes for your selected video length.</p></div>
+          <fieldset id="wb-director-controls" class="wb-director-controls" disabled><legend class="visually-hidden">Storyboard generator settings</legend>
+          <div class="field"><label for="topic">What are we creating?</label><input id="topic" value="Creative storytelling" maxlength="150" placeholder="A story, a product, an idea…"></div>
+          <div class="field"><label for="audience">Who is it for?</label><input id="audience" value="General audience" maxlength="100"></div>
+          <div class="field"><label for="provider">Director mode</label><select id="provider"><option value="template">Offline template</option><option value="connection" disabled>Workspace text model</option><option value="ai" disabled hidden>Server default AI</option></select></div>
+          <button id="generate" type="button" class="primary wb-full-button"><svg class="icon"><use href="#i-spark"/></svg>Generate storyboard</button>
+          <p id="planstatus" class="plan-summary" role="status" aria-live="polite"></p>
+          <details class="wb-details"><summary>Model connection</summary><p id="model-route-status" class="muted-note">Loading workspace text-model settings…</p><div class="row"><button id="refresh-models" type="button">Refresh</button><a href="/models">Manage connections ↗</a></div><p class="muted-note">Model usage is billed by your provider. A timeout is not retried automatically.</p></details>
+          </fieldset>
+        </details>
         <div class="wb-section-head"><h3>Production activity</h3><span class="wb-section-caption">Live job status</span></div>
         <div id="wb-activity" class="wb-activity" role="status" aria-live="polite"><p class="muted-note">Queued jobs and render progress appear here.</p></div>
       </div>
