@@ -281,3 +281,16 @@
   border-color: rgba(167, 139, 250, 0.28);
   background: rgba(139, 92, 246, 0.06);
 }
+
+.ai-wan-box {
+  border-color: rgba(34, 211, 238, 0.28);
+  background: rgba(34, 211, 238, 0.05);
+}
+
+.ai-slot-label {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #94a3b8;
+}

@@ -1,31 +1,49 @@
-/* AI Reels Studio — Interactive AI Chatbox & Auto-Detect Custom Link Connector */
+/* AI Reels Studio — Dual-Slot AI Chatbox (Brain LLM + Wan 2.2 Video Engine) */
 (() => {
   'use strict';
 
-  const STORAGE_KEY = 'studio_ai_chat_conn_v1';
+  const LLM_KEY = 'studio_ai_llm_conn_v2';
+  const WAN_KEY = 'studio_ai_wan_conn_v2';
   const $ = (id) => document.getElementById(id);
 
-  let state = {
-    base_url: '',
-    adapter: 'openai',
-    kind: 'llm',
-    model: '',
-    models: [],
-    api_key: '',
-    connected: false,
+  const state = {
+    llm: {
+      base_url: '',
+      adapter: 'openai',
+      model: '',
+      models: [],
+      api_key: '',
+      connected: false,
+    },
+    wan: {
+      base_url: '',
+      model: '',
+      gpus: 0,
+      ready: false,
+      connected: false,
+    },
     messages: [],
   };
 
+  let creatorRecipes = [];
+
   function loadSaved() {
     try {
-      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
-      if (saved && typeof saved.base_url === 'string' && saved.base_url) {
-        state.base_url = saved.base_url;
-        state.adapter = saved.adapter || 'openai';
-        state.kind = saved.kind || 'llm';
-        state.model = saved.model || '';
-        state.models = Array.isArray(saved.models) ? saved.models : (state.model ? [state.model] : []);
-        state.connected = Boolean(state.base_url && state.model);
+      const llm = JSON.parse(localStorage.getItem(LLM_KEY) || 'null');
+      if (llm && typeof llm.base_url === 'string' && llm.base_url) {
+        state.llm.base_url = llm.base_url;
+        state.llm.adapter = llm.adapter || 'openai';
+        state.llm.model = llm.model || '';
+        state.llm.models = Array.isArray(llm.models) ? llm.models : (state.llm.model ? [state.llm.model] : []);
+        state.llm.connected = Boolean(state.llm.base_url && state.llm.model);
+      }
+      const wan = JSON.parse(localStorage.getItem(WAN_KEY) || 'null');
+      if (wan && typeof wan.base_url === 'string' && wan.base_url) {
+        state.wan.base_url = wan.base_url;
+        state.wan.model = wan.model || 'Wan 2.2';
+        state.wan.gpus = Number(wan.gpus) || 0;
+        state.wan.ready = Boolean(wan.ready);
+        state.wan.connected = true;
       }
     } catch (_) {
       // ignore invalid storage
@@ -34,48 +52,71 @@
 
   function persist() {
     try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify({
-        base_url: state.base_url,
-        adapter: state.adapter,
-        kind: state.kind,
-        model: state.model,
-        models: state.models.slice(0, 50),
+      localStorage.setItem(LLM_KEY, JSON.stringify({
+        base_url: state.llm.base_url,
+        adapter: state.llm.adapter,
+        model: state.llm.model,
+        models: state.llm.models.slice(0, 50),
+      }));
+      localStorage.setItem(WAN_KEY, JSON.stringify({
+        base_url: state.wan.base_url,
+        model: state.wan.model,
+        gpus: state.wan.gpus,
+        ready: state.wan.ready,
       }));
     } catch (_) {
       // ignore storage errors
     }
   }
 
-  function setStatus(text, cls) {
-    const el = $('ai-detect-status');
+  function setStatus(id, text, cls) {
+    const el = $(id);
     if (!el) return;
     el.textContent = text;
     el.className = 'ai-detect-status' + (cls ? ' ' + cls : '');
   }
 
-  function updateBadge() {
-    const badge = $('ai-conn-badge');
-    if (badge) {
-      if (state.connected && state.model) {
-        badge.textContent = (state.kind === 'video' ? 'Wan: ' : 'LLM: ') + state.model;
-        badge.className = 'ai-conn-badge ' + (state.kind === 'video' ? 'video' : 'connected');
-        badge.title = `${state.adapter} · ${state.base_url}`;
+  function updateBadges() {
+    const llmBadge = $('ai-conn-badge');
+    if (llmBadge) {
+      if (state.llm.connected && state.llm.model) {
+        llmBadge.textContent = 'LLM: ' + state.llm.model;
+        llmBadge.className = 'ai-conn-badge connected';
+        llmBadge.title = `${state.llm.adapter} · ${state.llm.base_url}`;
       } else {
-        badge.textContent = 'Not connected';
-        badge.className = 'ai-conn-badge';
+        llmBadge.textContent = 'No LLM';
+        llmBadge.className = 'ai-conn-badge';
       }
     }
+
+    const wanBadge = $('ai-wan-badge');
+    if (wanBadge) {
+      if (state.wan.connected && state.wan.base_url) {
+        wanBadge.textContent = state.wan.ready
+          ? `GPU Ready (${state.wan.gpus || 1})`
+          : `GPU Loading (${state.wan.gpus || 1})`;
+        wanBadge.className = 'ai-conn-badge video';
+        wanBadge.title = `${state.wan.model} · ${state.wan.base_url}`;
+      } else {
+        wanBadge.textContent = 'No GPU';
+        wanBadge.className = 'ai-conn-badge';
+      }
+    }
+
     const hint = $('ai-mode-hint');
     if (hint) {
-      if (state.connected && state.kind === 'video') {
-        hint.className = 'ai-mode-hint video';
-        hint.textContent = 'VIDEO MODE (Wan 2.2): Type a visual camera prompt here. To write scripts/edit scenes, connect a Text LLM or click Apply Recipe.';
-      } else if (state.connected) {
+      if (state.llm.connected && state.wan.connected) {
         hint.className = 'ai-mode-hint';
-        hint.textContent = 'SCRIPT & EDIT MODE (LLM): Ask AI to write scripts, translate, or edit scenes, then click Apply edits to Studio.';
+        hint.textContent = 'FULL STUDIO READY: Chat writes scripts & edits; Wan 2.2 renders cinematic clips.';
+      } else if (state.llm.connected) {
+        hint.className = 'ai-mode-hint';
+        hint.textContent = 'SCRIPT & EDIT MODE: Chat to write scripts, translate, or edit scenes, then click Apply edits to Studio.';
+      } else if (state.wan.connected) {
+        hint.className = 'ai-mode-hint video';
+        hint.textContent = 'WAN 2.2 CONNECTED: Use Apply Recipe or connect a Script LLM above, then click Render on Wan 2.2.';
       } else {
         hint.className = 'ai-mode-hint';
-        hint.textContent = 'Connect OpenRouter/Gemini/Groq to write scripts, OR connect Wan 2.2 URL to render video clips.';
+        hint.textContent = 'Step 1: Connect a Script LLM (or Apply Recipe). Step 2: Connect Wan 2.2 for AI video clips.';
       }
     }
   }
@@ -84,19 +125,19 @@
     const sel = $('ai-model-select');
     if (!sel) return;
     sel.innerHTML = '';
-    if (!state.models.length) {
+    if (!state.llm.models.length) {
       const opt = document.createElement('option');
       opt.value = '';
-      opt.textContent = 'Paste link & click Auto-Detect';
+      opt.textContent = 'Auto-detected model';
       sel.appendChild(opt);
       sel.disabled = true;
       return;
     }
-    state.models.forEach((m) => {
+    state.llm.models.forEach((m) => {
       const opt = document.createElement('option');
       opt.value = m;
       opt.textContent = m;
-      if (m === state.model) opt.selected = true;
+      if (m === state.llm.model) opt.selected = true;
       sel.appendChild(opt);
     });
     sel.disabled = false;
@@ -104,18 +145,19 @@
 
   function currentProjectContext() {
     const ctx = {};
-    const titleEl = $('t');
-    const scriptEl = $('s');
-    const styleEl = $('style');
-    const langEl = $('language');
+    const fields = {
+      title: 't',
+      script: 's',
+      style: 'style',
+      language: 'language',
+      category: 'ai-category-select',
+    };
+    Object.entries(fields).forEach(([k, id]) => {
+      const el = $(id);
+      if (el && el.value) ctx[k] = k === 'script' ? el.value.slice(0, 3000) : el.value;
+    });
     const durEl = $('target-seconds');
-    const catEl = $('ai-category-select');
-    if (titleEl && titleEl.value) ctx.title = titleEl.value;
-    if (scriptEl && scriptEl.value) ctx.script = scriptEl.value.slice(0, 3000);
-    if (styleEl && styleEl.value) ctx.style = styleEl.value;
-    if (langEl && langEl.value) ctx.language = langEl.value;
     if (durEl && durEl.value) ctx.duration = Number(durEl.value) || 30;
-    if (catEl && catEl.value) ctx.category = catEl.value;
     return ctx;
   }
 
@@ -146,64 +188,23 @@
     appendMessage('system', 'Applied pro edits to Studio project.');
   }
 
-  function appendMessage(role, text, extra) {
-    const log = $('ai-chat-log');
-    if (!log) return;
-    const box = document.createElement('div');
-    box.className = 'ai-msg ' + role;
-    box.textContent = text;
-    if (extra && extra.edits) {
-      const actions = document.createElement('div');
-      actions.className = 'ai-edit-actions';
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'ai-apply-btn';
-      btn.textContent = 'Apply edits to Studio';
-      btn.addEventListener('click', () => applyEdits(extra.edits));
-      actions.appendChild(btn);
-      if (Array.isArray(extra.edits.wan_prompts) && extra.edits.wan_prompts.length) {
-        const copyBtn = document.createElement('button');
-        copyBtn.type = 'button';
-        copyBtn.className = 'ai-apply-btn';
-        copyBtn.textContent = `Copy ${extra.edits.wan_prompts.length} Wan Prompts`;
-        copyBtn.addEventListener('click', async () => {
-          const text = extra.edits.wan_prompts.join('\n');
-          try { await navigator.clipboard.writeText(text); copyBtn.textContent = 'Copied!'; }
-          catch (_) { appendMessage('system', text); }
-        });
-        actions.appendChild(copyBtn);
-      }
-      box.appendChild(actions);
-    }
-    if (extra && extra.video_job && extra.video_job.server_url) {
-      const liveBox = document.createElement('div');
-      liveBox.className = 'ai-job-live';
-      const label = document.createElement('div');
-      label.textContent = `⏳ Queued: ${extra.video_job.filename} — checking Kaggle GPU…`;
-      liveBox.appendChild(label);
-      const actions = document.createElement('div');
-      actions.className = 'ai-edit-actions';
-      const link = document.createElement('a');
-      link.href = extra.video_job.server_url;
-      link.target = '_blank';
-      link.rel = 'noopener';
-      link.className = 'ai-apply-btn';
-      link.style.textDecoration = 'none';
-      link.textContent = 'Open Wan 2.2 Queue & Download ↗';
-      actions.appendChild(link);
-      liveBox.appendChild(actions);
-      box.appendChild(liveBox);
-      pollWanJob(extra.video_job.server_url, extra.video_job.filename, label, liveBox);
-    }
-    log.appendChild(box);
-    log.scrollTop = log.scrollHeight;
+  async function postJson(url, body) {
+    const res = await fetch(url, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(body),
+      credentials: 'same-origin',
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(data.error || `Request failed (${res.status})`);
+    return data;
   }
 
   function pollWanJob(serverUrl, filename, labelEl, containerEl) {
     let attempts = 0;
     const tick = async () => {
       attempts += 1;
-      if (attempts > 180) return;
+      if (attempts > 240) return;
       try {
         const res = await fetch('/api/wan/status?url=' + encodeURIComponent(serverUrl), { credentials: 'same-origin' });
         const data = await res.json();
@@ -217,7 +218,7 @@
         }
         if (job.status === 'done' && job.url) {
           const dlUrl = serverUrl.replace(/\/$/, '') + job.url;
-          labelEl.textContent = `✅ Ready: ${filename}`;
+          labelEl.textContent = `Ready: ${filename}`;
           const vid = document.createElement('video');
           vid.src = dlUrl;
           vid.controls = true;
@@ -233,12 +234,12 @@
         }
         if (job.status === 'error') {
           labelEl.style.color = '#fca5a5';
-          labelEl.textContent = `❌ Failed (${filename}): ${job.error || 'Unknown error'}`;
+          labelEl.textContent = `Failed (${filename}): ${job.error || 'Unknown error'}`;
           return;
         }
         labelEl.textContent = job.status === 'running'
-          ? `🎬 Rendering ${filename} on Kaggle GPU…`
-          : `⏳ Queued ${filename} — waiting on GPU…`;
+          ? `Rendering ${filename} on Kaggle GPU…`
+          : `Queued ${filename} — waiting on GPU…`;
         setTimeout(tick, 5000);
       } catch (_) {
         setTimeout(tick, 6000);
@@ -247,51 +248,166 @@
     setTimeout(tick, 2500);
   }
 
-  async function postJson(url, body) {
-    const res = await fetch(url, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(body),
-      credentials: 'same-origin',
-    });
-    const data = await res.json().catch(() => ({}));
-    if (!res.ok) {
-      throw new Error(data.error || `Request failed (${res.status})`);
+  async function queueWanPrompts(prompts) {
+    if (!state.wan.connected || !state.wan.base_url) {
+      setStatus('ai-wan-status', 'Connect your Wan 2.2 Cloudflare URL in slot 2 first.', 'err');
+      return;
     }
-    return data;
+    const list = prompts.filter((p) => typeof p === 'string' && p.trim());
+    if (!list.length) return;
+    for (const prompt of list) {
+      try {
+        const res = await postJson('/api/director/chat', {
+          messages: [{ role: 'user', content: prompt }],
+          base_url: state.wan.base_url,
+          model: state.wan.model,
+          adapter: 'wan',
+        });
+        appendMessage('assistant', `Queued Wan 2.2 clip: "${prompt.slice(0, 72)}…"`, {
+          video_job: res.video_job,
+        });
+      } catch (err) {
+        appendMessage('assistant', 'Wan 2.2 error: ' + (err.message || 'Could not queue clip.'));
+      }
+    }
   }
 
-  async function handleAutoDetect() {
-    const urlInput = $('ai-custom-url');
-    const keyInput = $('ai-custom-key');
+  function appendMessage(role, text, extra) {
+    const log = $('ai-chat-log');
+    if (!log) return;
+    const box = document.createElement('div');
+    box.className = 'ai-msg ' + role;
+    box.textContent = text;
+
+    if (extra && extra.edits) {
+      const actions = document.createElement('div');
+      actions.className = 'ai-edit-actions';
+      const applyBtn = document.createElement('button');
+      applyBtn.type = 'button';
+      applyBtn.className = 'ai-apply-btn';
+      applyBtn.textContent = 'Apply edits to Studio';
+      applyBtn.addEventListener('click', () => applyEdits(extra.edits));
+      actions.appendChild(applyBtn);
+
+      if (Array.isArray(extra.edits.wan_prompts) && extra.edits.wan_prompts.length) {
+        const renderBtn = document.createElement('button');
+        renderBtn.type = 'button';
+        renderBtn.className = 'ai-apply-btn';
+        renderBtn.textContent = `Render ${extra.edits.wan_prompts.length} Clip(s) on Wan 2.2`;
+        renderBtn.addEventListener('click', () => queueWanPrompts(extra.edits.wan_prompts));
+        actions.appendChild(renderBtn);
+
+        const copyBtn = document.createElement('button');
+        copyBtn.type = 'button';
+        copyBtn.className = 'ai-apply-btn';
+        copyBtn.textContent = 'Copy Prompts';
+        copyBtn.addEventListener('click', async () => {
+          const raw = extra.edits.wan_prompts.join('\n');
+          try { await navigator.clipboard.writeText(raw); copyBtn.textContent = 'Copied!'; }
+          catch (_) { appendMessage('system', raw); }
+        });
+        actions.appendChild(copyBtn);
+      }
+      box.appendChild(actions);
+    }
+
+    if (extra && extra.video_job && extra.video_job.server_url) {
+      const liveBox = document.createElement('div');
+      liveBox.className = 'ai-job-live';
+      const label = document.createElement('div');
+      label.textContent = `Queued: ${extra.video_job.filename} — checking Kaggle GPU…`;
+      liveBox.appendChild(label);
+      const actions = document.createElement('div');
+      actions.className = 'ai-edit-actions';
+      const link = document.createElement('a');
+      link.href = extra.video_job.server_url;
+      link.target = '_blank';
+      link.rel = 'noopener';
+      link.className = 'ai-apply-btn';
+      link.style.textDecoration = 'none';
+      link.textContent = 'Open Wan 2.2 Queue ↗';
+      actions.appendChild(link);
+      liveBox.appendChild(actions);
+      box.appendChild(liveBox);
+      pollWanJob(extra.video_job.server_url, extra.video_job.filename, label, liveBox);
+    }
+
+    log.appendChild(box);
+    log.scrollTop = log.scrollHeight;
+  }
+
+  function saveWanConnection(info) {
+    state.wan.base_url = info.base_url;
+    state.wan.model = info.selected_model || 'Wan 2.2';
+    state.wan.gpus = Number(info.gpus) || 0;
+    state.wan.ready = Boolean(info.ready);
+    state.wan.connected = true;
+    if ($('ai-wan-url')) $('ai-wan-url').value = info.base_url;
+    updateBadges();
+    persist();
+    setStatus(
+      'ai-wan-status',
+      `${state.wan.model} · ${state.wan.gpus} GPU(s) · ${state.wan.ready ? 'Ready!' : 'Loading model…'}`,
+      'ok'
+    );
+  }
+
+  async function handleAutoDetectLlm() {
+    const rawUrl = ($('ai-custom-url')?.value || '').trim();
+    const apiKey = ($('ai-custom-key')?.value || '').trim();
     const btn = $('ai-detect-btn');
-    const rawUrl = (urlInput ? urlInput.value : '').trim();
-    const apiKey = (keyInput ? keyInput.value : '').trim();
     if (!rawUrl) {
-      setStatus('Paste a model or Cloudflare tunnel URL first.', 'err');
+      setStatus('ai-detect-status', 'Paste a Script LLM URL first.', 'err');
       return;
     }
     btn.disabled = true;
-    setStatus('Detecting model automatically…', '');
+    setStatus('ai-detect-status', 'Detecting models automatically…', '');
     try {
-      const info = await postJson('/api/models/auto-detect', {
-        base_url: rawUrl,
-        api_key: apiKey,
-      });
-      state.base_url = info.base_url;
-      state.adapter = info.adapter;
-      state.kind = info.kind;
-      state.models = info.models || [];
-      state.model = info.selected_model || state.models[0] || '';
-      state.api_key = apiKey;
-      state.connected = Boolean(state.model);
+      const info = await postJson('/api/models/auto-detect', { base_url: rawUrl, api_key: apiKey });
+      if (info.kind === 'video') {
+        // Smart routing: keep Script LLM untouched and place Wan 2.2 in slot 2!
+        saveWanConnection(info);
+        setStatus('ai-detect-status', 'That URL is a Wan 2.2 Video Server — saved to slot 2 below!', 'ok');
+        appendMessage('system', `Connected Wan 2.2 to Video Engine slot (${info.selected_model}). Your Script LLM slot stays separate.`);
+        return;
+      }
+      state.llm.base_url = info.base_url;
+      state.llm.adapter = info.adapter;
+      state.llm.models = info.models || [];
+      state.llm.model = info.selected_model || state.llm.models[0] || '';
+      state.llm.api_key = apiKey;
+      state.llm.connected = Boolean(state.llm.model);
       renderModelSelect();
-      updateBadge();
+      updateBadges();
       persist();
-      setStatus(info.message || `Connected: ${state.model}`, 'ok');
-      appendMessage('system', `Connected to ${state.model} (${state.adapter}). Ready to chat & edit!`);
+      setStatus('ai-detect-status', info.message || `Connected: ${state.llm.model}`, 'ok');
+      appendMessage('system', `Script LLM connected: ${state.llm.model} (${state.llm.adapter}). Ready to write & edit!`);
     } catch (err) {
-      setStatus(err.message || 'Auto-detect failed.', 'err');
+      setStatus('ai-detect-status', err.message || 'Auto-detect failed.', 'err');
+    } finally {
+      btn.disabled = false;
+    }
+  }
+
+  async function handleConnectWan() {
+    const rawUrl = ($('ai-wan-url')?.value || '').trim();
+    const btn = $('ai-wan-connect-btn');
+    if (!rawUrl) {
+      setStatus('ai-wan-status', 'Paste your Kaggle Wan 2.2 Cloudflare URL first.', 'err');
+      return;
+    }
+    btn.disabled = true;
+    setStatus('ai-wan-status', 'Checking Wan 2.2 GPU server…', '');
+    try {
+      const info = await postJson('/api/models/auto-detect', { base_url: rawUrl });
+      if (info.kind !== 'video') {
+        setStatus('ai-wan-status', 'This does not look like a Wan 2.2 server (/health). Use slot 1 for LLMs.', 'err');
+        return;
+      }
+      saveWanConnection(info);
+      appendMessage('system', `Wan 2.2 connected (${info.gpus} GPUs). Use "Render Clips on Wan 2.2" on any recipe or AI plan!`);
+    } catch (err) {
+      setStatus('ai-wan-status', err.message || 'Could not reach Wan 2.2 server.', 'err');
     } finally {
       btn.disabled = false;
     }
@@ -302,22 +418,31 @@
     const btn = $('ai-chat-send');
     const text = (input ? input.value : '').trim();
     if (!text) return;
-    // Allow direct manual URL + Model ID even if /models discovery was skipped/blocked
+
     const manualUrl = ($('ai-custom-url')?.value || '').trim();
     const manualKey = ($('ai-custom-key')?.value || '').trim();
     const manualModel = ($('ai-model-manual')?.value || '').trim();
-    if (manualUrl) state.base_url = manualUrl;
-    if (manualKey) state.api_key = manualKey;
+    if (manualUrl) state.llm.base_url = manualUrl;
+    if (manualKey) state.llm.api_key = manualKey;
     if (manualModel) {
-      state.model = manualModel;
-      state.connected = Boolean(state.base_url && state.model);
-      updateBadge();
+      state.llm.model = manualModel;
+      state.llm.connected = Boolean(state.llm.base_url && state.llm.model);
+      updateBadges();
       persist();
     }
-    if (!state.connected || !state.base_url || !state.model) {
-      setStatus('Paste a model URL and click Auto-Detect (or type a Model ID manually).', 'err');
+
+    if (!state.llm.connected || !state.llm.base_url || !state.llm.model) {
+      if (state.wan.connected) {
+        // Fallback: if only Wan 2.2 is connected, queue the prompt as a video clip clearly
+        input.value = '';
+        appendMessage('user', text);
+        await queueWanPrompts([text]);
+        return;
+      }
+      setStatus('ai-detect-status', 'Connect a Script LLM in slot 1 (or Wan 2.2 in slot 2) first.', 'err');
       return;
     }
+
     input.value = '';
     state.messages.push({ role: 'user', content: text });
     appendMessage('user', text);
@@ -326,64 +451,21 @@
       const res = await postJson('/api/director/chat', {
         messages: state.messages.slice(-12),
         context: currentProjectContext(),
-        base_url: state.base_url,
-        model: state.model,
-        adapter: state.adapter,
-        api_key: state.api_key,
+        base_url: state.llm.base_url,
+        model: state.llm.model,
+        adapter: state.llm.adapter,
+        api_key: state.llm.api_key,
       });
       const reply = res.reply || 'Done.';
       state.messages.push({ role: 'assistant', content: reply });
       appendMessage('assistant', reply, { edits: res.edits, video_job: res.video_job });
     } catch (err) {
-      appendMessage('assistant', 'Error: ' + (err.message || 'Could not reach model.'));
+      appendMessage('assistant', 'Error: ' + (err.message || 'Could not reach LLM.'));
     } finally {
       btn.disabled = false;
       input.focus();
     }
   }
-
-  function init() {
-    if (!$('ai-chat-card')) return;
-    loadSaved();
-    if ($('ai-custom-url') && state.base_url) {
-      $('ai-custom-url').value = state.base_url;
-    }
-    renderModelSelect();
-    updateBadge();
-
-    $('ai-detect-btn')?.addEventListener('click', handleAutoDetect);
-    $('ai-model-select')?.addEventListener('change', (e) => {
-      state.model = e.target.value;
-      state.connected = Boolean(state.base_url && state.model);
-      updateBadge();
-      persist();
-    });
-    $('ai-chat-send')?.addEventListener('click', handleSend);
-    $('ai-chat-clear')?.addEventListener('click', () => {
-      state.messages = [];
-      const log = $('ai-chat-log');
-      if (log) log.innerHTML = '';
-      appendMessage('system', 'Chat cleared. Ask AI to draft or edit your video.');
-    });
-    $('ai-chat-input')?.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter' && !e.shiftKey) {
-        e.preventDefault();
-        handleSend();
-      }
-    });
-    document.querySelectorAll('.ai-chip[data-ai-prompt]').forEach((chip) => {
-      chip.addEventListener('click', () => {
-        const input = $('ai-chat-input');
-        if (!input) return;
-        input.value = chip.getAttribute('data-ai-prompt') || '';
-        input.focus();
-      });
-    });
-
-    loadCreatorLibrary();
-  }
-
-  let creatorRecipes = [];
 
   async function loadCreatorLibrary() {
     const sel = $('ai-recipe-select');
@@ -417,9 +499,7 @@
         const r = creatorRecipes.find((x) => x.id === sel.value);
         if (!r || !r.edits) return;
         applyEdits(r.edits);
-        if ($('ai-category-select') && r.category) {
-          $('ai-category-select').value = r.category;
-        }
+        if ($('ai-category-select') && r.category) $('ai-category-select').value = r.category;
         appendMessage(
           'assistant',
           `Loaded "${r.title}" (${r.look?.title} + ${r.sound?.title} + ${r.caption?.title}).`,
@@ -429,6 +509,47 @@
     } catch (_) {
       sel.innerHTML = '<option value="">Creator Library unavailable</option>';
     }
+  }
+
+  function init() {
+    if (!$('ai-chat-card')) return;
+    loadSaved();
+    if ($('ai-custom-url') && state.llm.base_url) $('ai-custom-url').value = state.llm.base_url;
+    if ($('ai-wan-url') && state.wan.base_url) $('ai-wan-url').value = state.wan.base_url;
+    renderModelSelect();
+    updateBadges();
+
+    $('ai-detect-btn')?.addEventListener('click', handleAutoDetectLlm);
+    $('ai-wan-connect-btn')?.addEventListener('click', handleConnectWan);
+    $('ai-model-select')?.addEventListener('change', (e) => {
+      state.llm.model = e.target.value;
+      state.llm.connected = Boolean(state.llm.base_url && state.llm.model);
+      updateBadges();
+      persist();
+    });
+    $('ai-chat-send')?.addEventListener('click', handleSend);
+    $('ai-chat-clear')?.addEventListener('click', () => {
+      state.messages = [];
+      const log = $('ai-chat-log');
+      if (log) log.innerHTML = '';
+      appendMessage('system', 'Chat cleared. Ask AI to draft or edit your video.');
+    });
+    $('ai-chat-input')?.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' && !e.shiftKey) {
+        e.preventDefault();
+        handleSend();
+      }
+    });
+    document.querySelectorAll('.ai-chip[data-ai-prompt]').forEach((chip) => {
+      chip.addEventListener('click', () => {
+        const input = $('ai-chat-input');
+        if (!input) return;
+        input.value = chip.getAttribute('data-ai-prompt') || '';
+        input.focus();
+      });
+    });
+
+    loadCreatorLibrary();
   }
 
   if (document.readyState === 'loading') {
