@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import ipaddress
 import json
+import os
 import re
 import socket
 import ssl
@@ -73,6 +74,21 @@ def _http_post_json(url: str, payload: dict, headers: dict[str, str], timeout: i
         raise ValueError(f"Could not reach model endpoint: {exc}") from None
 
 
+def _resolve_api_key(api_key: str, url: str = "") -> str:
+    if isinstance(api_key, str) and api_key.strip():
+        return api_key.strip()
+    lower = (url or "").lower()
+    if "openrouter.ai" in lower:
+        return os.getenv("OPENROUTER_API_KEY") or os.getenv("OPENAI_API_KEY") or ""
+    if "groq.com" in lower:
+        return os.getenv("GROQ_API_KEY") or ""
+    if "generativelanguage.googleapis.com" in lower:
+        return os.getenv("GEMINI_API_KEY") or ""
+    if "api.openai.com" in lower:
+        return os.getenv("OPENAI_API_KEY") or ""
+    return os.getenv("OPENAI_API_KEY") or os.getenv("OPENROUTER_API_KEY") or os.getenv("LOCAL_MODEL_API_KEY") or ""
+
+
 def _auth_headers(api_key: str, url: str = "") -> dict[str, str]:
     headers = {
         "Accept": "application/json",
@@ -82,8 +98,9 @@ def _auth_headers(api_key: str, url: str = "") -> dict[str, str]:
     if "openrouter.ai" in url.lower():
         headers["HTTP-Referer"] = "https://github.com/Devops611/Aireelsstudio"
         headers["X-Title"] = "AI Reels Studio"
-    if api_key.strip():
-        headers["Authorization"] = "Bearer " + api_key.strip()
+    resolved = _resolve_api_key(api_key, url)
+    if resolved:
+        headers["Authorization"] = "Bearer " + resolved
     return headers
 
 

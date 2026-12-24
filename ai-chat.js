@@ -3,6 +3,7 @@
   'use strict';
 
   const LLM_KEY = 'studio_ai_llm_conn_v2';
+  const LLM_SESSION_KEY = 'studio_ai_llm_key_v2';
   const WAN_KEY = 'studio_ai_wan_conn_v2';
   const $ = (id) => document.getElementById(id);
 
@@ -35,6 +36,7 @@
         state.llm.adapter = llm.adapter || 'openai';
         state.llm.model = llm.model || '';
         state.llm.models = Array.isArray(llm.models) ? llm.models : (state.llm.model ? [state.llm.model] : []);
+        state.llm.api_key = sessionStorage.getItem(LLM_SESSION_KEY) || '';
         state.llm.connected = Boolean(state.llm.base_url && state.llm.model);
       }
       const wan = JSON.parse(localStorage.getItem(WAN_KEY) || 'null');
@@ -58,6 +60,9 @@
         model: state.llm.model,
         models: state.llm.models.slice(0, 50),
       }));
+      if (state.llm.api_key) {
+        sessionStorage.setItem(LLM_SESSION_KEY, state.llm.api_key);
+      }
       localStorage.setItem(WAN_KEY, JSON.stringify({
         base_url: state.wan.base_url,
         model: state.wan.model,
@@ -466,7 +471,16 @@
       state.messages.push({ role: 'assistant', content: reply });
       appendMessage('assistant', reply, { edits: res.edits, video_job: res.video_job });
     } catch (err) {
-      appendMessage('assistant', 'Error: ' + (err.message || 'Could not reach LLM.'));
+      const msg = err.message || 'Could not reach LLM.';
+      if (msg.includes('401') || /authentication/i.test(msg)) {
+        const drawer = $('ai-settings-drawer');
+        const toggle = $('ai-settings-toggle');
+        if (drawer) drawer.hidden = false;
+        if (toggle) toggle.setAttribute('aria-expanded', 'true');
+        $('ai-custom-key')?.focus();
+        setStatus('ai-detect-status', 'Missing API key — paste your API key above and click Send again.', 'err');
+      }
+      appendMessage('assistant', 'Error: ' + msg);
     } finally {
       btn.disabled = false;
       input.focus();
@@ -521,6 +535,7 @@
     if (!$('ai-chat-card')) return;
     loadSaved();
     if ($('ai-custom-url') && state.llm.base_url) $('ai-custom-url').value = state.llm.base_url;
+    if ($('ai-custom-key') && state.llm.api_key) $('ai-custom-key').value = state.llm.api_key;
     if ($('ai-wan-url') && state.wan.base_url) $('ai-wan-url').value = state.wan.base_url;
     renderModelSelect();
     updateBadges();
