@@ -117,12 +117,23 @@ def _natural_key(path: Path) -> list:
 
 
 def discover_media_files(media_dir: str | Path | None) -> list[Path]:
-    """Return supported image/video files sorted in natural scene order."""
+    """Return supported image/video files sorted in natural scene order.
+
+    If ``media_dir`` is ``"auto"``, checks ``/kaggle/working/scene_clips`` and
+    returns any ready clips without failing if the folder is missing or empty
+    (hybrid fallback to Studio visuals).
+    """
     if not media_dir:
         return []
-    folder = Path(media_dir)
-    if not folder.is_dir():
-        raise ValueError(f"Media directory does not exist: {folder}")
+    if str(media_dir).strip().lower() == "auto":
+        default_dir = Path("/kaggle/working/scene_clips")
+        if not default_dir.is_dir():
+            return []
+        folder = default_dir
+    else:
+        folder = Path(media_dir)
+        if not folder.is_dir():
+            raise ValueError(f"Media directory does not exist: {folder}")
     files = [
         item for item in folder.iterdir()
         if item.is_file() and item.suffix.lower() in _MEDIA_EXT_MAP
@@ -681,8 +692,8 @@ def parse_args(argv=None) -> argparse.Namespace:
     parser.add_argument("--llm-api-key", default="", help="Optional API key (defaults to env vars / Kaggle Secrets).")
     parser.add_argument(
         "--media-dir",
-        default="",
-        help="Optional folder of AI-generated scene clips/images (e.g. Kling/Wan/CogVideoX outputs) sorted naturally.",
+        default="auto",
+        help="Folder of AI-generated scene clips/images (default 'auto' uses /kaggle/working/scene_clips if present, else Studio visuals).",
     )
     parser.add_argument("--media-fit", default="cover", choices=["cover", "contain"])
     parser.add_argument("--output", type=Path, default=Path("/kaggle/working/output") if Path("/kaggle/working").is_dir() else Path("./kaggle_output"))
