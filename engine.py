@@ -154,45 +154,148 @@ ASPECT_RATIOS = {
 }
 
 _MUSIC_MOODS = {
-    'cinematic': ((110.0, 164.81, 220.0), 0.25, 0.036),
-    'epic': ((73.42, 110.0, 146.83, 220.0), 0.8, 0.044),
-    'upbeat': ((220.0, 277.18, 329.63, 440.0), 2.5, 0.030),
-    'lofi': ((146.83, 174.61, 220.0, 261.63), 0.4, 0.028),
-    'corporate': ((196.0, 246.94, 293.66, 392.0), 1.0, 0.026),
-    'documentary': ((98.0, 146.83, 196.0), 0.18, 0.032),
+    'cinematic': {
+        'chords': (
+            (110.0, 130.81, 164.81, 220.0),   # Am
+            (87.31, 130.81, 174.61, 220.0),   # F
+            (130.81, 164.81, 196.0, 261.63),  # C
+            (98.0, 146.83, 196.0, 246.94),    # G
+        ),
+        'bass_hz': (55.0, 43.65, 65.41, 49.0),
+        'chord_len': 4.0,
+        'pulse_hz': 1.0,
+        'gain': 0.115,
+    },
+    'epic': {
+        'chords': (
+            (73.42, 110.0, 146.83, 220.0),    # Dm5
+            (116.54, 146.83, 174.61, 233.08), # Bb
+            (87.31, 130.81, 174.61, 220.0),   # F
+            (110.0, 130.81, 164.81, 220.0),   # Am
+        ),
+        'bass_hz': (36.71, 58.27, 43.65, 55.0),
+        'chord_len': 3.2,
+        'pulse_hz': 2.0,
+        'gain': 0.135,
+    },
+    'upbeat': {
+        'chords': (
+            (130.81, 164.81, 196.0, 261.63),  # C
+            (110.0, 130.81, 164.81, 220.0),   # Am
+            (87.31, 130.81, 174.61, 220.0),   # F
+            (98.0, 146.83, 196.0, 246.94),    # G
+        ),
+        'bass_hz': (65.41, 55.0, 43.65, 49.0),
+        'chord_len': 2.5,
+        'pulse_hz': 3.0,
+        'gain': 0.105,
+    },
+    'lofi': {
+        'chords': (
+            (146.83, 174.61, 220.0, 261.63),  # Dm7
+            (130.81, 164.81, 196.0, 246.94),  # Cmaj7
+            (110.0, 130.81, 164.81, 196.0),   # Am7
+            (87.31, 130.81, 174.61, 220.0),   # Fmaj7
+        ),
+        'bass_hz': (73.42, 65.41, 55.0, 43.65),
+        'chord_len': 4.5,
+        'pulse_hz': 0.85,
+        'gain': 0.095,
+    },
+    'corporate': {
+        'chords': (
+            (196.0, 246.94, 293.66, 392.0),   # G
+            (146.83, 185.0, 220.0, 293.66),   # D
+            (164.81, 196.0, 246.94, 329.63),  # Em
+            (130.81, 164.81, 196.0, 261.63),  # C
+        ),
+        'bass_hz': (49.0, 73.42, 41.2, 65.41),
+        'chord_len': 3.5,
+        'pulse_hz': 1.5,
+        'gain': 0.095,
+    },
+    'documentary': {
+        'chords': (
+            (98.0, 116.54, 146.83, 196.0),    # Gm
+            (87.31, 110.0, 130.81, 174.61),   # F
+            (116.54, 146.83, 174.61, 233.08), # Bb
+            (110.0, 130.81, 164.81, 220.0),   # Am
+        ),
+        'bass_hz': (49.0, 43.65, 58.27, 55.0),
+        'chord_len': 5.0,
+        'pulse_hz': 0.5,
+        'gain': 0.11,
+    },
 }
 
 
 def soundtrack(path, length, cuts, music, sfx, mood='cinematic'):
-    """Generate bounded PCM chunks with mood-specific harmony and cut SFX."""
-    freqs, pulse_hz, gain = _MUSIC_MOODS.get(mood, _MUSIC_MOODS['cinematic'])
+    """Generate rich evolving chord progressions, sub-bass pulse, and cinematic whoosh/hit SFX."""
+    cfg = _MUSIC_MOODS.get(mood, _MUSIC_MOODS['cinematic'])
+    chords = cfg['chords']
+    basses = cfg['bass_hz']
+    chord_len = cfg['chord_len']
+    pulse_hz = cfg['pulse_hz']
+    gain = cfg['gain']
     samples = round(length * SAMPLE_RATE)
+    fade_s = min(1.2, max(0.2, length * 0.08))
+    rng = np.random.default_rng(42)
+
     with wave.open(str(path), 'wb') as audio:
         audio.setparams((1, 2, SAMPLE_RATE, 0, 'NONE', 'not compressed'))
         for start in range(0, samples, SAMPLE_RATE):
             end = min(start + SAMPLE_RATE, samples)
             t = np.arange(start, end, dtype=np.float64) / SAMPLE_RATE
             value = np.zeros(end - start, dtype=np.float64)
+
             if music:
-                for idx, frequency in enumerate(freqs):
-                    if mood == 'upbeat':
-                        gate = 0.55 + 0.45 * np.sin(2 * np.pi * (pulse_hz + idx * 0.25) * t)
-                        value += np.sin(2 * np.pi * frequency * t) * gate
-                    elif mood == 'epic':
-                        thump = 0.55 + 0.45 * np.maximum(0.0, np.sin(2 * np.pi * pulse_hz * t)) ** 2
-                        value += np.sin(2 * np.pi * frequency * t) * thump
-                    else:
-                        value += np.sin(2 * np.pi * frequency * t)
-                norm = max(1.0, len(freqs) / 3.0)
-                value *= (gain / norm) * (0.68 + 0.32 * np.sin(np.pi * t * pulse_hz * 2))
+                chord_idx = (np.floor(t / chord_len).astype(np.int64)) % len(chords)
+                pad = np.zeros_like(t)
+                for ci in range(len(chords)):
+                    mask = chord_idx == ci
+                    if not np.any(mask):
+                        continue
+                    tm = t[mask]
+                    # Warm slightly detuned pad + octave shimmer + deep sub-bass
+                    local_pos = (tm % chord_len) / chord_len
+                    swell = 0.72 + 0.28 * np.sin(np.pi * local_pos)
+                    layer = np.zeros_like(tm)
+                    for freq in chords[ci]:
+                        layer += (0.65 * np.sin(2 * np.pi * freq * tm)
+                                  + 0.25 * np.sin(2 * np.pi * (freq * 1.003) * tm)
+                                  + 0.10 * np.sin(2 * np.pi * (freq * 2.0) * tm))
+                    sub = 0.9 * np.sin(2 * np.pi * basses[ci] * tm)
+                    pad[mask] = (layer / len(chords) + sub * 0.42) * swell
+
+                # Gentle rhythmic pulse (stronger for epic/upbeat)
+                if mood in ('epic', 'upbeat'):
+                    beat = 0.62 + 0.38 * (np.maximum(0.0, np.sin(np.pi * pulse_hz * t)) ** 2)
+                else:
+                    beat = 0.80 + 0.20 * np.sin(2 * np.pi * pulse_hz * 0.5 * t)
+
+                # Smooth master fade-in / fade-out
+                fade_in = np.clip(t / fade_s, 0.0, 1.0)
+                fade_out = np.clip((length - t) / fade_s, 0.0, 1.0)
+                value += pad * beat * fade_in * fade_out * gain
+
             if sfx:
                 for cut in cuts:
-                    if cut >= end / SAMPLE_RATE or cut + 0.24 <= start / SAMPLE_RATE:
+                    # 0.38s cinematic whoosh + low sub-hit transition accent
+                    if cut >= end / SAMPLE_RATE or cut + 0.38 <= start / SAMPLE_RATE:
                         continue
-                    active = (t >= cut) & (t < cut + 0.24)
+                    active = (t >= cut) & (t < cut + 0.38)
                     dt = t[active] - cut
-                    value[active] += (0.12 * np.exp(-18 * dt)
-                                      * np.sin(2 * np.pi * (700 * dt - 900 * dt * dt)))
+                    env_hit = np.exp(-11.0 * dt)
+                    sub_drop = np.sin(2 * np.pi * (145.0 * dt - 150.0 * dt * dt)) * env_hit * 0.22
+                    whoosh_env = np.sin(np.pi * np.clip(dt / 0.34, 0.0, 1.0)) ** 1.6
+                    noise = rng.standard_normal(dt.size) * 0.075 * whoosh_env
+                    # Smooth noise slightly so it sounds airy rather than harsh
+                    if noise.size > 5:
+                        kernel = np.ones(5) / 5.0
+                        noise = np.convolve(noise, kernel, mode='same')
+                    chime = np.sin(2 * np.pi * (620.0 * dt - 380.0 * dt * dt)) * np.exp(-15.0 * dt) * 0.08
+                    value[active] += sub_drop + noise + chime
+
             pcm = (np.clip(value, -1, 1) * 32767).astype('<i2')
             audio.writeframesraw(pcm.tobytes())
 
@@ -287,7 +390,34 @@ def render_video(p, d, styles, progress):
         label_color = 'F7F8FC' if imported else fg
         font = ('/usr/share/fonts/truetype/noto/NotoSansBengali-Regular.ttf'
                 if p.get('language') == 'bn' else '/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf')
-        vf = (f"{source_filter},drawtext=font='DejaVu Sans':text='REELS STUDIO':"
+        # Dynamic alternating camera motion behind crisp stationary headline & captions
+        cam_mode = i % 4
+        if cam_mode == 0:
+            # Slow cinematic push-in (1.00 -> 1.09)
+            z_expr = f"1+0.09*min(n/{max(1, count)},1)"
+            x_expr = "iw/2-(iw/zoom/2)"
+            y_expr = "ih/2-(ih/zoom/2)"
+        elif cam_mode == 1:
+            # Subtle pan left -> right with 1.06x crop
+            z_expr = "1.06"
+            x_expr = f"(iw-iw/zoom)*min(n/{max(1, count)},1)"
+            y_expr = "ih/2-(ih/zoom/2)"
+        elif cam_mode == 2:
+            # Dramatic slow pull-out (1.09 -> 1.00)
+            z_expr = f"1.09-0.09*min(n/{max(1, count)},1)"
+            x_expr = "iw/2-(iw/zoom/2)"
+            y_expr = "ih/2-(ih/zoom/2)"
+        else:
+            # Subtle pan right -> left with 1.06x crop
+            z_expr = "1.06"
+            x_expr = f"(iw-iw/zoom)*(1-min(n/{max(1, count)},1))"
+            y_expr = "ih/2-(ih/zoom/2)"
+        motion_filter = (
+            f"zoompan=z='{z_expr}':x='{x_expr}':y='{y_expr}':d=1:s=1080x1920:fps={FPS},"
+            "eq=contrast=1.06:saturation=1.10,"
+            "vignette=angle=PI/5"
+        )
+        vf = (f"{source_filter},{motion_filter},drawtext=font='DejaVu Sans':text='REELS STUDIO':"
               f"fontcolor=0x{label_color}:fontsize=28:x=100:y=110,"
               f"drawtext=font='DejaVu Sans':text='{i+1:02d} / {len(scenes):02d}':"
               f"fontcolor=0x{label_color}:fontsize=28:x=w-tw-100:y=110,"
