@@ -696,6 +696,11 @@ class Handler(BaseHTTPRequestHandler):
                 result = model_connections.action(db, actor, uid, x, session_hash=session_hash, root=STATE)
                 self.event('model.connection_action', uid, x.get('id', ''))
                 return self.js(200, result)
+            if path == '/api/creator/library' and read:
+                with scope('read')():
+                    pass
+                import creator_library
+                return self.js(200, creator_library.catalog())
             if path == '/api/models/auto-detect' and post:
                 with scope('read')():
                     pass

@@ -230,3 +230,8 @@
 .ai-chip:hover {
   background: rgba(56, 189, 248, 0.2);
 }
+
+.ai-library-box {
+  border-color: rgba(167, 139, 250, 0.28);
+  background: rgba(139, 92, 246, 0.06);
+}

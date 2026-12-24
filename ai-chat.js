@@ -298,6 +298,56 @@
         input.focus();
       });
     });
+
+    loadCreatorLibrary();
+  }
+
+  let creatorRecipes = [];
+
+  async function loadCreatorLibrary() {
+    const sel = $('ai-recipe-select');
+    const note = $('ai-recipe-note');
+    const btn = $('ai-apply-recipe-btn');
+    if (!sel || !btn) return;
+    try {
+      const res = await fetch('/api/creator/library', { credentials: 'same-origin' });
+      const data = await res.json();
+      creatorRecipes = Array.isArray(data.recipes) ? data.recipes : [];
+      sel.innerHTML = '';
+      if (!creatorRecipes.length) {
+        sel.innerHTML = '<option value="">No recipes available</option>';
+        return;
+      }
+      creatorRecipes.forEach((r) => {
+        const opt = document.createElement('option');
+        opt.value = r.id;
+        opt.textContent = r.title;
+        sel.appendChild(opt);
+      });
+      const updateNote = () => {
+        const r = creatorRecipes.find((x) => x.id === sel.value);
+        if (r && note) {
+          note.textContent = `${r.look?.title || r.edits?.style} · ${r.sound?.title || ''} · ${r.caption?.title || ''}`;
+        }
+      };
+      sel.addEventListener('change', updateNote);
+      updateNote();
+      btn.addEventListener('click', () => {
+        const r = creatorRecipes.find((x) => x.id === sel.value);
+        if (!r || !r.edits) return;
+        applyEdits(r.edits);
+        if ($('ai-category-select') && r.category) {
+          $('ai-category-select').value = r.category;
+        }
+        appendMessage(
+          'assistant',
+          `Loaded "${r.title}" (${r.look?.title} + ${r.sound?.title} + ${r.caption?.title}).`,
+          { edits: r.edits }
+        );
+      });
+    } catch (_) {
+      sel.innerHTML = '<option value="">Creator Library unavailable</option>';
+    }
   }
 
   if (document.readyState === 'loading') {
