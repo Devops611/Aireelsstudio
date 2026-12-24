@@ -215,5 +215,64 @@
     } catch (error) { message(error.message,true); }
     finally { state.loading = false; update(); }
   }
+  function wireAutoDetect() {
+    const btn = $('auto-detect-url');
+    const urlInput = $('base-url');
+    const keyInput = $('api-key');
+    const modelInput = $('model-id');
+    const adapterSelect = $('adapter');
+    const list = $('discovered-models');
+    const out = $('auto-detect-result');
+    if (!btn || !urlInput) return;
+    btn.addEventListener('click', async () => {
+      const rawUrl = urlInput.value.trim();
+      if (!rawUrl) {
+        if (out) out.textContent = 'Paste a provider or tunnel URL first.';
+        return;
+      }
+      btn.disabled = true;
+      if (out) out.textContent = 'Probing URL & identifying models…';
+      try {
+        const res = await fetch('/api/models/auto-detect', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          credentials: 'same-origin',
+          body: JSON.stringify({
+            base_url: rawUrl,
+            api_key: keyInput ? keyInput.value.trim() : '',
+          }),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok) throw new Error(data.error || `Detection failed (${res.status})`);
+        if (data.base_url) urlInput.value = data.base_url;
+        if (data.adapter && data.adapter !== 'wan' && adapterSelect) {
+          adapterSelect.value = data.adapter;
+          adapterSelect.dispatchEvent(new Event('change', { bubbles: true }));
+        }
+        if (list && Array.isArray(data.models)) {
+          list.innerHTML = '';
+          data.models.forEach(id => {
+            const opt = document.createElement('option');
+            opt.value = id;
+            list.appendChild(opt);
+          });
+        }
+        if (data.selected_model && modelInput) {
+          modelInput.value = data.selected_model;
+          modelInput.dispatchEvent(new Event('input', { bubbles: true }));
+        }
+        if (out) out.textContent = data.message || `Detected: ${data.selected_model || ''}`;
+        if (data.adapter === 'wan' && out) {
+          out.textContent += ' (Use this link directly in the Studio AI Chatbox to generate videos!)';
+        }
+      } catch (err) {
+        if (out) out.textContent = err.message || 'Auto-detect failed.';
+      } finally {
+        btn.disabled = false;
+      }
+    });
+  }
+
+  wireAutoDetect();
   initialize();
 })();

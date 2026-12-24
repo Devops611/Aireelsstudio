@@ -435,7 +435,8 @@ class Handler(BaseHTTPRequestHandler):
             public_assets = ('/studio.css', '/account.css', '/account.js', '/workspace-context.js', '/manage.js', '/publishing.js', '/connections.js',
                              '/creator.js', '/production.js', '/video-duration.js', '/models.js', '/model-route.js',
                              '/style-library.js', '/style-library.css', '/style-library-client.js',
-                             '/workbench.js', '/workbench.css', '/workbench-model.js')
+                             '/workbench.js', '/workbench.css', '/workbench-model.js',
+                             '/ai-chat.js', '/ai-chat.css')
             if read and path in public_assets:
                 return self.file(ROOT / path.lstrip('/'))
             if read and path in ('/account/verify', '/account/reset', '/invite.html'):
@@ -694,6 +695,30 @@ class Handler(BaseHTTPRequestHandler):
                 x = self.json_body(8192)
                 result = model_connections.action(db, actor, uid, x, session_hash=session_hash, root=STATE)
                 self.event('model.connection_action', uid, x.get('id', ''))
+                return self.js(200, result)
+            if path == '/api/models/auto-detect' and post:
+                with scope('read')():
+                    pass
+                import ai_assistant
+                x = self.json_body(4096)
+                result = ai_assistant.auto_detect(
+                    str(x.get('base_url') or ''),
+                    str(x.get('api_key') or ''),
+                )
+                return self.js(200, result)
+            if path == '/api/director/chat' and post:
+                with scope('read')():
+                    pass
+                import ai_assistant
+                x = self.json_body(32000)
+                result = ai_assistant.chat(
+                    messages=x.get('messages') or [],
+                    context=x.get('context') if isinstance(x.get('context'), dict) else None,
+                    base_url=str(x.get('base_url') or ''),
+                    model=str(x.get('model') or ''),
+                    adapter=str(x.get('adapter') or 'openai'),
+                    api_key=str(x.get('api_key') or ''),
+                )
                 return self.js(200, result)
 
             if path == '/api/workspaces/members' and read:
