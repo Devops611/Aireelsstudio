@@ -22,6 +22,7 @@ import json
 import mimetypes
 from pathlib import Path
 import queue
+import re
 import threading
 import time
 import urllib.parse
@@ -272,15 +273,92 @@ class WanServerState:
 
 def make_handler(state: WanServerState):
     class Handler(BaseHTTPRequestHandler):
+        def end_headers(self) -> None:
+            self.send_header("Access-Control-Allow-Origin", "*")
+            self.send_header("Access-Control-Allow-Methods", "GET, POST, HEAD, OPTIONS")
+            self.send_header("Access-Control-Allow-Headers", "Content-Type, Range")
+            self.send_header("Access-Control-Expose-Headers", "Content-Range, Content-Length, Accept-Ranges")
+            super().end_headers()
+
         def _send_json(self, code: int, obj) -> None:
             raw = json.dumps(obj, ensure_ascii=False).encode("utf-8")
             self.send_response(code)
             self.send_header("Content-Type", "application/json; charset=utf-8")
             self.send_header("Content-Length", str(len(raw)))
             self.end_headers()
-            self.wfile.write(raw)
+            if self.command != "HEAD":
+                self.wfile.write(raw)
 
-        def do_GET(self) -> None:
+        def _send_416(self, size: int) -> None:
+            self.send_response(416)
+            self.send_header("Content-Type", "text/plain; charset=utf-8")
+            self.send_header("Cache-Control", "no-store")
+            self.send_header("Vary", "Origin")
+            self.send_header("Accept-Ranges", "bytes")
+            self.send_header("Content-Range", f"bytes */{size}")
+            self.send_header("Content-Length", "0")
+            self.end_headers()
+
+        def _serve_video(self, raw_name: str) -> None:
+            if not raw_name or "\x00" in raw_name or "/" in raw_name or "\\" in raw_name or raw_name in (".", ".."):
+                self._send_json(404, {"error": "Video not found"})
+                return
+            candidate = state.output_dir / raw_name
+            if candidate.is_symlink():
+                self._send_json(404, {"error": "Video not found"})
+                return
+            target = candidate.resolve()
+            if target.parent != state.output_dir or not target.is_file():
+                self._send_json(404, {"error": "Video not found"})
+                return
+
+            mime = mimetypes.guess_type(target.name)[0] or "video/mp4"
+            size = target.stat().st_size
+            start, end, code = 0, size - 1, 200
+            byte_range = (self.headers.get("Range") or "").strip()
+            if byte_range:
+                match = re.fullmatch(r"bytes=(\d*)-(\d*)", byte_range)
+                if not match or not (match[1] or match[2]) or size == 0:
+                    self._send_416(size)
+                    return
+                if match[1]:
+                    start = int(match[1])
+                    end = min(int(match[2]) if match[2] else size - 1, size - 1)
+                else:
+                    suffix = int(match[2])
+                    if suffix <= 0:
+                        self._send_416(size)
+                        return
+                    start = max(0, size - suffix)
+                    end = size - 1
+                if start > end or start >= size:
+                    self._send_416(size)
+                    return
+                code = 206
+
+            length = max(0, end - start + 1) if size > 0 else 0
+            self.send_response(code)
+            self.send_header("Content-Type", mime)
+            self.send_header("Content-Disposition", f'attachment; filename="{target.name}"')
+            self.send_header("Cache-Control", "no-store")
+            self.send_header("Vary", "Origin")
+            self.send_header("Accept-Ranges", "bytes")
+            self.send_header("Content-Length", str(length))
+            if code == 206:
+                self.send_header("Content-Range", f"bytes {start}-{end}/{size}")
+            self.end_headers()
+            if self.command != "HEAD" and length > 0:
+                with target.open("rb") as f:
+                    f.seek(start)
+                    remaining = length
+                    while remaining > 0:
+                        chunk = f.read(min(1024 * 1024, remaining))
+                        if not chunk:
+                            break
+                        self.wfile.write(chunk)
+                        remaining -= len(chunk)
+
+        def _handle_read(self) -> None:
             parsed = urllib.parse.urlparse(self.path)
             if parsed.path == "/":
                 raw = _UI_HTML.encode("utf-8")
@@ -288,7 +366,8 @@ def make_handler(state: WanServerState):
                 self.send_header("Content-Type", "text/html; charset=utf-8")
                 self.send_header("Content-Length", str(len(raw)))
                 self.end_headers()
-                self.wfile.write(raw)
+                if self.command != "HEAD":
+                    self.wfile.write(raw)
                 return
             if parsed.path == "/health":
                 self._send_json(200, {
@@ -306,29 +385,32 @@ def make_handler(state: WanServerState):
                     self._send_json(200, list(state.jobs))
                 return
             if parsed.path.startswith("/videos/"):
-                name = Path(urllib.parse.unquote(parsed.path.removeprefix("/videos/"))).name
-                target = (state.output_dir / name).resolve()
-                if target.parent != state.output_dir or not target.is_file():
-                    self._send_json(404, {"error": "Video not found"})
-                    return
-                mime = mimetypes.guess_type(target.name)[0] or "video/mp4"
-                data = target.read_bytes()
-                self.send_response(200)
-                self.send_header("Content-Type", mime)
-                self.send_header("Content-Disposition", f'attachment; filename="{target.name}"')
-                self.send_header("Content-Length", str(len(data)))
-                self.end_headers()
-                self.wfile.write(data)
+                raw_name = urllib.parse.unquote(parsed.path.removeprefix("/videos/"))
+                self._serve_video(raw_name)
                 return
             self._send_json(404, {"error": "Not found"})
 
+        def do_OPTIONS(self) -> None:
+            self.send_response(204)
+            self.send_header("Cache-Control", "no-store")
+            self.send_header("Vary", "Origin")
+            self.send_header("Content-Length", "0")
+            self.end_headers()
+
+        def do_GET(self) -> None:
+            self._handle_read()
+
+        def do_HEAD(self) -> None:
+            self._handle_read()
+
         def do_POST(self) -> None:
-            if self.path != "/generate":
+            parsed = urllib.parse.urlparse(self.path)
+            if parsed.path != "/generate":
                 self._send_json(404, {"error": "Not found"})
                 return
-            length = int(self.headers.get("Content-Length", "0"))
-            raw = self.rfile.read(min(length, 64 * 1024))
             try:
+                length = max(0, int(self.headers.get("Content-Length", "0") or 0))
+                raw = self.rfile.read(min(length, 64 * 1024))
                 payload = json.loads(raw.decode("utf-8"))
                 job = state.enqueue(payload)
                 self._send_json(202, job)

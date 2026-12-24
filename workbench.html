@@ -334,8 +334,10 @@
       <div id="wb-live-stage-wrap" class="wb-live-stage-wrap" aria-label="Real-time canvas preview">
         <canvas id="wb-live-canvas" width="360" height="640"></canvas>
         <div class="wb-live-controls">
+          <button id="wb-live-prev-btn" type="button" aria-label="Previous scene" title="Previous scene">⏮</button>
           <button id="wb-live-play-btn" type="button" class="primary">▶ Live Preview</button>
-          <input id="wb-live-scrub" type="range" min="0" max="100" value="0" aria-label="Preview timeline scrubber">
+          <button id="wb-live-next-btn" type="button" aria-label="Next scene" title="Next scene">⏭</button>
+          <input id="wb-live-scrub" type="range" min="0" max="1000" value="0" aria-label="Preview timeline scrubber">
           <span id="wb-live-time" class="wb-live-time">0.0s</span>
           <button id="wb-live-voice-btn" type="button" aria-pressed="false">🔇 Voice Off</button>
         </div>
@@ -343,7 +345,7 @@
       <div id="wb-preview-empty" class="wb-preview-empty wb-preview-empty-legacy"><div class="wb-empty-frame"><svg class="icon"><use href="#i-scenes"/></svg><span>PREVIEW</span></div><h3>Start with a story.</h3><p>Prepare a script, choose your visuals,<br>then render a preview with sound.</p><button type="button" data-panel="script" class="wb-stage-button">Open script <svg class="icon"><use href="#i-arrow-right"/></svg></button></div>
       <video id="v" class="preview-video" controls playsinline preload="metadata" hidden></video>
     </div>
-    <div class="wb-preview-footer"><p id="preview-state" class="preview-note">The completed video will appear here.</p><div class="row wb-downloads"><a id="download" class="btn" hidden download>MP4 <span aria-hidden="true">↓</span></a><a id="subs" class="btn" hidden download>SRT <span aria-hidden="true">↓</span></a><a id="scene-json" class="btn" hidden download="scene-manifest.json">Scene manifest <span aria-hidden="true">↓</span></a></div></div>
+    <div class="wb-preview-footer"><p id="preview-state" class="preview-note">The completed video will appear here.</p><div class="row wb-downloads"><button id="wb-preview-mode-toggle" type="button" class="wb-preview-mode-toggle" hidden>Live Canvas Preview</button><a id="download" class="btn" hidden download>MP4 <span aria-hidden="true">↓</span></a><a id="subs" class="btn" hidden download>SRT <span aria-hidden="true">↓</span></a><a id="scene-json" class="btn" hidden download="scene-manifest.json">Scene manifest <span aria-hidden="true">↓</span></a></div></div>
     <p id="preview-binding" class="preview-binding" hidden></p>
     <details class="wb-render-details"><summary>Rendered scene timing &amp; visual report</summary><div id="render-chapters" class="render-chapters" aria-label="Rendered scene navigation"></div><div id="measured-summary" class="pacing-panel" hidden></div><div id="visual-summary" class="pacing-panel" hidden></div></details>
   </section>

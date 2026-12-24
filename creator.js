@@ -1,25 +1,37 @@
 /* Complete-script creator: explicit pacing, 1–240 s targets and real quotes. */
 (() => {
   'use strict';
-  const V = window.StudioVideo, M = window.StudioModels, L = window.StudioStyleLibrary, $ = id => document.getElementById(id);
-  if (!V) { $('status').textContent = 'The video controls could not be loaded. Reload this page.'; return; }
+  const V = window.StudioVideo, M = window.StudioModels, L = window.StudioStyleLibrary, $ = id => document.getElementById(id), optional$ = id => { try { return $(id); } catch (_) { return null; } };
+  if (!V) { const statusEl = optional$('status'); if (statusEl) statusEl.textContent = 'The video controls could not be loaded. Reload this page.'; return; }
   const node = (tag,text,cls) => { const value = document.createElement(tag); if (text !== undefined) value.textContent = text; if (cls) value.className = cls; return value; };
   const state = {context:null,caps:null,scenes:[],projects:[],styles:[],active:null,busy:false,loading:true,refreshing:false,blocked:false,balance:null,
     modelRoute:null,modelLoading:false,modelError:'',modelSource:null,modelScript:'',preparationFingerprint:'',estimate:null,fit:null,warnings:[],prepareRequests:V.requestState(),quotes:V.requestState(),renderKey:'',renderFingerprint:'',timelineVersion:0,styleCatalogs:[],projectEditEpoch:0};
-  const subscribers = new Set();
+  const subscribers = new Set(), previousProjectStatuses = new Map();
   let projectEditGuard = null, projectEditPending = false;
   const draftSettings = ['title','script','target_seconds','pacing_mode','style','transition','language','reference_style','voice_provider','voice_gender','speed','alignment','caption_mode','voice_volume','music_volume','music','sfx'];
   const optionalDraftDefaults = {voice_name:'',aspect_ratio:'9:16',music_mood:'cinematic'};
   const authoredSceneKeys = ['narration','duration','transition','visual','visual_kind','headline','style_recipe_id','style_recipe_mode','media_asset_id','media_fit','media_start'];
   const copy = value => JSON.parse(JSON.stringify(value));
+  const setText = (id,text) => { const el = optional$(id); if (el) el.textContent = text; };
+  function emitScenesMutated(detail) {
+    if (typeof CustomEvent === 'function' && typeof window?.dispatchEvent === 'function') {
+      window.dispatchEvent(new CustomEvent('studio:scenes-mutated', {detail}));
+    }
+  }
+  function emitStyleRecipeLoaded(recipe) {
+    if (!recipe || !Number.isInteger(recipe.id) || !Array.isArray(recipe.palette) || !recipe.palette.length) return;
+    if (typeof CustomEvent === 'function' && typeof window?.dispatchEvent === 'function') {
+      window.dispatchEvent(new CustomEvent('studio:style-recipe-loaded', {detail: {id: recipe.id, recipe: copy(recipe)}}));
+    }
+  }
   function draftDocument() {
     const settings = {};
     for (const key of draftSettings) {
-      const control = $(({title:'t',script:'s',reference_style:'refstyle',target_seconds:'target-seconds',pacing_mode:'pacing-mode'})[key] || key);
-      settings[key] = ['music','sfx'].includes(key) ? control.checked : ['target_seconds','speed','voice_volume','music_volume'].includes(key) ? (control.value === '' ? null : Number(control.value)) : control.value;
+      const control = optional$(({title:'t',script:'s',reference_style:'refstyle',target_seconds:'target-seconds',pacing_mode:'pacing-mode'})[key] || key);
+      settings[key] = !control ? (['music','sfx'].includes(key) ? false : '') : ['music','sfx'].includes(key) ? control.checked : ['target_seconds','speed','voice_volume','music_volume'].includes(key) ? (control.value === '' ? null : Number(control.value)) : control.value;
     }
     for (const [key, fallback] of Object.entries(optionalDraftDefaults)) {
-      const control = $(key);
+      const control = optional$(key);
       settings[key] = control ? (control.value || fallback) : fallback;
     }
     return {settings,scenes:state.scenes.map(scene => Object.fromEntries(authoredSceneKeys.filter(key => scene[key] !== undefined).map(key => [key,scene[key]])))};
@@ -35,7 +47,7 @@
     for (const listener of subscribers) { try { listener(copy(current)); } catch (error) { console.error('Studio workspace update failed.',error); } }
   }
   const canEdit = () => !!state.context?.permissions?.includes('content.write');
-  function message(text,error=false) { $('status').textContent = String(text || '').slice(0,1400); $('status').className = 'status ' + (error ? 'error' : 'success'); $('status').setAttribute('role',error ? 'alert' : 'status'); }
+  function message(text,error=false) { const el = optional$('status'); if (!el) return; el.textContent = String(text || '').slice(0,1400); el.className = 'status ' + (error ? 'error' : 'success'); el.setAttribute('role',error ? 'alert' : 'status'); }
   async function api(path,data,options={}) {
     const controller = new AbortController(), timeout = setTimeout(() => controller.abort(),options.timeout || 30000);
     try {
@@ -45,7 +57,7 @@
       const result = await response.json();
       if (!response.ok) {
         if (response.status === 401) location.assign('/login.html');
-        if (result.code === 'workspace_changed' || result.code === 'workspace_header_required') { state.blocked = true; state.prepareRequests.invalidate(); state.quotes.invalidate(); state.preparationFingerprint = ''; $('reload-notice').hidden = false; update(); }
+        if (result.code === 'workspace_changed' || result.code === 'workspace_header_required') { state.blocked = true; state.prepareRequests.invalidate(); state.quotes.invalidate(); state.preparationFingerprint = ''; const notice = optional$('reload-notice'); if (notice) notice.hidden = false; update(); }
         throw new Error(result.error || 'The request could not be completed.');
       }
       return result;
@@ -56,44 +68,45 @@
   }
   function limits() { if (!state.caps) throw new Error('Wait for the server’s video capabilities to load.'); return state.caps; }
   function preparationInput() {
-    const speed = Number($('speed').value);
+    const speed = Number(optional$('speed')?.value ?? 0);
     if (!Number.isInteger(speed) || speed < -30 || speed > 30) throw new Error('Speaking speed must be a whole percentage from −30 to 30.');
-    const mode = V.pacingMode($('pacing-mode').value);
+    const mode = V.pacingMode(optional$('pacing-mode')?.value ?? 'exact');
     if (!limits().pacing_modes.includes(mode)) throw new Error('This server does not support the selected pacing mode. Reload the page.');
-    return {...V.preparationBody($('s').value,$('target-seconds').value,state.scenes,$('transition').value,limits(),mode),speed,language:$('language').value,voice_provider:$('voice_provider').value,voice_gender:$('voice_gender').value};
+    return {...V.preparationBody(optional$('s')?.value ?? '',optional$('target-seconds')?.value ?? '',state.scenes,optional$('transition')?.value ?? 'fade',limits(),mode),speed,language:optional$('language')?.value ?? 'en',voice_provider:optional$('voice_provider')?.value ?? 'offline',voice_gender:optional$('voice_gender')?.value ?? 'female'};
   }
   function prepared() {
     try { return !!state.preparationFingerprint && state.preparationFingerprint === V.stable(preparationInput()); }
     catch (_) { return false; }
   }
-  function requiresSceneRebuild() { return state.scenes.some(scene => scene.style_recipe_id !== undefined || scene.media_asset_id !== undefined) && !V.aligned($('s').value,state.scenes); }
+  function requiresSceneRebuild() { return state.scenes.some(scene => scene.style_recipe_id !== undefined || scene.media_asset_id !== undefined) && !V.aligned(optional$('s')?.value ?? '',state.scenes); }
   function rebuildLabel() { return state.scenes.some(scene => scene.media_asset_id) ? 'Rebuild scenes & clear media / recipes' : 'Rebuild scenes & clear recipes'; }
   function settings() {
-    const title = $('t').value.trim();
+    const title = (optional$('t')?.value ?? '').trim();
     if (!title || V.characters(title) > 100) throw new Error('Use a project name with 1–100 characters.');
-    const speed = Number($('speed').value), voice = Number($('voice_volume').value), music = Number($('music_volume').value);
+    const speed = Number(optional$('speed')?.value ?? 0), voice = Number(optional$('voice_volume')?.value ?? 1), music = Number(optional$('music_volume')?.value ?? 1);
     if (!Number.isInteger(speed) || speed < -30 || speed > 30) throw new Error('Speaking speed must be a whole percentage from −30 to 30.');
     if (![voice,music].every(value => Number.isFinite(value) && value >= 0 && value <= 2)) throw new Error('Volume must be between 0 and 2.');
-    return {title,script:V.script($('s').value,limits()),target_seconds:V.target($('target-seconds').value,limits()),pacing_mode:V.pacingMode($('pacing-mode').value),
-      style:$('style').value,transition:$('transition').value,language:$('language').value,
-      reference_style:$('refstyle').value,voice_provider:$('voice_provider').value,voice_gender:$('voice_gender').value,
-      voice_name:$('voice_name')?.value || '',aspect_ratio:$('aspect_ratio')?.value || '9:16',music_mood:$('music_mood')?.value || 'cinematic',
-      speed,alignment:$('alignment').value,caption_mode:$('caption_mode').value,voice_volume:voice,music_volume:music,
-      music:$('music').checked,sfx:$('sfx').checked};
+    return {title,script:V.script(optional$('s')?.value ?? '',limits()),target_seconds:V.target(optional$('target-seconds')?.value ?? '',limits()),pacing_mode:V.pacingMode(optional$('pacing-mode')?.value ?? 'exact'),
+      style:optional$('style')?.value ?? 'cinematic',transition:optional$('transition')?.value ?? 'fade',language:optional$('language')?.value ?? 'en',
+      reference_style:optional$('refstyle')?.value ?? '',voice_provider:optional$('voice_provider')?.value ?? 'offline',voice_gender:optional$('voice_gender')?.value ?? 'female',
+      voice_name:optional$('voice_name')?.value || '',aspect_ratio:optional$('aspect_ratio')?.value || '9:16',music_mood:optional$('music_mood')?.value || 'cinematic',
+      speed,alignment:optional$('alignment')?.value ?? 'native',caption_mode:optional$('caption_mode')?.value ?? 'karaoke',voice_volume:voice,music_volume:music,
+      music:Boolean(optional$('music')?.checked),sfx:Boolean(optional$('sfx')?.checked)};
   }
   function renderSpec() {
     const body = V.projectBody(settings(),state.scenes,limits());
-    if (state.modelSource && state.modelScript === $('s').value) body.model_source = {...state.modelSource};
+    if (state.modelSource && state.modelScript === (optional$('s')?.value ?? '')) body.model_source = {...state.modelSource};
     return body;
   }
   function invalidate() {
     state.prepareRequests.invalidate(); state.quotes.invalidate();
     state.preparationFingerprint = ''; state.fit = null;
-    $('quote-cost').textContent = 'Quote needs refresh'; $('quote-detail').textContent = 'Prepare or quote these updated settings before queuing.';
+    setText('quote-cost','Quote needs refresh'); setText('quote-detail','Prepare or quote these updated settings before queuing.');
     update();
   }
   function renderTiming(id, view) {
-    const box = $(id), fingerprint = V.stable(view);
+    const box = optional$(id); if (!box) return;
+    const fingerprint = V.stable(view);
     if (box.dataset.timing === fingerprint) return;
     const open = box.querySelector('details')?.open;
     box.dataset.timing = fingerprint; box.replaceChildren();
@@ -106,8 +119,9 @@
     box.append(node('p',view.note,'timing-note'));
   }
   function modelSelection() {
-    if (M) return M.selection(state.modelRoute,$('provider').value);
-    if ($('provider').value !== 'template') throw new Error('Model controls did not load. Reload, or choose Offline template.');
+    const provider = optional$('provider')?.value ?? 'template';
+    if (M) return M.selection(state.modelRoute,provider);
+    if (provider !== 'template') throw new Error('Model controls did not load. Reload, or choose Offline template.');
     return {provider:'template',payload:{provider:'template'},timeout_seconds:30,label:'Offline template'};
   }
   function previewMatchesEditor() {
@@ -115,27 +129,31 @@
     catch (_) { return false; }
   }
   function updateStudioReview(current,gate) {
-    const view = V.productionReview({current,ready:!$('render').disabled,scenes:state.scenes,fit:state.fit,message:gate,
-      settings:{voice_provider:$('voice_provider').value,alignment:$('alignment').value,caption_mode:$('caption_mode').value,
-        voice_volume:Number($('voice_volume').value),music_volume:Number($('music_volume').value),music:$('music').checked,sfx:$('sfx').checked}});
-    const fingerprint = V.stable(view), box = $('studio-checks');
-    if (box.dataset.review !== fingerprint) {
+    const view = V.productionReview({current,ready:!optional$('render')?.disabled,scenes:state.scenes,fit:state.fit,message:gate,
+      settings:{voice_provider:optional$('voice_provider')?.value ?? 'offline',alignment:optional$('alignment')?.value ?? 'native',caption_mode:optional$('caption_mode')?.value ?? 'karaoke',
+        voice_volume:Number(optional$('voice_volume')?.value ?? 1),music_volume:Number(optional$('music_volume')?.value ?? 1),music:Boolean(optional$('music')?.checked),sfx:Boolean(optional$('sfx')?.checked)}});
+    const fingerprint = V.stable(view), box = optional$('studio-checks');
+    if (box && box.dataset.review !== fingerprint) {
       box.dataset.review = fingerprint; box.replaceChildren();
-      $('studio-review-state').textContent = view.title;
-      $('studio-review-state').className = 'badge '+(view.status === 'ready' ? 'passed' : 'stale');
+      setText('studio-review-state',view.title);
+      const reviewStateEl = optional$('studio-review-state');
+      if (reviewStateEl) reviewStateEl.className = 'badge '+(view.status === 'ready' ? 'passed' : 'stale');
       for (const check of view.checks) {
         const item = node('li',undefined,'studio-check '+check.level), link = node('a',check.label);
         link.href = check.anchor; item.append(link,node('p',check.detail)); box.append(item);
       }
-      $('studio-review-note').textContent = view.note;
+      setText('studio-review-note',view.note);
     }
     const matches = previewMatchesEditor(), project = state.projects.find(item => item.id === state.active);
-    $('preview-binding').hidden = !project || project.status !== 'ready';
-    $('preview-binding').textContent = matches ? 'This completed render matches the current media settings. Scene links can seek its measured timeline.' : 'Viewing a completed version. Current editor changes are not shown in this video; queue a new render to see them. Rendered-scene buttons below always belong to this selected video.';
-    $('preview-binding').className = 'preview-binding '+(matches ? 'matched' : 'changed');
-    $('scene-map-note').textContent = matches ? 'Measured scene map · scene buttons open the editor card and seek this matching render.' : current ? 'Planning scene map · widths use estimated timing. Open a scene to review it; seeking starts only for a matching completed render.' : 'Planning scene map · timing needs preparation. Open a scene to review its narration and visual direction.';
+    const previewBindingEl = optional$('preview-binding');
+    if (previewBindingEl) {
+      previewBindingEl.hidden = !project || project.status !== 'ready';
+      previewBindingEl.textContent = matches ? 'This completed render matches the current media settings. Scene links can seek its measured timeline.' : 'Viewing a completed version. Current editor changes are not shown in this video; queue a new render to see them. Rendered-scene buttons below always belong to this selected video.';
+      previewBindingEl.className = 'preview-binding '+(matches ? 'matched' : 'changed');
+    }
+    setText('scene-map-note',matches ? 'Measured scene map · scene buttons open the editor card and seek this matching render.' : current ? 'Planning scene map · widths use estimated timing. Open a scene to review it; seeking starts only for a matching completed render.' : 'Planning scene map · timing needs preparation. Open a scene to review its narration and visual direction.');
     const actual = matches ? project.actual_durations : null;
-    for (const button of $('timeline-tracks').querySelectorAll('button')) {
+    for (const button of optional$('timeline-tracks')?.querySelectorAll('button') || []) {
       const index = Number(button.dataset.scene), seconds = actual?.[index] ?? (current ? state.fit?.scenes?.[index]?.estimated_output_seconds : null);
       button.style.flex = String(Math.max(.2,Number(seconds) || 1));
       button.textContent = String(index+1)+(Number.isFinite(seconds) ? ' · '+Number(seconds.toFixed(1))+'s'+(matches ? '' : ' est.') : ' · Review');
@@ -143,13 +161,14 @@
     }
   }
   function modelStatus() {
-    if (!M) { $('model-route-status').textContent = 'Offline template is available. Reload this page to load workspace model controls.'; return; }
-    for (const option of $('provider').options) {
+    if (!M) { setText('model-route-status','Offline template is available. Reload this page to load workspace model controls.'); return; }
+    for (const option of optional$('provider')?.options || []) {
       if (option.value === 'connection') option.disabled = !!M.connectionIssue(state.modelRoute);
       if (option.value === 'ai') { option.disabled = !state.modelRoute?.server_default_available; option.hidden = option.disabled; }
     }
-    $('model-route-status').textContent = state.modelLoading ? 'Refreshing saved model settings…' : state.modelError || M.describe(state.modelRoute);
-    $('refresh-models').disabled = state.busy || state.modelLoading || state.blocked;
+    setText('model-route-status',state.modelLoading ? 'Refreshing saved model settings…' : state.modelError || M.describe(state.modelRoute));
+    const refreshModelsBtn = optional$('refresh-models');
+    if (refreshModelsBtn) refreshModelsBtn.disabled = state.busy || state.modelLoading || state.blocked;
   }
   async function refreshModels() {
     if (!M || state.modelLoading || state.blocked) return;
@@ -160,51 +179,62 @@
   }
   function update() {
     const unavailable = state.busy || state.loading || state.blocked || !canEdit() || !state.caps;
-    $('editing-controls').disabled = unavailable;
+    const setDisabled = (id, val) => { const el = optional$(id); if (el) el.disabled = val; };
+    setDisabled('editing-controls',unavailable);
     for (const catalog of state.styleCatalogs) catalog.update();
-    $('prepare').disabled = unavailable; $('reprepare').disabled = unavailable; $('generate').disabled = unavailable;
+    setDisabled('prepare',unavailable);
+    setDisabled('reprepare',unavailable);
+    setDisabled('generate',unavailable);
     const rebuild = requiresSceneRebuild();
-    $('style-reset-note').hidden = !rebuild;
+    const styleResetEl = optional$('style-reset-note');
+    if (styleResetEl) styleResetEl.hidden = !rebuild;
     const resetLabel = rebuildLabel();
-    $('prepare').textContent = rebuild ? resetLabel : 'Prepare scenes & quote';
-    $('reprepare').textContent = rebuild ? resetLabel : 'Prepare updated script';
-    if (rebuild && state.scenes.some(scene => scene.media_asset_id)) $('style-reset-note').textContent = 'The full script changed. Edit narration in its scene cards to keep selected media and styles. Rebuild creates new scenes and clears those choices.';
-    try { modelSelection(); } catch (_) { $('generate').disabled = true; }
+    setText('prepare',rebuild ? resetLabel : 'Prepare scenes & quote');
+    setText('reprepare',rebuild ? resetLabel : 'Prepare updated script');
+    if (rebuild && state.scenes.some(scene => scene.media_asset_id)) setText('style-reset-note','The full script changed. Edit narration in its scene cards to keep selected media and styles. Rebuild creates new scenes and clears those choices.');
+    try { modelSelection(); } catch (_) { setDisabled('generate',true); }
     modelStatus();
-    $('analyze').disabled = unavailable; $('addscene').disabled = unavailable || state.scenes.length >= (state.caps?.max_scenes || 40);
-    $('quote').disabled = unavailable; $('refresh-projects').disabled = state.busy || state.refreshing || state.blocked;
-    for (const button of $('list').querySelectorAll('button')) button.disabled = state.busy || state.blocked || button.dataset.edit === 'true' && !canEdit();
-    const count = V.characters($('s').value), cap = state.caps?.max_script_characters || 12000;
-    $('script-count').textContent = count.toLocaleString() + ' / ' + cap.toLocaleString() + ' characters';
-    $('script-count').className = 'counter' + (count > cap ? ' danger' : '');
-    $('scene-count').textContent = state.scenes.length + ' / ' + (state.caps?.max_scenes || 40);
-    $('voice-volume-label').textContent = Number($('voice_volume').value).toFixed(1) + '×';
-    $('music-volume-label').textContent = Number($('music_volume').value).toFixed(1) + '×';
-    const mode = V.pacingMode($('pacing-mode').value);
-    $('target-label').textContent = V.targetLabel(mode); $('target-summary-label').textContent = mode === 'natural' ? 'Maximum video length' : 'Exact video length';
-    $('pacing-help').textContent = V.pacingHelp(mode);
+    setDisabled('analyze',unavailable);
+    setDisabled('addscene',unavailable || state.scenes.length >= (state.caps?.max_scenes || 40));
+    setDisabled('quote',unavailable);
+    setDisabled('refresh-projects',state.busy || state.refreshing || state.blocked);
+    for (const button of optional$('list')?.querySelectorAll('button') || []) button.disabled = state.busy || state.blocked || button.dataset.edit === 'true' && !canEdit();
+    const count = V.characters(optional$('s')?.value ?? ''), cap = state.caps?.max_script_characters || 12000;
+    setText('script-count',count.toLocaleString() + ' / ' + cap.toLocaleString() + ' characters');
+    const scriptCountEl = optional$('script-count');
+    if (scriptCountEl) scriptCountEl.className = 'counter' + (count > cap ? ' danger' : '');
+    setText('scene-count',state.scenes.length + ' / ' + (state.caps?.max_scenes || 40));
+    setText('voice-volume-label',Number(optional$('voice_volume')?.value ?? 1).toFixed(1) + '×');
+    setText('music-volume-label',Number(optional$('music_volume')?.value ?? 1).toFixed(1) + '×');
+    const mode = V.pacingMode(optional$('pacing-mode')?.value ?? 'exact');
+    setText('target-label',V.targetLabel(mode)); setText('target-summary-label',mode === 'natural' ? 'Maximum video length' : 'Exact video length');
+    setText('pacing-help',V.pacingHelp(mode));
     let error = '', seconds = null;
-    try { seconds = V.target($('target-seconds').value,state.caps || V.DEFAULTS); }
+    try { seconds = V.target(optional$('target-seconds')?.value ?? '',state.caps || V.DEFAULTS); }
     catch (problem) { error = problem.message; }
-    $('duration-label').textContent = seconds === null ? 'Choose 1–240 seconds' : V.durationLabel(seconds);
-    $('target-summary').textContent = seconds === null ? 'Not chosen' : V.durationLabel(seconds);
+    setText('duration-label',seconds === null ? 'Choose 1–240 seconds' : V.durationLabel(seconds));
+    setText('target-summary',seconds === null ? 'Not chosen' : V.durationLabel(seconds));
     const minima = state.scenes.reduce((sum,scene) => sum + (typeof scene.duration === 'number' && Number.isFinite(scene.duration) ? scene.duration : 0),0);
-    $('minimum-summary').textContent = 'Scene minima: ' + Number(minima.toFixed(3)) + ' seconds' + (seconds !== null ? ' inside your ' + seconds + '-second target.' : '.') + ' Zero means automatic timing.';
+    setText('minimum-summary','Scene minima: ' + Number(minima.toFixed(3)) + ' seconds' + (seconds !== null ? ' inside your ' + seconds + '-second target.' : '.') + ' Zero means automatic timing.');
     if (state.scenes.length && seconds !== null) { try { V.scenes(state.scenes,seconds,state.caps || V.DEFAULTS); } catch (problem) { error = problem.message; } }
     const current = prepared();
     renderTiming('fit-summary',V.fitDisplay(current ? state.fit : null));
-    $('preparation-state').textContent = current ? 'Prepared · current script' : state.scenes.length ? 'Preparation needs refresh' : 'Prepare your script';
-    $('preparation-state').className = 'badge ' + (current ? 'passed' : 'stale');
-    $('speech-estimate').textContent = current && Number.isFinite(state.estimate) ? '≈ ' + V.durationLabel(Number(state.estimate.toFixed(1))) : 'Not estimated';
-    $('preparation-warnings').replaceChildren();
-    if (current) for (const warning of state.warnings) $('preparation-warnings').append(node('li',warning));
+    setText('preparation-state',current ? 'Prepared · current script' : state.scenes.length ? 'Preparation needs refresh' : 'Prepare your script');
+    const prepStateEl = optional$('preparation-state');
+    if (prepStateEl) prepStateEl.className = 'badge ' + (current ? 'passed' : 'stale');
+    setText('speech-estimate',current && Number.isFinite(state.estimate) ? '≈ ' + V.durationLabel(Number(state.estimate.toFixed(1))) : 'Not estimated');
+    const prepWarningsEl = optional$('preparation-warnings');
+    if (prepWarningsEl) {
+      prepWarningsEl.replaceChildren();
+      if (current) for (const warning of state.warnings) prepWarningsEl.append(node('li',warning));
+    }
     let quote = null;
     try { if (current) quote = state.quotes.read(renderSpec()); } catch (problem) { error = problem.message; }
     const insufficient = quote && Number.isFinite(state.balance) && quote.credits > state.balance;
-    $('render').disabled = unavailable || !current || !quote || !!error || !!insufficient;
+    setDisabled('render',unavailable || !current || !quote || !!error || !!insufficient);
     if (quote) {
-      $('quote-cost').textContent = quote.credits.toLocaleString() + (quote.credits === 1 ? ' credit' : ' credits');
-      $('quote-detail').textContent = state.scenes.length + ' scenes · ' + (quote.three_d_scenes ?? state.scenes.filter(scene => (!scene.visual_kind || scene.visual_kind === 'auto') && ['cube3d','torus3d'].includes(scene.visual)).length) + ' 3D scenes · ' + seconds + '-second ' + (mode === 'natural' ? 'maximum.' : 'exact target.');
+      setText('quote-cost',quote.credits.toLocaleString() + (quote.credits === 1 ? ' credit' : ' credits'));
+      setText('quote-detail',state.scenes.length + ' scenes · ' + (quote.three_d_scenes ?? state.scenes.filter(scene => (!scene.visual_kind || scene.visual_kind === 'auto') && ['cube3d','torus3d'].includes(scene.visual)).length) + ' 3D scenes · ' + seconds + '-second ' + (mode === 'natural' ? 'maximum.' : 'exact target.'));
     }
     let gate = error || (quote ? 'This quote matches the current script, timeline and pacing. Actual voice measurement determines fit.' : 'Prepare the current script and refresh the server quote before rendering.');
     if (insufficient) gate = 'Your available credit balance is below this quote. Review Usage & billing on the dashboard.';
@@ -212,24 +242,30 @@
     if (state.loading) gate = 'Loading video capabilities…';
     if (state.busy) gate = 'Completing the current request…';
     if (state.blocked) gate = 'This page belongs to a different workspace selection. Reload before continuing.';
-    $('render-gate').textContent = gate;
-    $('balance').textContent = Number.isFinite(state.balance) ? state.balance.toLocaleString() + ' credits currently available.' : 'The server checks available credits when the render is queued.';
+    setText('render-gate',gate);
+    setText('balance',Number.isFinite(state.balance) ? state.balance.toLocaleString() + ' credits currently available.' : 'The server checks available credits when the render is queued.');
     updateStudioReview(current,gate);
     broadcast();
   }
-  function syncPreset() { const value = $('target-seconds').value; $('duration-preset').value = ['15','30','60','120','180','240'].includes(value) ? value : 'custom'; }
+  function syncPreset() { const preset = optional$('duration-preset'), target = optional$('target-seconds'); if (!preset || !target) return; const value = target.value; preset.value = ['15','30','60','120','180','240'].includes(value) ? value : 'custom'; }
   function syncScript() {
-    $('s').value = state.scenes.map(scene => scene.narration).join('\n');
-    if ($('s').value !== state.modelScript) { state.modelSource = null; state.modelScript = ''; }
+    const text = state.scenes.map(scene => scene.narration).join('\n');
+    const sEl = optional$('s');
+    if (sEl) sEl.value = text;
+    if (text !== state.modelScript) { state.modelSource = null; state.modelScript = ''; }
   }
   function seekScene(index) {
-    const project = state.projects.find(item => item.id === state.active), actual = project?.actual_durations;
-    if (!previewMatchesEditor() || !Array.isArray(actual) || !Number.isFinite($('v').duration)) return;
-    $('v').currentTime = Math.min(actual.slice(0,index).reduce((a,b) => a + b,0),$('v').duration);
+    const video = optional$('v'), project = state.projects.find(item => item.id === state.active), actual = project?.actual_durations;
+    if (!video || !previewMatchesEditor() || !Array.isArray(actual) || !Number.isFinite(video.duration)) return;
+    video.currentTime = Math.min(actual.slice(0,index).reduce((a,b) => a + b,0),video.duration);
   }
   function reorder(from,to) {
     if (state.busy || state.blocked || !canEdit() || !Number.isInteger(from) || !Number.isInteger(to) || from < 0 || to < 0 || from >= state.scenes.length || to >= state.scenes.length) return;
-    state.scenes.splice(to,0,state.scenes.splice(from,1)[0]); syncScript(); invalidate(); drawTimeline();
+    state.scenes.splice(to,0,state.scenes.splice(from,1)[0]); syncScript(); emitScenesMutated({type:'reorder',from,to}); invalidate(); drawTimeline();
+  }
+  function removeScene(index) {
+    if (state.busy || state.blocked || !canEdit() || !Number.isInteger(index) || index < 0 || index >= state.scenes.length) return;
+    state.scenes.splice(index,1); syncScript(); emitScenesMutated({type:'remove',index}); invalidate(); drawTimeline();
   }
   function sceneStyle(scene,index,version) {
     const panel = node('details',undefined,'scene-style'); panel.id = 'scene-' + index + '-style';
@@ -270,7 +306,12 @@
     mode.onchange = () => {
       if (!editable() || scene.style_recipe_id === undefined) { refresh(); return; }
       if (!['reference','palette'].includes(mode.value)) { refresh(); return; }
-      if ((scene.style_recipe_mode || 'reference') !== mode.value) { scene.style_recipe_mode = mode.value; changed(); }
+      if ((scene.style_recipe_mode || 'reference') !== mode.value) {
+        scene.style_recipe_mode = mode.value;
+        const currentDetail = selectedDetail();
+        if (currentDetail?.palette) emitStyleRecipeLoaded(currentDetail);
+        changed();
+      }
     };
     clear.onclick = () => {
       if (!editable() || scene.style_recipe_id === undefined) return;
@@ -282,7 +323,7 @@
       if (!catalogHost.hidden && !browser) {
         browser = L.catalog({document,host:catalogHost,prefix,api,isActive:active,canSelect:editable,narration:()=>scene.narration,onSelect:recipe => {
           if (!editable()) return;
-          scene.style_recipe_id = recipe.id; scene.style_recipe_mode = 'reference'; scene.style_detail = recipe; changed();
+          scene.style_recipe_id = recipe.id; scene.style_recipe_mode = 'reference'; scene.style_detail = recipe; emitStyleRecipeLoaded(recipe); changed();
           catalogHost.hidden = true; browse.textContent = 'Browse recipes'; browse.setAttribute('aria-expanded','false');
           status.textContent = 'Recipe ' + recipe.id + ' selected as a reference. Prepare again before rendering. Apply palette colors is a separate choice.';
         }});
@@ -291,13 +332,15 @@
     };
     browse.setAttribute('aria-expanded','false'); browse.setAttribute('aria-controls',catalogHost.id);
     refresh();
-    if (scene.style_recipe_id !== undefined && !selectedDetail()) {
+    const initialDetail = selectedDetail();
+    if (initialDetail?.palette) emitStyleRecipeLoaded(initialDetail);
+    if (scene.style_recipe_id !== undefined && !initialDetail) {
       const expected = scene.style_recipe_id, revision = selectionRevision;
       let valid = false; try { L.recipeId(expected); valid = true; } catch (_) { status.textContent = 'This saved recipe is invalid. Clear it and choose a recipe from 1 to 630.'; }
       if (valid) api('/api/style-library/' + expected).then(value => {
         if (!active() || scene.style_recipe_id !== expected || revision !== selectionRevision) return;
         const recipe = L.detail(value); if (recipe.id !== expected) throw new Error('The server returned a different recipe.');
-        scene.style_detail = recipe; refresh();
+        scene.style_detail = recipe; emitStyleRecipeLoaded(recipe); refresh();
       }).catch(error => { if (active() && scene.style_recipe_id === expected && revision === selectionRevision) status.textContent = error.message + ' Clear the recipe or look it up again before preparing.'; });
     }
     return {element:panel,refresh};
@@ -305,17 +348,22 @@
   function drawTimeline() {
     for (const catalog of state.styleCatalogs) catalog.dispose(); state.styleCatalogs = [];
     const version = ++state.timelineVersion;
-    $('timeline').replaceChildren(); $('timeline-tracks').replaceChildren();
-    if (!state.scenes.length) { $('timeline').append(node('p','Prepare your script to edit its narration, scene timing and visuals.','scene-empty')); update(); return; }
-    for (const title of ['Scenes']) {
-      const row = node('div',undefined,'timeline-track'); row.append(node('span',title,'track-label'));
-      state.scenes.forEach((scene,index) => {
-        const button = node('button',title === 'Scenes' ? (index + 1) + ' · ' + (scene.duration || 'Auto') : String(index + 1),'track-segment');
-        button.type = 'button'; button.dataset.scene = String(index);
-        button.onclick = () => { const card = $('editor-scene-'+index); card.scrollIntoView({behavior:'smooth',block:'start'}); card.focus(); seekScene(index); }; row.append(button);
-      });
-      $('timeline-tracks').append(row);
+    const timelineEl = optional$('timeline'), tracksEl = optional$('timeline-tracks');
+    if (timelineEl) timelineEl.replaceChildren();
+    if (tracksEl) tracksEl.replaceChildren();
+    if (!state.scenes.length) { if (timelineEl) timelineEl.append(node('p','Prepare your script to edit its narration, scene timing and visuals.','scene-empty')); update(); return; }
+    if (tracksEl) {
+      for (const title of ['Scenes']) {
+        const row = node('div',undefined,'timeline-track'); row.append(node('span',title,'track-label'));
+        state.scenes.forEach((scene,index) => {
+          const button = node('button',title === 'Scenes' ? (index + 1) + ' · ' + (scene.duration || 'Auto') : String(index + 1),'track-segment');
+          button.type = 'button'; button.dataset.scene = String(index);
+          button.onclick = () => { const card = optional$('editor-scene-'+index); card?.scrollIntoView?.({behavior:'smooth',block:'start'}); card?.focus?.(); seekScene(index); }; row.append(button);
+        });
+        tracksEl.append(row);
+      }
     }
+    if (!timelineEl) { update(); return; }
     state.scenes.forEach((scene,index) => {
       let stylePanel;
       const card = node('article',undefined,'scene-card'); card.draggable = true; card.id = 'editor-scene-'+index; card.setAttribute('tabindex','-1');
@@ -363,9 +411,9 @@
       card.append(grid); const actions = node('div',undefined,'row scene-actions');
       for (const [label,offset] of [['Move up',-1],['Move down',1],['Delete',0]]) {
         const button = node('button',label); button.type = 'button'; button.disabled = offset < 0 && index === 0 || offset > 0 && index === state.scenes.length - 1;
-        button.onclick = () => { if (state.busy || state.blocked || !canEdit()) return; if (offset) reorder(index,index + offset); else { state.scenes.splice(index,1); syncScript(); invalidate(); drawTimeline(); } }; actions.append(button);
+        button.onclick = () => { if (state.busy || state.blocked || !canEdit()) return; if (offset) reorder(index,index + offset); else removeScene(index); }; actions.append(button);
       }
-      card.append(actions); $('timeline').append(card);
+      card.append(actions); timelineEl.append(card);
     });
     update();
   }
@@ -383,10 +431,16 @@
     const fit = V.fitReport(result.fit_report,body,scenes.length);
     if (body.pacing_mode === 'natural' && !fit) throw new Error('Natural narration needs a current server pacing estimate. Prepare the script again.');
     if (!state.prepareRequests.accept(ticket,preparationInput(),result)) throw new Error('The script or duration changed during preparation. Prepare the current text again.');
-    state.scenes = scenes.map((scene,index) => ({...scene,visual_review:V.visualReview(result.scenes[index]?.visual_review),...(scene.style_recipe_id !== undefined && L ? {style_review:L.review(result.scenes[index]?.style_review,scene)} : {})})); state.preparationFingerprint = V.stable(preparationInput());
+    state.scenes = scenes.map((scene,index) => {
+      const styleReview = scene.style_recipe_id !== undefined && L ? L.review(result.scenes[index]?.style_review,scene) : undefined;
+      if (styleReview?.palette) emitStyleRecipeLoaded(styleReview);
+      else if (result.scenes[index]?.style_review?.palette) emitStyleRecipeLoaded({id:result.scenes[index].style_review.id ?? scene.style_recipe_id,...result.scenes[index].style_review});
+      return {...scene,visual_review:V.visualReview(result.scenes[index]?.visual_review),...(styleReview !== undefined ? {style_review:styleReview} : {})};
+    }); state.preparationFingerprint = V.stable(preparationInput());
     state.fit = fit;
     state.estimate = typeof result.estimated_speech_seconds === 'number' && Number.isFinite(result.estimated_speech_seconds) ? result.estimated_speech_seconds : null;
     state.warnings = Array.isArray(result.warnings) ? result.warnings.map(String) : [];
+    if (!body.storyboard) emitScenesMutated({type:'reset'});
     drawTimeline();
     message('Prepared ' + scenes.length + ' scenes with ' + V.pacingLabel(body.pacing_mode).toLowerCase() + '. Review the estimated timing beside Queue; actual voice synthesis determines fit.');
     if (withQuote) await quoteRender(false);
@@ -394,7 +448,7 @@
   async function quoteRender(ensurePreparation=true) {
     if (ensurePreparation && !prepared()) await prepareScenes(false);
     const body = renderSpec(), ticket = state.quotes.begin(body);
-    $('quote-cost').textContent = 'Calculating…'; $('quote-detail').textContent = 'Waiting for the server’s scene-based credit quote.';
+    setText('quote-cost','Calculating…'); setText('quote-detail','Waiting for the server’s scene-based credit quote.');
     const result = await api('/api/projects/quote',body), credits = Number(result.credits ?? result.cost);
     if (!Number.isFinite(credits) || credits < 0) throw new Error('The server did not return a valid render credit quote.');
     if (result.target_seconds !== undefined && result.target_seconds !== body.target_seconds) throw new Error('The quote used a different video length. Refresh it before rendering.');
@@ -403,23 +457,23 @@
     update();
   }
   function planInput() {
-    return {topic:$('topic').value,audience:$('audience').value,language:$('language').value,duration:V.target($('target-seconds').value,limits()),pacing_mode:V.pacingMode($('pacing-mode').value),speed:Number($('speed').value),...modelSelection().payload,voice_provider:$('voice_provider').value,voice_gender:$('voice_gender').value};
+    return {topic:optional$('topic')?.value ?? '',audience:optional$('audience')?.value ?? '',language:optional$('language')?.value ?? 'en',duration:V.target(optional$('target-seconds')?.value ?? '',limits()),pacing_mode:V.pacingMode(optional$('pacing-mode')?.value ?? 'exact'),speed:Number(optional$('speed')?.value ?? 0),...modelSelection().payload,voice_provider:optional$('voice_provider')?.value ?? 'offline',voice_gender:optional$('voice_gender')?.value ?? 'female'};
   }
   async function generatePlan() {
     const selected = modelSelection(), body = planInput();
-    const snapshot = V.stable(body), originalScript = $('s').value;
-    $('planstatus').textContent = 'Generating with ' + selected.label + ' for ' + body.duration + ' seconds…';
+    const snapshot = V.stable(body), originalScript = optional$('s')?.value ?? '';
+    setText('planstatus','Generating with ' + selected.label + ' for ' + body.duration + ' seconds…');
     const result = await api('/api/plan',body,{timeout:M ? M.timeoutMs(selected) : 45000,inference:selected.provider !== 'template'});
     const current = planInput();
-    if (snapshot !== V.stable(current) || originalScript !== $('s').value) throw new Error('The prompt, script, voice, model route or duration changed while Director was planning. Your current script is unchanged. Generate again for the current settings.');
+    if (snapshot !== V.stable(current) || originalScript !== (optional$('s')?.value ?? '')) throw new Error('The prompt, script, voice, model route or duration changed while Director was planning. Your current script is unchanged. Generate again for the current settings.');
     if (M && !M.matchesSource(result,selected)) throw new Error('Director returned a different model snapshot. Your current script is unchanged. Refresh model settings before trying again.');
     if (result.target_seconds !== body.duration) throw new Error('Director returned a different target. Your current script has been kept.');
     if (V.pacingMode(result.pacing_mode) !== body.pacing_mode) throw new Error('Director returned a different pacing mode. Your current script has been kept.');
     const scenes = V.scenes(result.scenes,body.duration,limits()), text = scenes.map(scene => scene.narration).join('\n'); V.script(text,limits());
-    state.scenes = scenes; $('s').value = text;
+    state.scenes = scenes; const sEl = optional$('s'); if (sEl) sEl.value = text;
     state.modelSource = selected.provider === 'connection' ? Object.fromEntries(['connection_id','connection_revision','route_revision','adapter','model','transport'].map(key => [key,result.model_source[key]])) : null;
-    state.modelScript = text; invalidate(); drawTimeline();
-    $('planstatus').textContent = (M ? M.sourceLabel(result) : 'Offline template') + ' storyboard · ' + V.pacingLabel(body.pacing_mode) + ' · ' + body.duration + ' seconds selected. Review the complete script and each scene.';
+    state.modelScript = text; emitScenesMutated({type:'reset'}); invalidate(); drawTimeline();
+    setText('planstatus',(M ? M.sourceLabel(result) : 'Offline template') + ' storyboard · ' + V.pacingLabel(body.pacing_mode) + ' · ' + body.duration + ' seconds selected. Review the complete script and each scene.');
     await prepareScenes(true);
   }
   async function run(operation) {
@@ -436,83 +490,106 @@
     const fingerprint = V.stable(body);
     if (state.renderFingerprint !== fingerprint) { state.renderFingerprint = fingerprint; state.renderKey = requestKey(); }
     const project = await api('/api/projects',body,{headers:{'Idempotency-Key':state.renderKey}});
-    state.active = project.id; state.renderKey = ''; state.renderFingerprint = ''; state.quotes.invalidate();
+    state.active = project.id; if (project.id && project.status) previousProjectStatuses.set(project.id,project.status);
+    state.renderKey = ''; state.renderFingerprint = ''; state.quotes.invalidate();
     await refreshProjects();
     try { const balance = await api('/api/billing'); state.balance = Number.isFinite(Number(balance.available)) ? Number(balance.available) : null; } catch (_) { state.balance = null; }
-    $('quote-cost').textContent = 'Render queued'; $('quote-detail').textContent = 'Get a fresh quote if you want to queue another version.';
+    setText('quote-cost','Render queued'); setText('quote-detail','Get a fresh quote if you want to queue another version.');
     message('Queued “' + body.title + '” with a ' + body.target_seconds + '-second ' + (body.pacing_mode === 'natural' ? 'maximum and natural narration.' : 'exact target.') + ' Progress below comes from the render worker.');
   }
   function showReference() {
-    $('palette').replaceChildren(); const ref = state.styles.find(item => item.id === $('refstyle').value);
+    const paletteEl = optional$('palette'); if (!paletteEl) return;
+    paletteEl.replaceChildren(); const ref = state.styles.find(item => item.id === optional$('refstyle')?.value);
     if (!ref) return;
-    for (const color of ref.palette || []) if (/^[A-Fa-f0-9]{6}$/.test(String(color))) { const swatch = node('span',undefined,'swatch'); swatch.style.backgroundColor = '#' + color; swatch.title = '#' + color; $('palette').append(swatch); }
-    if (/^[a-f0-9]{32}$/.test(ref.id)) { const link = node('a','Download style JSON'); link.href = '/styles/' + ref.id + '.json'; link.download = 'style.json'; $('palette').append(link); }
+    for (const color of ref.palette || []) if (/^[A-Fa-f0-9]{6}$/.test(String(color))) { const swatch = node('span',undefined,'swatch'); swatch.style.backgroundColor = '#' + color; swatch.title = '#' + color; paletteEl.append(swatch); }
+    if (/^[a-f0-9]{32}$/.test(ref.id)) { const link = node('a','Download style JSON'); link.href = '/styles/' + ref.id + '.json'; link.download = 'style.json'; paletteEl.append(link); }
     const cuts = Array.isArray(ref.cut_candidates) ? ref.cut_candidates.length : 0;
-    $('palette').append(node('small','Estimated cuts: ' + cuts + ' · Motion: ' + (ref.motion_score ?? 'not measured')));
+    paletteEl.append(node('small','Estimated cuts: ' + cuts + ' · Motion: ' + (ref.motion_score ?? 'not measured')));
   }
   async function loadStyles() {
-    state.styles = await api('/api/styles'); const previous = $('refstyle').value; $('refstyle').replaceChildren();
-    const blank = node('option','Built-in style'); blank.value = ''; $('refstyle').append(blank);
-    for (const style of state.styles) { const option = node('option',style.name); option.value = style.id; $('refstyle').append(option); }
-    if (previous && !state.styles.some(item => item.id === previous)) { const missing = node('option','Saved reference unavailable — choose another'); missing.value = previous; $('refstyle').append(missing); }
-    $('refstyle').value = previous; showReference();
+    state.styles = await api('/api/styles'); const select = optional$('refstyle'); if (!select) return;
+    const previous = select.value; select.replaceChildren();
+    const blank = node('option','Built-in style'); blank.value = ''; select.append(blank);
+    for (const style of state.styles) { const option = node('option',style.name); option.value = style.id; select.append(option); }
+    if (previous && !state.styles.some(item => item.id === previous)) { const missing = node('option','Saved reference unavailable — choose another'); missing.value = previous; select.append(missing); }
+    select.value = previous; showReference();
   }
   async function analyzeReference() {
-    const file = $('reference').files[0], name = $('refname').value.trim();
+    const file = optional$('reference')?.files?.[0], name = (optional$('refname')?.value ?? '').trim();
     if (!file) throw new Error('Choose a reference video first.');
     if (!file.size || file.size > 100 * 1024 * 1024) throw new Error('Choose a reference video up to 100 MiB.');
     if (!name || name.length > 100 || /[^\x20-\x7e]/.test(name)) throw new Error('Use a style name of 1–100 plain ASCII characters for the upload header.');
-    $('refstatus').textContent = 'Analyzing the reference video…';
+    setText('refstatus','Analyzing the reference video…');
     try {
       const result = await api('/api/styles',file,{raw:true,headers:{'X-Style-Name':name},timeout:90000});
-      await loadStyles(); $('refstyle').value = result.id; showReference(); invalidate(); $('refstatus').textContent = 'Reference style saved and selected.';
-    } catch (error) { $('refstatus').textContent = error.message; throw error; }
+      await loadStyles(); const refstyleEl = optional$('refstyle'); if (refstyleEl) refstyleEl.value = result.id; showReference(); invalidate(); setText('refstatus','Reference style saved and selected.');
+    } catch (error) { setText('refstatus',error.message); throw error; }
   }
-  function updatePreview() {
+  function updatePreview(resetLiveMode=false) {
+    if (resetLiveMode) window.StudioLivePreview?.setMode?.('render');
     const project = state.projects.find(item => item.id === state.active);
-    $('render-chapters').replaceChildren();
+    const chaptersEl = optional$('render-chapters');
+    if (chaptersEl) chaptersEl.replaceChildren();
     if (!project) { renderTiming('measured-summary',null); renderTiming('visual-summary',null); return; }
-    $('selected').textContent = project.title || 'Untitled project';
+    setText('selected',project.title || 'Untitled project');
     const progress = typeof project.progress === 'number' && Number.isFinite(project.progress) ? ' · ' + project.progress + '%' : '';
-    $('preview-state').textContent = project.error || project.status + (['rendering','running'].includes(project.status) ? progress : '') + (project.target_seconds ? ' · ' + (project.pacing_mode === 'natural' ? 'Maximum ' : 'Target ') + project.target_seconds + ' sec' : '');
+    setText('preview-state',project.error || project.status + (['rendering','running'].includes(project.status) ? progress : '') + (project.target_seconds ? ' · ' + (project.pacing_mode === 'natural' ? 'Maximum ' : 'Target ') + project.target_seconds + ' sec' : ''));
     renderTiming('measured-summary',V.measuredDisplay(project));
     renderTiming('visual-summary',V.visualSyncDisplay(project));
     const ready = project.status === 'ready' && /^[a-f0-9]{32}$/.test(project.id);
-    $('v').hidden = !ready; $('download').hidden = !ready; $('subs').hidden = !ready; $('scene-json').hidden = !ready;
+    const liveOverride = !resetLiveMode && window.StudioLivePreview?.getState?.().mode === 'live';
+    const video = optional$('v'), dlEl = optional$('download'), subsEl = optional$('subs'), sceneJsonEl = optional$('scene-json');
+    if (video) video.hidden = !ready || liveOverride;
+    if (dlEl) dlEl.hidden = !ready;
+    if (subsEl) subsEl.hidden = !ready;
+    if (sceneJsonEl) sceneJsonEl.hidden = !ready;
     if (ready) {
       const base = '/projects/' + project.id + '/';
-      if ($('v').getAttribute('src') !== base + 'video.mp4') $('v').src = base + 'video.mp4';
-      $('download').href = base + 'video.mp4'; $('subs').href = base + 'captions.srt'; $('scene-json').href = base + 'scene-manifest.json';
+      if (video && video.getAttribute('src') !== base + 'video.mp4') video.src = base + 'video.mp4';
+      if (dlEl) dlEl.href = base + 'video.mp4';
+      if (subsEl) subsEl.href = base + 'captions.srt';
+      if (sceneJsonEl) sceneJsonEl.href = base + 'scene-manifest.json';
       const chapters = V.renderChapters(project);
-      if (chapters.length) {
-        $('render-chapters').append(node('p','Navigate this rendered video','muted-note'));
+      if (chapters.length && chaptersEl) {
+        chaptersEl.append(node('p','Navigate this rendered video','muted-note'));
         for (const chapter of chapters) {
           const button = node('button','Scene '+chapter.scene+' · '+Number(chapter.start.toFixed(2))+'s'); button.type = 'button';
-          button.onclick = () => { if (state.active === project.id && Number.isFinite($('v').duration)) $('v').currentTime = Math.min(chapter.start,$('v').duration); };
-          $('render-chapters').append(button);
+          button.onclick = () => { if (state.active === project.id && video && Number.isFinite(video.duration)) video.currentTime = Math.min(chapter.start,video.duration); };
+          chaptersEl.append(button);
         }
       }
-    } else if ($('v').hasAttribute('src')) { $('v').pause(); $('v').removeAttribute('src'); $('v').load(); }
+    } else if (video && video.hasAttribute('src')) { video.pause(); video.removeAttribute('src'); video.load(); }
   }
-  function renderProjects() {
-    $('list').replaceChildren();
-    for (const project of state.projects) {
-      const card = node('article',undefined,'project-card'), heading = node('div',undefined,'row spread');
-      heading.append(node('span',project.status,'badge ' + project.status),node('small',project.target_seconds ? V.durationLabel(project.target_seconds) + (project.pacing_mode === 'natural' ? ' maximum · Natural narration' : ' · Exact length') : 'Legacy / automatic duration'));
-      card.append(heading,node('h3',project.title || 'Untitled project'),node('small',(project.scenes?.length || 0) + ' scenes · ' + (project.style || 'custom') + ' style'));
-      if (['queued','rendering','running'].includes(project.status) && typeof project.progress === 'number' && Number.isFinite(project.progress)) { const progress = node('progress'); progress.max = 100; progress.value = project.progress; progress.setAttribute('aria-label','Worker progress for ' + (project.title || 'project')); card.append(progress); }
-      if (project.error) card.append(node('p',project.error,'project-error'));
-      const measured = V.measuredText(project); if (measured) card.append(node('p',measured,'preview-note'));
-      const actions = node('div',undefined,'row actions'), view = node('button',project.status === 'ready' ? 'Preview' : 'View status'); view.type = 'button'; view.onclick = () => { state.active = project.id; updatePreview(); drawTimeline(); }; actions.append(view);
-      const edit = node('button','Edit copy'); edit.type = 'button'; edit.dataset.edit = 'true'; edit.disabled = !canEdit(); edit.onclick = () => requestProjectEdit(project).catch(error => message(error.message,true)); actions.append(edit); card.append(actions); $('list').append(card);
+  function renderProjects(resetLiveMode=false) {
+    const list = optional$('list');
+    if (list) {
+      list.replaceChildren();
+      for (const project of state.projects) {
+        const card = node('article',undefined,'project-card'), heading = node('div',undefined,'row spread');
+        heading.append(node('span',project.status,'badge ' + project.status),node('small',project.target_seconds ? V.durationLabel(project.target_seconds) + (project.pacing_mode === 'natural' ? ' maximum · Natural narration' : ' · Exact length') : 'Legacy / automatic duration'));
+        card.append(heading,node('h3',project.title || 'Untitled project'),node('small',(project.scenes?.length || 0) + ' scenes · ' + (project.style || 'custom') + ' style'));
+        if (['queued','rendering','running'].includes(project.status) && typeof project.progress === 'number' && Number.isFinite(project.progress)) { const progress = node('progress'); progress.max = 100; progress.value = project.progress; progress.setAttribute('aria-label','Worker progress for ' + (project.title || 'project')); card.append(progress); }
+        if (project.error) card.append(node('p',project.error,'project-error'));
+        const measured = V.measuredText(project); if (measured) card.append(node('p',measured,'preview-note'));
+        const actions = node('div',undefined,'row actions'), view = node('button',project.status === 'ready' ? 'Preview' : 'View status'); view.type = 'button'; view.onclick = () => { state.active = project.id; updatePreview(true); drawTimeline(); }; actions.append(view);
+        const edit = node('button','Edit copy'); edit.type = 'button'; edit.dataset.edit = 'true'; edit.disabled = !canEdit(); edit.onclick = () => requestProjectEdit(project).catch(error => message(error.message,true)); actions.append(edit); card.append(actions); list.append(card);
+      }
+      if (!state.projects.length) list.append(node('p','Your queued and completed videos will appear here.','scene-empty'));
     }
-    if (!state.projects.length) $('list').append(node('p','Your queued and completed videos will appear here.','scene-empty'));
-    updatePreview();
+    updatePreview(resetLiveMode);
   }
   async function refreshProjects() {
     if (state.refreshing) return;
     state.refreshing = true;
-    try { state.projects = await api('/api/projects'); renderProjects(); }
+    try {
+      const nextProjects = await api('/api/projects');
+      const activePrev = state.active ? previousProjectStatuses.get(state.active) : null;
+      state.projects = nextProjects;
+      const activeNext = state.active ? nextProjects.find(item => item.id === state.active) : null;
+      const transitionedToReady = Boolean(activeNext && activeNext.status === 'ready' && ['queued','rendering','running'].includes(activePrev));
+      for (const item of nextProjects) if (item?.id && item?.status) previousProjectStatuses.set(item.id,item.status);
+      renderProjects(transitionedToReady);
+    }
     finally { state.refreshing = false; update(); }
   }
   async function requestProjectEdit(project) {
@@ -529,44 +606,53 @@
     state.projectEditEpoch++;
     state.modelSource = null; state.modelScript = '';
     const mode = V.copyPacing(project), defaults = {style:'cinematic',transition:'fade',language:'en',voice_provider:'offline',voice_gender:'female',voice_name:'',aspect_ratio:'9:16',music_mood:'cinematic',speed:0,alignment:'native',caption_mode:'karaoke',voice_volume:1,music_volume:1};
-    for (const [key,value] of Object.entries(defaults)) if ($(key)) $(key).value = project[key] ?? value;
-    $('pacing-mode').value = mode;
-    $('t').value = project.title || 'Edited video';
-    $('music').checked = project.music !== false; $('sfx').checked = project.sfx !== false;
+    for (const [key,value] of Object.entries(defaults)) { const el = optional$(key); if (el) el.value = project[key] ?? value; }
+    const pacingEl = optional$('pacing-mode'); if (pacingEl) pacingEl.value = mode;
+    const titleEl = optional$('t'); if (titleEl) titleEl.value = project.title || 'Edited video';
+    const musicEl = optional$('music'); if (musicEl) musicEl.checked = project.music !== false;
+    const sfxEl = optional$('sfx'); if (sfxEl) sfxEl.checked = project.sfx !== false;
     const reference = typeof project.reference_style === 'string' ? project.reference_style : project.reference_style?.id || '';
-    if (reference && !Array.from($('refstyle').options).some(option => option.value === reference)) { const missing = node('option','Original reference style unavailable'); missing.value = reference; $('refstyle').append(missing); }
-    $('refstyle').value = reference; showReference();
+    const refEl = optional$('refstyle');
+    if (reference && refEl && !Array.from(refEl.options).some(option => option.value === reference)) { const missing = node('option','Original reference style unavailable'); missing.value = reference; refEl.append(missing); }
+    if (refEl) refEl.value = reference; showReference();
     const narration = Array.isArray(project.scenes) ? project.scenes : [];
     state.scenes = narration.map((text,index) => ({transition:project.transition || 'fade',visual:'orbit',duration:0,...(project.storyboard?.[index] || {}),narration:typeof text === 'string' ? text : text.narration || ''}));
     syncScript();
-    const duration = V.legacyDuration(project,limits()); $('target-seconds').value = duration.seconds === null ? '' : duration.seconds; syncPreset();
-    $('legacy-note').hidden = false; $('legacy-note').textContent = 'Editing a copy of “' + (project.title || 'Untitled project') + '”. ' + V.pacingLabel(mode) + '. ' + (duration.message || 'Using its saved ' + duration.seconds + '-second ' + (mode === 'natural' ? 'maximum.' : 'target.') + ' Review the script and timeline before queuing a new render.');
-    state.active = project.id; state.preparationFingerprint = ''; state.estimate = null; state.fit = null; state.warnings = []; invalidate(); drawTimeline(); updatePreview();
-    $('creator-form').scrollIntoView({behavior:'smooth',block:'start'}); message('Project settings loaded as an editable copy. Prepare and quote the complete script before rendering.');
+    const duration = V.legacyDuration(project,limits()), targetEl = optional$('target-seconds'); if (targetEl) targetEl.value = duration.seconds === null ? '' : duration.seconds; syncPreset();
+    const legacyNoteEl = optional$('legacy-note');
+    if (legacyNoteEl) { legacyNoteEl.hidden = false; legacyNoteEl.textContent = 'Editing a copy of “' + (project.title || 'Untitled project') + '”. ' + V.pacingLabel(mode) + '. ' + (duration.message || 'Using its saved ' + duration.seconds + '-second ' + (mode === 'natural' ? 'maximum.' : 'target.') + ' Review the script and timeline before queuing a new render.'); }
+    state.active = project.id; state.preparationFingerprint = ''; state.estimate = null; state.fit = null; state.warnings = []; emitScenesMutated({type:'reset'}); invalidate(); drawTimeline(); updatePreview(true);
+    optional$('creator-form')?.scrollIntoView?.({behavior:'smooth',block:'start'}); message('Project settings loaded as an editable copy. Prepare and quote the complete script before rendering.');
   }
   function restoreDocument(value,readOnly=false) {
     if (state.busy || state.blocked || !canEdit() && !readOnly || state.loading) throw new Error('Wait for the current request before loading this draft.');
     if (!value || !value.settings || !Array.isArray(value.scenes) || value.scenes.length > 40 || draftSettings.some(key => !Object.prototype.hasOwnProperty.call(value.settings,key))) throw new Error('This draft is incomplete or unsupported.');
     const document = copy(value);
     for (const key of draftSettings) {
-      const control = $(({title:'t',script:'s',reference_style:'refstyle',target_seconds:'target-seconds',pacing_mode:'pacing-mode'})[key] || key);
+      const control = optional$(({title:'t',script:'s',reference_style:'refstyle',target_seconds:'target-seconds',pacing_mode:'pacing-mode'})[key] || key);
+      if (!control) continue;
       if (key === 'reference_style' && document.settings[key] && !Array.from(control.options).some(option => option.value === document.settings[key])) { const missing = node('option','Saved reference unavailable'); missing.value = document.settings[key]; control.append(missing); }
       if (['music','sfx'].includes(key)) control.checked = document.settings[key];
       else control.value = document.settings[key] ?? '';
     }
     for (const [key, fallback] of Object.entries(optionalDraftDefaults)) {
-      const control = $(key);
+      const control = optional$(key);
       if (control) control.value = document.settings[key] ?? fallback;
+    }
+    for (const scene of document.scenes) {
+      if (scene?.style_review?.palette) emitStyleRecipeLoaded({id:scene.style_review.id ?? scene.style_recipe_id,...scene.style_review});
+      if (scene?.style_detail?.palette) emitStyleRecipeLoaded({id:scene.style_detail.id ?? scene.style_recipe_id,...scene.style_detail});
     }
     state.scenes = document.scenes.map(scene => Object.fromEntries(authoredSceneKeys.filter(key => scene[key] !== undefined).map(key => [key,scene[key]])));
     state.modelSource = null; state.modelScript = ''; state.estimate = null; state.warnings = [];
-    $('legacy-note').hidden = true; syncPreset(); showReference(); invalidate(); drawTimeline();
+    const legacyNoteEl = optional$('legacy-note'); if (legacyNoteEl) legacyNoteEl.hidden = true; syncPreset(); showReference(); emitScenesMutated({type:'reset'}); invalidate(); drawTimeline();
     message('Draft restored. Prepare and quote the current settings before rendering.');
   }
   // The workbench reuses this controller, including its role checks, stale-result
   // guards and immutable render submission. No second rendering implementation.
   window.StudioCreator = Object.freeze({
     snapshot,
+    styles:() => copy(state.styles || []),
     subscribe(listener) { if (typeof listener !== 'function') throw new Error('Invalid workspace listener'); subscribers.add(listener); listener(snapshot()); return () => subscribers.delete(listener); },
     document:() => copy(draftDocument()),
     beforeProjectEdit(handler) { if (typeof handler !== 'function') throw new Error('Invalid draft preservation handler.'); projectEditGuard = handler; },
@@ -575,15 +661,15 @@
     message,
     api,
     reorder,
-    selectScene(index,seek=true) {
+    selectScene(index,seekOrOpts=true) {
       if (!Number.isInteger(index) || index < 0 || index >= state.scenes.length) return;
+      const isObj = !!seekOrOpts && typeof seekOrOpts === 'object';
+      const seek = isObj ? seekOrOpts.seek !== false : Boolean(seekOrOpts);
+      const focus = isObj ? seekOrOpts.focus !== false : true;
       if (seek) seekScene(index);
-      const card = $('editor-scene-'+index); card?.focus();
+      if (focus) { const card = optional$('editor-scene-'+index); card?.focus?.(); }
     },
-    removeScene(index) {
-      if (state.busy || state.blocked || !canEdit() || !Number.isInteger(index) || index < 0 || index >= state.scenes.length) return;
-      state.scenes.splice(index,1); syncScript(); invalidate(); drawTimeline();
-    },
+    removeScene,
     useMedia(index,asset) {
       if (state.busy || state.blocked || !canEdit() || !Number.isInteger(index) || !state.scenes[index]) throw new Error('Prepare and select a scene before adding media.');
       if (!asset || !['image','video'].includes(asset.kind)) throw new Error('Choose an imported image or video.');
@@ -594,7 +680,7 @@
     viewProject(id,edit=false) {
       const project = state.projects.find(item => item.id === id); if (!project || state.busy || state.blocked) return;
       if (edit) return requestProjectEdit(project);
-      else { state.active = project.id; updatePreview(); drawTimeline(); }
+      else { state.active = project.id; updatePreview(true); drawTimeline(); }
     },
     jobAction(id,action) {
       if (!['retry','cancel'].includes(action) || !state.projects.some(item => item.id === id)) return;
@@ -608,42 +694,53 @@
   });
   async function initialize() {
     try {
-      state.context = await window.studioWorkspace.ready; $('workspace-name').textContent = state.context.name; $('role-badge').textContent = state.context.role;
-      $('role-note').textContent = canEdit() ? 'You can create and render in this workspace.' : 'You can view and download existing projects.';
+      state.context = await window.studioWorkspace.ready; setText('workspace-name',state.context.name); setText('role-badge',state.context.role);
+      setText('role-note',canEdit() ? 'You can create and render in this workspace.' : 'You can view and download existing projects.');
       state.caps = V.capabilities(await api('/api/video/capabilities'));
-      $('pacing-mode').value = state.caps.default_pacing_mode;
-      for (const option of $('pacing-mode').options) option.disabled = !state.caps.pacing_modes.includes(option.value);
-      $('target-seconds').min = state.caps.min_duration_seconds; $('target-seconds').max = state.caps.max_duration_seconds; $('target-seconds').value = state.caps.default_duration_seconds; syncPreset();
-      $('script-help').textContent = 'Up to ' + state.caps.max_script_characters.toLocaleString() + ' characters. Preparation supports up to ' + state.caps.max_scenes + ' scenes of ' + state.caps.max_scene_characters + ' characters each. Long narration is never silently shortened.';
+      const pacingEl = optional$('pacing-mode');
+      if (pacingEl) {
+        pacingEl.value = state.caps.default_pacing_mode;
+        for (const option of pacingEl.options) option.disabled = !state.caps.pacing_modes.includes(option.value);
+      }
+      const targetEl = optional$('target-seconds');
+      if (targetEl) {
+        targetEl.min = state.caps.min_duration_seconds; targetEl.max = state.caps.max_duration_seconds; targetEl.value = state.caps.default_duration_seconds;
+      }
+      syncPreset();
+      setText('script-help','Up to ' + state.caps.max_script_characters.toLocaleString() + ' characters. Preparation supports up to ' + state.caps.max_scenes + ' scenes of ' + state.caps.max_scene_characters + ' characters each. Long narration is never silently shortened.');
       const results = await Promise.allSettled([loadStyles(),refreshProjects(),api('/api/billing'),M ? refreshModels() : Promise.resolve()]);
-      if (results[0].status === 'rejected') $('refstatus').textContent = results[0].reason.message;
+      if (results[0].status === 'rejected') setText('refstatus',results[0].reason.message);
       if (results[1].status === 'rejected') message(results[1].reason.message,true);
       if (results[2].status === 'fulfilled') { const available = results[2].value.available; state.balance = available !== null && available !== undefined && Number.isFinite(Number(available)) ? Number(available) : null; }
       const requested = new URL(location.href || 'http://studio.local/creator').searchParams.get('edit');
       if (requested) {
         const project = /^[a-f0-9]{32}$/.test(requested) ? state.projects.find(item => item.id === requested) : null;
         if (!project) message('That project is unavailable in this workspace. Choose a project below to edit a copy.',true);
-        else if (!canEdit()) { state.active = project.id; updatePreview(); message('Your role can preview this project. An Editor, Admin or Owner can edit a copy.'); }
+        else if (!canEdit()) { state.active = project.id; updatePreview(true); message('Your role can preview this project. An Editor, Admin or Owner can edit a copy.'); }
         else await requestProjectEdit(project);
       }
     } catch (error) { message(error.message,true); }
     finally { state.loading = false; update(); }
   }
-  $('duration-preset').onchange = () => { if ($('duration-preset').value !== 'custom') $('target-seconds').value = $('duration-preset').value; else $('target-seconds').focus(); invalidate(); };
-  $('target-seconds').addEventListener('input',() => { syncPreset(); invalidate(); });
-  $('pacing-mode').addEventListener('change',invalidate);
-  $('s').addEventListener('input',() => { state.modelSource = null; state.modelScript = ''; invalidate(); });
-  for (const id of ['t','style','transition','language','voice_provider','voice_gender','voice_name','aspect_ratio','music_mood','speed','alignment','caption_mode','voice_volume','music_volume','music','sfx']) if ($(id)) $(id).addEventListener(['t','speed','voice_volume','music_volume'].includes(id) ? 'input' : 'change',invalidate);
-  $('refstyle').onchange = () => { showReference(); invalidate(); };
-  $('prepare').onclick = () => run(() => prepareScenes(true,true)); $('reprepare').onclick = () => run(() => prepareScenes(true,true)); $('quote').onclick = () => run(() => quoteRender(true));
-  $('generate').onclick = () => run(generatePlan); $('analyze').onclick = () => run(analyzeReference);
-  $('provider').addEventListener('change',update);
-  $('refresh-models').onclick = () => { if (!state.busy) refreshModels(); };
-  $('addscene').onclick = () => { if (state.busy || !canEdit() || state.scenes.length >= limits().max_scenes) return; state.scenes.push({narration:'New scene',duration:0,transition:$('transition').value,visual:'orbit'}); syncScript(); invalidate(); drawTimeline(); };
-  $('clear-script').onclick = () => { if (state.busy) return; $('s').value = ''; state.scenes = []; state.modelSource = null; state.modelScript = ''; state.preparationFingerprint = ''; invalidate(); drawTimeline(); message('Script cleared. Write the complete narration for your next video.'); };
-  $('creator-form').onsubmit = event => { event.preventDefault(); run(queueRender); };
-  $('refresh-projects').onclick = () => refreshProjects().catch(error => message(error.message,true));
-  $('logout').onclick = async () => { $('logout').disabled = true; try { await api('/auth/logout',{}); location.assign('/'); } catch (error) { $('logout').disabled = false; message(error.message,true); } };
+  const onControl = (id, fn) => { const el = optional$(id); if (el) fn(el); };
+  onControl('duration-preset', el => { el.onchange = () => { const targetEl = optional$('target-seconds'); if (el.value !== 'custom') { if (targetEl) targetEl.value = el.value; } else targetEl?.focus(); invalidate(); }; });
+  onControl('target-seconds', el => { el.addEventListener('input',() => { syncPreset(); invalidate(); }); });
+  onControl('pacing-mode', el => { el.addEventListener('change',invalidate); });
+  onControl('s', el => { el.addEventListener('input',() => { state.modelSource = null; state.modelScript = ''; invalidate(); }); });
+  for (const id of ['t','style','transition','language','voice_provider','voice_gender','voice_name','aspect_ratio','music_mood','speed','alignment','caption_mode','voice_volume','music_volume','music','sfx']) onControl(id, el => el.addEventListener(['t','speed','voice_volume','music_volume'].includes(id) ? 'input' : 'change',invalidate));
+  onControl('refstyle', el => { el.onchange = () => { showReference(); invalidate(); }; });
+  onControl('prepare', el => { el.onclick = () => run(() => prepareScenes(true,true)); });
+  onControl('reprepare', el => { el.onclick = () => run(() => prepareScenes(true,true)); });
+  onControl('quote', el => { el.onclick = () => run(() => quoteRender(true)); });
+  onControl('generate', el => { el.onclick = () => run(generatePlan); });
+  onControl('analyze', el => { el.onclick = () => run(analyzeReference); });
+  onControl('provider', el => { el.addEventListener('change',update); });
+  onControl('refresh-models', el => { el.onclick = () => { if (!state.busy) refreshModels(); }; });
+  onControl('addscene', el => { el.onclick = () => { if (state.busy || !canEdit() || state.scenes.length >= limits().max_scenes) return; state.scenes.push({narration:'New scene',duration:0,transition:optional$('transition')?.value ?? 'fade',visual:'orbit'}); syncScript(); invalidate(); drawTimeline(); }; });
+  onControl('clear-script', el => { el.onclick = () => { if (state.busy) return; const sEl = optional$('s'); if (sEl) sEl.value = ''; state.scenes = []; state.modelSource = null; state.modelScript = ''; state.preparationFingerprint = ''; emitScenesMutated({type:'reset'}); invalidate(); drawTimeline(); message('Script cleared. Write the complete narration for your next video.'); }; });
+  onControl('creator-form', el => { el.onsubmit = event => { event.preventDefault(); run(queueRender); }; });
+  onControl('refresh-projects', el => { el.onclick = () => refreshProjects().catch(error => message(error.message,true)); });
+  onControl('logout', el => { el.onclick = async () => { el.disabled = true; try { await api('/auth/logout',{}); location.assign('/'); } catch (error) { el.disabled = false; message(error.message,true); } }; });
   setInterval(() => { if (!document.hidden && !state.busy && !state.loading && !state.blocked) refreshProjects().catch(error => message(error.message,true)); },5000);
   initialize();
 })();

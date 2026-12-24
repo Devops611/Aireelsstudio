@@ -275,7 +275,7 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header('X-Frame-Options', 'DENY')
         self.send_header('Referrer-Policy', 'no-referrer')
         self.send_header('X-Content-Type-Options', 'nosniff')
-        self.send_header('Content-Security-Policy', "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' https: blob:; connect-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'")
+        self.send_header('Content-Security-Policy', "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' https: http://127.0.0.1:* http://localhost:* blob:; connect-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'")
         super().end_headers()
 
     def token(self):
@@ -644,7 +644,7 @@ class Handler(BaseHTTPRequestHandler):
                 raw_query = urlsplit(self.path).query
                 if len(raw_query) > 2048:
                     raise ValueError('Style search query is too long')
-                query = parse_qs(raw_query, keep_blank_values=True, strict_parsing=True, max_num_fields=4)
+                query = parse_qs(raw_query, keep_blank_values=True, strict_parsing=True, max_num_fields=4) if raw_query else {}
                 if path != '/api/style-library':
                     if query or not re.fullmatch(r'/api/style-library/[1-9][0-9]{0,2}', path):
                         raise ValueError('Use a style recipe ID from 1 to 630')
@@ -704,9 +704,18 @@ class Handler(BaseHTTPRequestHandler):
             if path == '/api/wan/status' and read:
                 with scope('read')():
                     pass
+                wan_url = (parse_qs(urlsplit(self.path).query).get('url') or [''])[0].strip()
+                if not wan_url:
+                    return self.js(200, {
+                        'ok': False,
+                        'ready': False,
+                        'model': '',
+                        'gpus': 0,
+                        'error': '',
+                        'server_url': '',
+                        'jobs': [],
+                    })
                 import ai_assistant
-                from urllib.parse import parse_qs
-                wan_url = (parse_qs(url.query).get('url') or [''])[0]
                 return self.js(200, ai_assistant.wan_status(wan_url))
             if path == '/api/models/auto-detect' and post:
                 with scope('read')():

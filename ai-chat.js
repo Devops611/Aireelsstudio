@@ -326,7 +326,31 @@
     return data;
   }
 
-  function pollWanJob(serverUrl, filename, labelEl, containerEl) {
+  function resolveTargetSceneIndex(rawIndex) {
+    const lpCount = window.StudioLivePreview?.getState?.()?.sceneCount;
+    const creatorCount = window.StudioCreator?.snapshot?.()?.scenes?.length;
+    const count = Number.isInteger(lpCount) && lpCount > 0
+      ? lpCount
+      : (Number.isInteger(creatorCount) && creatorCount > 0 ? creatorCount : 0);
+    const idx = Number.isInteger(rawIndex) ? rawIndex : 0;
+    if (count > 0) return Math.max(0, Math.min(idx, count - 1));
+    return Math.max(0, idx);
+  }
+
+  function attachClipToPreview(sceneIdx, dlUrl, clipLabel) {
+    const resolvedIdx = resolveTargetSceneIndex(sceneIdx);
+    if (typeof window.StudioLivePreview?.attachWanClip === 'function') {
+      window.StudioLivePreview.attachWanClip(resolvedIdx, dlUrl, clipLabel);
+    }
+    if (typeof CustomEvent === 'function' && typeof window?.dispatchEvent === 'function') {
+      window.dispatchEvent(new CustomEvent('studio:wan-clip-attached', {
+        detail: { sceneIndex: resolvedIdx, url: dlUrl, label: clipLabel },
+      }));
+    }
+    return resolvedIdx;
+  }
+
+  function pollWanJob(serverUrl, filename, labelEl, containerEl, targetSceneIdx = 0, clipLabel = '') {
     let attempts = 0;
     const tick = async () => {
       attempts += 1;
@@ -344,8 +368,16 @@
         }
         if (job.status === 'done' && job.url) {
           const dlUrl = serverUrl.replace(/\/$/, '') + job.url;
-          labelEl.textContent = `Ready: ${filename}`;
+          const label = clipLabel || filename;
+          const attachedIdx = attachClipToPreview(targetSceneIdx, dlUrl, label);
+          labelEl.textContent = `Ready: ${filename} (Scene ${attachedIdx + 1})`;
           const vid = document.createElement('video');
+          try {
+            const parsed = new URL(dlUrl, window.location?.href || 'http://localhost');
+            if (parsed.origin !== (window.location?.origin || '')) {
+              vid.crossOrigin = 'anonymous';
+            }
+          } catch (_) {}
           vid.src = dlUrl;
           vid.controls = true;
           containerEl.appendChild(vid);
@@ -356,6 +388,17 @@
           dl.style.cssText = 'display:inline-block;margin-top:6px;text-decoration:none';
           dl.textContent = 'Download MP4 ↓';
           containerEl.appendChild(dl);
+          const previewBtn = document.createElement('button');
+          previewBtn.type = 'button';
+          previewBtn.className = 'ai-apply-btn';
+          previewBtn.style.cssText = 'margin-top:6px;margin-left:6px';
+          previewBtn.textContent = 'Preview in Scene';
+          previewBtn.addEventListener('click', () => {
+            const currentSelected = window.StudioWorkbenchUI?.selected ?? targetSceneIdx;
+            const idx = attachClipToPreview(currentSelected, dlUrl, label);
+            labelEl.textContent = `Ready: ${filename} (Scene ${idx + 1})`;
+          });
+          containerEl.appendChild(previewBtn);
           return;
         }
         if (job.status === 'error') {
@@ -381,7 +424,13 @@
     }
     const list = prompts.filter((p) => typeof p === 'string' && p.trim());
     if (!list.length) return;
-    for (const prompt of list) {
+    const isMulti = list.length > 1;
+    const selectedScene = Number.isInteger(window.StudioWorkbenchUI?.selected)
+      ? window.StudioWorkbenchUI.selected
+      : 0;
+    for (let i = 0; i < list.length; i++) {
+      const prompt = list[i];
+      const targetSceneIdx = isMulti ? i : selectedScene;
       try {
         const res = await postJson('/api/director/chat', {
           messages: [{ role: 'user', content: prompt }],
@@ -391,6 +440,8 @@
         });
         appendMessage('assistant', `Queued Wan 2.2 clip: "${prompt.slice(0, 72)}…"`, {
           video_job: res.video_job,
+          targetSceneIdx,
+          wanLabel: prompt.slice(0, 72),
         });
       } catch (err) {
         appendMessage('assistant', 'Wan 2.2 error: ' + (err.message || 'Could not queue clip.'));
@@ -474,7 +525,12 @@
       actions.appendChild(link);
       liveBox.appendChild(actions);
       box.appendChild(liveBox);
-      pollWanJob(extra.video_job.server_url, extra.video_job.filename, label, liveBox);
+      const fallbackSelected = Number.isInteger(window.StudioWorkbenchUI?.selected)
+        ? window.StudioWorkbenchUI.selected
+        : 0;
+      const targetSceneIdx = Number.isInteger(extra.targetSceneIdx) ? extra.targetSceneIdx : fallbackSelected;
+      const wanLabel = extra.wanLabel || extra.video_job.filename || 'Wan 2.2 clip';
+      pollWanJob(extra.video_job.server_url, extra.video_job.filename, label, liveBox, targetSceneIdx, wanLabel);
     }
 
     log.appendChild(box);
