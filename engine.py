@@ -394,23 +394,23 @@ def render_video(p, d, styles, progress):
         cam_mode = i % 4
         if cam_mode == 0:
             # Slow cinematic push-in (1.00 -> 1.09)
-            z_expr = f"1+0.09*min(n/{max(1, count)},1)"
+            z_expr = f"1+0.09*min(on/{max(1, count)},1)"
             x_expr = "iw/2-(iw/zoom/2)"
             y_expr = "ih/2-(ih/zoom/2)"
         elif cam_mode == 1:
             # Subtle pan left -> right with 1.06x crop
             z_expr = "1.06"
-            x_expr = f"(iw-iw/zoom)*min(n/{max(1, count)},1)"
+            x_expr = f"(iw-iw/zoom)*min(on/{max(1, count)},1)"
             y_expr = "ih/2-(ih/zoom/2)"
         elif cam_mode == 2:
             # Dramatic slow pull-out (1.09 -> 1.00)
-            z_expr = f"1.09-0.09*min(n/{max(1, count)},1)"
+            z_expr = f"1.09-0.09*min(on/{max(1, count)},1)"
             x_expr = "iw/2-(iw/zoom/2)"
             y_expr = "ih/2-(ih/zoom/2)"
         else:
             # Subtle pan right -> left with 1.06x crop
             z_expr = "1.06"
-            x_expr = f"(iw-iw/zoom)*(1-min(n/{max(1, count)},1))"
+            x_expr = f"(iw-iw/zoom)*(1-min(on/{max(1, count)},1))"
             y_expr = "ih/2-(ih/zoom/2)"
         motion_filter = (
             f"zoompan=z='{z_expr}':x='{x_expr}':y='{y_expr}':d=1:s=1080x1920:fps={FPS},"
