@@ -17,8 +17,8 @@ import urllib.error
 import urllib.request
 from urllib.parse import urlsplit, urlunsplit
 
-MAX_PROBE_BYTES = 256 * 1024
-MAX_CHAT_BYTES = 512 * 1024
+MAX_PROBE_BYTES = 8 * 1024 * 1024
+MAX_CHAT_BYTES = 2 * 1024 * 1024
 
 
 def _normalize_url(raw_url: str) -> str:
@@ -73,21 +73,55 @@ def _http_post_json(url: str, payload: dict, headers: dict[str, str], timeout: i
         raise ValueError(f"Could not reach model endpoint: {exc}") from None
 
 
-def _auth_headers(api_key: str) -> dict[str, str]:
-    headers = {"Accept": "application/json", "Content-Type": "application/json"}
+def _auth_headers(api_key: str, url: str = "") -> dict[str, str]:
+    headers = {
+        "Accept": "application/json",
+        "Content-Type": "application/json",
+        "User-Agent": "AI-Reels-Studio/2.7",
+    }
+    if "openrouter.ai" in url.lower():
+        headers["HTTP-Referer"] = "https://github.com/Devops611/Aireelsstudio"
+        headers["X-Title"] = "AI Reels Studio"
     if api_key.strip():
         headers["Authorization"] = "Bearer " + api_key.strip()
     return headers
 
 
+def _extract_model_ids(data) -> list[str]:
+    items = None
+    if isinstance(data, list):
+        items = data
+    elif isinstance(data, dict):
+        if isinstance(data.get("data"), list):
+            items = data["data"]
+        elif isinstance(data.get("models"), list):
+            items = data["models"]
+    if not items:
+        return []
+    seen = set()
+    models: list[str] = []
+    for item in items[:2000]:
+        raw_id = None
+        if isinstance(item, str):
+            raw_id = item
+        elif isinstance(item, dict):
+            raw_id = item.get("id") or item.get("model") or item.get("name")
+        if isinstance(raw_id, str):
+            cleaned = raw_id.removeprefix("models/").strip()
+            if cleaned and cleaned not in seen:
+                seen.add(cleaned)
+                models.append(cleaned)
+    return models[:500]
+
+
 def auto_detect(raw_url: str, api_key: str = "", *, http_get=_http_get_json) -> dict:
     """Probe a custom URL and auto-identify server kind, protocol, and model IDs."""
     base = _normalize_url(raw_url)
-    headers = _auth_headers(api_key)
     lower = base.lower()
 
     # Strip trailing /chat/completions or /models if user pasted a full endpoint path
     base = re.sub(r"/(chat/completions|models|api/tags|health|generate)$", "", base, flags=re.IGNORECASE)
+    headers = _auth_headers(api_key, base)
 
     # 1. Check Wan 2.2 Video Server (/health)
     health = http_get(base + "/health", headers, timeout=6)
@@ -104,43 +138,19 @@ def auto_detect(raw_url: str, api_key: str = "", *, http_get=_http_get_json) -> 
             "message": f"Detected Wan 2.2 Video Server: {health['model']}",
         }
 
-    # 2. Check OpenAI-compatible /models (works with OpenAI, OpenRouter, Groq, vLLM, llama.cpp, Gemini OpenAI-compat)
+    # 2. Check OpenAI-compatible /models (OpenRouter, Kilo Code, OpenCode, Groq, vLLM, llama.cpp, Gemini OpenAI-compat, etc.)
     candidates = [base + "/models"]
     if not base.endswith("/v1") and "/v1beta" not in lower:
         candidates.append(base + "/v1/models")
 
     for probe_url in candidates:
-        data = http_get(probe_url, headers, timeout=8)
-        if not isinstance(data, dict):
+        data = http_get(probe_url, _auth_headers(api_key, probe_url), timeout=15)
+        if data is None:
             continue
-        items = data.get("data")
-        if isinstance(items, list) and items:
-            models = []
-            for item in items[:100]:
-                if isinstance(item, dict) and isinstance(item.get("id"), str) and item["id"].strip():
-                    models.append(item["id"].strip())
-            if models:
-                resolved_base = probe_url[:-len("/models")]
-                return {
-                    "kind": "llm",
-                    "adapter": "openai",
-                    "base_url": resolved_base,
-                    "models": models,
-                    "selected_model": models[0],
-                    "ready": True,
-                    "message": f"Auto-detected OpenAI-compatible server with {len(models)} model(s).",
-                }
-        # Gemini native /models returns {"models": [{"name": "models/gemini-..."}]}
-        g_items = data.get("models")
-        if isinstance(g_items, list) and g_items and "generativelanguage.googleapis.com" in lower:
-            models = []
-            for item in g_items[:100]:
-                if not isinstance(item, dict):
-                    continue
-                name = item.get("name", "")
-                if isinstance(name, str) and name.strip():
-                    models.append(name.removeprefix("models/").strip())
-            if models:
+        models = _extract_model_ids(data)
+        if models:
+            resolved_base = probe_url[:-len("/models")]
+            if "generativelanguage.googleapis.com" in lower and isinstance(data, dict) and "models" in data and "/openai" not in lower:
                 return {
                     "kind": "llm",
                     "adapter": "gemini",
@@ -150,15 +160,20 @@ def auto_detect(raw_url: str, api_key: str = "", *, http_get=_http_get_json) -> 
                     "ready": True,
                     "message": f"Auto-detected Google Gemini API with {len(models)} model(s).",
                 }
+            return {
+                "kind": "llm",
+                "adapter": "openai",
+                "base_url": resolved_base,
+                "models": models,
+                "selected_model": models[0],
+                "ready": True,
+                "message": f"Auto-detected {len(models)} model(s) at {resolved_base}.",
+            }
 
     # 3. Check Ollama native (/api/tags)
-    ollama = http_get(base + "/api/tags", headers, timeout=8)
+    ollama = http_get(base + "/api/tags", headers, timeout=10)
     if isinstance(ollama, dict) and isinstance(ollama.get("models"), list):
-        models = [
-            str(m.get("name") or m.get("model")).strip()
-            for m in ollama["models"][:100]
-            if isinstance(m, dict) and (m.get("name") or m.get("model"))
-        ]
+        models = _extract_model_ids(ollama)
         if models:
             return {
                 "kind": "llm",
@@ -172,7 +187,7 @@ def auto_detect(raw_url: str, api_key: str = "", *, http_get=_http_get_json) -> 
 
     raise ValueError(
         "Could not auto-detect any model at that URL. "
-        "Check that the server is running and accepts public/HTTPS requests (or include an API key)."
+        "You can still enter a Model ID manually below and chat directly."
     )
 
 
@@ -295,7 +310,7 @@ def chat(
         job = http_post(
             base + "/generate",
             {"prompt": last_user},
-            _auth_headers(api_key),
+            _auth_headers(api_key, base),
             timeout=30,
         )
         filename = job.get("filename") or job.get("id") or "video"
@@ -338,7 +353,7 @@ def chat(
             "stream": False,
             "messages": [{"role": "system", "content": system_content}, *bounded],
         }
-        data = http_post(endpoint, payload, _auth_headers(api_key), timeout=90)
+        data = http_post(endpoint, payload, _auth_headers(api_key, endpoint), timeout=90)
         text = str((data.get("message") or {}).get("content", ""))
         return _extract_json_reply(text)
 
@@ -348,7 +363,7 @@ def chat(
         "model": model,
         "messages": [{"role": "system", "content": system_content}, *bounded],
     }
-    data = http_post(endpoint, payload, _auth_headers(api_key), timeout=90)
+    data = http_post(endpoint, payload, _auth_headers(api_key, endpoint), timeout=90)
     try:
         text = str(data["choices"][0]["message"]["content"])
     except (KeyError, IndexError, TypeError):

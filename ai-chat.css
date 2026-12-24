@@ -70,6 +70,15 @@
   color: #f1f5f9;
 }
 
+.ai-detect-full {
+  width: 100%;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
 .ai-connect-row {
   display: flex;
   gap: 6px;

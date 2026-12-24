@@ -233,8 +233,20 @@
     const btn = $('ai-chat-send');
     const text = (input ? input.value : '').trim();
     if (!text) return;
+    // Allow direct manual URL + Model ID even if /models discovery was skipped/blocked
+    const manualUrl = ($('ai-custom-url')?.value || '').trim();
+    const manualKey = ($('ai-custom-key')?.value || '').trim();
+    const manualModel = ($('ai-model-manual')?.value || '').trim();
+    if (manualUrl) state.base_url = manualUrl;
+    if (manualKey) state.api_key = manualKey;
+    if (manualModel) {
+      state.model = manualModel;
+      state.connected = Boolean(state.base_url && state.model);
+      updateBadge();
+      persist();
+    }
     if (!state.connected || !state.base_url || !state.model) {
-      setStatus('Paste a model URL and click Auto-Detect first.', 'err');
+      setStatus('Paste a model URL and click Auto-Detect (or type a Model ID manually).', 'err');
       return;
     }
     input.value = '';

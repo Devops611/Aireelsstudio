@@ -195,11 +195,10 @@
           <div class="ai-connect-box">
             <input id="ai-custom-url" type="url" placeholder="Paste API or Cloudflare tunnel URL…">
             <input id="ai-custom-key" type="password" placeholder="API key (optional for local/Wan tunnel)" autocomplete="off">
-            <div class="ai-connect-row">
-              <select id="ai-model-select" disabled><option value="">Auto-detected model</option></select>
-              <button id="ai-detect-btn" type="button" class="primary">Auto-Detect &amp; Connect</button>
-            </div>
-            <p id="ai-detect-status" class="ai-detect-status">Supports OpenAI, OpenRouter, Gemini, Groq, Ollama, vLLM &amp; Wan 2.2 tunnel URLs.</p>
+            <button id="ai-detect-btn" type="button" class="primary ai-detect-full">Auto-Detect &amp; Connect</button>
+            <select id="ai-model-select" disabled><option value="">Auto-detected model</option></select>
+            <input id="ai-model-manual" type="text" placeholder="Or type Model ID manually (e.g. openai/gpt-4o-mini)">
+            <p id="ai-detect-status" class="ai-detect-status">Supports OpenRouter, Kilo Code, OpenCode, Gemini, Groq, OpenAI, Ollama, vLLM &amp; Wan 2.2.</p>
           </div>
           <div class="ai-connect-box ai-library-box">
             <div class="ai-connect-row">
