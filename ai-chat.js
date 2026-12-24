@@ -199,6 +199,108 @@
     appendMessage('system', 'Applied pro edits to Studio project.');
   }
 
+  async function triggerRealRender(edits, btn) {
+    applyEdits(edits);
+    const lines = String(edits.script || $('s')?.value || '')
+      .split(/\r?\n/)
+      .map((l) => l.trim())
+      .filter(Boolean);
+    if (!lines.length) {
+      appendMessage('assistant', 'Cannot render: script is empty.');
+      return;
+    }
+    const spec = {
+      title: String(edits.title || $('t')?.value || 'AI Studio Video').slice(0, 100),
+      script: lines.join('\n'),
+      style: edits.style || $('style')?.value || 'cinematic',
+      language: edits.language || $('language')?.value || 'en',
+      target_seconds: Number.isInteger(edits.duration) ? edits.duration : (Number($('target-seconds')?.value) || 30),
+      pacing_mode: $('pacing-mode')?.value || 'natural',
+      speed: Number.isInteger(edits.speed) ? edits.speed : (Number($('speed')?.value) || 0),
+      voice_provider: edits.voice_provider || $('voice_provider')?.value || 'edge',
+      voice_gender: edits.voice_gender || $('voice_gender')?.value || 'female',
+      voice_name: edits.voice_name || $('voice_name')?.value || '',
+      caption_mode: (edits.captions === 'phrase' ? 'plain' : edits.captions) || $('caption_mode')?.value || 'karaoke',
+      aspect_ratio: edits.aspect_ratio || $('aspect_ratio')?.value || '9:16',
+      music_mood: edits.music_mood || $('music_mood')?.value || 'cinematic',
+      music: typeof edits.music === 'boolean' ? edits.music : ($('music')?.checked !== false),
+      sfx: typeof edits.sfx === 'boolean' ? edits.sfx : ($('sfx')?.checked !== false),
+      scenes: lines,
+      storyboard: lines.map((narration) => ({
+        narration,
+        transition: $('transition')?.value || 'fade',
+        visual: 'orbit',
+        duration: 0,
+      })),
+    };
+    btn.disabled = true;
+    try {
+      const res = await postJson('/api/director/create-video', spec);
+      const jobId = res.job?.id || '';
+      appendMessage('system', `Video render queued (${jobId.slice(0, 8)}). Watch live % progress in the center Composition screen!`);
+      window.StudioCreator?.refresh?.();
+    } catch (err) {
+      appendMessage('assistant', 'Render error: ' + (err.message || 'Could not queue render.'));
+    } finally {
+      btn.disabled = false;
+    }
+  }
+
+  async function triggerYouTubeSchedule(edits, btn) {
+    const snap = window.StudioCreator?.snapshot?.();
+    const readyProjects = (snap?.projects || []).filter((p) => p.status === 'ready');
+    const latest = readyProjects[0];
+    if (!latest) {
+      appendMessage('assistant', 'No finished video ready yet. Click "Render Video Now" first, wait until it reaches 100%, then click "Schedule YouTube".');
+      return;
+    }
+    btn.disabled = true;
+    try {
+      const res = await postJson('/api/director/schedule-youtube', {
+        project: latest.id,
+        title: edits.title || latest.title || 'AI Reels Studio Video',
+        youtube: edits.youtube || {},
+        consent: false,
+      });
+      appendMessage('system', `${res.message} (Project: ${latest.title || latest.id.slice(0, 8)})`);
+    } catch (err) {
+      appendMessage('assistant', 'YouTube schedule error: ' + (err.message || 'Failed.'));
+    } finally {
+      btn.disabled = false;
+    }
+  }
+
+  async function runSystemCheck() {
+    const out = $('ai-system-status');
+    const btn = $('ai-system-check-btn');
+    if (btn) btn.disabled = true;
+    if (out) out.textContent = 'Checking real system status…';
+    try {
+      const res = await fetch('/api/director/system-status', { credentials: 'same-origin' });
+      const d = await res.json();
+      const t = d.tools || {};
+      const yt = d.youtube || {};
+      const lines = [
+        `Render: ${d.render_ready ? 'READY' : 'MISSING TOOLS'} (ffmpeg=${t.ffmpeg ? 'OK' : 'NO'}, ffprobe=${t.ffprobe ? 'OK' : 'NO'}, edge_tts=${t.edge_tts ? 'OK' : 'NO'}, espeak=${t.espeak ? 'OK' : 'NO'})`,
+        `Worker: ${d.render_worker?.online ? 'ONLINE' : 'OFFLINE'} (${d.render_worker?.count || 0})`,
+        `YouTube: ${yt.live_ready ? 'LIVE READY' : yt.connected ? 'Connected (need ENABLE_LIVE_PUBLISH=1)' : 'Not connected (/social.html)'}`,
+        `Env Keys: ${(d.llm_env_keys || []).join(', ') || 'none'}`,
+      ];
+      if (out) {
+        out.className = 'ai-detect-status ' + (d.render_ready ? 'ok' : 'err');
+        out.textContent = lines.join(' | ');
+      }
+      appendMessage('system', lines.join('\n'));
+    } catch (err) {
+      if (out) {
+        out.className = 'ai-detect-status err';
+        out.textContent = 'System check failed: ' + err.message;
+      }
+    } finally {
+      if (btn) btn.disabled = false;
+    }
+  }
+
   async function postJson(url, body) {
     const res = await fetch(url, {
       method: 'POST',
@@ -296,9 +398,27 @@
       const applyBtn = document.createElement('button');
       applyBtn.type = 'button';
       applyBtn.className = 'ai-apply-btn';
-      applyBtn.textContent = 'Apply edits to Studio';
+      applyBtn.textContent = 'Apply edits';
       applyBtn.addEventListener('click', () => applyEdits(extra.edits));
       actions.appendChild(applyBtn);
+
+      if (typeof extra.edits.script === 'string' && extra.edits.script.trim()) {
+        const renderNowBtn = document.createElement('button');
+        renderNowBtn.type = 'button';
+        renderNowBtn.className = 'ai-apply-btn';
+        renderNowBtn.textContent = 'Render Video Now';
+        renderNowBtn.addEventListener('click', () => triggerRealRender(extra.edits, renderNowBtn));
+        actions.appendChild(renderNowBtn);
+      }
+
+      if (extra.edits.youtube || (typeof extra.edits.script === 'string' && extra.edits.script.trim())) {
+        const ytBtn = document.createElement('button');
+        ytBtn.type = 'button';
+        ytBtn.className = 'ai-apply-btn';
+        ytBtn.textContent = 'Schedule YouTube';
+        ytBtn.addEventListener('click', () => triggerYouTubeSchedule(extra.edits, ytBtn));
+        actions.appendChild(ytBtn);
+      }
 
       if (Array.isArray(extra.edits.wan_prompts) && extra.edits.wan_prompts.length) {
         const renderBtn = document.createElement('button');
@@ -542,6 +662,7 @@
 
     $('ai-detect-btn')?.addEventListener('click', handleAutoDetectLlm);
     $('ai-wan-connect-btn')?.addEventListener('click', handleConnectWan);
+    $('ai-system-check-btn')?.addEventListener('click', runSystemCheck);
     $('ai-settings-toggle')?.addEventListener('click', () => {
       const drawer = $('ai-settings-drawer');
       const toggle = $('ai-settings-toggle');

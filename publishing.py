@@ -322,9 +322,17 @@ def request(url,token=None,data=None,method=None,headers=None):
 def optimize(source,target):
     # Fixed closed GOPs are established by encoding, never inferred from basic
     # stream metadata. Preserve duration and the whole image through padding.
+    # Keep landscape sources landscape (16:9 YouTube) and portrait sources 9:16.
+    out_w,out_h=1080,1920
+    try:
+        info=media_info(source)
+        if info.get('width',0)>info.get('height',0):
+            out_w,out_h=1920,1080
+    except Exception:
+        pass
     subprocess.run(['ffmpeg','-nostdin','-y','-v','error','-i',str(source),
         '-map','0:v:0','-map','0:a:0?','-vf',
-        'yadif=deint=interlaced,scale=1080:1920:force_original_aspect_ratio=decrease:force_divisible_by=2,pad=1080:1920:(ow-iw)/2:(oh-ih)/2,setsar=1',
+        f'yadif=deint=interlaced,scale={out_w}:{out_h}:force_original_aspect_ratio=decrease:force_divisible_by=2,pad={out_w}:{out_h}:(ow-iw)/2:(oh-ih)/2,setsar=1',
         '-r','30','-fps_mode','cfr','-c:v','libx264','-threads','2','-preset','fast','-crf','23','-pix_fmt','yuv420p',
         '-g','60','-keyint_min','60','-sc_threshold','0','-flags','+cgop','-x264-params','open-gop=0',
         '-c:a','aac','-profile:a','aac_low','-ar','48000','-ac','2','-b:a','192k',

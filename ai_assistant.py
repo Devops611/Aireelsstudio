@@ -279,7 +279,8 @@ _CHAT_SYSTEM_PROMPT = (
     '     "music": <boolean>,\n'
     '     "sfx": <boolean>,\n'
     '     "script": "<complete multi-line narration script, one scene per line>",\n'
-    '     "wan_prompts": ["<photorealistic cinematic prompt for scene 1>", "<scene 2>", ...]}\n'
+    '     "wan_prompts": ["<photorealistic cinematic prompt for scene 1>", "<scene 2>", ...],\n'
+    '     "youtube": {"title": "<<=100 chars>", "description": "<SEO description>", "hashtags": "#ai #video", "visibility": "private" | "unlisted" | "public", "schedule_at": "<optional ISO-8601 UTC timestamp e.g. 2026-12-25T14:00:00Z>", "made_for_kids": false, "contains_synthetic_media": true}}\n'
     "Only include edits when the user asks to create, edit, rewrite, translate, or change the video. "
     "If the user just asks a question, set edits to null."
 )
@@ -331,6 +332,145 @@ def _extract_json_reply(raw_text: str) -> dict:
     except Exception:
         pass
     return {"reply": cleaned or "Done.", "edits": None}
+
+
+def system_status(db, uid: str) -> dict:
+    """Return real, verifiable readiness status for rendering, AI, and YouTube scheduling."""
+    import importlib.util
+    import shutil
+    import render_queue
+    import social
+
+    worker = render_queue.worker_status(db)
+    social_rows = social.status(db, uid)
+    yt_conn = next((row for row in social_rows if row.get("provider") == "youtube"), {})
+    yt_targets = social.targets(db, uid, "youtube")
+    live_publish = os.getenv("ENABLE_LIVE_PUBLISH") == "1"
+    ffmpeg_ok = bool(shutil.which("ffmpeg"))
+    ffprobe_ok = bool(shutil.which("ffprobe"))
+    espeak_ok = bool(shutil.which("espeak") or shutil.which("espeak-ng"))
+    edge_ok = importlib.util.find_spec("edge_tts") is not None
+    env_keys = [
+        name for name in ("OPENROUTER_API_KEY", "OPENAI_API_KEY", "GEMINI_API_KEY", "GROQ_API_KEY")
+        if os.getenv(name)
+    ]
+    return {
+        "tools": {
+            "ffmpeg": ffmpeg_ok,
+            "ffprobe": ffprobe_ok,
+            "espeak": espeak_ok,
+            "edge_tts": edge_ok,
+        },
+        "render_worker": worker,
+        "render_ready": bool(ffmpeg_ok and ffprobe_ok and (espeak_ok or edge_ok)),
+        "youtube": {
+            "connected": bool(yt_conn.get("connected")),
+            "oauth_configured": bool(yt_conn.get("configured")),
+            "channels": [
+                {"target_id": t.get("target_id"), "label": t.get("label")}
+                for t in yt_targets
+            ],
+            "live_publish_enabled": live_publish,
+            "live_ready": bool(yt_conn.get("connected") and yt_targets and live_publish),
+        },
+        "llm_env_keys": env_keys,
+    }
+
+
+def _parse_schedule_due(value) -> int:
+    import datetime
+    import time
+
+    if isinstance(value, (int, float)) and value > 0:
+        return int(value)
+    if isinstance(value, str) and value.strip():
+        raw = value.strip().replace("Z", "+00:00")
+        dt = datetime.datetime.fromisoformat(raw)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=datetime.timezone.utc)
+        return int(dt.timestamp())
+    # Default safe schedule: tomorrow (+24h)
+    return int(time.time()) + 86400
+
+
+def schedule_youtube(db, root, uid: str, actor: str, payload: dict) -> dict:
+    """Create a real YouTube schedule job (if connected + live enabled) or save a draft plan."""
+    import publishing
+    import social
+
+    project_id = str(payload.get("project") or "").strip()
+    if not project_id:
+        raise ValueError("Render a video first before scheduling to YouTube.")
+    yt_meta = payload.get("youtube") if isinstance(payload.get("youtube"), dict) else {}
+    metadata = {
+        "title": str(yt_meta.get("title") or payload.get("title") or "AI Reels Studio Video").strip()[:100],
+        "description": str(yt_meta.get("description") or "").strip()[:4500],
+        "hashtags": str(yt_meta.get("hashtags") or "#shorts #ai").strip()[:300],
+        "visibility": yt_meta.get("visibility") if yt_meta.get("visibility") in ("private", "unlisted", "public") else "private",
+        "made_for_kids": bool(yt_meta.get("made_for_kids", False)),
+        "contains_synthetic_media": bool(yt_meta.get("contains_synthetic_media", True)),
+    }
+    due = _parse_schedule_due(yt_meta.get("schedule_at") or payload.get("due"))
+    targets = social.targets(db, uid, "youtube")
+    social_rows = social.status(db, uid)
+    yt_conn = next((row for row in social_rows if row.get("provider") == "youtube"), {})
+    live_enabled = os.getenv("ENABLE_LIVE_PUBLISH") == "1"
+    live_ready = bool(yt_conn.get("connected") and targets and live_enabled and payload.get("consent") is True)
+
+    if live_ready:
+        chosen_target = payload.get("target_id") or targets[0]["target_id"]
+        job_ids = publishing.create(
+            db, root, uid,
+            {
+                "project": project_id,
+                "providers": ["youtube"],
+                "mode": "schedule",
+                "due": due,
+                "metadata": {"youtube": metadata},
+                "targets": {"youtube": chosen_target},
+                "consent": True,
+            },
+            actor=actor,
+        )
+        return {
+            "job_ids": job_ids,
+            "mode": "schedule",
+            "due": due,
+            "live_ready": True,
+            "message": f"Scheduled live upload to YouTube ({targets[0].get('label') or 'connected channel'}).",
+        }
+
+    # Honest fallback: save a REAL publish draft so nothing is lost
+    reasons = []
+    if not yt_conn.get("connected"):
+        reasons.append("YouTube account not connected yet (open /social.html)")
+    elif not targets:
+        reasons.append("No YouTube channel discovered yet (open /social.html)")
+    if not live_enabled:
+        reasons.append("ENABLE_LIVE_PUBLISH=1 is not set on server")
+    if payload.get("consent") is not True:
+        reasons.append("explicit consent confirmation needed for live upload")
+
+    job_ids = publishing.create(
+        db, root, uid,
+        {
+            "project": project_id,
+            "providers": ["youtube"],
+            "mode": "draft",
+            "due": due,
+            "metadata": {"youtube": metadata},
+            "targets": {"youtube": targets[0]["target_id"]} if targets else {},
+        },
+        actor=actor,
+    )
+    return {
+        "job_ids": job_ids,
+        "mode": "draft",
+        "due": due,
+        "live_ready": False,
+        "missing": reasons,
+        "message": "Saved YouTube publish DRAFT (not live yet): " + "; ".join(reasons) + ".",
+    }
 
 
 def chat(

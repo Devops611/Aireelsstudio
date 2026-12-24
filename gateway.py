@@ -718,6 +718,27 @@ class Handler(BaseHTTPRequestHandler):
                     str(x.get('api_key') or ''),
                 )
                 return self.js(200, result)
+            if path == '/api/director/system-status' and read:
+                with scope('read')():
+                    pass
+                import ai_assistant
+                return self.js(200, ai_assistant.system_status(db, uid))
+            if path == '/api/director/create-video' and post:
+                with scope('content.write')():
+                    pass
+                x = self.json_body(64000)
+                job = projects.submit(db, STATE, uid, x)
+                self.event('project.queued', uid, job['id'])
+                return self.js(202, {'job': job})
+            if path == '/api/director/schedule-youtube' and post:
+                x = self.json_body(16000)
+                connection = scope('publish.write' if x.get('consent') is True else 'content.write')
+                if not projects.ready(connection, STATE, uid, x.get('project')):
+                    raise ValueError('Completed video required before scheduling to YouTube.')
+                import ai_assistant
+                result = ai_assistant.schedule_youtube(connection, STATE, uid, actor, x)
+                self.event('publish.created', uid)
+                return self.js(201, result)
             if path == '/api/director/chat' and post:
                 with scope('read')():
                     pass
